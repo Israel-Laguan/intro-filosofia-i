@@ -1,0 +1,35 @@
+# ◆ Full-length character studies for Introduction to Philosophy I.
+status: draft
+year_depicted: 2026
+medium: AI illustration in pen and watercolour
+tool: OpenAI Image Generation (image_gen)
+licence: No reuse licence specified
+transparent_background: true
+width_px: 1024
+height_px: 1536
+prompts: materials/visuals/characters.md
+references: manuscript/assets/plates/drafts/series.yaml
+# Each PNG sits beside this file. The reference JPEGs are in ../drafts/.
+# The prompt headings use the names below. Chapter numbers refer to Volume I.
+figures:
+  gabriel.png: {name: Gabriel Salcedo, chapter: null, reference: cast-01.jpg, panel: left}
+  mariana.png: {name: Mariana, chapter: 1, reference: cast-01.jpg, panel: middle}
+  samuel.png: {name: Samuel, chapter: 2, reference: cast-01.jpg, panel: right}
+  nicolas.png: {name: Nicolás, chapter: 3, reference: cast-07.jpg, panel: middle}
+  valentina.png: {name: Valentina, chapter: 4, reference: cast-02.jpg, panel: left}
+  andres.png: {name: Andrés, chapter: 5, reference: cast-03.jpg, panel: right}
+  lucia.png: {name: Lucía, chapter: 6, reference: cast-02.jpg, panel: right}
+  mateo.png: {name: Mateo, chapter: 7, reference: cast-02.jpg, panel: middle}
+  camila.png: {name: Camila, chapter: 8, reference: cast-03.jpg, panel: middle}
+  esteban.png: {name: Esteban, chapter: 9, reference: cast-03.jpg, panel: left}
+  daniela.png: {name: Daniela, chapter: 10, reference: cast-04.jpg, panel: left}
+  joaquin.png: {name: Joaquín, chapter: 11, reference: cast-04.jpg, panel: middle}
+  sara.png: {name: Sara, chapter: 12, reference: cast-04.jpg, panel: right}
+  felipe.png: {name: Felipe, chapter: 13, reference: cast-05.jpg, panel: left}
+  renata.png: {name: Renata, chapter: 14, reference: cast-05.jpg, panel: middle}
+  diego.png: {name: Diego, chapter: 15, reference: cast-05.jpg, panel: right}
+  isabel.png: {name: Isabel, chapter: 16, reference: cast-06.jpg, panel: left}
+  tomas.png: {name: Tomás, chapter: 17, reference: cast-06.jpg, panel: middle}
+  elena.png: {name: Elena, chapter: 18, reference: cast-06.jpg, panel: right}
+  ricardo.png: {name: Ricardo, chapter: 19, reference: cast-07.jpg, panel: left}
+  bruno.png: {name: Bruno, chapter: 20, reference: cast-07.jpg, panel: right}

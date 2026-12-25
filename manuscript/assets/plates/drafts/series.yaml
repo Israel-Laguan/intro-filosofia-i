@@ -1,0 +1,50 @@
+# ◆ Proposed studies for Introduction to Philosophy I. Paths start at the repository root.
+status: draft
+year_depicted: 2026
+medium: AI illustration in pen and watercolour
+tool: OpenAI Image Generation (image_gen)
+licence: No reuse licence specified
+sources:
+  - materials/characters/README.md
+  - materials/world/setting.md
+  - materials/world/course.md
+  - materials/story/groups.md
+  - materials/story/disclosure.md
+  - editorial/VOICE-GUIDE.md
+  - materials/figures/style.yaml
+prompts: materials/visuals/README.md
+# Each key below is a filename beside this file. The prompt heading is also the gallery heading.
+sheets:
+  cast-01.jpg:
+    heading: Chalk and paper
+    left_to_right: [Gabriel Salcedo, Mariana, Samuel]
+  cast-02.jpg:
+    heading: Three ways to sit
+    left_to_right: [Valentina, Mateo, Lucía]
+  cast-03.jpg:
+    heading: An interruption
+    left_to_right: [Esteban, Camila, Andrés]
+  cast-04.jpg:
+    heading: Looking back
+    left_to_right: [Daniela, Joaquín, Sara]
+  cast-05.jpg:
+    heading: Pencil and pen
+    left_to_right: [Felipe, Renata, Diego]
+  cast-06.jpg:
+    heading: A small pause
+    left_to_right: [Isabel, Tomás, Elena]
+  cast-07.jpg:
+    heading: The middle desk
+    left_to_right: [Ricardo, Nicolás, Bruno]
+  places-01.jpg:
+    heading: Before Calculus
+    top_to_bottom: [The bus, The classroom, The Calculus room]
+  places-02.jpg:
+    heading: Room for one more
+    top_to_bottom: [Gabriel’s office, The student canteen, The aid office]
+  places-03.jpg:
+    heading: Across the counter
+    top_to_bottom: [The family shop, The animal shelter, The group chat]
+  places-04.jpg:
+    heading: Engineering hours
+    top_to_bottom: [The library, The physics laboratory, Surveying practice]

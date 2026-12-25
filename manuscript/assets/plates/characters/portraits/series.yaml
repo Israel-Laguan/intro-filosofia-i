@@ -1,0 +1,35 @@
+# ◆ Portraits for Introduction to Philosophy I.
+status: draft
+year_depicted: 2026
+medium: AI illustration in pen and watercolour
+tool: OpenAI Image Generation (image_gen)
+licence: No reuse licence specified
+transparent_background: true
+width_px: 1024
+height_px: 1536
+prompts: materials/visuals/portraits.md
+references: manuscript/assets/plates/characters/series.yaml
+# Each reference is the PNG with the same name in the parent folder.
+# Chapter numbers refer to Volume I. Gabriel is the lecturer.
+figures:
+  gabriel.png: {name: Gabriel Salcedo, chapter: null, reference: ../gabriel.png}
+  mariana.png: {name: Mariana, chapter: 1, reference: ../mariana.png}
+  samuel.png: {name: Samuel, chapter: 2, reference: ../samuel.png}
+  nicolas.png: {name: Nicolás, chapter: 3, reference: ../nicolas.png}
+  valentina.png: {name: Valentina, chapter: 4, reference: ../valentina.png}
+  andres.png: {name: Andrés, chapter: 5, reference: ../andres.png}
+  lucia.png: {name: Lucía, chapter: 6, reference: ../lucia.png}
+  mateo.png: {name: Mateo, chapter: 7, reference: ../mateo.png}
+  camila.png: {name: Camila, chapter: 8, reference: ../camila.png}
+  esteban.png: {name: Esteban, chapter: 9, reference: ../esteban.png}
+  daniela.png: {name: Daniela, chapter: 10, reference: ../daniela.png}
+  joaquin.png: {name: Joaquín, chapter: 11, reference: ../joaquin.png}
+  sara.png: {name: Sara, chapter: 12, reference: ../sara.png}
+  felipe.png: {name: Felipe, chapter: 13, reference: ../felipe.png}
+  renata.png: {name: Renata, chapter: 14, reference: ../renata.png}
+  diego.png: {name: Diego, chapter: 15, reference: ../diego.png}
+  isabel.png: {name: Isabel, chapter: 16, reference: ../isabel.png}
+  tomas.png: {name: Tomás, chapter: 17, reference: ../tomas.png}
+  elena.png: {name: Elena, chapter: 18, reference: ../elena.png}
+  ricardo.png: {name: Ricardo, chapter: 19, reference: ../ricardo.png}
+  bruno.png: {name: Bruno, chapter: 20, reference: ../bruno.png}
