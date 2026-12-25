@@ -33,7 +33,7 @@ These drawings are proposals. The clothes, gestures and relative heights can cha
 
 | Diego · [I-15](../../manuscript/vol-1/ch-15-diego.md) | Isabel · [I-16](../../manuscript/vol-1/ch-16-isabel.md) | Tomás · [I-17](../../manuscript/vol-1/ch-17-tomas.md) |
 | :---: | :---: | :---: |
-| [<img src="../../manuscript/assets/plates/characters/diego.png" alt="Diego holds a pen, a folded sheet in his shirt pocket." width="164">](../../manuscript/assets/plates/characters/diego.png) | [<img src="../../manuscript/assets/plates/characters/isabel.png" alt="Isabel turns back with a blue notebook in both hands." width="164">](../../manuscript/assets/plates/characters/isabel.png) | [<img src="../../manuscript/assets/plates/characters/tomas.png" alt="Tomás leans in with one hand over a glass of water." width="164">](../../manuscript/assets/plates/characters/tomas.png) |
+| [<img src="../../manuscript/assets/plates/characters/diego.png" alt="Diego holds a pen, a folded sheet in his shirt pocket." width="164">](../../manuscript/assets/plates/characters/diego.png) | [<img src="../../manuscript/assets/plates/characters/isabel.png" alt="Isabel turns back with a blue notebook in both hands." width="164">](../../manuscript/assets/plates/characters/isabel.png) | [<img src="../../manuscript/assets/plates/characters/tomas.png" alt="Tomás leans forward with both hands in his trouser pockets." width="164">](../../manuscript/assets/plates/characters/tomas.png) |
 | [PNG](../../manuscript/assets/plates/characters/diego.png) · [Prompt](#diego) | [PNG](../../manuscript/assets/plates/characters/isabel.png) · [Prompt](#isabel) | [PNG](../../manuscript/assets/plates/characters/tomas.png) · [Prompt](#tomás) |
 
 | Elena · [I-18](../../manuscript/vol-1/ch-18-elena.md) | Ricardo · [I-19](../../manuscript/vol-1/ch-19-ricardo.md) | Bruno · [I-20](../../manuscript/vol-1/ch-20-bruno.md) |
@@ -618,32 +618,30 @@ vignette, scenery, furniture, second figure, panel lines, text, logos or signatu
 
 ### Tomás
 
-Attach [cast-06.jpg](../../manuscript/assets/plates/drafts/cast-06.jpg). Use the middle panel.
+Attach [cast-06.jpg](../../manuscript/assets/plates/drafts/cast-06.jpg). Use the middle panel. This edit also used the previous full-length PNG to keep his stance and expression.
 
 <details>
 <summary>Prompt for Tomás</summary>
 
 ```text
-Make a single isolated full-length character illustration from the supplied three-panel JPEG.
-Use ONLY the MIDDLE panel for the subject. Draw Tomás alone from head to toe as the same
-person a moment later. Match that panel's face, age, skin tone, exact hair shape, clothing,
-colour and small details. Keep the fine broken brown-black ink contours, restrained hatching,
-textured transparent watercolour washes and warm morning light from upper left. Let the paper
-grain show only inside the painted figure. An observed, unposed moment on a university campus
-in 2026, credible adult proportions and hands. Sharply resolved face, quiet expression and a
-distinctive silhouette that reads well at chapter size.
+Draw Tomás alone from head to toe. Use only the MIDDLE panel of the three-panel JPEG as his
+character reference. If a full-length PNG is supplied, edit that drawing in place, changing
+only the arms, hands and the small area of clothing behind them. Preserve his exact face,
+gaze, expression, hair, proportions, stance, clothes, boots, scale and framing. Match the
+broken brown-black ink lines, fine hatching, textured watercolour washes and warm morning
+light from the upper left.
 
-The young man with long dark hair tied at the nape, a mole on his cheek and denim shirt with
-ochre seams. Lean towards a speaker to the right with a questioning half smile. He holds a
-simple clear tumbler of water level in one hand, the other resting lightly across the rim at
-waist height. Warm grey trousers, faded brown hiking shoes. Weight slightly forward.
+Tomás has long dark hair tied at the nape, a mole on his cheek, a blue denim shirt with rolled
+sleeves and ochre seams, warm grey trousers and faded brown hiking shoes. He leans forward
+slightly, looking up towards a speaker to the right with a questioning half smile. Remove the
+glass of water completely. Both hands rest casually inside the front pockets of his trousers,
+forearms angled down to the hips, elbows relaxed and slightly bent. He carries nothing. Show
+the uninterrupted shirt front with its buttons and natural folds.
 
-A vertical 2:3 PNG with a genuinely transparent background. Centre the whole standing figure,
-crown to soles about 90 percent of the image height. Leave clear air above the hair and below
-both shoes. Show both shoes in full and keep all limbs and carried objects inside the frame.
-One coherent figure with opaque clothes and skin, clean alpha around the outline and in the
-gaps. No backdrop, paper rectangle, coloured halo, sticker outline, floor, ground shadow,
-vignette, scenery, furniture, second figure, panel lines, text, logos or signature.
+Keep the transparent background and the vertical 2:3 PNG at 1024 by 1536 pixels. Leave clear
+space above the hair and below both boots. Keep the painted figure opaque with clean alpha
+around the outline and in the gaps. No props, scenery, ground, shadow, glow, paper background,
+lettering, borders or other people.
 ```
 
 </details>
