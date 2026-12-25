@@ -29,7 +29,7 @@
 - **Believes, wrongly:** that he is only curious.
 - **How he talks:** brightly, with "technically" and "what if". He is charming, and he looks up to see whether it worked.
 
-**The year from his side.** He is always the last one in although he lives the nearest, and nobody asks why. He likes these people more than he expected to. The idea starts as a tool to answer the averages' problem sheets, and then as a game. When the scholarship comes he has a month to say goodbye and cannot find the way to do it, so on the last day he shakes everyone's hand, which he has never done, and leaves the thing running. It gives him three weeks in which nobody misses him and he gets to watch. It is worse than he thought it would be, and very interesting.
+**The year from his side.** He is always the last one in although he lives the nearest, and nobody asks why. He likes these people more than he expected to. The idea starts as a tool to answer the averages' problem sheets, and then as a game. When the scholarship comes he has a month to say goodbye and cannot find the way to do it, so on the last day he shakes everyone's hand, which he has never done, and leaves the thing running. It gives him two weeks in which nobody misses him and he gets to watch. It is worse than he thought it would be, and very interesting.
 
 **Scenes to build**
 
@@ -49,7 +49,7 @@
 | ◆ Sep 29 | Last class. Tells nobody he is leaving | Notes that he shook hands |
 | Early Oct | Gone: an international scholarship | Finds out from the registrar |
 | ◆ Oct 1–13 | Keeps answering in the group chat, wittier than usual (for two weeks, during the exam crunch) | Hears he is "in great form" |
-| ◆ Oct 13 | [Sara](sara.md) says that is not Joaquín. It was a model trained on his own messages | The class is furious, then unsure at what |
+| ◆ Oct 13 | [Sara](sara.md) says that is not Joaquín. It was a model trained on his own messages | The class is furious, then unsure at what; Gabriel hears it and brushes it off as a mind-block footnote while drafting his defence |
 | ◆ Nov | Writes to apologise. The class argues over whether he wrote it | |
 
 ## The surprise

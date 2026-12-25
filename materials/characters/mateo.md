@@ -54,7 +54,7 @@ So it began as an excuse to get through one particular day. Then term started, a
 
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
-| Feb 3 | ◆ At "Arango", several second-years look up and then at each other | Notes a popular surname |
+| Feb 3 | ◆ At "Arango", several second-years look up and then at each other | Notes a popular surname. ◆ Tucks Mateo's sheet towards the bottom of the stack and keeps choosing "easier" questions until May 26 |
 | ◆ Feb 17 | Three lines, his own: he would do it for one day back, and would not care who found out. His [first page](../story/assignments.md) is the shortest | Writes "too brief" on it |
 | Mar 3 | ◆ Nicolás's session: misfortune or injustice? Mateo starts to speak and stops | Moves on; time is short |
 | Mar 24 | ◆ Felipe's session. Gabriel uses a mugger as his example, twice, with a voice | Thinks it is lively |

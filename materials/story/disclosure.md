@@ -63,17 +63,17 @@ May 26 is the only heavy revelation of Volume I. Nothing else may compete with i
 
 | Block | Said outright | Clue to plant |
 | --- | --- | --- |
-| Opening, II-1 | Mateo's parents asked him not to come | Ricardo writes down the time |
-| II-2 | The retracted study | Andrés, too helpful |
-| II-3 | Renata leaves | Ricardo goes quiet |
-| II-4 | | |
+| Opening, II-1 | Mateo's parents asked him not to come | Ricardo writes down the time; immediate authority friction (*"How many?"*) |
+| II-2 | The retracted study | Andrés, too helpful; authority friction continues before the Sep 1–15 dip |
+| II-3 | Renata leaves | Ricardo goes quiet (quiet dip begins: II-3 to II-5) |
+| II-4 | Identical AI-generated opening lines in Valentina's grant applications used as a quiet philosophy-of-language case study (meaning/reference without intent) | |
 | II-5 | Elena's shelter | Isabel's "her" |
 | II-6 | Sara and faces; **the water** (late Sep) | Joaquín shakes hands; Bruno "matures"; Sara notes Bruno's voice has changed; Diego stops coming; two essays with one mistake |
-| II-7 | Laura (Oct 6); the report (Oct 8); **the false Joaquín unmasked by Sara** (Oct 13) | "Joaquín" in great form (Oct 1–13); Diego at a class he does not need |
+| II-7 | Laura (Oct 6); the report (Oct 8); **the false Joaquín unmasked by Sara** (Oct 13 — Gabriel brushes it off, tunnel-visioned on Ricardo's report) | "Joaquín" in great form (Oct 1–13); Diego at a class he does not need |
 | II-8 | Valentina's criteria (Oct 20); **Mariana's community** (late Oct) | The second-years sit near Mateo (one year); Mateo warns Gabriel about Bruno |
-| II-9 | Renata's canvases (Oct 27); **Andrés and Lucía** (Oct 29) | |
-| II-10 | **Explosion (Nov 3–6):** Mariana's question (Nov 3); **Bruno** (Nov 3); the protest against Valentina (Nov 3–6) | Daniela lends a coat |
-| II-11 | **Exhaustion begins (Nov 10–12):** **Diego owns up**; the notes were Camila's | Isabel at the canteen table |
+| II-9 | Renata's canvases (Oct 27 — kept compact so nothing competes with Bruno); **Andrés and Lucía** (Oct 29) | |
+| II-10 | **Explosion (Nov 3–6):** Mariana's question (Nov 3); **Bruno** (Nov 3); the protest against Valentina (Nov 3–6) | Daniela lends a coat (during the Nov 3–6 rain/protest) |
+| II-11 | **Aftermath (Nov 10–12):** Nov 10 is shell-shocked quiet (abstract maths contrasts with the room — numbers are the only thing that has not broken); Nov 12 is the dry administrative reckoning (**Diego owns up**; the notes were Camila's). Drained exhaustion begins *after* Nov 12 | Isabel at the canteen table |
 | II-12 | **Gabriel's own question** | |
 | Closing | Mateo's notebook | The envelope |
 | December | **Daniela and Isabel** | |
@@ -82,7 +82,7 @@ II-10 is the intentional collision point of the whole trilogy; let it pile up wi
 
 ### Volume III
 
-Almost nothing is revealed. It confirms, corrects and lets people pass by. The one pleasure kept for attentive readers is the photograph: Daniela and Isabel side by side, described without comment, and nobody named as the photographer until a line later.
+Almost nothing is revealed. It confirms, corrects and lets people pass by. ◆ A continuous 2029 present-tense spine runs across `III-1`–`III-8` (Gabriel enrolled as a student sitting near the door, chapter-by-chapter marginalia exchanges with Ricardo, and quiet coffees with Mateo). The one pleasure kept for attentive readers is the photograph: Daniela and Isabel side by side, described without comment, and nobody named as the photographer until a line later.
 
 ## Who knows before Gabriel does
 
