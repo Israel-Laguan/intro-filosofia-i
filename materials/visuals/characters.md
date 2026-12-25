@@ -1,10 +1,10 @@
 # ◆ Full-length figures
 
-[Character sheets](README.md#the-cast) · [Page layout](#page-layout) · [Prompts](#prompts) · [Image credits](../../manuscript/assets/ATTRIBUTIONS.md)
+[Character sheets](README.md#the-cast) · [Compare with the portraits](portraits.md) · [Page layout](#page-layout) · [Prompts](#prompts) · [Image credits](../../manuscript/assets/ATTRIBUTIONS.md)
 
 Gabriel comes first, followed by the twenty students in the order of their questions in Volume I. Select a figure to open its transparent PNG. The numbers link to the chapter headings.
 
-These drawings are proposals. The clothes, gestures and relative heights can change. The one detail to keep out of view is Nicolás’s face. His umbrella and folded paper carry over from the desk in the [seventh sheet](README.md#the-middle-desk).
+These first drafts show the cast in motion. Nicolás walks away with the umbrella and folded paper from the [seventh sheet](README.md#the-middle-desk). In the [second version](portraits.md#nicolás) he turns to face us. Both drawings are proposals.
 
 | Gabriel Salcedo · Lecturer | Mariana · [I-1](../../manuscript/vol-1/ch-01-mariana.md) | Samuel · [I-2](../../manuscript/vol-1/ch-02-samuel.md) |
 | :---: | :---: | :---: |

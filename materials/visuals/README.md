@@ -1,6 +1,6 @@
 # ◆ Tuesday at seven
 
-[The cast](#the-cast) · [Full-length PNGs](characters.md) · [The places](#the-places) · [Using the prompts](#using-the-prompts) · [Image credits](../../manuscript/assets/ATTRIBUTIONS.md)
+[The cast](#the-cast) · [First poses](characters.md) · [Portraits](portraits.md) · [The places](#the-places) · [Using the prompts](#using-the-prompts) · [Image credits](../../manuscript/assets/ATTRIBUTIONS.md)
 
 Gabriel brings an armful of notes to class. Each of his twenty students gets one sheet of paper.
 
@@ -610,6 +610,6 @@ shadows, warm grey sky. No vehicles or signs.
 
 Open the prompt under a sheet and copy the whole block to redraw it. The first paragraph sets the ink, light and colour. The second sets the layout. Each of the last three describes one panel.
 
-For a single study, copy the first paragraph and the subject paragraph. Drop the position label and ask for one vertical portrait or one wide view. For Nicolás, keep the view from his seat in the classroom. The [full-length study](characters.md#nicolás) shows him walking away. To carry a design into another drawing, attach the relevant sheet as a visual reference and identify the panel.
+For a single study, copy the first paragraph and the subject paragraph. Drop the position label and ask for one vertical portrait or one wide view. Nicolás has three studies, from the view at his desk to [two full-length poses](portraits.md#nicolás). To carry a design into another drawing, attach the relevant sheet as a visual reference and identify the panel.
 
 OpenAI Image Generation made the eleven sheets from text. A new run will vary. The [series file](../../manuscript/assets/plates/drafts/series.yaml) records the order, references and credit. These JPEGs are for review. The location sheets are 1,024 pixels wide, below the [full-width print target](../../editorial/plans/registry/markdown-conventions.md#images).
