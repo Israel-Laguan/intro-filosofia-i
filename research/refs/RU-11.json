@@ -78,7 +78,9 @@
   "next_heading": "III. Problemgebiete",
   "quote": "so sagen wir ihm nicht: „was du sagst, ist falsch“; sondern wir fragen ihn",
   "supports": "The Circle's question to a metaphysician is 'what do you mean?', not 'that is false'",
-  "note": "1929 pamphlet: out of copyright in the United States since 2025, but Carnap died in 1970, so protected elsewhere. A working file of the edition project: the site prints no licence"
+  "print_url": false,
+  "publisher": "https://doi.org/10.1007/978-94-010-2525-6_9",
+  "note": "1929 pamphlet: out of copyright in the United States since 2025, but Carnap died in 1970, so protected elsewhere. A working file of the edition project: the site prints no licence. For checking only: don't print this link. The DOI is for the 1973 printing in Neurath's Empiricism and Sociology, pp. 299–318."
  },
  {
   "id": "RU-11-08",
@@ -101,19 +103,32 @@
   "heading": "3.6 The Status of the Criterion of Significance and the Point of the Project of Explication",
   "next_heading": "3.7 The Vienna Circle and History",
   "quote": "the criterion of significance was put forward not as an empirical claim",
-  "supports": "Carnap's answer to 'does your criterion pass its own test?': it is a proposal"
+  "supports": "Carnap's answer to 'does your criterion pass its own test?': it is a proposal",
+  "access": "reported in",
+  "original": {
+   "author": "Rudolf Carnap",
+   "work": "“Testability and Meaning”, § 27",
+   "year": "1936–37"
+  }
  },
  {
   "id": "RU-11-10",
-  "work": "Otto Neurath, 'Protokollsätze' (1932), quoted in J. Cat, 'Otto Neurath', SEP, § 3.3",
-  "edition": "Stanford Encyclopedia of Philosophy, quoting the 1983 English translation, p. 92",
+  "work": "Jordi Cat, “Otto Neurath”, Stanford Encyclopedia of Philosophy, § 3.3",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/neurath/",
   "rights": "copyright",
   "heading": "3.3 Scientific and linguistic epistemology",
   "next_heading": "4. Unity of Science and the Encyclopedia Model",
   "quote": "We are like sailors who have to rebuild their ship on the open sea",
   "supports": "A Circle member who denied that science has a secure starting point",
-  "note": "Neurath's words in translation, through the SEP"
+  "access": "quoted in",
+  "original": {
+   "author": "Otto Neurath",
+   "work": "“Protokollsätze” (Protocol Statements)",
+   "year": 1932,
+   "page_reported": "p. 92 of the 1983 English translation"
+  },
+  "note": "Neurath's words in translation"
  },
  {
   "id": "RU-11-11",
@@ -125,11 +140,17 @@
   "next_heading": "3.2 Truth",
   "quote": "in the second edition Ayer amended the principle to read",
   "supports": "Ayer changed the 1936 principle in 1946",
+  "access": "reported in",
+  "original": {
+   "author": "A. J. Ayer",
+   "work": "Language, Truth and Logic, 2nd ed.",
+   "year": 1946
+  },
   "note": "Ayer's book has no lawful open copy. The SEP reports both versions and Church's objection of 1949"
  },
  {
   "id": "RU-11-12",
-  "work": "Karl Popper, The Logic of Scientific Discovery (1959), p. 50, note, quoted by H. Kragh, 'Criteria of Science, Cosmology, and Lessons of History'",
+  "work": "H. Kragh, “Criteria of Science, Cosmology, and Lessons of History” (2012)",
   "edition": "arXiv 1208.5215",
   "url": "https://arxiv.org/pdf/1208.5215",
   "rights": "copyright",
@@ -137,7 +158,14 @@
   "next_heading": "6. The role of historical analogies",
   "quote": "misinterpreted as upholding a criterion (and moreover one of meaning rather than of demarcation)",
   "supports": "Popper complains that he is read as giving a criterion of meaning",
-  "note": "Popper's words through Kragh, who gives the page. Popper's sentence is also about 'conclusive' falsifiability"
+  "access": "quoted in",
+  "original": {
+   "author": "Karl Popper",
+   "work": "The Logic of Scientific Discovery",
+   "year": 1959,
+   "page_reported": "p. 50, note"
+  },
+  "note": "Popper's sentence is also about 'conclusive' falsifiability"
  },
  {
   "id": "RU-11-13",
@@ -149,19 +177,31 @@
   "next_heading": "3. The Problem of Demarcation",
   "quote": "Popper is not a positivist and acknowledges that unscientific theories may be enlightening",
   "supports": "Unfalsifiable doesn't mean worthless",
+  "access": "reported in",
+  "original": {
+   "author": "Karl Popper",
+   "work": "the article names no work for this sentence [verify]",
+   "year": "not given"
+  },
   "note": "§ 12 of the same article quotes Popper setting himself apart from 'the positivist' (Logic of Scientific Discovery, 2002 edition, p. 92)"
  },
  {
   "id": "RU-11-14",
-  "work": "W. V. Quine, 'Two Dogmas of Empiricism' (1951), p. 42, quoted in K. Stanford, 'Underdetermination of Scientific Theory', SEP, § 2.1",
-  "edition": "Stanford Encyclopedia of Philosophy",
+  "work": "Kyle Stanford, “Underdetermination of Scientific Theory”, Stanford Encyclopedia of Philosophy, § 2.1",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/scientific-underdetermination/",
   "rights": "copyright",
   "heading": "2.1 Holist Underdetermination",
   "next_heading": "2.2 Challenging the Rationality of Science",
   "quote": "The unit of empirical significance is the whole of science",
   "supports": "Quine goes much further than Duhem",
-  "note": "Quine's words through the SEP"
+  "access": "quoted in",
+  "original": {
+   "author": "W. V. Quine",
+   "work": "“Two Dogmas of Empiricism”",
+   "year": 1951,
+   "page_reported": "p. 42"
+  }
  },
  {
   "id": "RU-11-15",
@@ -184,7 +224,13 @@
   "heading": "4. Incommensurability and World-Change",
   "next_heading": "4.1 Methodological Incommensurability",
   "quote": "Kuhn stressed that incommensurability did not mean non-comparability",
-  "supports": "Incommensurable doesn't mean that theories can't be compared"
+  "supports": "Incommensurable doesn't mean that theories can't be compared",
+  "access": "reported in",
+  "original": {
+   "author": "Thomas Kuhn",
+   "work": "the article names no work for this sentence [verify]",
+   "year": "not given"
+  }
  },
  {
   "id": "RU-11-17",
@@ -199,27 +245,40 @@
  },
  {
   "id": "RU-11-18",
-  "work": "Hilary Putnam (1975), p. 73, quoted in A. Chakravartty, 'Scientific Realism', SEP, § 2.1",
-  "edition": "Stanford Encyclopedia of Philosophy",
+  "work": "Anjan Chakravartty, “Scientific Realism”, Stanford Encyclopedia of Philosophy, § 2.1",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/scientific-realism/",
   "rights": "copyright",
   "heading": "2.1 The Miracle Argument",
   "next_heading": "2.2 Corroboration",
   "quote": "the only philosophy that doesn’t make the success of science a miracle",
   "supports": "The argument for realism",
-  "note": "Putnam's words through the SEP"
+  "access": "quoted in",
+  "original": {
+   "author": "Hilary Putnam",
+   "work": "Mathematics, Matter and Method",
+   "year": 1975,
+   "page_reported": "p. 73"
+  }
  },
  {
   "id": "RU-11-19",
-  "work": "Bas van Fraassen, The Scientific Image (1980), p. 12, quoted in C. Mohler and B. Monton, 'Constructive Empiricism', SEP, § 1.5",
-  "edition": "Stanford Encyclopedia of Philosophy",
+  "work": "Chad Mohler and Bradley Monton, “Constructive Empiricism”, Stanford Encyclopedia of Philosophy, § 1.5",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/constructive-empiricism/",
   "rights": "copyright",
   "heading": "1.5 Empirical Adequacy",
   "next_heading": "1.6 What’s Observable",
   "quote": "what it says about the observable things and events in the world is true",
   "supports": "The other side: accepting a theory needs less than believing all of it",
-  "note": "Van Fraassen's words through the SEP"
+  "access": "reported in",
+  "original": {
+   "author": "Bas van Fraassen",
+   "work": "The Scientific Image",
+   "year": 1980,
+   "page_reported": "p. 12"
+  },
+  "note": "The article gives van Fraassen's page but prints the sentence without quotation marks, so it can't be presented as his exact words"
  },
  {
   "id": "RU-11-20",
@@ -323,6 +382,12 @@
   "next_heading": "Share this:",
   "quote": "COPE did not include a specific time frame because the length of the process",
   "supports": "The 2025 version still sets no deadline",
+  "access": "reported in",
+  "original": {
+   "author": "Committee on Publication Ethics (COPE)",
+   "work": "Retraction Guidelines",
+   "year": 2025
+  },
   "note": "News report: the 2025 text itself wasn't opened"
  },
  {

@@ -78,7 +78,7 @@ moral status · sentience · speciesism · indirect duty
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-12-raw.md) · [passages](../../../research/refs/RU-12.json), 30 of 30 found where they say. Numbers are passage IDs (01 = RU-12-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-12-raw.md) · [passages](../../../research/refs/RU-12.json), 30 of 30 found where they say. Numbers are passage IDs (01 = RU-12-01). Leads, not yet in the registry. **Quoted in another work:** 06, 07, 18, 29. **Only reported:** 23.
 
 **What changed**
 

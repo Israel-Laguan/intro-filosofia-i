@@ -61,7 +61,7 @@
   },
   {
     "id": "RU-12-06",
-    "work": "Arthur Schopenhauer, The Basis of Morality (1840), Part II, ch. VI, quoting Kant's §17",
+    "work": "Arthur Schopenhauer, The Basis of Morality (1840), Part II, ch. VI",
     "edition": "Project Gutenberg no. 44929, trans. A. B. Bullock",
     "url": "https://www.gutenberg.org/cache/epub/44929/pg44929.txt",
     "rights": "public domain",
@@ -69,19 +69,32 @@
     "next_heading": "CHAPTER VII.",
     "quote": "To treat animals cruelly runs counter to the duty of man =towards himself=; because it deadens the feeling of sympathy for them in their sufferings",
     "supports": "Kant's §17 in a public-domain English version, quoted by his fiercest critic, who calls the view revolting",
-    "note": "The equals signs mark emphasis in the Gutenberg file. The book has several chapters numbered VI: this is the one in Part II"
+    "access": "quoted in",
+    "original": {
+      "author": "Immanuel Kant",
+      "work": "Metaphysische Anfangsgründe der Tugendlehre, § 17",
+      "year": 1797
+    },
+    "note": "The equals signs mark emphasis in the Gutenberg file. The book has several chapters numbered VI: this is the one in Part II. Kant's own German was opened: RU-12-05."
   },
   {
     "id": "RU-12-07",
-    "work": "Immanuel Kant, Lectures on Ethics (student notes, AA 27:459), as quoted in Lori Gruen, 'The Moral Status of Animals', Stanford Encyclopedia of Philosophy, §1.3",
-    "edition": "SEP, current version",
+    "work": "Lori Gruen and Susana Monsó, “The Moral Status of Animals”, Stanford Encyclopedia of Philosophy, § 1.3",
+    "edition": "SEP, online version",
     "url": "https://plato.stanford.edu/entries/moral-animal/",
     "rights": "copyright",
     "heading": "1.3 Personhood",
     "next_heading": "1.4 Sentience",
     "quote": "he who is cruel to animals becomes hard also in his dealings with men",
     "supports": "The lectures give the reason that cruelty spreads to people",
-    "note": "Seen only as quoted by the SEP. The lecture text is a student's notes, not Kant's own pages; no open copy of the German was found"
+    "access": "quoted in",
+    "original": {
+      "author": "Immanuel Kant",
+      "work": "Lectures on Ethics (student notes)",
+      "year": "1784–5; trans. 1997",
+      "page_reported": "p. 212 [Ak 27:459]"
+    },
+    "note": "A student's notes, not Kant's own pages. No open copy of the German was found"
   },
   {
     "id": "RU-12-08",
@@ -197,14 +210,14 @@
     "url": "https://nationalhumanitiescenter.org/on-the-human/2011/05/regan-preface/",
     "rights": "copyright",
     "heading": "The Idea of Inherent Value",
-    "next_heading": null,
+    "next_heading": "Footnotes\n\nSome of the material in this new Preface",
     "quote": "all those who have inherent value have this value equally",
     "supports": "Inherent value has no degrees; being a subject-of-a-life is enough for it"
   },
   {
     "id": "RU-12-18",
-    "work": "Bernard Williams, 'The Human Prejudice', p. 150, as quoted in Christopher Grau, 'A Sensible Speciesism?', §2",
-    "edition": "Philosophical Inquiries IV.1 (2016), the journal's own PDF",
+    "work": "Christopher Grau, “A Sensible Speciesism?”, Philosophical Inquiries IV.1 (2016), § 2",
+    "edition": "The journal's own PDF",
     "url": "https://philinq.it/index.php/philinq/article/download/128/83/434",
     "rights": "copyright",
     "heading": "2. Williams’s argument",
@@ -212,7 +225,14 @@
     "quote": "this is an ethical concept we already have",
     "supports": "Williams: loyalty to one's species is a concept we already use",
     "read_at": "https://philinq.it/index.php/philinq/article/view/128",
-    "note": "Williams's essay itself has no lawful open copy. The page number is the one Grau gives"
+    "access": "quoted in",
+    "original": {
+      "author": "Bernard Williams",
+      "work": "“The Human Prejudice”, in Philosophy as a Humanistic Discipline",
+      "year": 2008,
+      "page_reported": "p. 150"
+    },
+    "note": "Williams's essay has no lawful open copy. The page and the year are those of the printing Grau cites"
   },
   {
     "id": "RU-12-19",
@@ -271,6 +291,12 @@
     "next_heading": "Section 1",
     "quote": "when one cannot save everyone, and one must decide between saving the many and the few, one should flip a coin",
     "supports": "Taurek's positive claim, as a sympathetic critic reports it",
+    "access": "reported in",
+    "original": {
+      "author": "John M. Taurek",
+      "work": "“Should the Numbers Count?”",
+      "year": 1977
+    },
     "note": "A report of Taurek (1977), whose own article has no open copy. Piller goes on to argue that fairness favours the larger group. The introduction has no title"
   },
   {
@@ -344,7 +370,14 @@
     "next_heading": "Study objectives",
     "quote": "when one knows the right thing to do, but institutional constraints make it nearly impossible to pursue the right course of action",
     "supports": "The usual definition of moral distress, taken from nursing",
-    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11033641/"
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11033641/",
+    "access": "quoted in",
+    "original": {
+      "author": "Andrew Jameton",
+      "work": "“Dilemmas of moral distress”",
+      "year": 1993
+    },
+    "note": "The article puts the definition in quotation marks and cites two works for it: this one and Jameton and Jackson, “Nuclear war and nursing ethics” (1984). It doesn't say which has the words"
   },
   {
     "id": "RU-12-30",

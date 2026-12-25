@@ -84,14 +84,15 @@
   {
     "id": "RU-09-08",
     "work": "Turing, Computing Machinery and Intelligence (Mind, 1950), section 1",
-    "edition": "Transcription on the University of Oxford computer science site",
-    "url": "https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/t_article.pdf",
+    "edition": "Reprint in Kahle, Mieg and Resch (eds), AI & Society (Berlin Universities Publishing, 2026), TU Berlin repository, marked Public Domain Mark 1.0",
+    "url": "https://api-depositonce.tu-berlin.de/server/api/core/bitstreams/30c49b5f-fb33-4a78-946f-8e2784a95860/content",
     "rights": "copyright",
-    "heading": "1. The Imitation Game",
-    "next_heading": "2. Critique of the New Problem",
+    "heading": "1. The imitation game\nI propose to consider",
+    "next_heading": "2. Critique of the new problem",
     "quote": "I shall replace the question by another, which is closely related to it",
     "supports": "What he replaces is the question 'Can machines think?', and the replacement is a question about a game",
-    "note": "Turing died in 1954, so the text left copyright in the United Kingdom at the end of 2024; it is still protected in the United States. The site gives no permission line. The copy has small typing errors. Publisher: doi.org/10.1093/mind/LIX.236.433"
+    "read_at": "https://doi.org/10.14279/depositonce-26146",
+    "note": "The repository marks the text as public domain. Turing died in 1954, so that holds in the United Kingdom since the end of 2024; the United States may still protect it, so the 14-word limit stays. First publication: https://doi.org/10.1093/mind/LIX.236.433"
   },
   {
     "id": "RU-09-09",
@@ -118,14 +119,20 @@
   },
   {
     "id": "RU-09-11",
-    "work": "Nagel, What Is It Like to Be a Bat? (1974), as reported by the SEP, Consciousness, section 2.1",
-    "edition": "Stanford Encyclopedia of Philosophy",
+    "work": "Robert Van Gulick, “Consciousness”, Stanford Encyclopedia of Philosophy, section 2.1",
+    "edition": "SEP, online version",
     "url": "https://plato.stanford.edu/entries/consciousness/",
     "rights": "copyright",
     "heading": "2.1 Creature Consciousness",
     "next_heading": "2.2 State consciousness",
     "quote": "there is something that it is like for a bat to experience its world",
-    "supports": "Nagel's criterion of a conscious creature, at second hand: his article has no open copy"
+    "supports": "Nagel's criterion of a conscious creature, at second hand: his article has no open copy",
+    "access": "reported in",
+    "original": {
+      "author": "Thomas Nagel",
+      "work": "“What Is It Like to Be a Bat?”",
+      "year": 1974
+    }
   },
   {
     "id": "RU-09-12",
@@ -151,14 +158,20 @@
   },
   {
     "id": "RU-09-14",
-    "work": "Avramides, Other Minds (Stanford Encyclopedia of Philosophy), section 4.3, on Dharmakīrti",
+    "work": "Anita Avramides, “Other Minds”, Stanford Encyclopedia of Philosophy, section 4.3",
     "edition": "Stanford Encyclopedia of Philosophy",
     "url": "https://plato.stanford.edu/entries/other-minds/",
     "rights": "copyright",
     "heading": "4.3 Another History",
     "next_heading": "Bibliography",
     "quote": "other minds are inferred from observed speech and action",
-    "supports": "Dharmakīrti, 7th century: an argument close to Mill's, more than a thousand years earlier"
+    "supports": "Dharmakīrti, 7th century: an argument close to Mill's, more than a thousand years earlier",
+    "access": "reported in",
+    "original": {
+      "author": "Dharmakīrti",
+      "work": "Santānāntara-siddhi (Proof of the Existence of Other Streams of Consciousness)",
+      "year": "7th century"
+    }
   },
   {
     "id": "RU-09-15",
@@ -323,7 +336,7 @@
   },
   {
     "id": "RU-09-29",
-    "work": "Quote Investigator, Be Kind; Everyone You Meet is Fighting a Hard Battle",
+    "work": "Quote Investigator, “Be Kind; Everyone You Meet Is Fighting a Hard Battle”",
     "edition": "Garson O'Toole, 2010, updated 2025",
     "url": "https://quoteinvestigator.com/2010/06/29/be-kind/",
     "rights": "copyright",
@@ -331,7 +344,14 @@
     "next_heading": "Post navigation",
     "quote": "tender Christmas message sent by Ian Maclaren to the readers of The British Weekly",
     "supports": "A second false Plato, traced to a Scottish author at the end of 1897",
-    "note": "A lead with dated references, not a primary source: the 1898 papers weren't opened."
+    "access": "quoted in",
+    "original": {
+      "author": "unsigned",
+      "work": "The Congregationalist (Boston), 6 January 1898, “In Brief”",
+      "year": 1898,
+      "page_reported": "p. 9"
+    },
+    "note": "A lead with dated references, not a primary source: the 1898 papers weren't opened. The words are the site's eighth reference"
   },
   {
     "id": "RU-09-30",

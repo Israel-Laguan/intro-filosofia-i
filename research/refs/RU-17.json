@@ -19,7 +19,13 @@
   "heading": "4.2 Institutional Definitions",
   "next_heading": "4.3 Historical Definitions",
   "quote": "an artifact of a kind created to be presented to an artworld public",
-  "supports": "Dickie's second version (1984): nobody confers anything any more"
+  "supports": "Dickie's second version (1984): nobody confers anything any more",
+  "access": "reported in",
+  "original": {
+   "author": "George Dickie",
+   "work": "The Art Circle",
+   "year": 1984
+  }
  },
  {
   "id": "RU-17-03",
@@ -30,18 +36,32 @@
   "heading": "2. La teoría institucional",
   "next_heading": "El círculo del arte, Barcelona",
   "quote": "cuando habla de algunas personas que conferían el estatuto, tenía en mente al artista",
-  "supports": "Even in the early version Dickie meant the artist, not museums or experts"
+  "supports": "Even in the early version Dickie meant the artist, not museums or experts",
+  "access": "reported in",
+  "original": {
+   "author": "George Dickie",
+   "work": "“A Tale of Two Artworlds”, in Danto and his Critics",
+   "year": 1993,
+   "page_reported": "p. 74"
+  }
  },
  {
   "id": "RU-17-04",
-  "work": "Alessandro Giovannelli, “Goodman's Aesthetics”, Stanford Encyclopedia of Philosophy",
-  "edition": "SEP, section 4.3, quoting Languages of Art (1976), p. 113",
+  "work": "Alessandro Giovannelli, “Goodman’s Aesthetics”, Stanford Encyclopedia of Philosophy, section 4.3",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/goodman-aesthetics/",
   "rights": "copyright",
   "heading": "4.3 Conditions of Identity for Works of Art",
   "next_heading": "4.4 Authenticity",
   "quote": "even the most exact duplication of it does not thereby count as genuine",
-  "supports": "Goodman's definition of an autographic art"
+  "supports": "Goodman's definition of an autographic art",
+  "access": "quoted in",
+  "original": {
+   "author": "Nelson Goodman",
+   "work": "Languages of Art, 2nd ed.",
+   "year": 1976,
+   "page_reported": "p. 113"
+  }
  },
  {
   "id": "RU-17-05",
@@ -52,19 +72,33 @@
   "heading": "Forgery and the Corruption of Aesthetic Understanding",
   "next_heading": "Access options",
   "quote": "the knowledge that one of them is forged makes for an aesthetic difference",
-  "supports": "Goodman's reply to “if you can't see it, it isn't aesthetic”"
+  "supports": "Goodman's reply to “if you can't see it, it isn't aesthetic”",
+  "access": "reported in",
+  "original": {
+   "author": "Nelson Goodman",
+   "work": "Languages of Art, 2nd ed.",
+   "year": 1976,
+   "page_reported": "p. 105"
+  }
  },
  {
   "id": "RU-17-06",
-  "work": "Alfred Lessing, “What Is Wrong with a Forgery?” (1965), quoted by Vedika Khandelwal, Groundings 8 (2015)",
-  "edition": "Student journal of the University of Glasgow, CC BY 4.0. It gives p. 63 of the reprint in Dutton, The Forger's Art",
+  "work": "Vedika Khandelwal, “The Cultural Status of Art Forgeries”, Groundings 8 (2015)",
+  "edition": "Student journal of the University of Glasgow, CC BY 4.0",
   "url": "https://journals.gla.ac.uk/groundings/article/download/206/167/436",
   "rights": "copyright",
   "heading": "FORGERIES AS SIGNIFICANT HISTORICAL EVIDENCE",
   "next_heading": "CONCLUSION",
   "quote": "it is often impossible to distinguish artistic from economic value",
   "supports": "Lessing's own complaint: judgements of art are mixed with standards that aren't aesthetic",
-  "note": "Second hand. Lessing's article has no open copy"
+  "access": "reported in",
+  "original": {
+   "author": "Alfred Lessing",
+   "work": "“What Is Wrong with a Forgery?”",
+   "year": 1965,
+   "page_reported": "p. 63 of the reprint in Dutton, The Forger's Art"
+  },
+  "note": "The article gives a page but no quotation marks, so the words can't be presented as Lessing's. His own article has no open copy"
  },
  {
   "id": "RU-17-07",
@@ -77,7 +111,13 @@
   "next_heading": "DOI",
   "quote": "we need to locate what van Meegeren did in a wider class of",
   "supports": "Dutton's view: a forgery is one kind of misrepresented artistic performance",
-  "note": "Dutton's own article (1979) has no open copy"
+  "access": "reported in",
+  "original": {
+   "author": "Denis Dutton",
+   "work": "“Artistic Crimes”",
+   "year": 1979
+  },
+  "note": "Dutton's own article has no open copy. The abstract names him but not the article: title and year [verify]"
  },
  {
   "id": "RU-17-08",
@@ -325,7 +365,7 @@
  },
  {
   "id": "RU-17-29",
-  "work": "“The Richard Mutt Case”, The Blind Man 2 (May 1917), quoted in “The R. Mutt Dossier”, Artforum (October 1988)",
+  "work": "“The R. Mutt Dossier”, Artforum (October 1988)",
   "edition": "Publisher's page of Artforum",
   "url": "https://www.artforum.com/features/the-r-mutt-dossier-206122/",
   "rights": "copyright",
@@ -333,6 +373,12 @@
   "next_heading": "Before we lose sight of the original urinal",
   "quote": "Mr. Mutt with his own hands made the fountain or not has no importance",
   "supports": "1917: choosing, not making, is claimed as the artist's act",
+  "access": "quoted in",
+  "original": {
+   "author": "unsigned",
+   "work": "“The Richard Mutt Case”, The Blind Man 2",
+   "year": 1917
+  },
   "note": "The editorial is unsigned; Duchamp's authorship is assumed, not shown"
  },
  {

@@ -57,7 +57,13 @@
   "next_heading": null,
   "quote": "when the guest refuses to pay his share",
   "supports": "The anonymous commentary on the Theaetetus reports a dinner bill and a beating. The verses in Diogenes are treated here as a forgery",
-  "note": "The author's name comes from the file name; the page doesn't print it. The Greek of the commentary itself was not opened"
+  "access": "reported in",
+  "original": {
+   "author": "unsigned",
+   "work": "commentary on Plato's Theaetetus, on papyrus",
+   "year": "date not given in the abstract [verify]"
+  },
+  "note": "The author's name comes from the file name; the page doesn't print it. The Greek of the commentary itself was not opened. Nothing follows the section on the page, so there is no end marker."
  },
  {
   "id": "RU-15-06",
@@ -155,14 +161,21 @@
  },
  {
   "id": "RU-15-14",
-  "work": "Thomas Reid, Essays on the Intellectual Powers of Man (1785), essay III, ch. 6",
-  "edition": "Quoted in Rebecca Copenhaver, “Reid on Memory and Personal Identity”, Stanford Encyclopedia of Philosophy",
+  "work": "Rebecca Copenhaver, “Reid on Memory and Personal Identity”, Stanford Encyclopedia of Philosophy, section 3",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/reid-memory-identity/",
   "rights": "copyright",
   "heading": "3. Objecting to Locke on Personal Identity",
   "next_heading": "4. Personal Identity as Simple and Unanalyzable",
   "quote": "Suppose a brave officer to have been flogged when a boy at school",
   "supports": "The brave officer, in Reid's own words",
+  "access": "quoted in",
+  "original": {
+   "author": "Thomas Reid",
+   "work": "Essays on the Intellectual Powers of Man, essay III, ch. 6",
+   "year": 1785,
+   "page_reported": "p. 276"
+  },
   "note": "Reid is in the public domain, but no open plain text of the original was found. The version at earlymoderntexts.com is rewritten: don't quote it as Reid"
  },
  {
@@ -201,49 +214,78 @@
  },
  {
   "id": "RU-15-18",
-  "work": "T. M. Scanlon's Principle F, from What We Owe to Each Other (1998), p. 304",
-  "edition": "Quoted in Allen Habib, “Promises”, Stanford Encyclopedia of Philosophy",
+  "work": "Allen Habib, “Promises”, Stanford Encyclopedia of Philosophy, section 3.1",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/promises/",
   "rights": "copyright",
   "heading": "3.1 Assurance",
   "next_heading": "3.2 Reliance",
   "quote": "in the absence of special justification, A must do X unless B consents",
-  "supports": "Assurance, not a social convention, grounds the duty; and the promisee can release"
+  "supports": "Assurance, not a social convention, grounds the duty; and the promisee can release",
+  "access": "quoted in",
+  "original": {
+   "author": "T. M. Scanlon",
+   "work": "What We Owe to Each Other",
+   "year": 1998,
+   "page_reported": "p. 304"
+  },
+  "note": "Scanlon's Principle F"
  },
  {
   "id": "RU-15-19",
-  "work": "Derek Parfit, Reasons and Persons (1984), p. 328",
-  "edition": "Quoted in Daniel E. Palmer, “Parfit, the Reductionist View, and Moral Commitment”, Twentieth World Congress of Philosophy",
+  "work": "Daniel E. Palmer, “Parfit, the Reductionist View, and Moral Commitment”, Twentieth World Congress of Philosophy (1998)",
+  "edition": "Boston University, Paideia archive",
   "url": "https://www.bu.edu/wcp/Papers/PPer/PPerPalm.htm",
   "rights": "copyright",
   "heading": "Parfit, the Reductionist View, and Moral Commitment",
   "next_heading": "NOTES (1) Derek Parfit",
   "quote": "is, in some sense, not he to whom she is committed",
   "supports": "The Russian nobleman: the changed husband can't release his wife from a promise to his younger self",
-  "note": "Parfit's book was not opened. Palmer, who gives the page, argues against him"
+  "access": "quoted in",
+  "original": {
+   "author": "Derek Parfit",
+   "work": "Reasons and Persons",
+   "year": 1984,
+   "page_reported": "p. 328"
+  },
+  "note": "Parfit's book was not opened. Palmer, who gives the page from the 1986 printing, argues against him"
  },
  {
   "id": "RU-15-20",
-  "work": "Hannah Arendt, The Human Condition (1958), ch. V, p. 237",
-  "edition": "Reproduced, without quotation marks, in “Hannah Arendt”, Stanford Encyclopedia of Philosophy",
+  "work": "Tatjana Tömmel and Maurizio Passerin d’Entreves, “Hannah Arendt”, Stanford Encyclopedia of Philosophy, section 4.7",
+  "edition": "SEP, online version",
   "url": "https://plato.stanford.edu/entries/arendt/",
   "rights": "copyright",
   "heading": "4.7 The Unpredictability and Irreversibility of Action",
   "next_heading": "5. Arendt’s Conception of Citizenship",
   "quote": "no one can forgive himself and no one can feel bound by a promise",
   "supports": "Forgiving and promising are one thought in Arendt: both need other people",
-  "note": "The same words are in the extract from pp. 237–241 printed by Plough, https://www.plough.com/articles/the-faculty-of-forgiving, which names its source but no permission"
+  "access": "quoted in",
+  "original": {
+   "author": "Hannah Arendt",
+   "work": "The Human Condition",
+   "year": 1958,
+   "page_reported": "p. 237"
+  },
+  "note": "The article prints the words without quotation marks. They are hers: the same words are in the extract from pp. 237–241 printed by Plough, https://www.plough.com/articles/the-faculty-of-forgiving, which names its source but no permission. Her sentence ends “made only to himself”; the article changes that"
  },
  {
   "id": "RU-15-21",
-  "work": "Jacques Derrida, “On Forgiveness” (2001), p. 32",
-  "edition": "Quoted in Idoia Quintana Domínguez, “Punishing and Forgiving”, Ethics in Progress 17 (2026), CC BY-SA 4.0",
+  "work": "Idoia Quintana Domínguez, “Punishing and Forgiving”, Ethics in Progress 17 (2026)",
+  "edition": "The journal's PDF, CC BY-SA 4.0",
   "url": "https://pressto.amu.edu.pl/index.php/eip/article/download/53168/44796/141568",
   "rights": "copyright",
   "heading": "II. The End of Forgiveness: The Unforgivable",
   "next_heading": "III. Impossible Forgiveness: Double Bind between Conditionality and Unconditionality",
   "quote": "forgiveness forgives only the unforgivable",
   "supports": "Derrida's paradox, set against Arendt's limit",
+  "access": "quoted in",
+  "original": {
+   "author": "Jacques Derrida",
+   "work": "On Forgiveness",
+   "year": 2001,
+   "page_reported": "p. 32"
+  },
   "note": "The article is open; Derrida's words are in copyright. DOI 10.14746/eip.2026.1.4"
  },
  {
@@ -253,7 +295,7 @@
   "url": "https://anglicanhistory.org/butler/rolls/08.html",
   "rights": "public domain",
   "heading": "Sermon VIII. Upon Resentment and Forgiveness of injuries",
-  "next_heading": null,
+  "next_heading": "Project Canterbury",
   "quote": "It is to be considered as a weapon put into our hands by nature, against injury, injustice and cruelty.",
   "supports": "Resentment has a legitimate use"
  },
@@ -264,7 +306,7 @@
   "url": "https://anglicanhistory.org/butler/rolls/09.html",
   "rights": "public domain",
   "heading": "Sermon IX. Upon Resentment and Forgiveness of injuries",
-  "next_heading": null,
+  "next_heading": "Project Canterbury",
   "quote": "We may therefore love our enemy, and yet have resentment against him for his injurious behaviour towards us.",
   "supports": "For Butler forgiving means giving up revenge and excess, not all resentment"
  },
@@ -333,7 +375,8 @@
   "heading": "What Is Forgiveness?",
   "next_heading": null,
   "quote": "one cannot forgive an innocent person",
-  "supports": "Forgiving isn't excusing: it needs somebody who did wrong"
+  "supports": "Forgiving isn't excusing: it needs somebody who did wrong",
+  "note": "The publisher's extract stops before the section ends, so there is no end marker."
  },
  {
   "id": "RU-15-30",
@@ -364,7 +407,7 @@
   "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/81",
   "rights": "open licence",
   "heading": "81Change of name: effectU.K.",
-  "next_heading": null,
+  "next_heading": "Modifications etc. (not altering text)",
   "quote": "The change does not affect any rights or obligations of the company",
   "supports": "One legal system's rule for a company that changes its name. It doesn't cover a change of owners"
  },
@@ -375,7 +418,7 @@
   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.0605177103&resultType=core&format=json",
   "rights": "copyright",
   "heading": "Neocortical neurogenesis in humans is restricted to development.",
-  "next_heading": null,
+  "next_heading": "\"affiliation\":\"Department of Cell and Molecular Biology, Medical Nobel Institute, and Department of Forensic Medicine, Karolinska Institute, SE-171 77 Stockholm, Sweden.\",\"publicationStatus\"",
   "quote": "neurons in the human cerebral neocortex are not generated in adulthood at detectable levels",
   "supports": "Against “all our cells are replaced every seven years”",
   "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1567918/",

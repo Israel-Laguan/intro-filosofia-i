@@ -28,6 +28,14 @@ def entry(**changes):
             "quote": "the lamp was lit by somebody who could not see it", **changes}
 
 
+KEEPER = {"author": "A. Keeper", "work": "Fog", "year": 1931}
+
+
+@pytest.mark.parametrize("access", passages.ACCESS)
+def test_an_indirect_citation_names_the_original(access):
+    assert passages.verdict(entry(access=access, original=KEEPER), BOOK)[0] is None
+
+
 def test_a_true_passage_passes():
     assert passages.verdict(entry(), BOOK) == (None, passages.verdict(entry(), BOOK)[1])
 
@@ -40,6 +48,12 @@ def test_a_true_passage_passes():
     ({"heading": "CHAPTER IX."}, "not before the quote"),
     ({"rights": "copyright", "quote": "The keeper wrote the weather down again that evening. The keeper wrote the weather down"},
      "protected text"),
+    ({"access": "seen in", "original": KEEPER}, "access must be"),
+    ({"original": KEEPER}, "access must be"),
+    ({"access": "quoted in"}, "no author, work, year in original"),
+    ({"access": "reported in", "original": {**KEEPER, "author": ""}}, "no author in original"),
+    ({"access": "quoted in", "original": {"author": "A. Keeper", "year": 1931}}, "no work in original"),
+    ({"access": "quoted in", "original": {"author": "A. Keeper", "work": "Fog"}}, "no year in original"),
 ])
 def test_a_false_reference_fails(changes, problem):
     assert problem in passages.verdict(entry(**changes), BOOK)[0]

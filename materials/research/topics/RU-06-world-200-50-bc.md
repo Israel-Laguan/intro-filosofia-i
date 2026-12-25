@@ -76,7 +76,7 @@ Stoa, Academy, Peripatos · scepticism (ancient) · atomism
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent, so these are leads. [Raw answer](../../../research/investigations/results/S-05-RU-06-raw.md), with the **[dated table](../../../research/investigations/results/S-05-RU-06-raw.md#dated-table)** for III-1. Numbers are the passages in [`RU-06.json`](../../../research/refs/RU-06.json).
+Run on 2026-12-24 by an AI agent, so these are leads. [Raw answer](../../../research/investigations/results/S-05-RU-06-raw.md), with the **[dated table](../../../research/investigations/results/S-05-RU-06-raw.md#dated-table)** for III-1. Numbers are the passages in [`RU-06.json`](../../../research/refs/RU-06.json). **Only reported:** 22.
 
 - **The embassy of 155 BC is solid** (05: consuls named, from Carneades' own pupil). Plutarch names two envoys (01); Cicero and Gellius name three (04, 02).
 - **The fine:** 500 talents in Plutarch and Pausanias, “nearly” 500 in Gellius (02). Only Pausanias says that the Senate cut it to 100 (03), and he mentions no philosophers. The witnesses may share a source.

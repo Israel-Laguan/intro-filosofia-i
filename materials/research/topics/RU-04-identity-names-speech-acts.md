@@ -78,7 +78,7 @@ first-person authority (two senses) · social construction · performative · se
 
 ## Findings
 
-Run on 24 December 2026. Raw answer: [S-05-RU-04-raw.md](../../../research/investigations/results/S-05-RU-04-raw.md). 26 passages, all checked: [RU-04.json](../../../research/refs/RU-04.json). Numbers in brackets are its IDs.
+Run on 24 December 2026. Raw answer: [S-05-RU-04-raw.md](../../../research/investigations/results/S-05-RU-04-raw.md). 26 passages, all checked: [RU-04.json](../../../research/refs/RU-04.json). Numbers in brackets are its IDs. **Quoted in another work:** 10. **Only reported:** 09. **No permission stated, so don't print the link:** 07.
 
 **Corrections to the leads**
 

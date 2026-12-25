@@ -5,6 +5,8 @@
 
 Each entry gives the words before and after the passage that a contents page can't fake:
 {"id", "work", "edition", "url", "rights", "heading", "next_heading", "quote", "supports"}
+When the URL opens another author's text, "access" is "quoted in" or "reported in", and
+"original" is {"author", "work", "year", "page_reported"}: what that text quotes or describes.
 """
 import hashlib
 import json
@@ -21,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "build" / "texts"
 FIELDS = ("id", "work", "edition", "url", "rights", "heading", "next_heading", "quote", "supports")
 RIGHTS = ("public domain", "open licence", "copyright")
+ACCESS = ("quoted in", "reported in")   # no "access": the work itself was opened
 MAX_COPYRIGHT = 14   # words quoted from a protected text
 MIN_SECTION = 40     # words; a contents page has almost none between two headings
 
@@ -95,6 +98,12 @@ def verdict(entry, text):
         return f"no field {', '.join(missing)}", ""
     if entry["rights"] not in RIGHTS:
         return f"rights must be one of: {', '.join(RIGHTS)}", ""
+    if "access" in entry or "original" in entry:
+        if entry.get("access") not in ACCESS:
+            return f"access must be one of: {', '.join(ACCESS)}", ""
+        gaps = [f for f in ("author", "work", "year") if not (entry.get("original") or {}).get(f)]
+        if gaps:
+            return f"no {', '.join(gaps)} in original", ""
     quote, head = norm(entry["quote"]), norm(entry["heading"] or "")
     after = norm(entry["next_heading"] or "")
     count = len(quote.split())

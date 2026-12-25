@@ -74,7 +74,7 @@ determinism · compatibilism · reactive attitudes · akrasia (weakness of will)
 
 ## Findings
 
-Run on 2026-12-24 (Claude Opus 5.6): [raw answer](../../../research/investigations/results/S-05-RU-02-raw.md). IDs point to [`RU-02.json`](../../../research/refs/RU-02.json); the check finds all 30 passages. Nobody has reviewed them yet.
+Run on 2026-12-24 (Claude Opus 5.6): [raw answer](../../../research/investigations/results/S-05-RU-02-raw.md). IDs point to [`RU-02.json`](../../../research/refs/RU-02.json); the check finds all 30 passages. Nobody has reviewed them yet. **Quoted in another work:** 23, 24. **Only reported:** 11. **No permission stated, so don't print the link:** 08, 10.
 
 **What changed**
 
@@ -83,7 +83,7 @@ Run on 2026-12-24 (Claude Opus 5.6): [raw answer](../../../research/investigatio
 - **Chapter numbers:** in Chase's open translation III.5 is chapter VII. Cite the Bekker number.
 - **Pickard, exact titles:** “Responsibility Without Blame: Empathy and the Effective Treatment of Personality Disorder” (2011, 02-12) and “Responsibility without Blame for Addiction” (2017, 02-13, 02-14). Only *affective* blame harms treatment; people can still be blameworthy.
 - **Frankfurt:** his first contrast is the unwilling addict and the *wanton*. The DOI above is the 1988 reprint; the original is 10.2307/2024717.
-- **Galen Strawson's argument doesn't need determinism** (02-09). P. F. Strawson: 02-08.
+- **Galen Strawson's argument doesn't need determinism** (02-09). P. F. Strawson: 02-08. The British Academy's page seems to offer his lecture free, but it refused the script: open it by hand.
 - **Libet:** the order of events holds on average, but only six studies measured the key gap (02-15, 02-18). Schurger reinterprets the signal; he doesn't refute the timing (02-16, 02-17). Split the fourth question: timing is empirical, meaning is *open*.
 - **Addiction:** defenders of the disease model no longer require a chronic course (02-20). Half had remitted after about 26, 14, 6 and 5 years for nicotine, alcohol, cannabis and cocaine (02-22, one country, remission and not abstinence). Heyman's own figures differ slightly.
 - **III-5:** Quetelet (02-23, 02-24), Buckle (02-25, about suicide: notes only), Ferri against fatalism (02-26), Dostoevsky (02-27), James on hard and soft determinism (02-28).

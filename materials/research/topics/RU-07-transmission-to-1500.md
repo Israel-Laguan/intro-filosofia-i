@@ -78,7 +78,7 @@ falsafa and kalām · isnād · scholasticism · universals
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent, so these are leads. [Raw answer](../../../research/investigations/results/S-05-RU-07-raw.md), with the **[table of translations](../../../research/investigations/results/S-05-RU-07-raw.md#table-of-translations)** for III-3. Numbers are the passages in [`RU-07.json`](../../../research/refs/RU-07.json).
+Run on 2026-12-24 by an AI agent, so these are leads. [Raw answer](../../../research/investigations/results/S-05-RU-07-raw.md), with the **[table of translations](../../../research/investigations/results/S-05-RU-07-raw.md#table-of-translations)** for III-3. Numbers are the passages in [`RU-07.json`](../../../research/refs/RU-07.json). **Quoted in another work:** 16, 19. **Only reported:** 21.
 
 - **AD 529:** one chronicler, Malalas, reports the ban (01). Agathias tells of seven philosophers going to Persia, because of the official religion and new laws; he names no school (02). It wasn't Plato's Academy (03). Simplicius went on writing afterwards.
 - **al-Ghazālī's opening: don't quote Field.** The Arabic names Christian, Jewish and Muslim children (10). Field leaves out the Jewish children and turns “only” into “easily” (11). Later he drops one of four schools. [What Field changes](../../../research/investigations/results/S-05-RU-07-raw.md#what-field-changes).

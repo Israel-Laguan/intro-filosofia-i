@@ -135,4 +135,10 @@ The girl in the fourth row finally capped her pen, left her page on the desk, an
 - `[n]` goes right after a claim about philosophy, history or science, with one Note for each under `## Notes`. What happens in the story gets no Note.
 - Each Note opens with one mark: ✓ corroborated, ~ plausible, ✗ probably wrong, ◇ legend or hearsay, ? contested among scholars.
 - Works are cited inside the Notes only, as `[@smith2010harbour]`, from [`bibliography.bib`](../manuscript/bibliography.bib). The form is author and date, *Chicago Manual of Style*, 18th edition. Give no page number that you haven't seen.
+- ◆ **Indirect citations.** Some works can't be opened, only read through another work.
+  - Name the original author and work in the sentence, and cite the work that was opened: Rawls, *A Theory of Justice*, quoted in [@smith2010harbour, sec. 4].
+  - A description is “as reported by”, never “quoted in”, and never goes in quotation marks as the original author's words.
+  - Only opened works go in `bibliography.bib`.
+  - Leave a page number that the other work reports out of the Note until somebody has seen the page.
+  - Use the original instead whenever a lawful copy can be opened.
 - The marks say how good the evidence is. They are not the seven labels for [where an answer can stand](../materials/world/course.md#where-an-answer-can-stand), such as *open* or *refuted*.

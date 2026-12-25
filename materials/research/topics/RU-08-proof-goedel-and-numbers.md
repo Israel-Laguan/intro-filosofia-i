@@ -77,7 +77,7 @@ valid / sound · a priori · axiom · platonism · fictionalism · complete / co
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-08-raw.md) · [passages](../../../research/refs/RU-08.json), 28 of 28 found where they say. Numbers are passage IDs (01 = RU-08-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-08-raw.md) · [passages](../../../research/refs/RU-08.json), 28 of 28 found where they say. Numbers are passage IDs (01 = RU-08-01). Leads, not yet in the registry. **Quoted in another work:** 14. **Only reported:** 15, 21, 23.
 
 **What changed**
 

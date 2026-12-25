@@ -81,7 +81,7 @@ numerical / qualitative identity · persistence · excuse / justification · ana
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-15-raw.md) · [passages](../../../research/refs/RU-15.json), 33 of 33 found where they say. Numbers are passage IDs (01 = RU-15-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-15-raw.md) · [passages](../../../research/refs/RU-15.json), 33 of 33 found where they say. Numbers are passage IDs (01 = RU-15-01). Leads, not yet in the registry. **Quoted in another work:** 14, 18, 19, 20, 21. **Only reported:** 05.
 
 - **The debtor is not in the fragment.** The verses in Diogenes Laertius III.10–11 have pebbles, a measure and changing people (01). The debtor is in Plutarch's report, *On the Delay of the Divine Justice* 15 (02), which names “Epicharmians”. *On Common Conceptions* 1083 has the argument but no debt (03).
 - **The commentary on the *Theaetetus*** is reported to have a guest who won't pay his share, and a beating (05). The Greek was not opened. Whether the verses are genuine is disputed.

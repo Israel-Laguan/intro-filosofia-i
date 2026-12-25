@@ -78,12 +78,12 @@ qualia · functionalism · physicalism / dualism · hard problem
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-09-raw.md) · [passages](../../../research/refs/RU-09.json), 31 of 31 found where they say. Numbers are passage IDs (01 = RU-09-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-09-raw.md) · [passages](../../../research/refs/RU-09.json), 31 of 31 found where they say. Numbers are passage IDs (01 = RU-09-01). Leads, not yet in the registry. **Quoted in another work:** 29. **Only reported:** 11, 14.
 
 **What changed**
 
 - **Mill:** ch. XII is right, p. 208 in 1865 (01). He sees the gap himself: body and behaviour are observed, the feeling isn't (02).
-- **Turing:** he replaces “Can machines think?” with a question about a game (08), and says that he doesn't deny the mystery of consciousness.
+- **Turing:** he replaces “Can machines think?” with a question about a game (08), and says that he doesn't deny the mystery of consciousness. The copy is now a 2026 reprint that TU Berlin marks as public domain.
 - **Searle:** only a machine could think, brains included; no *program* is enough by itself (10). Abstract only.
 - **Illusionist:** use Frankish's essay (13). He denies a private quality, not that anything happens when it hurts.
 - **Elisabeth:** 6/16 May 1643 (05). Descartes does answer (06), and she isn't persuaded (07). Read in French.

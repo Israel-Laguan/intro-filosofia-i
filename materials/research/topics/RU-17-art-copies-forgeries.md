@@ -75,7 +75,7 @@ institutional theory · open concept · autographic / allographic · aura
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-17-raw.md) · [passages](../../../research/refs/RU-17.json), 31 of 31 found where they say. Numbers are passage IDs (01 = RU-17-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-17-raw.md) · [passages](../../../research/refs/RU-17.json), 31 of 31 found where they say. Numbers are passage IDs (01 = RU-17-01). Leads, not yet in the registry. **Quoted in another work:** 04, 29. **Only reported:** 02, 03, 05, 06, 07.
 
 **What changed**
 
@@ -84,7 +84,7 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **Dickie:** even in 1974 he meant the artist, not the museum (03). In 1984 nobody confers anything (02).
 - **Danto:** his own later statement of the problem (01). For him a work is about something; it isn't art by decree.
 - **Goodman:** an exact duplicate isn't genuine (04), and knowing it changes how to look (05). Architecture is “mixed”, as this unit says.
-- **Lessing:** only quoted second hand (06). “The rest is snobbery” is too simple: search results say that he also faults a forgery for lacking originality. Bell (08) states the pure view.
+- **Lessing:** only at second hand (06), in an article that gives his page but no quotation marks: don't print the words as his. “The rest is snobbery” is too simple: search results say that he also faults a forgery for lacking originality. Bell (08) states the pure view.
 - **Dutton:** a misrepresented performance, through Davies (07).
 - **Benjamin:** forgery by hand leaves the original's authority whole (13). Sections II and IV of the third version (12–14).
 - **Plato** is about pictures as copies of things (11). **Tolstoy:** ch. V (09); borrowing makes a counterfeit, ch. XI (10).

@@ -73,7 +73,7 @@ aesthetic judgement · disinterested · norm
 
 ## Findings
 
-From the run of 2026-12-24: [raw answer](../../../research/investigations/results/S-05-RU-03-raw.md) · [passages](../../../research/refs/RU-03.json). Still to be checked by a person.
+From the run of 2026-12-24: [raw answer](../../../research/investigations/results/S-05-RU-03-raw.md) · [passages](../../../research/refs/RU-03.json). Still to be checked by a person. **Only reported:** 13.
 
 **In one honest sentence:** the few studies are small and disagree: some people with prosopagnosia judge attractiveness as others do, and some don't.
 

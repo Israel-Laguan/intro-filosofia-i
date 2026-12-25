@@ -75,7 +75,9 @@
     "next_heading": "LECTURE V I",
     "quote": "written utterances are not tethered to their origin in the way spoken ones are",
     "supports": "Why a written performative needs a signature: it ties the words to the person who acts (Lecture V)",
-    "note": "The site hosting this copy states no permission. Look for a better copy before printing the link."
+    "print_url": false,
+    "publisher": "https://doi.org/10.1093/acprof:oso/9780198245537.001.0001",
+    "note": "The repository record says “public because open access” but names no licence and no permission from the publisher, and lists a private site as the source of the file. For checking only: don't print this link. The DOI is for the 1975 edition."
   },
   {
     "id": "RU-04-08",
@@ -90,26 +92,40 @@
   },
   {
     "id": "RU-04-09",
-    "work": "H. P. Grice, “Logic and Conversation” (1975)",
-    "edition": "Syntax and Semantics 3, pp. 41–58, scan on a University of Amsterdam research page",
-    "url": "https://www.illc.uva.nl/inquisitivesemantics/assets/files/papers/Grice1975.pdf",
+    "work": "Wayne Davis, “Implicature”, Stanford Encyclopedia of Philosophy, section 1",
+    "edition": "SEP, online version read in December 2026",
+    "url": "https://plato.stanford.edu/entries/implicature/",
     "rights": "copyright",
-    "heading": "IMPLICATURE Suppose that A and B are talking about a mutual friend",
-    "next_heading": null,
-    "quote": "B implied, suggested, meant, etc., in this example, is distinct from what B said",
+    "heading": "1. Speaker Implicature\n\n",
+    "next_heading": "2. Conversational and Conventional Implicature\n\n",
+    "quote": "what the speaker said is distinct from what the speaker thereby meant",
     "supports": "What is said and what is meant are different things",
-    "note": "The site hosting this copy states no permission. Look for a better copy before printing the link."
+    "access": "reported in",
+    "original": {
+      "author": "H. P. Grice",
+      "work": "“Logic and Conversation”, Syntax and Semantics 3",
+      "year": 1975
+    },
+    "note": "Replaces a scan whose host stated no permission. Grice's words were seen in that scan but no licensed copy was found. Publisher: https://doi.org/10.1163/9789004368811_003"
   },
   {
     "id": "RU-04-10",
-    "work": "Saul Kripke, Naming and Necessity (1980), Lecture II",
-    "edition": "Kripke's words as reproduced, with the page numbers of the book (91–92, 97), in Jeff Speaks's University of Notre Dame handout on Lecture II. The book itself was not opened",
+    "work": "Jeff Speaks, handout on Naming and Necessity, Lecture II",
+    "edition": "University of Notre Dame course handout, on its author's page",
     "url": "https://www3.nd.edu/~jspeaks/courses/2011-12/83104/handouts/kripke-lecture-2.pdf",
     "rights": "copyright",
     "heading": "3. KRIPKE’S ALTERNATIVE PICTURE OF REFERENCE (91-97) We began",
     "next_heading": "4. IDENTITY SENTENCES AND THE NECESSARY A POSTERIORI (97-105)",
     "quote": "his parents call him by a certain name",
-    "supports": "A name reaches its bearer through a chain of use that starts when somebody is named"
+    "supports": "A name reaches its bearer through a chain of use that starts when somebody is named",
+    "access": "quoted in",
+    "original": {
+      "author": "Saul Kripke",
+      "work": "Naming and Necessity",
+      "year": 1980,
+      "page_reported": "pp. 91–92"
+    },
+    "note": "Kripke's words as the handout prints them. The book itself was not opened"
   },
   {
     "id": "RU-04-11",

@@ -32,19 +32,28 @@
     "next_heading": "II",
     "quote": "nothing that will be the case in a million years matters now",
     "supports": "Section I: if the distant future makes the present not matter, then the distant future does not matter now either. In the same section: living for ever would not remove the absurdity",
-    "note": "The site hosting this copy states no permission. Look for a better copy before printing the link."
+    "print_url": false,
+    "publisher": "https://doi.org/10.2307/2024942",
+    "note": "The site hosting this copy states no permission, and no licensed copy was found. For checking only: don't print this link."
   },
   {
     "id": "RU-01-04",
-    "work": "Robert Nozick, Anarchy, State, and Utopia (1974)",
-    "edition": "course excerpt of the section “The Experience Machine”, University of Colorado",
-    "url": "https://rintintin.colorado.edu/~vancecd/phil3160/Nozick1.pdf",
+    "work": "Roger Crisp, “Well-Being”, Stanford Encyclopedia of Philosophy, section 4.1",
+    "edition": "SEP, online version read in December 2026",
+    "url": "https://plato.stanford.edu/entries/well-being/",
     "rights": "copyright",
-    "heading": "Excerpt from Anarchy, State, and Utopia (1974)",
-    "next_heading": "Excerpt from The Examined Life (1989)",
-    "quote": "we want to do certain things, and not just have the experience",
-    "supports": "Nozick's first reason against plugging in, and the 1974 version of the example",
-    "note": "The site hosting this copy states no permission. Look for a better copy before printing the link."
+    "heading": "4.1 Hedonism\n\nOn one view",
+    "next_heading": "4.2 Desire Theories\n\nThe experience machine",
+    "quote": "We want to do certain things … we want to be a certain way",
+    "supports": "Nozick's first two reasons against plugging in: we want to do things, not only have the experience of doing them, and we want to be somebody",
+    "access": "quoted in",
+    "original": {
+      "author": "Robert Nozick",
+      "work": "Anarchy, State, and Utopia",
+      "year": 1974,
+      "page_reported": "p. 43"
+    },
+    "note": "Replaces a course copy that stated no permission. The article shortens Nozick's sentences with “…”: keep the dots"
   },
   {
     "id": "RU-01-05",
@@ -152,7 +161,7 @@
     "url": "https://en.wikisource.org/wiki/A_Confession_(Maude's_translation)/V",
     "rights": "public domain",
     "heading": "V[edit]",
-    "next_heading": null,
+    "next_heading": "Retrieved from \"https://en.wikisource.org",
     "quote": "'Is there any meaning in my life that the inevitable death awaiting me does not destroy?'",
     "supports": "Ch. V: the classic statement of the question whether an ending cancels meaning"
   },

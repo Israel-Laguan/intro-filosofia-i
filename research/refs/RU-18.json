@@ -10,6 +10,12 @@
   "quote": "Invitations were sent to 7,685 individuals in two groups: one group from Australia, Canada, Ireland, New Zealand, the UK, and the US (6,112 philosophers), and a second group for all remaining countries (1,573 philosophers) 1,785 responses were received, yielding a response rate of 23.2%.",
   "supports": "Who was asked and how many answered",
   "read_at": "https://survey2020.philpeople.org/survey/design/population",
+  "access": "reported in",
+  "original": {
+   "author": "David Bourget and David Chalmers",
+   "work": "“Philosophers on Philosophy: The 2020 PhilPapers Survey”",
+   "year": 2023
+  },
   "note": "A third party's data card. The same group sizes were read on the authors' own page (read_at), which refuses automatic requests but opens in a browser."
  },
  {
@@ -62,14 +68,21 @@
  },
  {
   "id": "RU-18-06",
-  "work": "Peter van Inwagen, “Freedom to Break the Laws” (2004), as quoted by David Chalmers (2015)",
-  "edition": "Chalmers's paper, author's version on his own site",
+  "work": "David Chalmers, “Why Isn’t There More Progress in Philosophy?” (2015)",
+  "edition": "Author's version on his own site",
   "url": "https://consc.net/papers/progress.pdf",
   "rights": "copyright",
   "heading": "Why Isn’t There More Progress in Philosophy?",
   "next_heading": "References",
   "quote": "The cutting edge of philosophy, however, is pretty much the whole of it",
   "supports": "The pessimist on disagreement: philosophy has no settled body of results behind its frontier",
+  "access": "quoted in",
+  "original": {
+   "author": "Peter van Inwagen",
+   "work": "“Freedom to Break the Laws”, Midwest Studies in Philosophy 28",
+   "year": 2004,
+   "page_reported": "p. 332"
+  },
   "note": "Page 2 of the author's version. Van Inwagen's own article was read in a copy whose host states no permission, so it isn't linked."
  },
  {
@@ -82,7 +95,9 @@
   "next_heading": "1. How Philosophy is like Science",
   "quote": "philosophy is exactly the same now as it ever was",
   "supports": "The strongest form of the defeatist view",
-  "note": "The host states no licence; OpenAlex lists the journal's own copy as CC BY, but its address no longer answers. Look for a better copy before printing the link. DOI: 10.5840/eip20111229."
+  "print_url": false,
+  "publisher": "https://doi.org/10.5840/eip20111229",
+  "note": "The host states no licence. OpenAlex lists the journal's own copy as CC BY, but its address no longer answers, so the licence couldn't be read. For checking only: don't print this link."
  },
  {
   "id": "RU-18-08",
@@ -147,7 +162,7 @@
   "url": "https://cordis.europa.eu/project/id/299495/reporting",
   "rights": "copyright",
   "heading": "Final Report Summary - EVR",
-  "next_heading": null,
+  "next_heading": "Download  Download the content of the page",
   "quote": "became standard in the English-speaking world at the turn of the twentieth century",
   "supports": "The textbook story is young. The report dates its birth to late 18th-century Germany",
   "note": "A summary of the project. The full argument is in Vanzo 2016, doi 10.1353/jhi.2016.0017, not opened."
@@ -248,7 +263,7 @@
  },
  {
   "id": "RU-18-22",
-  "work": "Thomas Nickles, “Scientific Revolutions”, Stanford Encyclopedia of Philosophy, quoting Steven Shapin (1996)",
+  "work": "Thomas Nickles, “Scientific Revolutions”, Stanford Encyclopedia of Philosophy, section 2.1",
   "edition": "SEP, online version read in December 2026",
   "url": "https://plato.stanford.edu/entries/scientific-revolutions/",
   "rights": "copyright",
@@ -256,6 +271,13 @@
   "next_heading": "2.2 Scientific Revolution as a Topic for Philosophy",
   "quote": "There was no such thing as the Scientific Revolution",
   "supports": "Many historians doubt that it was one single event",
+  "access": "quoted in",
+  "original": {
+   "author": "Steven Shapin",
+   "work": "The Scientific Revolution",
+   "year": 1996,
+   "page_reported": "p. 1"
+  },
   "note": "Shapin's own book not opened. His sentence goes on: he then writes a book about it."
  },
  {
@@ -283,14 +305,21 @@
  },
  {
   "id": "RU-18-25",
-  "work": "Juan Ginés de Sepúlveda, quoted in Francisco Castilla Urbano's article on the Valladolid controversy (TRASVASES)",
-  "edition": "University of Málaga, open journal; Sepúlveda in a modern Spanish translation (1984)",
+  "work": "Francisco Castilla Urbano, “La controversia de Valladolid entre Las Casas y Sepúlveda y su reflejo en la pantalla”, Trasvases 7 (2025)",
+  "edition": "University of Málaga, open journal",
   "url": "https://revistas.uma.es/index.php/trasvases/article/download/20295/22292/124914",
   "rights": "copyright",
   "heading": "2. LA CONTROVERSIA DE VALLADOLID",
   "next_heading": "3. CONSECUENCIAS DE LA CONTROVERSIA",
   "quote": "ellos no son osos o monos carentes por completo de razón",
   "supports": "Sepúlveda allows them some reason and still argues for rule over them",
+  "access": "quoted in",
+  "original": {
+   "author": "Juan Ginés de Sepúlveda",
+   "work": "Demócrates segundo, o De las justas causas de la guerra contra los indios, trans. Á. Losada",
+   "year": "16th century; trans. 1984",
+   "page_reported": "pp. 36–37"
+  },
   "note": "Second-hand: the only open copy found of his own treatise asks for a robot check."
  },
  {
@@ -300,7 +329,7 @@
   "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html",
   "rights": "public domain",
   "heading": "CHAP. IX.",
-  "next_heading": null,
+  "next_heading": "FINIS. About This Edition",
   "quote": "it may be truly said it is Anti-Cartesian, in regard of their Fundamental Principles; although it cannot be denied that Cartes taught many excellent and ingenious Things concerning the Mechanical part of Natural Operations",
   "supports": "A critic of Descartes who gives him his due",
   "note": "Her English is lost. This is an English version made from the Latin printing of 1690, after her death."
@@ -387,7 +416,7 @@
  },
  {
   "id": "RU-18-34",
-  "work": "“Latin American Philosophy”, Stanford Encyclopedia of Philosophy, on Salazar Bondy and Zea",
+  "work": "Jorge Gracia and Manuel Vargas, “Latin American Philosophy”, Stanford Encyclopedia of Philosophy, section 3.4",
   "edition": "SEP, online version read in December 2026",
   "url": "https://plato.stanford.edu/entries/latin-american-philosophy/",
   "rights": "copyright",
@@ -395,7 +424,13 @@
   "next_heading": "3.4 Feminist Philosophy",
   "quote": "have typically seen Latin American philosophy as a failure in this respect",
   "supports": "Salazar Bondy's side. Zea's answer is in the paragraph before",
-  "note": "Second-hand for both men."
+  "access": "reported in",
+  "original": {
+   "author": "Augusto Salazar Bondy",
+   "work": "work of 1969, listed in the bibliography of the article",
+   "year": 1969
+  },
+  "note": "Second-hand for both men. Zea's side is in the paragraph before"
  },
  {
   "id": "RU-18-35",
@@ -445,14 +480,22 @@
  },
  {
   "id": "RU-18-39",
-  "work": "Simon Truwant, Cassirer and Heidegger in Davos (Cambridge, 2022), Introduction, on Michael Friedman's A Parting of the Ways (2000)",
+  "work": "Simon Truwant, Cassirer and Heidegger in Davos (Cambridge, 2022), Introduction",
   "edition": "The publisher's extract",
   "url": "https://assets.cambridge.org/97813165/19882/excerpt/9781316519882_excerpt.pdf",
   "rights": "copyright",
   "heading": "What Is at Stake in the Davos Debate?",
   "next_heading": null,
   "quote": "the impending ‘parting of the ways’ of continental and analytic philosophy",
-  "supports": "What Friedman's book argues. Truwant calls the thesis “somewhat speculative”"
+  "supports": "What Friedman's book argues. Truwant calls the thesis “somewhat speculative”",
+  "access": "reported in",
+  "original": {
+   "author": "Michael Friedman",
+   "work": "A Parting of the Ways",
+   "year": 2000,
+   "page_reported": "pp. 154–159"
+  },
+  "note": "The publisher's extract stops before the section ends, so there is no end marker."
  },
  {
   "id": "RU-18-40",

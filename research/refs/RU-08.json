@@ -164,7 +164,14 @@
     "heading": "2.1.2 Proof of the Completeness Theorem",
     "next_heading": "2.1.3 An Important Consequence of the Completeness Theorem",
     "quote": "Every valid logical expression is provable.",
-    "supports": "The completeness theorem (1929 thesis, published 1930): it is about logic, not about arithmetic"
+    "supports": "The completeness theorem (1929 thesis, published 1930): it is about logic, not about arithmetic",
+    "access": "quoted in",
+    "original": {
+      "author": "Kurt Gödel",
+      "work": "“Die Vollständigkeit der Axiome des logischen Funktionenkalküls”",
+      "year": 1930
+    },
+    "note": "The article sets the sentence off as Gödel's Theorem 1, in English. It gives no page"
   },
   {
     "id": "RU-08-15",
@@ -176,6 +183,12 @@
     "next_heading": "Share this",
     "quote": "applies to any axiomatic theory, which is ω-consistent, has an effective proof procedure",
     "supports": "The conditions of the first theorem as Gödel proved it",
+    "access": "reported in",
+    "original": {
+      "author": "Kurt Gödel",
+      "work": "“Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme, I”",
+      "year": 1931
+    },
     "note": "The sentence goes on: and is strong enough to represent basic arithmetic. The whole chapter is free on the same site: https://richardzach.org/wp-content/uploads/2022/01/godel1931.pdf"
   },
   {
@@ -245,7 +258,13 @@
     "heading": "1.1 Beginnings of the Structuralism Debate in the 1960s",
     "next_heading": "1.2 Consolidation and Further Discussions in the 1980s",
     "quote": "the natural numbers should not be identified with any set-theoretic objects",
-    "supports": "The 1965 paper is the structuralist puzzle, not the dilemma"
+    "supports": "The 1965 paper is the structuralist puzzle, not the dilemma",
+    "access": "reported in",
+    "original": {
+      "author": "Paul Benacerraf",
+      "work": "“What Numbers Could Not Be”",
+      "year": 1965
+    }
   },
   {
     "id": "RU-08-22",
@@ -268,7 +287,13 @@
     "heading": "4. Objections",
     "next_heading": "5. Explanatory Versions of the Argument",
     "quote": "mathematical theories don’t have to be true to be useful in applications",
-    "supports": "Field's reply to Quine and Putnam, as reported"
+    "supports": "Field's reply to Quine and Putnam, as reported",
+    "access": "reported in",
+    "original": {
+      "author": "Hartry Field",
+      "work": "Science Without Numbers",
+      "year": 1980
+    }
   },
   {
     "id": "RU-08-24",

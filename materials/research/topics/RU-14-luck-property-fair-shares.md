@@ -86,7 +86,7 @@ luck egalitarianism · entitlement · structural injustice · supererogatory
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-14-raw.md) · [passages](../../../research/refs/RU-14.json), 30 of 30 found where they say. Numbers are passage IDs (01 = RU-14-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-14-raw.md) · [passages](../../../research/refs/RU-14.json), 30 of 30 found where they say. Numbers are passage IDs (01 = RU-14-01). Leads, not yet in the registry. **Quoted in another work:** 01, 03, 04, 15, 23. **Only reported:** 02. **No permission stated, so don't print the link:** 21.
 
 - **Rawls agrees with Hayek's first step:** natural luck is neither just nor unjust (01, in both editions); what institutions do with it is. He allows inequalities that help the worst off (02). The “common asset” is the *distribution* of talents, and the 1999 edition is softer than 1971.
 - **Hayek, for Andrés:** no distributive justice where nobody distributes (03). He doesn't say that markets reward merit, and he accepts a minimum income in principle.

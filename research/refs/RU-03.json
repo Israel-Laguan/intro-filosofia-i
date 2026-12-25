@@ -39,7 +39,7 @@
     "url": "https://en.wikisource.org/wiki/Of_the_Standard_of_Taste",
     "rights": "public domain",
     "heading": "DISSERTATION IV. Of the Standard of Taste.",
-    "next_heading": null,
+    "next_heading": "FINIS. Retrieved from",
     "quote": "Though it be certain, that beauty and deformity, no more than sweet and bitter, are not qualities in objects, but belong entirely to the sentiment, internal or external; it must be allowed, that there are certain qualities in objects, which are fitted by nature to produce those particular feelings.",
     "supports": "Beauty is a feeling, but some qualities of things are fitted to produce it. The 1777 text prints “more than” where 1757 has “no more than”"
   },
@@ -140,7 +140,13 @@
     "heading": "Dissolving the common",
     "next_heading": "When taste is everywhere",
     "quote": "preferences in art as well as in dinner menus are not innocent",
-    "supports": "What Bourdieu's Distinction argues, reported by a scholar. Distinction itself has no open legal copy"
+    "supports": "What Bourdieu's Distinction argues, reported by a scholar. Distinction itself has no open legal copy",
+    "access": "reported in",
+    "original": {
+      "author": "Pierre Bourdieu",
+      "work": "La Distinction",
+      "year": 1979
+    }
   },
   {
     "id": "RU-03-14",
@@ -296,6 +302,7 @@
     "heading": "Abstract",
     "next_heading": null,
     "quote": "a minimal use of materials enables the flow of forces to be made visible",
-    "supports": "A stated reason why some bridges look right, with Billington's three words and a warning that they are not enough"
+    "supports": "A stated reason why some bridges look right, with Billington's three words and a warning that they are not enough",
+    "note": "The page holds only the abstract, and nothing but a page number follows it, so there is no end marker."
   }
 ]

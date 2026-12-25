@@ -80,7 +80,7 @@ egoism (two kinds) · moral realism · universalise · filial piety
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-16-raw.md) · [passages](../../../research/refs/RU-16.json), 46 of 46 found where they say. Numbers are passage IDs (01 = RU-16-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-16-raw.md) · [passages](../../../research/refs/RU-16.json), 46 of 46 found where they say. Numbers are passage IDs (01 = RU-16-01). Leads, not yet in the registry. **Quoted in another work:** 33. **Only reported:** 32, 34, 39, 40.
 
 **What changed**
 
@@ -97,6 +97,6 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 
 **Status labels:** all five kept. The first needs a condition: “if anything is right or wrong”.
 
-**Not accessible online:** Gauthier, Scanlon (chapters 4–5 unchecked), Williams, Mackie, Enoch, Shafer-Landau, English, Keller, Kittay's and Held's books. Reports or records only: 32–34, 36, 39–42.
+**Not accessible online:** Gauthier, Scanlon (chapters 4–5 unchecked), Williams, Mackie, Enoch, Shafer-Landau, English, Keller, Kittay's and Held's books. Reports or records only: 32, 34, 39–42. Scanlon's own words are in 33, through the *SEP*.
 
 **For a person to decide:** an engineer, the column; a Sinologist, 2.7, 13.18 and how 4.18 fits with Mencius; a carer, the family part. Epictetus 30 (27) tells a son to bear blows: never as advice.

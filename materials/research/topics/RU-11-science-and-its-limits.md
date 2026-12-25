@@ -77,7 +77,7 @@ falsifiable · induction · scientism · underdetermination · scientific realis
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-11-raw.md) · [passages](../../../research/refs/RU-11.json), 31 of 31 found where they say. Numbers are passage IDs (01 = RU-11-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-11-raw.md) · [passages](../../../research/refs/RU-11.json), 31 of 31 found where they say. Numbers are passage IDs (01 = RU-11-01). Leads, not yet in the registry. **Quoted in another work:** 10, 12, 14, 18. **Only reported:** 09, 11, 13, 16, 19, 28. **No permission stated, so don't print the link:** 07.
 
 **What changed**
 
@@ -98,4 +98,4 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 
 **Not accessible online:** Popper, Ayer, Quine, Kuhn's *Structure*, Laudan, Putnam and van Fraassen (read through reference works); COPE 2025.
 
-**For a person to decide:** whether to link the manifesto (in copyright in Europe, no licence printed); sceptical or descriptive Hume; a structural engineer on part 8; the invented study against a retraction database, once it has a title.
+**For a person to decide:** whether the manifesto's link can ever be printed (in copyright in Europe, no licence found); sceptical or descriptive Hume; a structural engineer on part 8; the invented study against a retraction database, once it has a title.

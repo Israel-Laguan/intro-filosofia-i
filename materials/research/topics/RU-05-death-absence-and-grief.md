@@ -75,7 +75,7 @@ deprivation account · symmetry argument · reference to the non-existent
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-05-raw.md) · [passages](../../../research/refs/RU-05.json), 25 of 25 found where they say. Numbers are passage IDs (01 = RU-05-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-05-raw.md) · [passages](../../../research/refs/RU-05.json), 25 of 25 found where they say. Numbers are passage IDs (01 = RU-05-01). Leads, not yet in the registry. **Only reported:** 15, 19.
 
 **What changed**
 

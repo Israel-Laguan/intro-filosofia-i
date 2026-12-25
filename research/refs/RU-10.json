@@ -71,27 +71,41 @@
   },
   {
     "id": "RU-10-07",
-    "work": "Bertrand Russell, Human Knowledge: Its Scope and Limits (1948), p. 154 (Simon and Schuster), as quoted by OpenStax",
-    "edition": "OpenStax, Introduction to Philosophy, section 7.2",
+    "work": "OpenStax, Introduction to Philosophy, section 7.2",
+    "edition": "Publisher's web edition, CC BY-NC-SA",
     "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
     "rights": "copyright",
     "heading": "Russell’s Case",
     "next_heading": "Fake Barn Country",
     "quote": "looks at a clock which is not going, though he thinks it is",
     "supports": "The stopped clock is Russell's, 1948",
-    "note": "Second-hand: the book has no lawful open copy. The textbook is under CC BY-NC-SA, but Russell's words are in copyright."
+    "access": "quoted in",
+    "original": {
+      "author": "Bertrand Russell",
+      "work": "Human Knowledge: Its Scope and Limits",
+      "year": 1948,
+      "page_reported": "p. 154"
+    },
+    "note": "The book has no lawful open copy. The textbook is under an open licence, but Russell's words are in copyright. It cites the Simon and Schuster edition"
   },
   {
     "id": "RU-10-08",
-    "work": "Edmund Gettier, 'Is Justified True Belief Knowledge?', Analysis 23 (1963), p. 123, as quoted by Verhaegh",
-    "edition": "S. Verhaegh, 'Justified True Belief: The Remarkable History of Mainstream Epistemology', Journal of the History of Philosophy 63 (2025), Tilburg University repository",
+    "work": "S. Verhaegh, “Justified True Belief: The Remarkable History of Mainstream Epistemology”, Journal of the History of Philosophy 63 (2025)",
+    "edition": "Tilburg University repository",
     "url": "https://repository.tilburguniversity.edu/server/api/core/bitstreams/3bf50977-f468-48c3-bd20-f67dcb43b0e2/content",
     "rights": "copyright",
     "heading": "1. introduction",
     "next_heading": "2. preliminaries (1): epistemology textbooks",
     "quote": "does not state a sufficient condition for someone’s knowing a given proposition",
     "supports": "Gettier's conclusion is that the definition isn't sufficient",
-    "note": "Second-hand: no copy of Gettier's three pages with a stated permission was found."
+    "access": "quoted in",
+    "original": {
+      "author": "Edmund Gettier",
+      "work": "“Is Justified True Belief Knowledge?”, Analysis 23",
+      "year": 1963,
+      "page_reported": "p. 123"
+    },
+    "note": "No copy of Gettier's three pages with a stated permission was found"
   },
   {
     "id": "RU-10-09",
@@ -106,20 +120,27 @@
   },
   {
     "id": "RU-10-10",
-    "work": "Dharmottara (c. 770), the mirage, trans. in G. Dreyfus, Recognizing Reality (1997), p. 292, as quoted in the SEP",
-    "edition": "Stanford Encyclopedia of Philosophy, 'The Analysis of Knowledge', section 3",
+    "work": "Jonathan Ichikawa and Matthias Steup, “The Analysis of Knowledge”, Stanford Encyclopedia of Philosophy, section 3",
+    "edition": "SEP, online version read in December 2026",
     "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
     "rights": "copyright",
     "heading": "3. Counterexamples to the Tripartite Analysis",
     "next_heading": "4. No False Lemmas",
     "quote": "we are lucky and find water right there under a rock",
     "supports": "The mirage case is given under Dharmottara's name",
-    "note": "Second-hand twice over. Neither Dreyfus nor Dharmottara was opened."
+    "access": "quoted in",
+    "original": {
+      "author": "Dharmottara",
+      "work": "the mirage example, trans. in G. Dreyfus, Recognizing Reality (1997)",
+      "year": "c. 770",
+      "page_reported": "p. 292"
+    },
+    "note": "Second-hand twice over: neither Dreyfus nor Dharmottara was opened. The page is in Dreyfus's book"
   },
   {
     "id": "RU-10-11",
-    "work": "Peter of Mantua, De scire et dubitare, trans. in I. Boh (1985), p. 95, as quoted in the SEP",
-    "edition": "Stanford Encyclopedia of Philosophy, 'The Analysis of Knowledge', section 3",
+    "work": "Jonathan Ichikawa and Matthias Steup, “The Analysis of Knowledge”, Stanford Encyclopedia of Philosophy, section 3",
+    "edition": "SEP, online version read in December 2026",
     "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
     "rights": "copyright",
     "heading": "3. Counterexamples to the Tripartite Analysis",
@@ -127,6 +148,13 @@
     "quote": "you mistakenly believe that he is Socrates",
     "supports": "The case of Plato and Socrates running",
     "read_at": "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1656&context=rmmra",
+    "access": "quoted in",
+    "original": {
+      "author": "Peter of Mantua",
+      "work": "De scire et dubitare, trans. in I. Boh (1985)",
+      "year": "14th century",
+      "page_reported": "p. 95"
+    },
     "note": "read_at is Boh's whole article, free in a browser: Section Four, printed pp. 95-96. That site refuses this script."
   },
   {
@@ -143,7 +171,7 @@
   },
   {
     "id": "RU-10-13",
-    "work": "Jonathan Stoltz, the same article, section II, on Dharmottara's fire and flies",
+    "work": "Jonathan Stoltz, 'Gettier and Factivity in Indo-Tibetan Epistemology', Philosophical Quarterly 57 (2007), section II",
     "edition": "University of St. Thomas repository, publisher's PDF, CC BY 4.0",
     "url": "https://researchonline.stthomas.edu/view/pdfCoverPage?instCode=01CLIC_STTHOMAS&filePid=13439851430003691&download=true",
     "rights": "open licence",
@@ -151,7 +179,13 @@
     "next_heading": "III. WHAT IS KNOWING?",
     "quote": "Some person, looking at this scene from a distance, but without perceiving the fire, glimpses the swarm of flies and forms the mistaken belief that it is smoke. As a result of believing that there is smoke he ‘infers’ that there is fire.",
     "supports": "A second case that a specialist gives to Dharmottara by name",
-    "read_at": "https://researchonline.stthomas.edu/esploro/outputs/journalArticle/Gettier-and-Factivity-in-Indo-Tibetan-Epistemology/991015131946403691"
+    "read_at": "https://researchonline.stthomas.edu/esploro/outputs/journalArticle/Gettier-and-Factivity-in-Indo-Tibetan-Epistemology/991015131946403691",
+    "access": "reported in",
+    "original": {
+      "author": "Dharmottara",
+      "work": "the fire and flies example; the article names no work [verify]",
+      "year": "8th century"
+    }
   },
   {
     "id": "RU-10-14",
@@ -163,19 +197,33 @@
     "next_heading": "2.2 Knowledge as Awareness Produced by the Right Method",
     "quote": "what you saw was just mist, but there is in fact fire",
     "supports": "A 12th-century case with Gettier's structure, aimed at 'knowledge is true awareness'",
+    "access": "reported in",
+    "original": {
+      "author": "Śrīharṣa",
+      "work": "Khaṇḍanakhaṇḍakhādya",
+      "year": "12th century",
+      "page_reported": "KKh 211"
+    },
     "note": "Das's retelling, not a translation."
   },
   {
     "id": "RU-10-15",
-    "work": "Linda Zagzebski, 'The Inescapability of Gettier Problems', Philosophical Quarterly 44 (1994), pp. 67-68, as quoted by Church",
-    "edition": "I. Church, '50 Years of Gettier', Journal of Analytic Theology 3 (2015)",
+    "work": "I. Church, “50 Years of Gettier”, Journal of Analytic Theology 3 (2015)",
+    "edition": "The journal's PDF",
     "url": "https://jat-ojs-baylor.tdl.org/jat/article/download/jat.2015-3.080013020707/265/476",
     "rights": "copyright",
     "heading": "Section 2: Gettier and Plantinga’s 1993 Epistemology",
     "next_heading": "Section 3: Plantinga’s Modifications",
     "quote": "husband could be sitting on the other side of the room, unseen by her",
     "supports": "Her recipe: bad luck makes the belief false, then good luck makes it true",
-    "note": "Second-hand. Her article is on PhilArchive, which refused this script."
+    "access": "quoted in",
+    "original": {
+      "author": "Linda Zagzebski",
+      "work": "“The Inescapability of Gettier Problems”, Philosophical Quarterly 44",
+      "year": 1994,
+      "page_reported": "pp. 67–68"
+    },
+    "note": "Her article is on PhilArchive, which refused this script"
   },
   {
     "id": "RU-10-16",
@@ -246,14 +294,21 @@
   },
   {
     "id": "RU-10-22",
-    "work": "Stanford Encyclopedia of Philosophy, 'Epistemology in Classical Indian Philosophy', section 6, translating Nyāya-sūtra 1.1.7",
-    "edition": "S. Phillips and A. Vaidya, online edition read in December 2026",
+    "work": "Stephen Phillips and Anand Vaidya, “Epistemology in Classical Indian Philosophy”, Stanford Encyclopedia of Philosophy, section 6",
+    "edition": "SEP, online version read in December 2026",
     "url": "https://plato.stanford.edu/entries/epistemology-india/",
     "rights": "copyright",
     "heading": "6. Testimony",
     "next_heading": "7. Analogy and Other Candidate Sources",
     "quote": "Testimony is the (true) statement of an expert",
-    "supports": "Nyāya counts testimony as a source of its own. Buddhists and Vaiśeṣikas reduce it to inference"
+    "supports": "Nyāya counts testimony as a source of its own. Buddhists and Vaiśeṣikas reduce it to inference",
+    "access": "quoted in",
+    "original": {
+      "author": "Gautama",
+      "work": "Nyāya-sūtra 1.1.7",
+      "year": "about 150 AD [verify]"
+    },
+    "note": "The sūtra in the SEP's English. The date is the one Dasgupta reports (RU-06-22), and scholars disagree"
   },
   {
     "id": "RU-10-23",

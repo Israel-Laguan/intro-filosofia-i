@@ -162,7 +162,13 @@
     "heading": "In “Death” Thomas Nagel offered a response to Lucretius",
     "next_heading": "6. Posthumous Harm",
     "quote": "it is metaphysically impossible for a person to have come into existence significantly earlier",
-    "supports": "Nagel's reply on symmetry as reported in section 5.2, which goes on to criticise it"
+    "supports": "Nagel's reply on symmetry as reported in section 5.2, which goes on to criticise it",
+    "access": "reported in",
+    "original": {
+      "author": "Thomas Nagel",
+      "work": "“Death”, Noûs 4",
+      "year": 1970
+    }
   },
   {
     "id": "RU-05-16",
@@ -207,7 +213,15 @@
     "next_heading": "The availability of alternative models.",
     "quote": "Kübler-Ross’s (1969) knowledge was not derived from systematic, empirical investigation (of bereaved persons) but through the contact of “over two hundred dying patients” (p. 38).",
     "supports": "What Kübler-Ross studied",
-    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/",
+    "access": "reported in",
+    "original": {
+      "author": "Elisabeth Kübler-Ross",
+      "work": "On Death and Dying",
+      "year": 1969,
+      "page_reported": "p. 38"
+    },
+    "note": "The critics' account. Only “over two hundred dying patients” is in quotation marks as hers"
   },
   {
     "id": "RU-05-20",

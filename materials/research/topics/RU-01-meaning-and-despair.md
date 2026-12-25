@@ -81,14 +81,14 @@ telic / atelic · absurd · nihilism · hedonism · eudaimonia
 
 ## Findings
 
-Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investigations/results/S-05-RU-01-raw.md) · [23 passages](../../../research/refs/RU-01.json), all found where they say. Nobody has checked the rest of the answer yet.
+Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investigations/results/S-05-RU-01-raw.md) · [23 passages](../../../research/refs/RU-01.json), all found where they say. Nobody has checked the rest of the answer yet. **Quoted in another work:** 04. **No permission stated, so don't print the link:** 03.
 
 **What changes in this unit**
 
 - **Camus:** he gives his answer at the end of “La liberté absurde” and refuses suicide there (RU-01-01), not in the Sisyphus pages. But he studies suicide as a question of logic, not a person in crisis.
 - **WHO:** current media guide 2023 (RU-01-20); stage and screen 2019, which covers fiction (RU-01-18). Neither names novels. Samaritans has a 2020 factsheet for books (RU-01-21). WHO says that a content warning doesn't protect (RU-01-19).
 - **The reading list:** no guide opened covers recommending Camus to somebody in distress. For a teacher, WHO says to talk and to go with the student to professional help (RU-01-22). *Having* a sense of meaning goes with lower risk; *searching* for one doesn't clearly help (RU-01-23).
-- **Other texts that touch suicide:** Mill's ch. V, Nozick's machine, Nagel's last section, and Schopenhauer's next essay. The clinical reader should see them too.
+- **Other texts that touch suicide:** Mill's ch. V, Nozick's machine (his words through the *SEP*, RU-01-04), Nagel's last section, and Schopenhauer's next essay. The clinical reader should see them too.
 - **Frankl:** days in Auschwitz, not years (RU-01-16, -17). Langer and Pytell criticise the account; Batthyány replies to Pytell. English titles: 1959 *From Death-Camp to Existentialism*, then *Man's Search for Meaning* (copyright 1962, printed 1963). The “why” line is Nietzsche's (RU-01-15).
 - **Experience machine:** the status quo explanation is disputed. With equal pleasure, 73 of 81 people chose reality (RU-01-05). The famous 13% is for people told that their real life is a prison. No direct replication found.
 - **Labels:** “pleasant and good can come apart” should be *partly resolved*, not *well established* (RU-01-06). *Refuted* holds only for the inference, not for its premise.

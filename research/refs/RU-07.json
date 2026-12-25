@@ -21,7 +21,7 @@
     "next_heading": null,
     "quote": "Il est certain que peu de temps auparavant Damascius de Syrie, Simplicius de Cilicie, Eulamius Phrygien, Priscien de Lydie, Ermée & Diogène de Phénicie & Isidore de Gaze",
     "supports": "Seven named philosophers went to Persia. Agathias gives the official religion and new laws as reasons; he names no school and no closing",
-    "note": "A free old French version. No English version in the public domain was found; Frendo 1975 is in copyright."
+    "note": "A free old French version. No English version in the public domain was found; Frendo 1975 is in copyright. Nothing follows the section on the page, so there is no end marker."
   },
   {
     "id": "RU-07-03",
@@ -30,7 +30,7 @@
     "url": "https://grbs.library.duke.edu/index.php/grbs/article/download/321/401/1331",
     "rights": "copyright",
     "heading": "Where to Live the Philosophical Life",
-    "next_heading": null,
+    "next_heading": "Difficulties with a H`arr*an stay\nTardieu’s hypothesis",
     "quote": "This institution was not, as commonly supposed, the Academy founded by Plato",
     "supports": "The school hit in 529 wasn't Plato's Academy"
   },
@@ -98,7 +98,7 @@
     "url": "https://library.oapen.org/bitstream/20.500.12657/30634/1/644573.pdf",
     "rights": "open licence",
     "heading": "From translation to medical teaching: didactic writings",
-    "next_heading": null,
+    "next_heading": "Notes\n1 Edited by Bergsträßer (1925)",
     "quote": "As the character and extent of amplification shows, the meticulous and efficient transmission of medical information took precedence over the faithful reproduction of every detail of the original text.",
     "supports": "Ḥunayn, a Christian translator in ninth-century Baghdad, changed Galen's text on purpose, for the people who would use it",
     "note": "The passage is under “Conclusions”, a one-word heading that the checker can't tell from the word in the text; the heading given is the one before it."
@@ -178,9 +178,15 @@
     "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
     "rights": "copyright",
     "heading": "The Thought Experimental Method: Avicenna’s Flying Man Argument",
-    "next_heading": null,
+    "next_heading": "Criticisms of the Flying Man",
     "quote": "one of us must suppose that he is created all at once",
     "supports": "A full modern translation of Avicenna's own passage, al-Shifāʾ, On the Soul I.1, is printed in this article",
+    "access": "quoted in",
+    "original": {
+      "author": "Avicenna",
+      "work": "al-Shifāʾ (The Healing), On the Soul I.1",
+      "year": "early 11th century [verify]"
+    },
     "note": "Avicenna's words in the authors' translation. No open copy of the Arabic edition (Rahman 1959) was found."
   },
   {
@@ -208,14 +214,21 @@
   },
   {
     "id": "RU-07-19",
-    "work": "Joseph Schacht, An Introduction to Islamic Law (Oxford, 1964), p. 34, as quoted by Alajmi and El-Sharawy, Anaquel de Estudios Árabes 21 (2010)",
+    "work": "Abdulhadi Alajmi and Muhammed El-Sharawy, “The Examination of Isnād Validity in Early Islamic History Sources”, Anaquel de Estudios Árabes 21 (2010)",
     "edition": "Universidad Complutense, journal PDF",
     "url": "https://revistas.ucm.es/index.php/ANQE/article/download/ANQE1010110007A/3520/4447",
     "rights": "copyright",
     "heading": "The Examination of Isnād Validity",
-    "next_heading": null,
+    "next_heading": "1. THE TRADITION OF ‘Ā’ISHA",
     "quote": "Hardly any of these traditions, as far as matters of religious laws are concerned",
     "supports": "The sceptic's view of legal ḥadīth: hardly any “can be considered authentic”",
+    "access": "quoted in",
+    "original": {
+      "author": "Joseph Schacht",
+      "work": "An Introduction to Islamic Law",
+      "year": 1964,
+      "page_reported": "p. 34"
+    },
     "note": "Second-hand: Schacht's own page wasn't opened. The heading is the article's title, printed at the head of its pages."
   },
   {
@@ -239,6 +252,12 @@
     "next_heading": "CHAPTER XXXIX",
     "quote": "in the preface to Avicenna’s _De anima_ John Avendeath tells the archbishop that he has translated it word for word from Arabic into Spanish, and that Dominicus Gundisalvus has then rendered the vernacular into Latin",
     "supports": "How two people translated Avicenna's On the Soul at Toledo: word for word from Arabic to the vernacular, then into Latin",
+    "access": "reported in",
+    "original": {
+      "author": "John Avendeath (Avendauth)",
+      "work": "preface to the Latin translation of Avicenna's De anima",
+      "year": "12th century"
+    },
     "note": "Thorndike merges this Avendeath with John of Seville; later scholars (Hasse) treat him as a Jewish scholar, Avendauth."
   },
   {
@@ -293,7 +312,7 @@
     "url": "https://www.newadvent.org/summa/1052.htm",
     "rights": "public domain",
     "heading": "Article 3. Whether several angels can be at the same time in the same place?",
-    "next_heading": null,
+    "next_heading": "The Summa Theologiæ of St. Thomas Aquinas\nSecond and Revised Edition, 1920",
     "quote": "There are not two angels in the same place.",
     "supports": "The nearest real question to “angels on a pin”; no pin, and the answer is no"
   },
@@ -304,7 +323,7 @@
     "url": "https://www.orientalstudies.ru/eng/images/pdf/bibliotheca_buddhica_26_2_1930_stcherbatsky.pdf",
     "rights": "public domain",
     "heading": "§ 2 . Right knowledge defined",
-    "next_heading": null,
+    "next_heading": "§ 3. V arieties of right knowledge",
     "quote": "Right knowledge is knowledge not contradicted (by experience).",
     "supports": "Indian logic between 600 and 1500: knowledge is what doesn't let action down",
     "note": "The words are Dharmottara's, explaining Dharmakīrti's first sentence. The scan breaks up the letters of the sentence itself."

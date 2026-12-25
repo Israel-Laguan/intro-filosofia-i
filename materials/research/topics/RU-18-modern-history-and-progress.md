@@ -84,7 +84,7 @@ teleology · analytic / continental · metaphilosophy · historicism
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-18-raw.md) · [passages](../../../research/refs/RU-18.json), 42 of 42 found where they say. Numbers are passage IDs (01 = RU-18-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-18-raw.md) · [passages](../../../research/refs/RU-18.json), 42 of 42 found where they say. Numbers are passage IDs (01 = RU-18-01). Leads, not yet in the registry. **Quoted in another work:** 06, 22, 25. **Only reported:** 01, 34, 39. **No permission stated, so don't print the link:** 07.
 
 - **“How many?”:** 7,685 asked, 1,785 answered, 23.2% (01). 1,004 work in the US, 12 in Brazil, 5 in Mexico. Outside six English-speaking countries, only people who publish in English were asked. 1,430 call themselves analytic. Say “accept or lean towards”. The main figures are in the raw answer, for all units.
 - **The survey doesn't show defeat.** Progress: a lot 41.7%, a little 46.6%, none 3.8% (03). Nor does it show truth, and philosophers guess each other's views badly (04).
@@ -105,4 +105,4 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 
 **Not accessible online:** Stoljar, Friedman, Beauvoir, Zea, Salazar Bondy, Sepúlveda's own text. The survey article and Vanzo 2016 are open but refused this tool.
 
-**For a person to decide:** the survey figures against the printed article; whether Las Casas appears, given his reported early proposal of African slaves (not checked); whether to link Fanon (free in Canada only) and Dietrich's copy.
+**For a person to decide:** the survey figures against the printed article; whether Las Casas appears, given his reported early proposal of African slaves (not checked); whether to link Fanon (free in Canada only).

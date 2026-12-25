@@ -77,7 +77,7 @@ epistemology · JTB · testimony · epistemic injustice · echo chamber
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-10-raw.md) · [passages](../../../research/refs/RU-10.json), 34 of 34 found where they say. Numbers are passage IDs (01 = RU-10-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-10-raw.md) · [passages](../../../research/refs/RU-10.json), 34 of 34 found where they say. Numbers are passage IDs (01 = RU-10-01). Leads, not yet in the registry. **Quoted in another work:** 07, 08, 10, 11, 15, 22. **Only reported:** 13, 14.
 
 **What changed**
 

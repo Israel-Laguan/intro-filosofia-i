@@ -65,7 +65,7 @@
     "next_heading": null,
     "quote": "there are two questions in particular, which challenge our attention, to wit, that concerning its foundation in reason, and that concerning its origin in human nature",
     "supports": "The difference between the origin of a belief and its grounds, 177 years before the 1934 textbook",
-    "note": "The page holds the Introduction only"
+    "note": "The page holds the Introduction only. Nothing follows the section on the page, so there is no end marker."
   },
   {
     "id": "RU-13-07",
@@ -167,7 +167,14 @@
     "heading": "3. Religious Diversity and Epistemic Obligation",
     "next_heading": "4. Religious Diversity and Justified Belief",
     "quote": "denies that Christian exclusivists need ever acknowledge that they are facing true epistemic parity",
-    "supports": "Plantinga's reply, reported: a believer needn't grant that those who disagree are equally well placed"
+    "supports": "Plantinga's reply, reported: a believer needn't grant that those who disagree are equally well placed",
+    "access": "reported in",
+    "original": {
+      "author": "Alvin Plantinga",
+      "work": "“Ad Hick”, Faith and Philosophy 14",
+      "year": 1997,
+      "page_reported": "p. 296"
+    }
   },
   {
     "id": "RU-13-16",
@@ -257,7 +264,14 @@
     "heading": "8. Was Plantinga’s Victory Too Easy?",
     "next_heading": "9. Other Responses to the Logical Problem of Evil",
     "quote": "Even Mackie admits that Plantinga solved the problem of evil, if that problem is",
-    "supports": "The logical version is widely thought answered; the sentence limits this to inconsistency"
+    "supports": "The logical version is widely thought answered; the sentence limits this to inconsistency",
+    "access": "reported in",
+    "original": {
+      "author": "J. L. Mackie",
+      "work": "The Miracle of Theism",
+      "year": 1982,
+      "page_reported": "p. 154"
+    }
   },
   {
     "id": "RU-13-24",

@@ -46,6 +46,8 @@ An agent that works in this repository follows [the last part of the prompt](PRO
 python3 tools/local/passages.py check
 ```
 
+Some works were seen only through another work. [PRINT-CHECKS.md](PRINT-CHECKS.md) lists what a person has to compare with the printed books.
+
 The [research rules](../../../research/investigations/README.md) win if this page disagrees.
 
 ## Tags

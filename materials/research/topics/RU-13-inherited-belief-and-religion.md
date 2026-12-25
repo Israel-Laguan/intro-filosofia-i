@@ -77,7 +77,7 @@ genetic fallacy · contingent · ontology · theodicy · properly basic belief
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-13-raw.md) · [passages](../../../research/refs/RU-13.json), 25 of 25 found where they say. Numbers are passage IDs (01 = RU-13-01). Leads, not yet in the registry.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-13-raw.md) · [passages](../../../research/refs/RU-13.json), 25 of 25 found where they say. Numbers are passage IDs (01 = RU-13-01). Leads, not yet in the registry. **Only reported:** 15, 23.
 
 **What changed**
 

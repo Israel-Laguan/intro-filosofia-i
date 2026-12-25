@@ -1,49 +1,76 @@
 [
   {
     "id": "RU-14-01",
-    "work": "Rawls, A Theory of Justice (rev. ed. 1999), p. 87, as quoted in the Internet Encyclopedia of Philosophy",
-    "edition": "Internet Encyclopedia of Philosophy, “John Rawls”",
+    "work": "Henry S. Richardson, “John Rawls”, Internet Encyclopedia of Philosophy",
+    "edition": "IEP, online version",
     "url": "https://iep.utm.edu/rawls/",
     "rights": "copyright",
     "heading": "g. Just Institutions",
     "next_heading": "h. Stability",
     "quote": "The natural distribution is neither just nor unjust",
     "supports": "Rawls agrees that natural luck itself is not an injustice. What is just or unjust, he adds, is what institutions do with it",
+    "access": "quoted in",
+    "original": {
+      "author": "John Rawls",
+      "work": "A Theory of Justice, rev. ed.",
+      "year": 1999,
+      "page_reported": "p. 87"
+    },
     "note": "The book has no open copy. The Stanford Encyclopedia of Philosophy, “Friedrich Hayek”, section 5, quotes the same words from p. 102 of the 1971 edition, so they are in both"
   },
   {
     "id": "RU-14-02",
-    "work": "Wenar, “John Rawls”",
-    "edition": "Stanford Encyclopedia of Philosophy, section 4.3",
+    "work": "Leif Wenar, “John Rawls”, Stanford Encyclopedia of Philosophy, section 4.3",
+    "edition": "SEP, online version",
     "url": "https://plato.stanford.edu/entries/rawls/",
     "rights": "copyright",
     "heading": "4.3 The Two Principles of Justice as Fairness",
     "next_heading": "4.4 The Conception of Citizens",
     "quote": "Yet this does not mean that everyone must get the same shares",
-    "supports": "Rawls does not want everybody equal: inequalities are allowed if they work to the greatest benefit of the worst off"
+    "supports": "Rawls does not want everybody equal: inequalities are allowed if they work to the greatest benefit of the worst off",
+    "access": "reported in",
+    "original": {
+      "author": "John Rawls",
+      "work": "A Theory of Justice",
+      "year": 1971
+    }
   },
   {
     "id": "RU-14-03",
-    "work": "Hayek, 1978 and The Mirage of Social Justice (1976), pp. 68–69, as quoted by David Schmidtz",
-    "edition": "Stanford Encyclopedia of Philosophy, “Friedrich Hayek”, section 5",
+    "work": "David Schmidtz and Peter Boettke, “Friedrich Hayek”, Stanford Encyclopedia of Philosophy, section 5",
+    "edition": "SEP, online version",
     "url": "https://plato.stanford.edu/entries/friedrich-hayek/",
     "rights": "copyright",
     "heading": "5. Hayek Against Justice",
     "next_heading": "5.1 Input, Output, and What It Means To Economize",
     "quote": "there can be no distributive justice where no one distributes",
     "supports": "Hayek's central claim, in his own words",
-    "note": "The book itself has no open copy"
+    "access": "quoted in",
+    "original": {
+      "author": "F. A. Hayek",
+      "work": "New Studies in Philosophy, Politics, Economics, and the History of Ideas",
+      "year": 1978,
+      "page_reported": "p. 58"
+    },
+    "note": "The article also points to The Mirage of Social Justice (1976), pp. 68–69. Neither book has an open copy"
   },
   {
     "id": "RU-14-04",
-    "work": "Nozick, Anarchy, State, and Utopia (1974), p. 167, as quoted by Eric Mack",
-    "edition": "Stanford Encyclopedia of Philosophy, “Robert Nozick’s Political Philosophy”, section 4.2",
+    "work": "Eric Mack, “Robert Nozick’s Political Philosophy”, Stanford Encyclopedia of Philosophy, section 4.2",
+    "edition": "SEP, online version",
     "url": "https://plato.stanford.edu/entries/nozick-political/",
     "rights": "copyright",
     "heading": "4.2 The Critique of End-State and Patterned Principles",
     "next_heading": "4.3 Nozick’s Lockean Proviso",
     "quote": "the right to choose what to do with what one has",
     "supports": "The point of the Wilt Chamberlain example (pp. 160–164): a fixed pattern of shares can only be kept by forbidding or undoing free choices",
+    "access": "quoted in",
+    "original": {
+      "author": "Robert Nozick",
+      "work": "Anarchy, State, and Utopia",
+      "year": 1974,
+      "page_reported": "p. 167"
+    },
     "note": "The book itself has no open copy. The entry tells the example with an amount of money: leave it out"
   },
   {
@@ -161,14 +188,21 @@
   },
   {
     "id": "RU-14-15",
-    "work": "Cohen, On the Currency of Egalitarian Justice (2011), p. 4, as quoted by Lippert-Rasmussen",
-    "edition": "Stanford Encyclopedia of Philosophy, “Justice and Bad Luck”, section 2",
+    "work": "Kasper Lippert-Rasmussen, “Justice and Bad Luck”, Stanford Encyclopedia of Philosophy, section 2",
+    "edition": "SEP, online version",
     "url": "https://plato.stanford.edu/entries/justice-bad-luck/",
     "rights": "copyright",
     "heading": "2. Distributive Justice",
     "next_heading": "3. Thin Luck",
     "quote": "the fundamental distinction for an egalitarian is between choice and luck",
-    "supports": "Luck egalitarianism from its own side. Section 7 gives Dworkin's option luck and brute luck"
+    "supports": "Luck egalitarianism from its own side. Section 7 gives Dworkin's option luck and brute luck",
+    "access": "quoted in",
+    "original": {
+      "author": "G. A. Cohen",
+      "work": "On the Currency of Egalitarian Justice, and Other Essays",
+      "year": 2011,
+      "page_reported": "p. 4"
+    }
   },
   {
     "id": "RU-14-16",
@@ -204,7 +238,8 @@
     "heading": "14 [My ideal: a society based on Liberty, Equality, and Fraternity]",
     "next_heading": null,
     "quote": "But selection under such circumstances would not be a selection of the able.",
-    "supports": "Birth, inheritance and effort separated in 1936: reward effort, but equalise the start"
+    "supports": "Birth, inheritance and effort separated in 1936: reward effort, but equalise the start",
+    "note": "Nothing follows the section on the page, so there is no end marker."
   },
   {
     "id": "RU-14-19",
@@ -240,7 +275,9 @@
     "next_heading": "Postscript",
     "quote": "without thereby sacrificing anything of comparable moral importance, we ought, morally, to do it",
     "supports": "The strong principle. He also gives a weaker one (“anything morally significant”)",
-    "note": "The page doesn't say who gave permission; the group was founded on this essay. The text mentions amounts of money: leave them out. Look for a better copy before printing the link."
+    "print_url": false,
+    "publisher": "https://www.jstor.org/stable/2265052",
+    "note": "The page doesn't say who gave permission; the group was founded on this essay. For checking only: don't print this link. The text mentions amounts of money: leave them out."
   },
   {
     "id": "RU-14-22",
@@ -256,7 +293,7 @@
   },
   {
     "id": "RU-14-23",
-    "work": "King, “Letter from Birmingham Jail” (1963), as quoted by the King Institute",
+    "work": "“Letter from Birmingham Jail”, article of the King Institute, Stanford University",
     "edition": "Martin Luther King, Jr. Research and Education Institute, Stanford University",
     "url": "https://kinginstitute.stanford.edu/letter-birmingham-jail",
     "rights": "copyright",
@@ -264,7 +301,14 @@
     "next_heading": "Footnotes",
     "quote": "time itself becomes an ally of the forces of social stagnation",
     "supports": "Against waiting. The article sets it next to his complaint about white moderates",
-    "note": "Quoted there from Why We Can't Wait (1964), p. 89. No open copy of the whole letter states a permission. The page says who licenses his words"
+    "access": "quoted in",
+    "original": {
+      "author": "Martin Luther King, Jr.",
+      "work": "“Letter from Birmingham Jail”, in Why We Can't Wait",
+      "year": "1963 (book 1964)",
+      "page_reported": "p. 89"
+    },
+    "note": "No open copy of the whole letter states a permission. The page says who licenses his words: a question for a rights lawyer"
   },
   {
     "id": "RU-14-24",

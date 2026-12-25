@@ -181,7 +181,7 @@
   "url": "https://www.ditext.com/prichard/mistake.html",
   "rights": "public domain",
   "heading": "Mind, N.S., Vol. 21, 1912.",
-  "next_heading": null,
+  "next_heading": "NOTES\n\n\n1 When we speak of anything",
   "quote": "the mistake of supposing the possibility of proving what can only be apprehended directly by an act of moral thinking",
   "supports": "Prichard: to ask for a proof that we ought to do our duty is the mistake",
   "note": "The article has no section headings. Journal record: 10.1093/mind/XXI.81.21, pp. 21-37"
@@ -370,11 +370,17 @@
   "heading": "5. Internal and external reasons",
   "next_heading": "Bibliography",
   "quote": "Williams is only offering a necessary condition for the truth of sentences",
-  "supports": "Williams's own essay isn't open. He says what a reason needs, not that any desire is enough"
+  "supports": "Williams's own essay isn't open. He says what a reason needs, not that any desire is enough",
+  "access": "reported in",
+  "original": {
+   "author": "Bernard Williams",
+   "work": "“Internal and External Reasons”",
+   "year": 1979
+  }
  },
  {
   "id": "RU-16-33",
-  "work": "Elizabeth Ashford and Tim Mulgan, Contractualism (Stanford Encyclopedia of Philosophy), quoting Scanlon 1998, p. 153",
+  "work": "Elizabeth Ashford and Tim Mulgan, “Contractualism”, Stanford Encyclopedia of Philosophy",
   "edition": "current online version",
   "url": "https://plato.stanford.edu/entries/contractualism/",
   "rights": "copyright",
@@ -382,6 +388,13 @@
   "next_heading": "2. How does contractualism differ from other social contract theories?",
   "quote": "principles for the general regulation of behaviour that no one could reasonably reject",
   "supports": "Scanlon's test of wrongness, in his own words as the article quotes them",
+  "access": "quoted in",
+  "original": {
+   "author": "T. M. Scanlon",
+   "work": "What We Owe to Each Other",
+   "year": 1998,
+   "page_reported": "p. 153"
+  },
   "note": "Scanlon's book isn't open. The page number is the article's"
  },
  {
@@ -394,6 +407,12 @@
   "next_heading": "3.3 Non-objectivism",
   "quote": "Mackie argues that the moral realist is correct about morality conceptually speaking",
   "supports": "Mackie: moral talk claims objective values, and there are none",
+  "access": "reported in",
+  "original": {
+   "author": "J. L. Mackie",
+   "work": "Ethics: Inventing Right and Wrong",
+   "year": 1977
+  },
   "note": "Mackie's book isn't open. This is a report of it"
  },
  {
@@ -451,6 +470,12 @@
   "next_heading": "4. Gratitude Theory",
   "quote": "children do not, strictly speaking, owe their parents anything",
   "supports": "Jane English's view, as reported: the word “owe” is the mistake",
+  "access": "reported in",
+  "original": {
+   "author": "Jane English",
+   "work": "“What Do Grown Children Owe Their Parents?”",
+   "year": 1979
+  },
   "note": "English's article isn't open. This is a report of it"
  },
  {
@@ -463,6 +488,12 @@
   "next_heading": "6.2 Parental Obligations",
   "quote": "Keller rejects three accounts of such duties: the debt account, the gratitude account",
   "supports": "Keller's four theories: debt, gratitude, friendship, and his own, special goods",
+  "access": "reported in",
+  "original": {
+   "author": "Simon Keller",
+   "work": "“Four Theories of Filial Duty”",
+   "year": 2006
+  },
   "note": "Keller's article isn't open. This is a report of it"
  },
  {

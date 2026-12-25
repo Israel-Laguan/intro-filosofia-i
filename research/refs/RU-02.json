@@ -86,7 +86,9 @@
     "next_heading": "5. The point of this discussion of the",
     "quote": "it cannot include resentment, gratitude, forgiveness, anger, or the sort of love",
     "supports": "What the objective attitude leaves out (section 4)",
-    "note": "The site hosting this copy states no permission. Look for a better copy before printing the link."
+    "print_url": false,
+    "publisher": "https://www.thebritishacademy.ac.uk/publishing/proceedings-british-academy/proceedings-volumes-1-111/48/strawson/",
+    "note": "This site states no permission. For checking only: don't print this link. A search result shows a free download on the publisher's page, but the page refused this script: a person should open it, compare the words and use it instead."
   },
   {
     "id": "RU-02-09",
@@ -109,7 +111,9 @@
     "next_heading": "IV\n\nThe most useful thing a philosopher",
     "quote": "the incompatibility of free will and determinism in general will be established",
     "supports": "The Consequence Argument in an article, eight years before the book.",
-    "note": "The site hosting this copy states no permission. Look for a better copy before printing the link."
+    "print_url": false,
+    "publisher": "https://doi.org/10.1007/BF01624156",
+    "note": "The site hosting this copy states no permission, and no licensed copy was found. For checking only: don't print this link."
   },
   {
     "id": "RU-02-11",
@@ -120,7 +124,13 @@
     "heading": "Once this conceptual apparatus is in place, Frankfurt contrasts",
     "next_heading": "4.2.2 Two Problems for a Hierarchical Theory",
     "quote": "The unwilling addict does not take the drug of her own free will",
-    "supports": "Frankfurt's unwilling addict, reported by the SEP because no clearly authorised open copy of the 1971 paper was found"
+    "supports": "Frankfurt's unwilling addict, reported by the SEP because no clearly authorised open copy of the 1971 paper was found",
+    "access": "reported in",
+    "original": {
+      "author": "Harry Frankfurt",
+      "work": "“Freedom of the Will and the Concept of a Person”",
+      "year": 1971
+    }
   },
   {
     "id": "RU-02-12",
@@ -245,25 +255,40 @@
   },
   {
     "id": "RU-02-23",
-    "work": "Quetelet, quoted by Karl Marx, “Capital Punishment”, New-York Daily Tribune (1853)",
+    "work": "Karl Marx, “Capital Punishment”, New-York Daily Tribune (1853)",
     "edition": "Marxists Internet Archive",
     "url": "https://www.marxists.org/archive/marx/works/1853/02/18.htm",
     "rights": "public domain",
     "heading": "Mr. A. Quételet, in his excellent and learned work",
     "next_heading": "One of the topics of the day",
     "quote": "There is a budget which we pay with frightful regularity — it is that of prisons, dungeons and scaffolds",
-    "supports": "Quetelet's most famous line on crime, as an English reader met it in 1853"
+    "supports": "Quetelet's most famous line on crime, as an English reader met it in 1853",
+    "access": "quoted in",
+    "original": {
+      "author": "Adolphe Quetelet",
+      "work": "Sur l'homme et le développement de ses facultés",
+      "year": 1835
+    },
+    "note": "Marx names the book only as “l'Homme et ses Facultés” and gives no page. Quetelet's French was not opened. A memoir of 1831 is said to have the line too [verify]"
   },
   {
     "id": "RU-02-24",
-    "work": "Quetelet, Sur l'homme (1835), quoted in French by H. T. Buckle",
-    "edition": "Buckle, History of Civilization in England, vol. 1, note 30. Project Gutenberg no. 44493",
+    "work": "H. T. Buckle, History of Civilization in England, vol. 1, ch. I, note 30",
+    "edition": "Project Gutenberg no. 44493",
     "url": "https://www.gutenberg.org/cache/epub/44493/pg44493.txt",
     "rights": "public domain",
     "heading": "CHAPTER I.\n\n\nSTATEMENT OF THE RESOURCES",
     "next_heading": "CHAPTER II.\n\n",
     "quote": "cette opinion, qui pourra sembler paradoxale au premier abord, que _c'est la société qui prépare le crime, et que le coupable n'est que l'instrument qui l'exécute_",
-    "supports": "Quetelet's words: society prepares the crime and the guilty man only carries it out"
+    "supports": "Quetelet's words: society prepares the crime and the guilty man only carries it out",
+    "access": "quoted in",
+    "original": {
+      "author": "Adolphe Quetelet",
+      "work": "Sur l'homme et le développement de ses facultés",
+      "year": 1835,
+      "page_reported": "vol. ii, p. 325"
+    },
+    "note": "Buckle quotes the French. Quetelet is in the public domain, but no copy with this page was opened"
   },
   {
     "id": "RU-02-25",
