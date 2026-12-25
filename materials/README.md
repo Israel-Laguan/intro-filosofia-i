@@ -7,6 +7,7 @@ Planning notes for the story, the cast and the world of *Introduction to Philoso
 | [`characters/`](characters/README.md) | One sheet per student, plus Gabriel: question, topics, arc, surprise |
 | [`story/`](story/timeline.md) | [Timeline](story/timeline.md) of 2026 and after, the [threads](story/threads.md) that join the arcs, [how the ideas change](story/ideas.md) ◆, the [study groups](story/groups.md), the [assignments](story/assignments.md) and the [disclosure plan](story/disclosure.md) |
 | [`world/`](world/course.md) | [The course](world/course.md) and [the setting](world/setting.md) |
+| [`visuals/`](visuals/README.md) | ◆ [Cast](visuals/README.md#the-cast) and [place studies](visuals/README.md#the-places) with the prompts for each sheet |
 | [`figures/`](figures/) | Sources for maps, timelines and diagrams, if the book gets any |
 
 Elsewhere: the [voice guide](../editorial/VOICE-GUIDE.md) ◆, the [reading leads](../research/leads/README.md) ◆ and the [planning board](../editorial/plans/README.md).
