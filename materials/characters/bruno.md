@@ -1,0 +1,79 @@
+# Bruno
+
+- **His sheet:** *If we are all going to die, what does it matter what we do?* ◆ With a small drawing of Gabriel as a skeleton.
+- **Background ◆:** First year, Civil Engineering, from another province. The furthest from home, in a rented room on his own. Phones his family in public and makes it funny.
+- **Study group ◆:** [the lab four](../story/groups.md#the-lab-four)
+
+- **First impression:** the funniest and most sociable person in the class.
+- **Who he turns out to be:** someone Gabriel should have worried about sooner.
+- **Weight:** comic relief in I, the emotional conflict of II, partial resolution in III.
+
+## Topics
+
+- **The problem:** does something have to last in order to matter?
+- **Tools:** duration, purpose, value, experience; purpose *of* life versus purposes *in* life; what follows from doubt and what does not.
+- **Leads:** Camus; Frankl; Nagel on the absurd; Williams on the tedium of immortality; Scheffler on the afterlife of others.
+- **Engineering hook ◆:** The safety factor. Nobody knows the real load, so you build for more than you expect. You do build.
+- **Hardest objection:** his own: "That's different." "Probably. But I need you to explain what the difference is."
+- **Where it stands:** "it ends, therefore it does not matter" is a *poor inference*. Whether life has a meaning beyond those we give it is *open*.
+- **Goes on to:** II-7, II-12, III-6.
+
+## Story
+
+◆ For the writer. See [how to use it](README.md#how-to-use-the-stories).
+
+**Before February.** He is the youngest in a family where being funny was how you got a turn to speak. In his town everyone knows him, and there was a party when he got in. The capital is eleven hours away by bus. In the first week he made a decision: nobody in this place was going to eat lunch alone. He was thinking of himself, and it worked for everybody.
+
+- **Wants:** company, noise, one more round.
+- **Is afraid of:** the room when he gets back to it.
+- **Believes, wrongly:** that if he stopped being funny, people would leave.
+- **How he talks:** in voices. He finds the joke before the end of your sentence. When it matters he becomes polite, and that is the sign.
+
+**The year from his side.** *Written from the outside on purpose. The writer should know how it looks and not claim to know why.* Until June he is what he seems, and it is real: he truly likes them all, and he likes Gabriel. The skeleton is affectionate. From August he is praised for something new. He can take any argument apart, and people bring him theirs, and nobody asks what he does with the pieces. The comedy night had a date and a poster. He lets the date go by. He still rings home from the stairs with the week's story, and Sara notices that he has told it before. He stops going to the subjects where someone would ask, and then to the ones where nobody would.
+
+**Scenes to build**
+
+- **The group** (February; Nicolás tells it). "We're four. We've always been four." He met them a minute ago.
+- **The poster** (October; Gabriel). It is still up by the canteen, with last month's date. Gabriel thinks that somebody ought to take it down.
+- **Sunday's match** (Nov 3; Gabriel). They talk about football for forty minutes. Then Gabriel walks with him to the student support office and sits outside.
+
+**By December.** He is coming to class. He makes one joke, a small one, and nobody laughs too much.
+
+## Arc
+
+| When | What happens | What Gabriel thinks |
+| --- | --- | --- |
+| Feb–Jun | Runs the group chat, organises outings, imitates Gabriel, helps Nicolás socialise | A gift to any teacher |
+| ◆ Feb 17 | Has the machine write [his page](../story/assignments.md) in the style of a teacher who goes on too long | Finds it rather good |
+| Jun 2 | His session. Everybody laughs | Best class of the semester |
+| Aug–Sep | Finds the hole in any argument. Classmates test theirs on him | Intellectual maturity |
+| Late Sep | Stops organising. Drops a project ◆ (a comedy night) | Calculus. Half the first year looks like that |
+| Oct | Misses classes. ◆ Nicolás has been signing the lab sheets for him. Mateo says something is wrong; Gabriel, preparing his defence against Ricardo's report, is late | |
+| ◆ Nov 3 | "Honestly, professor, I think nothing makes sense." The conversation about Sunday's match | Talks; tries the safety factor ("That's for bridges, professor"); then listens; then walks him to student support |
+| Nov 10–24 | Attends again. Says little | Does not know what that means |
+
+## The surprise
+
+The clue is that there is no clue, only a change Gabriel admires. Philosophy may have given him words for something that came from elsewhere.
+- **How Gabriel learns:** partly from Mateo. The rest he never learns.
+
+## Handling
+
+- No single conversation cures him. Help outside the classroom is part of the story, not a footnote.
+- The book does not decide whether the course harmed him. Gabriel has to live with not knowing.
+- No detail of methods, no romanticising, no dramatic reveal. Have the chapter read by someone with clinical experience before publishing.
+
+## Disclosure ◆
+
+| Volume | On the page, unexplained | Said outright |
+| --- | --- | --- |
+| I | The skeleton drawn on his sheet; the phone calls home made funny | Everyone's affection for him |
+| II | He stops organising. Gabriel calls it maturity | Oct: Mateo's warning. Nov 3: "nothing makes sense", and student support. Nov 10–24: he is back |
+| III | — | The question at the talk. He is alive, and funny. Nothing else is explained |
+
+**Never disclosed**
+
+- What was happening at home.
+- What was said at student support. Gabriel does not ask.
+- Any diagnosis.
+- Whether the course did him harm.
