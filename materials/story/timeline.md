@@ -47,7 +47,7 @@ It starts three years later, in 2029, and keeps 2026 as the reference date for w
 | Who | What reaches him | Where it belongs |
 | --- | --- | --- |
 | Ricardo | Corrections to a chapter, then the bibliography | Throughout |
-| Mariana | A letter asking for reading; her old objection turns out to be medieval | III-3 |
+| Mariana | A letter asking for reading; the birthplace observation turns out to be medieval (al-Ghazālī) and her reply to it has an ancestor in Pascal ◆ | III-3, III-4 ◆ |
 | Joaquín | A dilemma at work on AI systems | III-7 |
 | Valentina | A policy proposal she wants torn apart | III-5 or III-6 |
 | Nicolás | Thanks, for something Gabriel does not remember | III-6, with "What I would have answered Nicolás today" |

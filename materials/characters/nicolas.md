@@ -29,7 +29,7 @@
 - **Believes, wrongly:** that being chosen will settle it.
 - **How he talks:** he apologises, then says something sharp. "Sorry, it's probably stupid, but…"
 
-**The year from his side.** Bruno decides to take charge of him, and it is the best thing that has happened to him in years: how to join a conversation, how to leave one, how to be bad at bowling. He meets Laura in the queue at the bus stop because she asks him something and he answers without rehearsing. She is funnier than he is. In June his old friends see a photograph and one of them makes a comment. He laughs along. From then on she is "someone", and he is always busy on Saturdays. When she works it out she does not shout. After that the forums tell him it was never his fault, and for three weeks this is very comfortable.
+**The year from his side.** Bruno decides to take charge of him, and it is the best thing that has happened to him in years: how to join a conversation, how to leave one, how to be bad at bowling. He meets Laura in the queue at the bus stop because she asks him something and he answers without rehearsing. She is funnier than he is. In June his old friends see a photograph and one of them makes a comment. He laughs along. From then on she is "someone", and he is always busy on Saturdays. When she works it out she does not shout. After that the forums tell him it was never his fault, and for three weeks this is very comfortable. ◆ When Tomás turns up in November with a printed page of his own old messages, it starts something and cures nothing; leaving is gradual (RU-10-38, nine interviews).
 
 **Scenes to build**
 
@@ -52,7 +52,7 @@
 | ◆ Sep–Oct | Does Calculus II exercises in the back row; hands in half an essay | Exams |
 | Early Oct | Laura learns he hides her from his friends. "Do you like me, or do you like having got a girlfriend?" | Ashamed of his own easy satisfaction in April |
 | Oct 6 | They break up; he caused it and says so | |
-| Oct–Nov | Finds forums that turn his old argument into a grievance. ◆ Tomás recognises the technique before Gabriel does | |
+| Oct–Nov | Finds forums that turn his old argument into a grievance. ◆ Tomás recognises the technique before Gabriel does; his visit starts something and does not cure him (RU-10-38) | |
 | Nov 24 | Asks to keep his sheet | |
 
 ## The surprise

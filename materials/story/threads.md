@@ -102,7 +102,7 @@ They signed up for the easy elective together in December. In January Isabel pul
 
 **Esteban, Tomás, later Nicolás and Sara.** February to November.
 
-The same contaminated water ◆ taught one to trust tests and the other to distrust officials. They do not pretend to be strangers — everyone sees they share a bus and argue like old neighbours — but nobody knows where it came from. In August Tomás does the checking and Esteban does the believing. In late September a class visit to a water treatment plant makes them tell the story. In October Tomás also recognises, in the forums Nicolás reads, the technique that once worked on him.
+The same contaminated water ◆ taught one to trust tests and the other to distrust officials. They do not pretend to be strangers — everyone sees they share a bus and argue like old neighbours — but nobody knows where it came from. In August Tomás does the checking and Esteban does the believing. In late September a visit to a water treatment plant (Esteban, Tomás and Elena) ◆ leads the two friends to tell Gabriel and the class the story. In October Tomás also recognises, in the forums Nicolás reads, the technique that once worked on him.
 
 **The question it forces:** whom should I believe when I cannot check?
 

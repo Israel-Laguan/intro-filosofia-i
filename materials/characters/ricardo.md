@@ -10,13 +10,13 @@
 
 ## Topics
 
-- **The problem:** was seven prime before anyone counted?
-- **Tools:** discovery versus invention; proof within a system; existence of abstract things; dependence on a mind versus dependence on a language.
-- **Leads:** Plato; Frege; Gödel; Benacerraf's dilemma; Field's fictionalism.
-- **Engineering hook ◆:** A nonconformity report: what the standard says, what was found, evidence attached. He writes one about the course.
-- **Hardest objection:** Diego's. "And who's asking, if nobody exists?"
-- **Where it stands:** that we can prove results within given axioms is *demonstrated*. Whether numbers exist independently is *open*.
-- **Goes on to:** II-1, II-11, III-6.
+- **The problem:** was seven prime before anyone counted? ◆ Two questions in one: is it true without us, and do numbers exist? One can say yes to the first and not to the second (RU-08, status table; no passage).
+- **Tools:** discovery versus invention; proof within a system; existence of abstract things; dependence on a mind versus dependence on a language. ◆ Valid versus sound (RU-08-28). A definition versus a fact: whether 1 counts as a prime was ours to settle (RU-08-24, RU-08-26, RU-08-27); that seven has no other divisors was not.
+- **Leads:** Plato ◆ (Socrates makes his claim about the slave boy, then won't vouch for most of the argument: RU-08-01, RU-08-02; on axioms, *Republic* 510c: RU-08-03); Frege ◆ (numbers are objects without a place, found and not made: RU-08-09, RU-08-10, RU-08-12; not independent of reason: RU-08-08; he calls his thesis probable, not proved: RU-08-11); Gödel ◆ (always with the conditions: RU-08-15, reported, and RU-08-16; some theories are complete: RU-08-18); Benacerraf's dilemma ◆ (the 1973 paper: RU-08-20, opening only; not the 1965 one: RU-08-21, reported); Field's fictionalism ◆ (useful need not mean true: RU-08-23, reported; done only for part of Newtonian physics).
+- **Engineering hook ◆:** A nonconformity report: what the standard says, what was found, evidence attached. He writes one about the course. It can't say whether the standard is right, which makes it a good picture of axioms. New evidence can overturn a finding, but not a proof. It is not a picture of Gödel's theorem (RU-08, Findings; no passage). `[specialist]` engineer.
+- **Hardest objection:** Diego's. "And who's asking, if nobody exists?" ◆ The best reply: the question needs somebody; that does not show that the answer does (our reasoning, no passage). The harder one is Benacerraf's: if numbers are out there, how could we know anything about them (RU-08-20)?
+- **Where it stands:** that we can prove results within given axioms is *demonstrated*. ◆ That one consistent system, with rules a machine could check, proves every arithmetical truth is *refuted* (RU-08-15, RU-08-16). Whether numbers exist independently is *open*.
+- **Goes on to:** II-1, II-11, III-5 ◆ (Frege), III-6.
 
 ## Story
 
@@ -63,9 +63,19 @@ For him it is not a betrayal. It is the homework.
 
 ## From the research ◆
 
-From [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not evidence: no person has checked the passages yet.
+From [RU-08](../research/topics/RU-08-proof-goedel-and-numbers.md), [RU-18](../research/topics/RU-18-modern-history-and-progress.md) and [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **Volume III bibliography:** Ricardo corrects Gabriel's two Frankl mistakes — Frankl was in Auschwitz for days, not years (RU-01-16, RU-01-17), and the "why and how" line is Nietzsche's, with "almost" (RU-01-15). Keep it in Ricardo's exact, dated register: checking the original text without making a speech about it.
+- **One mistake, two lists:** the machine tells him that some truths can never be proved, and he logs it. On Aug 11 Gabriel says nearly the same. What is missing is "in that system" (RU-08-19). Gabriel knows the first list; he meets the second entry in the report on Oct 8. On Nov 10 Ricardo can supply the words.
+- **The page after the quotation:** on Apr 14 Gabriel reads the *Meno* as if it settled the matter (RU-08-01). Between May and August Ricardo reads on to the caution (RU-08-02). Gabriel learns it from a question or from the report.
+- **"How many?":** 7,685 philosophers were asked and 1,785 answered (RU-18-01, reported). Gabriel has no figure in August; he can look it up in October or find it in the report. "Most philosophers" is his mistake to make; the Notes say "accept or lean towards".
+- **Nov 12:** entries built on Diego's notes can be well reasoned and still rest on a false premise (RU-08-28). Ricardo may say: "The reasoning holds. The premise was not his."
+- **His wrong beliefs:** that a count shows who is right (it shows agreement, and philosophers guess each other's views badly: RU-18-04), and that an open question is a defect. Whether progress needs agreement is disputed (RU-18-05; RU-18-08, abstract of a talk). Gabriel can answer both on Nov 12 or 17, briefly.
+- **Gabriel's mistakes:** "every consistent system", dated 1931 (RU-08-15, RU-08-16), stays in II-1 and is corrected in Vol. II's *Corrections* or III-6. That Frege proved his thesis (RU-08-11) waits for III-5.
+- **Volume III bibliography:** Frankl was in Auschwitz for days, not years (RU-01-16, RU-01-17), and the "why and how" line is Nietzsche's, with "almost" (RU-01-15). Ricardo corrects both in his exact, dated register, without a speech.
+- **Do not say:** that Gödel made truth relative, broke mathematics or ruled out thinking machines; that every system is incomplete (RU-08-18); that 1 "used to be prime" (RU-08-26); that a majority proves anything; that detectors never work (RU-09-25). Give no survey counts by country: they could hint at Gabriel's. No study explains Ricardo.
+- **Weak support:** RU-08-14 is quoted in another work; RU-08-16 is an extract. Frege's passages are in German, and the English is ours. Check Hardy (RU-08-25) in print. Not opened: Gödel, Franzén, Field, Putnam, Benacerraf 1965, the survey article.
+- **Still open:** what was "abandoned by most"; whether he speaks on Sep 15; whether III-6 adds Benacerraf's two papers (RU-08-20, RU-08-21) to Frankl; who fills the line for disagreement in III-8.
+- **Who must read it:** `[specialist]` a logician, for the Gödel paragraph, word for word; a philosopher of mathematics, for Frege; an engineer, for the hook.
 
 ## Disclosure ◆
 

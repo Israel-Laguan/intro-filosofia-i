@@ -16,7 +16,7 @@
 - **Engineering hook ◆:** Building codes. You follow them before you understand them, and that does not make them wrong. A code says what to do, not what is true, so it fits a rule of life better than a creed. Codes are also revised after failures: what would count as a failure here? (RU-13, Findings; no passage.) `[specialist]` engineer.
 - **Hardest objection:** hers. "Why is it that when I agree with my mother I was taught to think that way, but when I agree with you I learned to think for myself?" ◆ The best reply: would that upbringing have given you the belief whether or not it was true (from RU-13-07)? It applies to Gabriel as well (RU-13-08, RU-13-09).
 - **Where it stands:** that a belief's origin alone does not refute it is *well established*. What knowing the origin should do to our confidence is *open* (RU-13-12, RU-13-13). ◆ Whether a free person can choose obedience is *reformulated*: is it the choice that must be free, or the life chosen? And must acting for yourself mean resisting (RU-13-25)?
-- **Goes on to:** II-2, II-10, III-3.
+- **Goes on to:** II-2, II-10, III-3, III-4 ◆.
 
 ## Story
 
@@ -72,8 +72,8 @@ From [RU-13](../research/topics/RU-13-inherited-belief-and-religion.md) and [RU-
 - **Do not say of belief:** that the genetic fallacy settles it, or dates from 1934; that al-Ghazālī was first, or refuted religion; that leaving the faith is growing up; that evil disproves God, or is solved (RU-13-23, RU-13-24); that Clifford condemns childhood belief (RU-13-10); "most philosophers". Never quote Field's al-Ghazālī (RU-07-11).
 - **Do not say of her:** that upbringing explains her faith, or that keeping it proves anything. Church law does not show what life in a community is like.
 - **Weak support:** another author's report for RU-13-15 and RU-13-23; an unpublished paper for RU-13-13. Vavova, Schoenfield, Mogensen and Plantinga's book: abstracts only. Not opened: Street, Christensen, Kelly, Alston, Mackie, Rowe, *Politics of Piety*.
-- **Still open, III-3:** al-Ghazālī's children are an ancestor of Gabriel's argument, not of her objection, and he is planned for Feb 17 already. Either III-3 reads on in the same book, where he describes unbelief by imitation (no passage ID yet; needs one and a specialist), or he is saved for III-3, or her ancestor is Pascal (RU-13-05) and moves to III-4.
-- **Still open, the rest:** what the money in "The sums" is, since a debt she cannot repay would bar her (can. 644, on the page of RU-13-18) and hint at what is never disclosed; why a teacher's letter is needed; whether the problem of evil is taught on Nov 3, with Mateo in the room and Bruno that same day.
+- **III-3 and III-4 (proposed):** keep al-Ghazālī (RU-07-10, RU-13-04) in III-3 as the medieval ancestor of Gabriel's birthplace observation (starting a search for certainty, not refuting religion), and place the direct ancestor of Mariana's reply in III-4 via Pascal (RU-13-05) alongside Montaigne (RU-13-03). This avoids the unverified Arabic "unbelief by imitation" gloss (no new RU-07 passage needed).
+- **Story details (proposed):** in "The sums", the money column is the cost of finishing her degree and not leaving her parents out of pocket or unsupported (cf. RU-13-17), not an unpayable debt that would canonically bar her under can. 644 (RU-13-18). The reference letter is a routine character reference from outside her family and parish (vocations director's request, not vouching for her faith). On Nov 3, touch the problem of evil only briefly (RU-13-21 to RU-13-24), curbed by Mateo's presence, keeping Mariana's question and Sidgwick (RU-13-07) at the centre.
 - **Who must read it:** `[specialist]` a practising Catholic woman, ideally with experience of religious life, for I-1, late October and II-10; a specialist in Arabic philosophy, for III-3; the clinical psychologist who reads II-10; an engineer, for the hook.
 
 ## Disclosure ◆
@@ -82,7 +82,7 @@ From [RU-13](../research/topics/RU-13-inherited-belief-and-religion.md) and [RU-
 | --- | --- | --- |
 | I | The nuns are friends; she asks for monastic rules; tension with Samuel | Her faith, and how well she defends it. In May, that the tension was about money |
 | II | Visits she does not explain | Oct: the religious community, and her parents' refusal. Nov 3: her question to Gabriel. Nov: she decides against it |
-| III | — | A letter asking for reading. Her objection turns out to have medieval ancestors. In the photograph of six |
+| III | — | A letter asking for reading. The birthplace observation turns out to be medieval (al-Ghazālī, III-3), and her reply to it has an early-modern ancestor in Pascal (III-4) ◆. In the photograph of six |
 
 **Never disclosed**
 

@@ -22,7 +22,7 @@
 
 ◆ For the writer. See [how to use it](README.md#how-to-use-the-stories).
 
-**Before February.** When he was ten the tap water in his street turned brown for an afternoon, then ran clear, and children went on being ill for two years. A schoolteacher took a jar to a laboratory. Esteban remembers the sheet of paper she came back with: a table, a number, and grown-ups who suddenly had to stop talking. He wanted to be whoever makes that sheet.
+**Before February.** When he was ten the tap water in his street turned brown for an afternoon, then ran clear, and children went on being ill for two years. A schoolteacher took a jar to a laboratory. It took a series of follow-up samples (not one sheet of figures) to force the water company to admit it (RU-10-29 to RU-10-31), though Esteban remembers the first sheet of paper she came back with: a table, a number, and grown-ups who suddenly had to stop talking. He wanted to be whoever makes that sheet.
 
 - **Wants:** arguments that end.
 - **Is afraid of:** the two years before the test, when everyone was sure and nobody knew anything.
@@ -35,7 +35,7 @@
 
 - **The missing study** (Feb 17; Gabriel looks for it). The defender of evidence has cited something that does not exist. He is told on February 24 and goes red to the ears.
 - **"I was wrong, and here's how"** (Sep 1; in class). Four sentences, and a slide.
-- **The plant** (late September; both tell it). The guide offers them a glass. Esteban asks for the figures and drinks. Tomás asks for the figures and does not.
+- **The plant** (late September; Esteban, Tomás and Elena visit the plant, and the two friends tell the class afterwards). The guide offers them a glass and explains that water changes fast, one clean test does not prove it safe, and nobody can judge it by drinking (RU-10-29 to RU-10-32) — correcting Esteban too, who had asked for the latest sheet of figures and drunk.
 
 **By December.** He still asks for sources, though he checks more of them before quoting them.
 
@@ -43,20 +43,20 @@
 
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
-| ◆ Feb 17 | [His first page](../story/assignments.md) cites a study that does not exist | Looks for it |
+| ◆ Feb 17 | [His first page](../story/assignments.md) cites a study that does not exist. In Mariana's session, asks what would count as a failure (for the building-code hook); she asks it back | Looks for it |
 | Feb 24 | Shares the session with Tomás. They fight like strangers | Good chemistry |
 | Mar–Jun | Corrects everybody | Useful, tiring |
 | Aug 18 | Brings a definition of knowledge better than Gabriel's | It takes him a weekend to find the hole |
 | ◆ Aug 25 | Tomás checks a study Esteban has been quoting since March. It was retracted | Stays out of it |
 | Sep 1 | Says so himself at the start of the science class | Best moment of the block |
-| ◆ Late Sep | We learn they grew up on the same street and shaped opposite habits from the same water test | |
+| ◆ Late Sep | We learn they grew up on the same street and shaped opposite habits from the same water contamination and series of tests | |
 | ◆ Late Oct–Nov | Has his sixty points and a Statistics exam. Comes when it suits him | Looks for a reason. There is none |
 
 ## The surprise
 
 ◆ He and Tomás are childhood friends who drew opposite lessons from the same event. See [Tomás](tomas.md).
 - **Clue ◆:** in February he finishes one of Tomás's sentences.
-- **How Gabriel learns:** a photograph on Tomás's phone.
+- **How Gabriel learns:** from both, interrupting each other after the plant visit, confirmed by a photograph on Tomás's phone.
 
 ## Disclosure ◆
 

@@ -13,7 +13,8 @@
 | **I-1** | `ch-01-mariana` | session of Feb 17 | Mariana's session: “Yes. And?” |
 | **II-2** | Epistemology | Aug 18, 25 | disagreement and higher-order doubt |
 | **II-10** | Philosophy of religion | Nov 3 | her question to Gabriel's face |
-| **III-3** | Volume III | c. 600–1500 | her objection turns out to be medieval |
+| **III-3** | Volume III | c. 600–1500 | al-Ghazālī's medieval ancestor of the birthplace observation (RU-07-10) |
+| **III-4** | Volume III | 1500–1800 | Montaigne (RU-13-03) and Pascal's reply to "you were born in it" (RU-13-05) |
 
 ## Core questions and status
 
