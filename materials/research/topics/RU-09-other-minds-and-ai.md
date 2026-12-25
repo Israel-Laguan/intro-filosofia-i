@@ -24,7 +24,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 | How do I know that other people are conscious? | *open* | Nobody seriously doubts it; the justification is what is disputed |
 | Which brain activity goes with consciousness? | *transferred to another discipline* |  |
 | Why is there experience at all? | *open* |  |
-| Does passing for a person in chat show a mind? | *refuted* | As a sufficient test, for most writers. Say who disagrees |
+| Does passing for a person in chat show a mind? | *reformulated* | As a sufficient test. Say who disagrees |
 | Can software tell whether a person wrote a page? | *partly resolved* | Error rates vary; see the flags |
 
 ## Primary texts to check

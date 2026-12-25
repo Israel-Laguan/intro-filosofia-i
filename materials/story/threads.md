@@ -70,7 +70,7 @@ In the epistemology block Gabriel asks how anyone can act without certainty. Nic
 1. ◆ Diego sells shortened versions of Camila's notes from February.
 2. Ricardo, using what he learned in class, records what Gabriel gets wrong, in the format engineers use for a defective part. ◆ For the sessions he missed he relies on Diego's notes.
 3. ◆ October 1 he submits it. October 8 Gabriel is told.
-4. ◆ November 12, before the School of Engineering's academic committee, which has wondered before why it pays for this elective: some points are right, some misread, and some are Diego's abridgements.
+4. ◆ November 12, before the School of Engineering's academic committee, which has wondered before why it pays for this elective: some points are right, some misread, and some are well reasoned from a false premise taken from Diego's abridgements.
 5. ◆ Diego says so, although nobody would have found out. He already had [the points](../world/course.md#the-points) to pass, so he had nothing to gain from Gabriel either.
 
 **The question it forces:** what does a teacher owe the truth when he simplifies? Volume III is his answer.
@@ -94,7 +94,8 @@ They signed up for the easy elective together in December. In January Isabel pul
 5. September: Andrés and Lucía's identical mistake.
 6. October: the false Joaquín.
 7. ◆ November 12: Gabriel concedes the detector point from Ricardo's report (first seen Oct 8, logged from Gabriel's Feb 24 mention), and Esteban then tells him Felipe wrote his page on the bus.
-8. November 24: eighteen sheets by hand, and he knows them all.
+8. ◆ November: Joaquín writes to apologise; somebody wants to run the message through three detectors, Ricardo refuses (RU-09-21, RU-09-22, RU-09-24), and nobody finds out who wrote it.
+9. November 24: eighteen sheets by hand, and he knows them all.
 
 **The question it forces:** what makes words yours? It is Mariana's question about beliefs, asked about sentences.
 

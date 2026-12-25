@@ -45,7 +45,7 @@
 | --- | --- | --- |
 | Feb 3 | The last one in her seat, finishing her sheet | Takes her for an ally |
 | ◆ Feb 17 | Writes her own [first page](../story/assignments.md) and gets a lower mark than several the machine wrote | Does not notice. She does |
-| Apr 28 | Her session. ◆ Half the room is missing because of the Calculus test. He opens with a joke about lettuce | Thought it went well |
+| Apr 28 | Her session, shared with Joaquín. ◆ Half the room is missing because of the Calculus test. He opens with a joke about lettuce. Objects to Joaquín's other-minds question: "You ask that about people. I get asked it about dogs, and nobody means it as a puzzle" (does not hint at the shelter) | Thought it went well |
 | Early May | Asks to change groups. There is no other group, and leaving would cost her the credits | Finds out from the coordinator |
 | May–Jun | Stays. Does the work. Does not laugh | Overcompensates |
 | Sep | Valentina visits the shelter where Elena volunteers. It is over capacity; Elena assists the vet with intake and triage records when animals cannot be kept | Rereads his notes from April |

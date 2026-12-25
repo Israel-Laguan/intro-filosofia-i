@@ -4,7 +4,7 @@ Generated from `manuscript/bibliography.bib` by `tools/sources_index.py`; do not
 
 Status is the comment above each entry: **confirmed** (a record was opened: catalogue, DOI, publisher page or the text), **unconfirmed** (claimed, not checked), **known** (standard work, no record opened). Trust rules: `research/investigations/README.md`. Name → key map: `research/registry/name-keys.csv`.
 
-Totals: confirmed 74 · **74 entries**
+Totals: confirmed 84 · **84 entries**
 
 | Key | Citation | Status | Access | Cited in |
 |---|---|---|---|---|
@@ -16,26 +16,32 @@ Totals: confirmed 74 · **74 entries**
 | `aronson_camus` | Aronson, Ronald. n.d.. *Albert Camus*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/camus/) | I-20 |
 | `aslett2024searches` | Aslett, K.; others. 2024. “Online searches to evaluate misinformation can increase its perceived veracity”. *Nature* 625. | **confirmed** · (abstract only) | [link](https://ideas.repec.org/a/nat/nature/v625y2024i7995d10.1038_s41586-023-06883-y.html) | I-17 |
 | `basinger_pluralism` | Basinger, David. n.d.. *Religious Diversity (Pluralism)*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/religious-pluralism/) | I-01 |
+| `benacerraf1973truth` | Benacerraf, Paul. 1973. “Mathematical Truth”. | **confirmed** · (opening summary of 1984 reprint only, Cambridge Core) | [link](https://doi.org/10.1017/CBO9781139171519.022) | I-19 |
 | `bettcher2018tables` | Bettcher, Talia Mae. 2018. *When Tables Speak: On the Existence of Trans Philosophy*. In *Daily Nous*. | **confirmed** | [link](https://dailynous.com/2018/05/30/tables-speak-existence-trans-philosophy-guest-talia-mae-bettcher/) | I-02 |
 | `bettcher_feminism_trans` | Bettcher, Talia Mae. 2025. *Feminist Perspectives on Trans Issues*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/feminism-trans/) | I-02 |
 | `brake_parenthood` | Brake, Elizabeth; Millum, Joseph. n.d.. *Parenthood and Procreation*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/parenthood/) | I-02 |
 | `burgman2011expert` | Burgman, M.; others. 2011. “Expert Status and Performance”. *PLoS ONE* 6. | **confirmed** | [link](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022998) | I-17 |
 | `buscicchi_experience` | Buscicchi, Lorenzo. n.d.. *The Experience Machine*. In *Internet Encyclopedia of Philosophy*. | **confirmed** | [link](https://iep.utm.edu/experience-machine/) | I-08 |
+| `caldwell2012prime` | Caldwell, Chris K.; Xiong, Yeng. 2012. “What Is the Smallest Prime?”. *Journal of Integer Sequences* 15. | **confirmed** | [link](https://cs.uwaterloo.ca/journals/JIS/VOL15/Caldwell1/cald5.pdf) | I-19 |
 | `camus1942sisyphe` | Camus, Albert. 1942. *Le Mythe de Sisyphe*. Paris: Gallimard. | **confirmed** · (Gallimard 1942; UQAM text checked in RU-01-01, EU link omitted) |  | I-20 |
 | `cfr_49_831_4` | Code of Federal Regulations. n.d.. *49 CFR § 831.4: Nature of investigation*. | **confirmed** | [link](https://www.law.cornell.edu/cfr/text/49/831.4) | I-07 |
 | `cholbi2021grief` | Cholbi, Michael. 2021. “Grieving Our Way Back to Meaningfulness”. *Royal Institute of Philosophy Supplement* 90. | **confirmed** · (abstract only, Cambridge Core) | [link](https://www.cambridge.org/core/journals/royal-institute-of-philosophy-supplements/article/grieving-our-way-back-to-meaningfulness/F32D6834BD63D36E581C3BE8AB28076C) | I-07 |
+| `colyvan_indispensability` | Colyvan, Mark. n.d.. *Indispensability Arguments in the Philosophy of Mathematics*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/mathphil-indis/) | I-19 |
 | `coskerrowland2017experience` | Cosker-Rowland, Rach. 2017. “Our Intuitions About the Experience Machine”. *Journal of Ethics and Social Philosophy* 12. | **confirmed** | [link](https://eprints.whiterose.ac.uk/162180/1/216-Article%20Text-390-1-10-20171002.pdf) | I-08 |
 | `crisp_wellbeing` | Crisp, Roger. n.d.. *Well-Being*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/well-being/) | I-08 |
 | `elga2008lucky` | Elga, Adam. 2008. *Lucky to Be Rational*. | **confirmed** · (unpublished conference paper, 6 June 2008) | [link](https://swh.princeton.edu/~adame/papers/bellingham-lucky.pdf) | I-01 |
 | `epicurus_menoeceus` | Diogenes Laertius; Hicks, R. D. (trans.). 1925. *Lives of the Eminent Philosophers, Book X*. | **confirmed** | [link](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X) | I-07 |
+| `euclid_elements_joyce` | Euclid; Joyce, D. E. (ed.). n.d.. *Elements, Book VII*. In *Clark University*. | **confirmed** | [link](https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/defVII11.html) | I-19 |
 | `fiala2026social` | Fiala, Vojtěch; others. 2026. “Self-reported social media use does not affect cross-cultural consensus in first impressions”. *Evolutionary Human Sciences*. | **confirmed** | [link](https://www.cambridge.org/core/product/1F906BF36038E11E8F2ED7B4C03720F5/core-reader) | I-12 |
 | `frances_disagreement` | Frances, Bryan; Matheson, Jonathan. n.d.. *Disagreement*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/disagreement/) | I-01 |
+| `frege1884grundlagen` | Frege, Gottlob. 1884. *Die Grundlagen der Arithmetik*. Breslau: Koebner. | **confirmed** · (German first edition, Project Gutenberg no. 48312) | [link](https://www.gutenberg.org/cache/epub/48312/pg48312.txt) | I-19 |
 | `gauvreau2019bridges` | Gauvreau, Paul. 2019. *New Opportunities for Efficiency, Economy, and Elegance in Bridge Design*. In *IASS Symposium*. | **confirmed** · (conference abstract only) | [link](https://congress.cimne.com/Formandforce2019/admin/files/fileabstract/a604.pdf) | I-12 |
 | `germine2015preferences` | Germine, Laura; others. 2015. “Individual Aesthetic Preferences for Faces Are Shaped Mostly by Environments, Not Genes”. *Current Biology* 25. | **confirmed** | [link](https://www.ocf.berkeley.edu/~knakayama/wp-content/uploads/2019/03/185Germine2015.pdf) | I-12 |
 | `ghazali_munqidh_ar` | al-Ghazālī. n.d.. *al-Munqidh min al-ḍalāl*. In *Arabic Wikisource*. | **confirmed** · (Arabic Wikisource; edition not named) | [link](https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0_%D9%85%D9%86_%D8%A7%D9%84%D8%B6%D9%84%D8%A7%D9%84) | I-01 |
 | `gorke2012first` | Görke, Andreas; Motzki, Harald; Schoeler, Gregor. 2012. “First Century Sources for the Life of Muḥammad? A Debate”. *Der Islam* 89. | **confirmed** | [link](https://www.pure.ed.ac.uk/ws/files/12692843/First_Century_Sources_for_the_Life_of_Muhammad_a_debate.pdf) | I-17 |
 | `hacking2006making` | Hacking, Ian. 2006. “Making Up People”. *London Review of Books* 28. | **confirmed** | [link](https://www.lrb.co.uk/the-paper/v28/n16/ian-hacking/making-up-people) | I-02 |
 | `hacking2007kinds` | Hacking, Ian. 2007. “Kinds of People: Moving Targets”. *Proceedings of the British Academy* 151. | **confirmed** | [link](https://www.thebritishacademy.ac.uk/documents/2043/pba151p285.pdf) | I-02 |
+| `hardy1921pure` | Hardy, G. H. 1921. *A Course of Pure Mathematics*. | **confirmed** · (3rd edition, Project Gutenberg no. 38769) | [link](https://www.gutenberg.org/files/38769/38769-pdf.pdf) | I-19 |
 | `hartmann2025echo` | Hartmann, D.; others. 2025. *A Systematic Review of Echo Chamber Research*. | **confirmed** · (preprint) | [link](https://arxiv.org/pdf/2407.06631v3) | I-17 |
 | `heilig2021addiction` | Heilig, Markus; others. 2021. “Addiction as a brain disease revised: why it still matters, and the need for consilience”. *Neuropsychopharmacology* 46. | **confirmed** | [link](https://doi.org/10.1038/s41386-020-00950-y) | I-13 |
 | `heyman2013addiction` | Heyman, Gene M. 2013. “Addiction and Choice: Theory and New Data”. *Frontiers in Psychiatry* 4. | **confirmed** | [link](https://www.frontiersin.org/articles/10.3389/fpsyt.2013.00031/full) | I-13 |
@@ -51,6 +57,7 @@ Totals: confirmed 74 · **74 entries**
 | `lucretius_drn_leonard` | Lucretius; Leonard, W. E. (trans.). n.d.. *On the Nature of Things*. | **confirmed** | [link](https://www.gutenberg.org/cache/epub/785/pg785.txt) | I-07 |
 | `lucretius_drn_perseus` | Lucretius. n.d.. *De Rerum Natura, Book III*. | **confirmed** | [link](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0130:book=3:card=830) | I-07 |
 | `luper_death` | Luper, Steven. n.d.. *Death*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/death/) | I-07 |
+| `magnus_forallx` | Magnus, P. D.; Button, Tim; others. n.d.. *forall x: Calgary*. Open Logic Project. | **confirmed** | [link](https://forallx.openlogicproject.org/forallxyyc.pdf) | I-19 |
 | `manson1964fatigue` | Manson, S. S. 1964. *Interpretive Report on Cumulative Fatigue Damage in the Low Cycle Range*. | **confirmed** | [link](https://ntrs.nasa.gov/api/citations/19640020692/downloads/19640020692.pdf) | I-13 |
 | `mckenna_compatibilism` | McKenna, Michael; Coates, D. Justin. n.d.. *Compatibilism*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/compatibilism/) | I-13 |
 | `mill1859liberty` | Mill, John Stuart. 1859. *On Liberty*. | **confirmed** | [link](https://www.gutenberg.org/cache/epub/34901/pg34901.txt) | I-01 |
@@ -64,7 +71,10 @@ Totals: confirmed 74 · **74 entries**
 | `ntsb2008i35w` | National Transportation Safety Board. 2008. *Collapse of I-35W Highway Bridge*. | **confirmed** | [link](https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0803.pdf) | I-07 |
 | `pickard2011responsibility` | Pickard, Hanna. 2011. “Responsibility Without Blame: Empathy and the Effective Treatment of Personality Disorder”. *Philosophy, Psychiatry, & Psychology* 18. | **confirmed** | [link](https://www.hannapickard.com/uploads/3/1/5/5/31550141/06_18.3pickard_2.pdf) | I-13 |
 | `pickard2017addiction` | Pickard, Hanna. 2017. “Responsibility without Blame for Addiction”. *Neuroethics* 10. | **confirmed** | [link](https://www.hannapickard.com/uploads/3/1/5/5/31550141/responsibilitywithoutblameaddiction_-_pickard.pdf) | I-13 |
+| `plato_meno_lamb` | Plato; Lamb, W. R. M. (trans.). n.d.. *Meno*. | **confirmed** | [link](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DMeno%3Asection%3D85d) | I-19 |
+| `plato_republic_shorey` | Plato; Shorey, Paul (trans.). n.d.. *Republic*. | **confirmed** | [link](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D6%3Asection%3D510c) | I-19 |
 | `plutarch_epicurus` | Plutarch; Baxter, William (trans.). 1874. “That It Is Not Possible to Live Pleasurably According to the Doctrine of Epicurus”. In *Moralia*. | **confirmed** | [link](https://cts.perseids.org/read/greekLit/tlg0007/tlg139/perseus-eng2/20) | I-07 |
+| `quine1948what` | Quine, W. V. 1948. “On What There Is”. *Review of Metaphysics* 2. | **confirmed** | [link](https://en.wikisource.org/wiki/On_What_There_Is) | I-19 |
 | `reid1764inquiry` | Reid, Thomas. 1764. *An Inquiry into the Human Mind*. | **confirmed** | [link](https://en.wikisource.org/wiki/An_Inquiry_into_the_Human_Mind) | I-17 |
 | `schopenhauer1890vanity` | Schopenhauer, Arthur; Saunders, T. Bailey (trans.). 1890. “The Vanity of Existence”. In *Studies in Pessimism*. | **confirmed** | [link](https://www.gutenberg.org/cache/epub/10732/pg10732.txt) | I-20 |
 | `searle2006ontology` | Searle, John R. 2006. “Social Ontology: Some Basic Principles”. *Papers: Revista de Sociologia* 80. | **confirmed** | [link](https://papers.uab.cat/article/download/1769/1735) | I-02 |

@@ -65,7 +65,7 @@ May 26 is the only heavy revelation of Volume I. Nothing else may compete with i
 | --- | --- | --- |
 | Opening, II-1 | Mateo's parents asked him not to come | Ricardo writes down the time; immediate authority friction (*"How many?"*) |
 | II-2 | The retracted study | Andrés, too helpful; authority friction continues before the Sep 1–15 dip |
-| II-3 | Renata leaves | Ricardo goes quiet (quiet dip begins: II-3 to II-5) |
+| II-3 | Renata leaves | Ricardo goes quiet (quiet dip: II-3 to II-5; breaks it once on Sep 15 for the Pegasus objection) |
 | II-4 | Identical AI-generated opening lines in Valentina's grant applications used as a quiet philosophy-of-language case study (meaning/reference without intent) | |
 | II-5 | Elena's shelter | Isabel's "her" |
 | II-6 | Sara and faces; **the water** (late Sep) | Joaquín shakes hands; Bruno "matures"; Sara notes Bruno's voice has changed; Diego stops coming; two essays with one mistake |

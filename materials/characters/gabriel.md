@@ -84,6 +84,13 @@ Forty-two, narrator of all three volumes. Teaches philosophy to engineering stud
 | Hume and Reid on testimony ◆ | Casts Hume as the sceptic whom Reid answers (Feb 24) | Both accept we cannot do without testimony (RU-10-19, RU-10-21); they disagree on whether its credit comes from experience (RU-10-18, RU-10-20). Corrected in Vol. I's *Corrections* (the reply is not shown) |
 | Credentials and checking ◆ | Treats credentials or "look it up" as enough for a layperson | Qualifications and track records are often poor signs (RU-10-28, one study), and searching online can strengthen a false belief (RU-10-34, abstract only). Shaken Aug 25, stated in III-7 |
 | Chains of transmission (*isnād*) ◆ | Treats a chain of transmission as a mere chain of custody (Feb 24) | Tests the reporters and the content too; "sound" is not certain and "not sound" is not false (RU-07-18), and reliability is disputed (RU-07-19, RU-07-20). Corrected in III-3 |
+| Gödel (Aug 11) ◆ | Says some truths can never be proved, and "every consistent system" (dated 1931) | Missing "in that system" (RU-08-19) and the theorem's conditions (RU-08-15, reported; RU-08-16); some consistent theories are complete (RU-08-18). Meets the first point in Ricardo's report on Oct 8; "every consistent system" stays in II-1 and is corrected in Vol. II's *Corrections* or III-6 |
+| Plato's *Meno* (Apr 14) ◆ | Reads the slave-boy passage as if it settled the matter (RU-08-01) | Socrates immediately warns he will not vouch for most of the argument (RU-08-02). Learns it from Ricardo's question or from the report |
+| Frege ◆ | Says Frege proved his thesis on numbers | Frege calls it probable, not proved (RU-08-11). Waits for III-5 |
+| "Most philosophers" (Aug 11) ◆ | Says a view was "abandoned by most philosophers", with no figure | 7,685 philosophers were asked and 1,785 answered (RU-18-01, reported); the Notes say "accept or lean towards", and a count shows agreement, not who is right (RU-18-04). Looks it up in October or finds it in the report |
+| Mill on other minds (Apr 28) ◆ | Prepares Mill's argument from analogy as someone who simply assumed | Mill saw the gap himself: he observes the body and behaviour, not the feeling between them (RU-09-01, RU-09-02). Joaquín points it out in class; Gabriel checks the page afterwards, and a Note in I-11 corrects him |
+| Turing (Apr 28) ◆ | Says that Turing's test detects a mind | Turing replaces "Can machines think?" with a question about a game (RU-09-08). Joaquín corrects him on Sep 22 and Gabriel checks |
+| Searle ◆ | Says Searle proved machines can't think | Searle's target is programs, not machines — no program by itself is sufficient (RU-09-10, abstract only). Corrected in Vol. I's *Corrections* or III-7 |
 
 ## The cost ◆
 

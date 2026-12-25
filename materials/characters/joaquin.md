@@ -10,13 +10,13 @@
 
 ## Topics
 
-- **The problem:** I have one case of a mind from the inside, and I generalise.
-- **Tools:** behaviour versus experience; inference by analogy; what a test can and cannot show.
-- **Leads:** Mill's argument from analogy; Wittgenstein; Turing; Searle's Chinese room; Nagel's bat; Chalmers.
-- **Engineering hook ◆:** A sensor reports pain-like signals. At what point does the reading stop being a reading?
-- **Hardest objection:** Elena's. "You ask that about people. I get asked it about dogs, and nobody means it as a puzzle."
-- **Where it stands:** *open*. The study of brain activity linked to consciousness has been *transferred*; why there is experience at all has not.
-- **Goes on to:** II-6, III-7.
+- **The problem:** I have one case of a mind from the inside, and I generalise. ◆ Mill saw the gap himself: he observes the body and the behaviour, not the feeling between them (RU-09-01, RU-09-02).
+- **Tools:** behaviour versus experience; inference by analogy; what a test can and cannot show. ◆ Passing for a person in chat shows that something seems human, not that it has a mind (RU-09-15).
+- **Leads:** Mill's argument from analogy ◆ (*Examination of Sir William Hamilton's Philosophy*, ch. XII: RU-09-01); Wittgenstein ◆ (the beetle, §293: RU-09-09, in German); Turing ◆ (he replaces "Can machines think?" with a question about a game: RU-09-08); Searle's Chinese room ◆ (his target is programs, not machines: RU-09-10, abstract only); Nagel's bat ◆ (RU-09-11, reported); Chalmers ◆ (why do the functions come with experience? RU-09-12). ◆ Add Frankish, the best opposing view (RU-09-13); Zhuangzi's fish (RU-09-03); Descartes, who thought that no machine could hold a conversation (RU-09-04). Optional: Dharmakīrti, long before Mill (RU-09-14, reported).
+- **Engineering hook ◆:** A sensor reports pain-like signals. At what point does the reading stop being a reading? A better question: what was it calibrated against? For pain, only what people say (RU-09, raw answer; no passage). `[specialist]` engineer.
+- **Hardest objection:** Elena's. "You ask that about people. I get asked it about dogs, and nobody means it as a puzzle." ◆ It does not prove that dogs feel. It shows that the doubt is a puzzle only while nothing depends on it. Zhuangzi's friend asks the same about fish (RU-09-03).
+- **Where it stands:** *open*. The study of brain activity linked to consciousness has been *transferred*; why there is experience at all has not. ◆ What is open is how we justify the belief, not whether your friends feel. *Transferred* does not mean settled. Whether passing for a person in chat shows a mind is *reformulated* (RU-09, status labels; no passage).
+- **Goes on to:** II-6, III-7. ◆ Also II-12: what makes words yours?
 
 ## Story
 
@@ -57,6 +57,25 @@
 ◆ For two weeks nobody could tell, which answers a question he had not asked permission to put.
 - **Clue ◆:** in those weeks "Joaquín" never makes a typing mistake and always replies.
 - **How Gabriel learns:** the class tells him, all at once.
+
+## From the research ◆
+
+From [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **Apr 28, Mill's gap:** Gabriel prepares Mill as someone who simply assumed. Joaquín finds the gap: "So you see the start and the end, and you make up the middle." Mill says nearly that (RU-09-02). Gabriel reads the page afterwards, and a Note in I-11 corrects him. Elena's line then lands harder.
+- **Sep 22, why he is brilliant:** in April Gabriel says that Turing's test detects a mind. Joaquín: "Technically, he didn't answer the question. He swapped it" (RU-09-08). Gabriel checks. Joaquín says nothing about the chat or about being replaced.
+- **Sep 22 or 29, his wrong belief:** if you can't tell the difference, there isn't one. Its best form is the functionalist's: if the organisation is right, the material does not matter (RU-09, opposing view; no passage). But that is about what goes on inside, not only what shows in a chat. Frankish's view is a different one (RU-09-13). Neither side wins.
+- **Oct 13, seen later:** "nobody could tell" is what he believes. In Turing's game the judge knows there is something to find; here nobody was judging. Ricardo noticed the algebra and explained it away. Sara looked, and saw. This is our reading, not a finding. Sara or Camila says it on Nov 17, or Gabriel in III-7; never Gabriel on Oct 13.
+- **Nov 17, the class:** "It fooled us, so we can't be sure of anybody" needs a short answer. Text is thin evidence; that does not make friends empty.
+- **November, the apology:** somebody wants to run it through three detectors. Ricardo refuses: asking several makes a false accusation likelier (RU-09-24), and a flag is not proof about one page (RU-09-21, RU-09-22). Nobody finds out who wrote it.
+- **III-7, the telephone:** a voice is also only the outside (RU-09-02). Gabriel knows it and phones anyway, because he owes Joaquín a call, not to check on him.
+- **Gabriel's other mistake:** that Searle proved machines can't think (RU-09-10). For Volume I's corrections or III-7.
+- **Do not say of machines:** that the model was conscious, or was proved not to be (RU-09-16, RU-09-17, RU-09-19); that "it only predicts the next word" settles it; that "it said it was afraid" is evidence; that most philosophers reject the chat test. III-7 may say what was known in 2026, not what is true in 2029.
+- **Do not say of people:** that illusionists think nobody feels anything (RU-09-13); that a study explains Joaquín. He never answers Elena by comparing dogs with disabled people (RU-12-32), and her line does not hint at the shelter.
+- **Weak support:** abstracts only for RU-09-10, RU-09-16 and RU-09-19; RU-09-15 is a preprint; RU-09-11 and RU-09-14 are other authors' reports; check Mill against the page image. **Not opened:** Nagel, Dennett, Searle's full text, Wittgenstein in English.
+- **Not covered:** experimenting on friends without asking; whether a close reader can spot an imitation; pages by a machine that a detector clears.
+- **Still open:** how the model worked, since one trained on his messages might copy his typing mistakes too; what the dilemma in III-7 is.
+- **Who must read it:** `[specialist]` an engineer, for the sensor and the model; a philosopher of mind, for the label on the chat test.
 
 ## Disclosure ◆
 
