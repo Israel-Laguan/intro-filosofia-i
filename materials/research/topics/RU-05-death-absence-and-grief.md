@@ -75,7 +75,7 @@ deprivation account · symmetry argument · reference to the non-existent
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-05-raw.md) · [passages](../../../research/refs/RU-05.json), 25 of 25 found where they say. Numbers are passage IDs (01 = RU-05-01). Leads, not yet in the registry. **Only reported:** 15, 19.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-05-raw.md) · [passages](../../../research/refs/RU-05.json), 33 of 33 found where they say. Numbers are passage IDs (01 = RU-05-01). Leads, not yet in the registry. **Only reported:** 15, 19, 27, 28. A second search on 2026-12-25 used Consensus: 26 to 33 come from checking it. Its text isn't in the repository, because its terms forbid sharing.
 
 **What changed**
 
@@ -84,7 +84,8 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **“He was killed”:** the weak point is real. For Epicurus injustice is bad only through the wrongdoer's fear (05). Use the difference between being *harmed* and being *wronged*.
 - **Zhuangzi:** he is moved first and drums later (11, 12). Ch. 18 is probably by followers.
 - **Kübler-Ross:** half true. She talked with dying patients (19), but the 1969 book already gave the family stages. The 2007 study doesn't prove them (20) and speaks of natural deaths.
-- **“Closure”:** not shown, and not refuted. After a homicide, studies disagree on whether an arrest goes with less distress (21), and no usual course is known (22).
+- **“Closure”:** not shown, and not refuted. Few of 92 bereaved people said that they had it, whatever the sentence (33). After a homicide, studies disagree on whether an arrest goes with less distress (21, 27), a closed case didn't go with a better life (28), and no usual course is known (22). Don't write “a conviction brings peace” or “justice doesn't help”.
+- **After a homicide, what goes with less distress:** being told what is happening in the case (26) and people who stay. Therapy helped in one trial (31). Help often stops too soon, and brothers, sisters and friends get less (32). Speaking in court didn't lower grief, but that study is of a plane shot down (29). Relatives in unsolved cases say that waiting made them ill; nobody measured it (30).
 - **Quine:** Pegasus never existed (16); a dead person did. Reference to past people is a separate problem (17).
 - **Engineering hook:** correct it. A report gives a probable cause (24) and may name a firm, but isn't made to assign blame (25). One real report says that the cause will probably never be settled, because the water carried the evidence away (23). Leave the place out: all the examples come from one country.
 

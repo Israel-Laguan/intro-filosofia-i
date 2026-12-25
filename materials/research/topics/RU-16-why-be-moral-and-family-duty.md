@@ -80,7 +80,7 @@ egoism (two kinds) · moral realism · universalise · filial piety
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-16-raw.md) · [passages](../../../research/refs/RU-16.json), 46 of 46 found where they say. Numbers are passage IDs (01 = RU-16-01). Leads, not yet in the registry. **Quoted in another work:** 33. **Only reported:** 32, 34, 39, 40.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-16-raw.md) · [passages](../../../research/refs/RU-16.json), 54 of 54 found where they say. Numbers are passage IDs (01 = RU-16-01). Leads, not yet in the registry. **Quoted in another work:** 33. **Only reported:** 32, 34, 39, 40. A second search on 2026-12-25 used Consensus: 47 to 54 come from checking it. Its text isn't in the repository, because its terms forbid sharing.
 
 **What changed**
 
@@ -93,6 +93,9 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **The debt model** is mostly a target for critics; the old “debt” texts are nearer to gratitude (39). See Aristotle (25), Seneca against him (26), India (29, 30). English's venue is confirmed: *Having Children*, OUP 1979, pp. 351–356.
 - **Confucians** ask for remonstrance (19, 24), but Mencius warns against it between father and son (22) and allows resentment at a great fault (23). 1.2 is a disciple speaking. 17.21 does recall what parents gave (46).
 - **Care:** 76.2% of unpaid care hours are women's, housework and childcare included (44). Don't use it for care of parents; for that, see 43.
+- **Caring since the teens:** it goes with lower grades and less university (47, 51), worse mental health the more hours one cares (50), and worse health in old age (52). These are averages. Good and bad come together (53).
+- **Not all of it is the caring:** a parent's depression weighs on the child who doesn't care for them too (49), and young carers had harder childhoods (54). The study with the mildest results counts babysitting as care (48).
+- **Not found:** any study that measures resentment by name, or tests which help works. Don't write “caring ruined their life” or “caring made them stronger” as a finding.
 - **The column:** radar can map the steel (45), with limits. “Nobody will look” holds.
 
 **Status labels:** all five kept. The first needs a condition: “if anything is right or wrong”.

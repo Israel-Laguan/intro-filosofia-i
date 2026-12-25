@@ -57,14 +57,15 @@
   },
   {
     "id": "RU-01-05",
-    "work": "Richard Rowland, “Our Intuitions About the Experience Machine” (Journal of Ethics and Social Philosophy 12:1, 2017)",
+    "work": "Rach Cosker-Rowland, “Our Intuitions About the Experience Machine” (Journal of Ethics and Social Philosophy 12:1, 2017)",
     "edition": "published version, White Rose Research Online",
     "url": "https://eprints.whiterose.ac.uk/162180/1/216-Article%20Text-390-1-10-20171002.pdf",
     "rights": "open licence",
     "heading": "II",
     "next_heading": "Australian Catholic University",
     "quote": "Of the eighty-one subjects, seventy-three—more than 90 percent—said that Boris should choose the real life",
-    "supports": "When both lives are stipulated to be equally pleasant, almost everybody in this small sample chose reality"
+    "supports": "When both lives are stipulated to be equally pleasant, almost everybody in this small sample chose reality",
+    "note": "The journal's record gives the author as Rach Cosker-Rowland; the PDF still prints an earlier name. Cite the record. The questionnaire had no “it makes no difference” option; see RU-01-35."
   },
   {
     "id": "RU-01-06",
@@ -352,5 +353,83 @@
     "supports": "775 students: believing that life has no meaning went with more suicidal thoughts",
     "read_at": "https://pubmed.ncbi.nlm.nih.gov/40705844/",
     "note": "CC BY-NC-ND. Abstract only. About holding a belief, not about reading philosophy."
+  },
+  {
+    "id": "RU-01-31",
+    "work": "Rach Cosker-Rowland, “Our Intuitions About the Experience Machine” (Journal of Ethics and Social Philosophy 12:1, 2017)",
+    "edition": "published version, White Rose Research Online",
+    "url": "https://eprints.whiterose.ac.uk/162180/1/216-Article%20Text-390-1-10-20171002.pdf",
+    "rights": "open licence",
+    "heading": "II",
+    "next_heading": "Australian Catholic University",
+    "quote": "only 50 percent of people preferred a life in the experience machine to a very pleasurable life",
+    "supports": "De Brigard told people that they were already in the machine: 87% stayed if real life was a prison, 50% if they were rich in Monaco. So the status quo isn't the whole story",
+    "access": "reported in",
+    "original": {
+      "author": "Felipe De Brigard",
+      "work": "“If You Like It, Does It Matter If It's Real?”",
+      "year": 2010,
+      "page_reported": "pp. 47–49"
+    },
+    "note": "De Brigard's article is closed. A press report gives a third group, told nothing about real life: 54% wanted to leave. That page refused to open, so the figure is unchecked."
+  },
+  {
+    "id": "RU-01-32",
+    "work": "Rach Cosker-Rowland, “Our Intuitions About the Experience Machine” (Journal of Ethics and Social Philosophy 12:1, 2017)",
+    "edition": "published version, White Rose Research Online",
+    "url": "https://eprints.whiterose.ac.uk/162180/1/216-Article%20Text-390-1-10-20171002.pdf",
+    "rights": "open licence",
+    "heading": "II",
+    "next_heading": "Australian Catholic University",
+    "quote": "life in the experience machine is far more pleasurable and exciting than real life",
+    "supports": "Why Weijers's 54.5% for a stranger doesn't show that people don't care about reality: his machine offered far more pleasure"
+  },
+  {
+    "id": "RU-01-33",
+    "work": "Lorenzo Buscicchi, “The Experience Machine”, Internet Encyclopedia of Philosophy, section 10",
+    "edition": "IEP, online version read in December 2026",
+    "url": "https://iep.utm.edu/experience-machine/",
+    "rights": "copyright",
+    "heading": "10. The Experience Pill",
+    "next_heading": "11. A New Generation of Experience Machine Thought Experiments",
+    "quote": "an increase of pro-pleasure judgements from 29% to 53% was observed",
+    "supports": "Change the machine into a pill and about half say yes: how the question is asked matters",
+    "access": "reported in",
+    "original": {
+      "author": "Frank Hindriks and Igor Douven",
+      "work": "“Nozick's Experience Machine: An Empirical Study”",
+      "year": 2018
+    },
+    "note": "The article has an open licence, but the publisher and the university page refused automatic downloads. A person can open it: https://doi.org/10.1080/09515089.2017.1406600"
+  },
+  {
+    "id": "RU-01-34",
+    "work": "Lorenzo Buscicchi, “The Experience Machine”, Internet Encyclopedia of Philosophy, section 11",
+    "edition": "IEP, online version read in December 2026",
+    "url": "https://iep.utm.edu/experience-machine/",
+    "rights": "copyright",
+    "heading": "11. A New Generation of Experience Machine Thought Experiments",
+    "next_heading": "12. Concluding Remarks",
+    "quote": "Only 5.3% of the subjects presented with this question replied positively",
+    "supports": "Pure pleasure with no imagined life, for everybody: almost nobody at a Chinese university called it a good future",
+    "access": "reported in",
+    "original": {
+      "author": "Kelly Inglis",
+      "work": "“The Universal Pure Pleasure Machine: Suicide or Nirvana?”",
+      "year": 2021
+    },
+    "note": "The question was about everybody's future, not one's own choice, so it may measure moral views."
+  },
+  {
+    "id": "RU-01-35",
+    "work": "Lorenzo Buscicchi, “The Experience Machine”, Internet Encyclopedia of Philosophy, section 11",
+    "edition": "IEP, online version read in December 2026",
+    "url": "https://iep.utm.edu/experience-machine/",
+    "rights": "copyright",
+    "heading": "11. A New Generation of Experience Machine Thought Experiments",
+    "next_heading": "12. Concluding Remarks",
+    "quote": "it severely undermines the significance of Rowland’s study",
+    "supports": "The objection to the 73 of 81 (RU-01-05): people couldn't answer that the two lives are equally good",
+    "note": "Cosker-Rowland answers in footnote 13: only one of the 73 said in their explanation that it made no difference."
   }
 ]

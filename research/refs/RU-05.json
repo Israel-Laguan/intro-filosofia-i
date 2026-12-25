@@ -291,5 +291,119 @@
     "next_heading": "CFR Toolbox",
     "quote": "are not conducted for the purpose of determining the rights, liabilities, or blame of any person or entity, as they are not adjudicatory proceedings",
     "supports": "A failure report is not made to find somebody guilty"
+  },
+  {
+    "id": "RU-05-26",
+    "work": "S. Lebel, O. Lépine and P. Brillon, Mental Health of Homicidally Bereaved Individuals, Omega (online 2024)",
+    "edition": "Europe PMC full text of PMC13002928 (CC BY)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13002928/fullTextXML",
+    "rights": "open licence",
+    "heading": "CJS-Factors and Distress",
+    "next_heading": "CJS-Factors and Well-Being",
+    "quote": "lack of information regarding the CJS was found to be associated with worse psychological adjustment, stress and grieving symptoms",
+    "supports": "Not being told what is happening in the case goes with more distress (CJS: the criminal justice system)",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13002928/",
+    "note": "One study of the 35 found no link. These are links, not causes."
+  },
+  {
+    "id": "RU-05-27",
+    "work": "S. Lebel, O. Lépine and P. Brillon, Mental Health of Homicidally Bereaved Individuals, Omega (online 2024)",
+    "edition": "Europe PMC full text of PMC13002928 (CC BY)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13002928/fullTextXML",
+    "rights": "open licence",
+    "heading": "CJS-Factors and Distress",
+    "next_heading": "CJS-Factors and Well-Being",
+    "quote": "the identification, arrest, or conviction of a suspect was significantly linked to fewer PG symptoms",
+    "supports": "One study on the other side: an arrest or conviction went with less prolonged grief (PG)",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13002928/",
+    "access": "reported in",
+    "original": {
+      "author": "P. A. Boelen and others",
+      "work": "Prolonged grief, posttraumatic stress, anger, and revenge phenomena following homicidal loss, Homicide Studies 20.2",
+      "year": 2016
+    },
+    "note": "The same study found no link with anger, revenge or post-traumatic stress. Another found more depression after an arrest."
+  },
+  {
+    "id": "RU-05-28",
+    "work": "S. Lebel, O. Lépine and P. Brillon, Mental Health of Homicidally Bereaved Individuals, Omega (online 2024)",
+    "edition": "Europe PMC full text of PMC13002928 (CC BY)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13002928/fullTextXML",
+    "rights": "open licence",
+    "heading": "CJS-Factors and Well-Being",
+    "next_heading": "Social Factors and the Mental Health of HBI",
+    "quote": "The case being closed did not show significant associations with life satisfaction",
+    "supports": "A closed case isn't the same as a life put back together",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13002928/",
+    "access": "reported in",
+    "original": {
+      "author": "C. A. Simmons, M. Duckworth and E. Tyler",
+      "work": "Getting by after a loved one's death by homicide, Violence and Victims 29.3",
+      "year": 2014
+    },
+    "note": "One study, 137 people."
+  },
+  {
+    "id": "RU-05-29",
+    "work": "L. C. J. Nijborg and others, Grief and delivering a statement in court, European Journal of Psychotraumatology 15 (2024)",
+    "edition": "Europe PMC full text of PMC10826785 (CC BY-NC)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10826785/fullTextXML",
+    "rights": "open licence",
+    "heading": "KEYWORDS",
+    "next_heading": "1.Introduction",
+    "quote": "Statement delivery did not significantly change grief-related distress.",
+    "supports": "Speaking in court didn't lower the grief. People did it to say what the loss had done, and for the dead",
+    "read_at": "https://doi.org/10.1080/20008066.2023.2297541",
+    "note": "The title says “homicidally bereaved”, but all 84 lost somebody on one passenger plane that was shot down in 2014. Don't use it for an ordinary murder trial without saying so."
+  },
+  {
+    "id": "RU-05-30",
+    "work": "D. Cantini-Vaisman and T. Einat, Embodied harm and health consequences, Health & Justice 14 (2026)",
+    "edition": "Europe PMC full text of PMC13348525 (CC BY-NC-ND)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13348525/fullTextXML",
+    "rights": "open licence",
+    "heading": "using qualitative",
+    "next_heading": "Limitations of study and future research",
+    "quote": "rather than identifying causal physiological mechanisms",
+    "supports": "Thirteen relatives in unsolved cases say that the waiting made them ill. The study reports what they say; it measured nothing in the body",
+    "read_at": "https://doi.org/10.1186/s40352-025-00394-w"
+  },
+  {
+    "id": "RU-05-31",
+    "work": "M. van Denderen and others, Treating complicated grief and posttraumatic stress in homicidally bereaved individuals: A randomized controlled trial, Clinical Psychology & Psychotherapy (2018)",
+    "edition": "Europe PMC record with the authors' abstract",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:29479767&resultType=core&format=xml",
+    "rights": "copyright",
+    "heading": "Homicidally bereaved individuals may experience symptoms",
+    "next_heading": "It can be concluded",
+    "quote": "The treatment was effective in reducing CG and PTSD symptoms",
+    "supports": "Eight sessions of therapy helped 85 bereaved adults, however long ago the death was (CG: complicated grief)",
+    "read_at": "https://doi.org/10.1002/cpp.2183",
+    "note": "Abstract only. Compared with a waiting list, so it doesn't show which part of the treatment helps."
+  },
+  {
+    "id": "RU-05-32",
+    "work": "S. Wallace-Hanlon and others, Forgotten grievers, Death Studies (2026)",
+    "edition": "UCL Discovery, accepted manuscript, CC BY",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10220126/1/Wallace-Hanlon_Forgotten%20Grievers_Revised_for%20submission%20final_with%20author%20details.pdf",
+    "rights": "open licence",
+    "heading": "Theme 2: Experience of Accessing Support",
+    "next_heading": "Discussion",
+    "quote": "positive experiences were not sustained over time, with support ending prematurely",
+    "supports": "Help stops too soon. Brothers, sisters and friends are often offered none",
+    "read_at": "https://doi.org/10.1080/07481187.2026.2626553",
+    "note": "24 interviews in one country, on killings of young people."
+  },
+  {
+    "id": "RU-05-33",
+    "work": "S. Kopelovich, Psychosocial Sequelae of Homicide among Murder Victims' Family Members, doctoral dissertation, City University of New York (2015)",
+    "edition": "CUNY Academic Works, the dissertation's page with its abstract",
+    "url": "https://academicworks.cuny.edu/gc_etds/1011",
+    "rights": "copyright",
+    "heading": "Abstract",
+    "next_heading": "Recommended Citation",
+    "quote": "Few MVFM were amenable to endorsing closure regardless of penal sentence",
+    "supports": "Asked directly, few of 92 relatives and friends said that they had “closure”, whatever the sentence (MVFM: murder victims' family members)",
+    "note": "Abstract only, and a dissertation. About 15 years after the death on average; 84% women. Nothing here shows that a death sentence causes harm."
   }
 ]

@@ -81,7 +81,7 @@ telic / atelic · absurd · nihilism · hedonism · eudaimonia
 
 ## Findings
 
-Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investigations/results/S-05-RU-01-raw.md) · [30 passages](../../../research/refs/RU-01.json), all found where they say. Nobody has checked the rest of the answer yet. A second search on 2026-12-25 used Consensus: 24 to 30 come from checking it. Its text isn't in the repository, because its terms forbid sharing. **Quoted in another work:** 04. **No permission stated, so don't print the link:** 03.
+Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investigations/results/S-05-RU-01-raw.md) · [35 passages](../../../research/refs/RU-01.json), all found where they say. Nobody has checked the rest of the answer yet. Two searches on 2026-12-25 used Consensus: 24 to 35 come from checking them. Their text isn't in the repository, because its terms forbid sharing. **Quoted in another work:** 04. **Only reported:** 31, 33, 34. **No permission stated, so don't print the link:** 03.
 
 **What changes in this unit**
 
@@ -93,7 +93,7 @@ Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investiga
 - **Nihilism:** among 775 students, believing that life has no meaning went with more suicidal thoughts (RU-01-30). It says nothing about reading philosophy, but the clinical reader should see it.
 - **Other texts that touch suicide:** Mill's ch. V, Nozick's machine (his words through the *SEP*, RU-01-04), Nagel's last section, and Schopenhauer's next essay. The clinical reader should see them too.
 - **Frankl:** days in Auschwitz, not years (RU-01-16, -17). Langer and Pytell criticise the account; Batthyány replies to Pytell. English titles: 1959 *From Death-Camp to Existentialism*, then *Man's Search for Meaning* (copyright 1962, printed 1963). The “why” line is Nietzsche's (RU-01-15).
-- **Experience machine:** the status quo explanation is disputed. With equal pleasure, 73 of 81 people chose reality (RU-01-05). The famous 13% is for people told that their real life is a prison. No direct replication found.
+- **Experience machine:** the status quo explanation is disputed. With equal pleasure, 73 of 81 people chose reality (RU-01-05), but they couldn't answer “it makes no difference” (RU-01-35). The famous 13% who left the machine had been told that their real life was a prison; told that they were rich, half left (RU-01-31). Weijers's 54.5% for the machine is for a far more pleasant life (RU-01-32). A pill gets 53% (RU-01-33); pure pleasure for everybody, 5.3% (RU-01-34). Say “the answer depends on the question”, not “people want reality” or “it is only habit”. Small samples; no direct replication found.
 - **Labels:** “pleasant and good can come apart” should be *partly resolved*, not *well established* (RU-01-06). *Refuted* holds only for the inference, not for its premise.
 - **Aristotle:** the free translation numbers chapters differently: I.7 is its ch. V, I.9 its ch. VII, X.6 its Book X, ch. V (RU-01-10 to -12).
 - **Setiya:** telic and atelic are in his open article of 2014 (RU-01-09).

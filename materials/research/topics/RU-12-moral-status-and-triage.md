@@ -78,7 +78,7 @@ moral status · sentience · speciesism · indirect duty
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-12-raw.md) · [passages](../../../research/refs/RU-12.json), 30 of 30 found where they say. Numbers are passage IDs (01 = RU-12-01). Leads, not yet in the registry. **Quoted in another work:** 06, 07, 18, 29. **Only reported:** 23.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-12-raw.md) · [passages](../../../research/refs/RU-12.json), 40 of 40 found where they say. Numbers are passage IDs (01 = RU-12-01). Leads, not yet in the registry. **Quoted in another work:** 06, 07, 18, 29, 32. **Only reported:** 23. A second search on 2026-12-25 used Consensus: 31 to 40 come from checking it. Its text isn't in the repository, because its terms forbid sharing.
 
 **What changed**
 
@@ -91,6 +91,9 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **Elena's objection is half right.** Equal worth doesn't choose by itself, but its defenders do answer: the lesser harm (16) or a coin (23). They fall silent only when both would lose the same.
 - **Williams and Diamond:** neither is an excuse for cruelty (18–20). Williams himself compares species loyalty with ethnic loyalty.
 - **Kittay:** no inner trait makes us equal (21). Critics find the comparison with animals offensive (22).
+- **The comparison isn't a neutral puzzle.** Singer uses it to give up equal human worth (31). Shew says that disabled people are used as examples and never asked (33). Cantens says that it hurts because of its history (34). Sunaura Taylor, who is disabled, defends animals without it (32): the best model for Elena.
+- **Whose life goes well?** Doctors rate disabled lives low (37), while many disabled people rate their own as good (35). But people who *became* disabled were less happy for years (36), both sides misjudge (38), and some say that adapting hides the loss (40). Never write “they are just as happy” or “it is a worse life”.
+- **People aren't the shelter's triage.** Quality-of-life guesses in human triage are accused of discrimination (39). Don't let the dogs and cages stand for them.
 - **Shelters:** a decision rests on welfare, population and resources (26), and shouldn't fall on one person (27). Triage mostly means sorting intake (28). Strain is common, its causes unsettled (29, 30).
 - **Engineering hook:** it works. A review uses a wetland to show values with no common unit (24).
 - **Add:** a Jain argument from pain, long before Bentham (11).
