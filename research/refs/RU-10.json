@@ -448,5 +448,106 @@
     "supports": "Five experiments: looking it up can make a false story more believable",
     "read_at": "https://www.nature.com/articles/s41586-023-06883-y",
     "note": "Only the abstract was read: the journal's site gave this script an error."
+  },
+  {
+    "id": "RU-10-35",
+    "work": "W. Costello and others, 'The Dual Pathways Hypothesis of Incel Harm', Archives of Sexual Behavior 54 (2025)",
+    "edition": "Europe PMC, full text, CC BY",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12162687/fullTextXML",
+    "rights": "open licence",
+    "heading": "<title>Limitations and Future Directions</title>",
+    "next_heading": "Incel research is in its infancy",
+    "quote": "the cross-sectional nature of this study makes it harder to determine whether poor mental health, ideology, or networking precede or result from incel identification.",
+    "supports": "The largest survey (561 men) can't say what comes first, so it doesn't explain why people join",
+    "read_at": "https://doi.org/10.1007/s10508-025-03161-y",
+    "note": "It finds that poor mental health and ideology predict harmful attitudes about twice as strongly as networking does."
+  },
+  {
+    "id": "RU-10-36",
+    "work": "M. S. de Roos and others, 'The Angry Echo Chamber', Journal of Interpersonal Violence 39 (2024)",
+    "edition": "Europe PMC, full text, CC BY",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11462786/fullTextXML",
+    "rights": "open licence",
+    "heading": "Involuntary celibates, or incels, are part of a growing online subculture",
+    "next_heading": "hate crimes, internet and abuse",
+    "quote": "Initially, these aspects of their language increase, but they flatten over time.",
+    "supports": "People arrive angry and already use the vocabulary; the anger still rises at first, then levels off",
+    "read_at": "https://doi.org/10.1177/08862605241239451",
+    "note": "Only heavy users of one forum, over three months. It studies posts, not people."
+  },
+  {
+    "id": "RU-10-37",
+    "work": "D. S. Smith and others, 'A journey in and out of inceldom', The Communication Review 28 (2025)",
+    "edition": "University of St Andrews repository, publisher's PDF, CC BY",
+    "url": "https://research-repository.st-andrews.ac.uk/bitstream/10023/31436/1/Smith_2024_CR_Even-though-involuntary-celibate-inceldom_CC.pdf",
+    "rights": "open licence",
+    "heading": "Incels, or involuntary celibates, represent a sub-section",
+    "next_heading": "Introduction",
+    "quote": "insular online spaces further isolate and radicalize socially inhibited young men",
+    "supports": "Interviews with former members: the forum does add something to what they brought",
+    "read_at": "https://doi.org/10.1080/10714421.2024.2383814",
+    "note": "Nine interviews with volunteers who had left."
+  },
+  {
+    "id": "RU-10-38",
+    "work": "D. S. Smith and others, 'A journey in and out of inceldom', The Communication Review 28 (2025), on leaving",
+    "edition": "University of St Andrews repository, publisher's PDF, CC BY",
+    "url": "https://research-repository.st-andrews.ac.uk/bitstream/10023/31436/1/Smith_2024_CR_Even-though-involuntary-celibate-inceldom_CC.pdf",
+    "rights": "open licence",
+    "heading": "THE COMMUNICATION REVIEW\n\n17",
+    "next_heading": "References",
+    "quote": "Participants described leaving as a gradual process mediated by online resources",
+    "supports": "Leaving is slow; some of the old ideas stay",
+    "read_at": "https://doi.org/10.1080/10714421.2024.2383814"
+  },
+  {
+    "id": "RU-10-39",
+    "work": "A. Speckhard and others, 'Involuntary Celibates' Experiences of and Grievance over Sexual Exclusion', Journal of Strategic Security 14 (2021), abstract",
+    "edition": "University of South Florida, the journal's page",
+    "url": "https://digitalcommons.usf.edu/jss/vol14/iss2/5/",
+    "rights": "copyright",
+    "heading": "Abstract",
+    "next_heading": "The study also finds",
+    "quote": "likely to become more misogynistic through participation on incel web forums",
+    "supports": "Over 250 members asked: most reject violence, but the forum hardens those who already hate women",
+    "read_at": "https://doi.org/10.5038/1944-0472.14.2.1910",
+    "note": "Abstract only. A forum administrator was one of the authors, according to RU-10-35's article."
+  },
+  {
+    "id": "RU-10-40",
+    "work": "Jonathan Stoltz, 'Gettier and Factivity in Indo-Tibetan Epistemology', Philosophical Quarterly 57 (2007), section II",
+    "edition": "University of St. Thomas repository, publisher's PDF, CC BY 4.0",
+    "url": "https://researchonline.stthomas.edu/view/pdfCoverPage?instCode=01CLIC_STTHOMAS&filePid=13439851430003691&download=true",
+    "rights": "copyright",
+    "heading": "II. TIBETAN TYPOLOGIES OF FACTIVE ASSESSMENT",
+    "next_heading": "III. WHAT IS KNOWING?",
+    "quote": "the person acquires a justified true belief in this case",
+    "supports": "The other side: Matilal says that Śrīharṣa's case is a real Gettier case. Stoltz quotes him in order to disagree",
+    "read_at": "https://researchonline.stthomas.edu/esploro/outputs/journalArticle/Gettier-and-Factivity-in-Indo-Tibetan-Epistemology/991015131946403691",
+    "access": "quoted in",
+    "original": {
+      "author": "B. K. Matilal",
+      "work": "Perception: An Essay on Classical Indian Theories of Knowledge",
+      "year": 1986
+    },
+    "note": "The article is CC BY, but these are Matilal's words, from a book in copyright. Stoltz names G. Dreyfus (1997) on the same side."
+  },
+  {
+    "id": "RU-10-41",
+    "work": "Stephen Phillips and Anand Vaidya, “Epistemology in Classical Indian Philosophy”, Stanford Encyclopedia of Philosophy, section 9.1",
+    "edition": "SEP, online version read in December 2026",
+    "url": "https://plato.stanford.edu/entries/epistemology-india/",
+    "rights": "copyright",
+    "heading": "Since\nthe time of Potter’s (1984)",
+    "next_heading": "Shaw (2000) maintains",
+    "quote": "classical Indian philosophy does not concern\nitself with the justified true belief analysis",
+    "supports": "A second sceptic besides Stoltz: Potter, 1984",
+    "access": "reported in",
+    "original": {
+      "author": "Karl Potter",
+      "work": "“Does Indian Epistemology Concern Justified True Belief?”",
+      "year": 1984
+    },
+    "note": "The encyclopedia's summary, not Potter's words."
   }
 ]

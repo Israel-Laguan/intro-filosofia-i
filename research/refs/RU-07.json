@@ -374,5 +374,69 @@
     "quote": "we Muslims should believe that rational investigation is not contrary to Law, for truth cannot contradict truth, but verifies it and bears testimony to it",
     "supports": "The line of RU-07-15 in English",
     "note": "Added after the raw answer was saved. Public domain in the United States; the translator's date of death wasn't checked, so other countries may differ."
+  },
+  {
+    "id": "RU-07-32",
+    "work": "Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford, 2021), publisher's abstract",
+    "edition": "Crossref record 10.1093/oso/9780190886325.001.0001",
+    "url": "https://api.crossref.org/works/10.1093/oso/9780190886325.001.0001",
+    "rights": "copyright",
+    "heading": "This is a comprehensive study",
+    "next_heading": "\"type\":\"edited-book\"",
+    "quote": "Muslim theologians picked up the discourse of philosophy in Islam",
+    "supports": "Philosophy went on after al-Ghazālī: theologians also wrote books of philosophy, not only theology",
+    "read_at": "https://doi.org/10.1093/oso/9780190886325.001.0001",
+    "note": "Abstract only. It goes further than the older view, that philosophy was absorbed into theology."
+  },
+  {
+    "id": "RU-07-33",
+    "work": "Fancy, Verification and Utility in the Arabic Commentaries on the Canon of Medicine, Journal of the History of Medicine and Allied Sciences 75 (2020), abstract",
+    "edition": "Crossref record 10.1093/jhmas/jraa038",
+    "url": "https://api.crossref.org/works/10.1093/jhmas/jraa038",
+    "rights": "copyright",
+    "heading": "Although over two dozen Arabic commentaries",
+    "next_heading": "\"type\":\"journal-article\"",
+    "quote": "verification led Ibn al-Nafis to challenge and modify several facets of medical theory",
+    "supports": "Medicine in the thirteenth century: a commentary that corrects the book it explains",
+    "read_at": "https://doi.org/10.1093/jhmas/jraa038",
+    "note": "Abstract only. Ibn al-Nafīs died in 1288."
+  },
+  {
+    "id": "RU-07-34",
+    "work": "El-Rouayheb, The Myth of “The Triumph of Fanaticism” in the Seventeenth-Century Ottoman Empire, Die Welt des Islams 48 (2008), abstract",
+    "edition": "Crossref record 10.1163/157006008x335930",
+    "url": "https://api.crossref.org/works/10.1163/157006008x335930",
+    "rights": "copyright",
+    "heading": "Since Halil",
+    "next_heading": "\"type\":\"journal-article\"",
+    "quote": "there was in fact no decline of interest in the rational sciences",
+    "supports": "Ottoman scholars after 1600: interest in logic and philosophy seems to have grown",
+    "read_at": "https://doi.org/10.1163/157006008X335930",
+    "note": "Abstract only. It names logic, dialectic, philosophy and rational theology, not mathematics or astronomy. RU-07-35 disagrees."
+  },
+  {
+    "id": "RU-07-35",
+    "work": "Küçük, Science without Leisure: Practical Naturalism in Istanbul, 1660–1732 (2019), publisher's summary",
+    "edition": "University of Pittsburgh Press",
+    "url": "https://upittpress.org/books/9780822945802/",
+    "rights": "copyright",
+    "heading": "Science in seventeenth- and eighteenth-century Istanbul",
+    "next_heading": "More Praise",
+    "quote": "scientific texts all but disappeared from the college curriculum",
+    "supports": "Against RU-07-34: in Istanbul theory vanished, and the cause was money, not religion",
+    "note": "Publisher's summary only. Nir Shafir's review (10.18589/oa.1041669) sides with El-Rouayheb on the colleges."
+  },
+  {
+    "id": "RU-07-36",
+    "work": "Solomon, Arabic Science in Decline? Evidence from Counting Manuscripts, master's thesis, University of Chicago (2022), abstract",
+    "edition": "DataCite record 10.6082/4y86w-4nq53",
+    "url": "https://api.datacite.org/dois/10.6082/4y86w-4nq53",
+    "rights": "open licence",
+    "heading": "The question of the decline in Arabic science",
+    "next_heading": "\"descriptionType\":\"Abstract\"",
+    "quote": "The process involved, rather, the acceptance and assimilation of scientific research into the heart of religious, scholastic life.",
+    "supports": "A count of manuscripts that does find a decline from the 11th and 12th centuries, but not a war of religion on science",
+    "read_at": "https://knowledge.uchicago.edu/record/4200",
+    "note": "CC BY. A master's thesis: weaker than a published study."
   }
 ]

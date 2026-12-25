@@ -376,5 +376,29 @@
     "quote": "Now the worst part of the punishment is that he who refuses to rule is liable to be ruled by one who is worse than himself.",
     "supports": "A warning: a line that looks like a false Plato can be a loose version of a real one",
     "note": "Jowett's text has no Stephanus numbers here."
+  },
+  {
+    "id": "RU-09-32",
+    "work": "Stowe and others, Identifying Bias in Machine-generated Text Detection (ACL 2026), section 6.3",
+    "edition": "ACL Anthology, 2026.acl-long.109",
+    "url": "https://aclanthology.org/2026.acl-long.109.pdf",
+    "rights": "open licence",
+    "heading": "Attribute Analysis",
+    "next_heading": "Economic status shows",
+    "quote": "While this general trend aligns with prior research indicating that ELL students are unfairly treated by detection systems, we note that the magnitude of this effect is typically small.",
+    "supports": "16 detectors on about 42,000 school essays in English: most flag learners more often, by a little",
+    "note": "CC BY. A preprint was public on 10 December 2025 (arXiv 2512.09292). The effect is larger for non-White learners. The end marker is the next paragraph, because the next section comes after a page of tables."
+  },
+  {
+    "id": "RU-09-33",
+    "work": "Sukhanov, Fixed by AI, Flagged as AI (preprint, 15 October 2026), abstract",
+    "edition": "The author's page; record 10.5281/zenodo.23400777",
+    "url": "https://dek0rta.github.io/flagged/paper.pdf",
+    "rights": "open licence",
+    "heading": "Abstract.",
+    "next_heading": "1 Introduction",
+    "quote": "On matched essays it does not: 7 of 9 detectors flag English learners significantly less often than native speakers, and none flags them more often. What does trigger false flags is the text itself. Short essays are flagged more often, and so are essays touched by a language model",
+    "supports": "With the same prompts, grade and length, the bias that Liang found disappears or turns round",
+    "note": "CC BY 4.0 in the Zenodo record. Not peer reviewed; the author is a high-school student. Later than early 2026. Open detectors only, in English."
   }
 ]

@@ -74,7 +74,7 @@ determinism · compatibilism · reactive attitudes · akrasia (weakness of will)
 
 ## Findings
 
-Run on 2026-12-24 (Claude Opus 5.6): [raw answer](../../../research/investigations/results/S-05-RU-02-raw.md). IDs point to [`RU-02.json`](../../../research/refs/RU-02.json); the check finds all 30 passages. Nobody has reviewed them yet. **Quoted in another work:** 23, 24. **Only reported:** 11. **No permission stated, so don't print the link:** 08, 10.
+Run on 2026-12-24 (Claude Opus 5.6): [raw answer](../../../research/investigations/results/S-05-RU-02-raw.md). IDs point to [`RU-02.json`](../../../research/refs/RU-02.json); the check finds all 41 passages. Nobody has reviewed them yet. Two more searches on 2026-12-25 used Consensus: 31 to 41 come from checking them. Their text isn't in the repository, because its terms forbid sharing. **Quoted in another work:** 23, 24. **Only reported:** 11. **No permission stated, so don't print the link:** 08, 10.
 
 **What changed**
 
@@ -85,7 +85,12 @@ Run on 2026-12-24 (Claude Opus 5.6): [raw answer](../../../research/investigatio
 - **Frankfurt:** his first contrast is the unwilling addict and the *wanton*. The DOI above is the 1988 reprint; the original is 10.2307/2024717.
 - **Galen Strawson's argument doesn't need determinism** (02-09). P. F. Strawson: 02-08. The British Academy's page seems to offer his lecture free, but it refused the script: open it by hand.
 - **Libet:** the order of events holds on average, but only six studies measured the key gap (02-15, 02-18). Schurger reinterprets the signal; he doesn't refute the timing (02-16, 02-17). Split the fourth question: timing is empirical, meaning is *open*.
+- **Does the signal show the decision? Added:** a 2026 study says no. The build-up is there, but it predicted the movement only from about 100 ms before (02-31, 15 people). People could still stop until about 200 ms before (02-35). The time they report is partly a guess: a late beep moves it (02-34).
+- **Choices that matter: disputed.** With real donations, the signal was absent or much weaker before deliberate choices (02-32, 18 people). With legal cases, it was there (02-33, 24 people). Don't say that it belongs only to trivial choices.
 - **Addiction:** defenders of the disease model no longer require a chronic course (02-20). Half had remitted after about 26, 14, 6 and 5 years for nicotine, alcohol, cannabis and cocaine (02-22, one country, remission and not abstinence). Heyman's own figures differ slightly.
+- **Control, added:** the two sides are closer than they sound. Defenders don't say that an addicted person literally can't do otherwise (02-36). They say that control is impaired (02-19).
+- **How many recover? Never give one number.** That survey, from memory, says most. Studies that followed people for about 17 years say 35% to 54% (02-37).
+- **Without help: about half,** of those who say they got better (US 02-38, UK 02-39). That isn't “half of all addicts”. In one 16-year study, people without help did worse (02-40). Many still use something, but abstinence goes with better lives (02-41). For opioids it is worse: see the raw answer.
 - **III-5:** Quetelet (02-23, 02-24), Buckle (02-25, about suicide: notes only), Ferri against fatalism (02-26), Dostoevsky (02-27), James on hard and soft determinism (02-28).
 - **Fatigue is right:** a crack grows to a critical size, so the last load needn't be bigger (02-30). The order of loads matters.
 

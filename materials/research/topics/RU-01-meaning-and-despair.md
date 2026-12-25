@@ -81,13 +81,16 @@ telic / atelic · absurd · nihilism · hedonism · eudaimonia
 
 ## Findings
 
-Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investigations/results/S-05-RU-01-raw.md) · [23 passages](../../../research/refs/RU-01.json), all found where they say. Nobody has checked the rest of the answer yet. **Quoted in another work:** 04. **No permission stated, so don't print the link:** 03.
+Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investigations/results/S-05-RU-01-raw.md) · [30 passages](../../../research/refs/RU-01.json), all found where they say. Nobody has checked the rest of the answer yet. A second search on 2026-12-25 used Consensus: 24 to 30 come from checking it. Its text isn't in the repository, because its terms forbid sharing. **Quoted in another work:** 04. **No permission stated, so don't print the link:** 03.
 
 **What changes in this unit**
 
 - **Camus:** he gives his answer at the end of “La liberté absurde” and refuses suicide there (RU-01-01), not in the Sisyphus pages. But he studies suicide as a question of logic, not a person in crisis.
 - **WHO:** current media guide 2023 (RU-01-20); stage and screen 2019, which covers fiction (RU-01-18). Neither names novels. Samaritans has a 2020 factsheet for books (RU-01-21). WHO says that a content warning doesn't protect (RU-01-19).
 - **The reading list:** no guide opened covers recommending Camus to somebody in distress. For a teacher, WHO says to talk and to go with the student to professional help (RU-01-22). *Having* a sense of meaning goes with lower risk; *searching* for one doesn't clearly help (RU-01-23).
+- **Books and readers at risk:** no study found tests whole novels or philosophy books about suicide on readers at risk. That is a gap, not a sign that they are safe. The wave of deaths after Goethe's *Werther* isn't proven (RU-01-25). Pupils who read more books of any kind had fewer suicidal thoughts, but that is a correlation (RU-01-24).
+- **What helps, a little:** stories of getting through a crisis, told online or in the media (RU-01-26, -29). Even so, about 1 reader in 6.5 felt worse just afterwards (RU-01-27). Warnings don't soften the reading and raise anxiety beforehand (RU-01-28).
+- **Nihilism:** among 775 students, believing that life has no meaning went with more suicidal thoughts (RU-01-30). It says nothing about reading philosophy, but the clinical reader should see it.
 - **Other texts that touch suicide:** Mill's ch. V, Nozick's machine (his words through the *SEP*, RU-01-04), Nagel's last section, and Schopenhauer's next essay. The clinical reader should see them too.
 - **Frankl:** days in Auschwitz, not years (RU-01-16, -17). Langer and Pytell criticise the account; Batthyány replies to Pytell. English titles: 1959 *From Death-Camp to Existentialism*, then *Man's Search for Meaning* (copyright 1962, printed 1963). The “why” line is Nietzsche's (RU-01-15).
 - **Experience machine:** the status quo explanation is disputed. With equal pleasure, 73 of 81 people chose reality (RU-01-05). The famous 13% is for people told that their real life is a prison. No direct replication found.
@@ -96,4 +99,4 @@ Run on 2026-12-24 with Claude Opus 5.6. [Raw answer](../../../research/investiga
 - **Setiya:** telic and atelic are in his open article of 2014 (RU-01-09).
 - **Added:** Tolstoy, *A Confession*, ch. V (RU-01-14); Schopenhauer (RU-01-13).
 
-**Not opened:** Frankl, Williams, Scheffler, Wolf, Benatar, Feldman, *Midlife*, De Brigard, Weijers. The raw answer says what was read instead.
+**Not opened:** Chen and others 2020 on suicide in books and US suicide rates (10.1016/j.poetic.2020.101441); a 2025 Quebec report on suicide in fiction (INSPQ no. 3701, in French); Frankl, Williams, Scheffler, Wolf, Benatar, Feldman, *Midlife*, De Brigard, Weijers. The raw answer says what was read instead.

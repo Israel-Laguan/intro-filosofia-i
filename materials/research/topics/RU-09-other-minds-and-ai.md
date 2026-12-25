@@ -78,7 +78,7 @@ qualia · functionalism · physicalism / dualism · hard problem
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-09-raw.md) · [passages](../../../research/refs/RU-09.json), 31 of 31 found where they say. Numbers are passage IDs (01 = RU-09-01). Leads, not yet in the registry. **Quoted in another work:** 29. **Only reported:** 11, 14.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-09-raw.md) · [passages](../../../research/refs/RU-09.json), 33 of 33 found where they say. A second search on 2026-12-25 used Consensus: 32 and 33 come from checking it. Its text isn't in the repository, because its terms forbid sharing. Numbers are passage IDs (01 = RU-09-01). Leads, not yet in the registry. **Quoted in another work:** 29. **Only reported:** 11, 14.
 
 **What changed**
 
@@ -87,7 +87,8 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **Searle:** only a machine could think, brains included; no *program* is enough by itself (10). Abstract only.
 - **Illusionist:** use Frankish's essay (13). He denies a private quality, not that anything happens when it hurts.
 - **Elisabeth:** 6/16 May 1643 (05). Descartes does answer (06), and she isn't persuaded (07). Read in French.
-- **Detectors:** Liang holds, but for English, 2023 and 91 essays: 61.3% (20). In **Spanish**, three detectors falsely accused 1, 3 and 7 of 30 (21): this is the source for the report. In Czech, no systematic bias (23), though one later detector still flags 23.1% of Liang's essays (22). Asking several makes a false accusation likelier (24). The best case for them is 25. For people writing Spanish as a *second* language: nothing found.
+- **Detectors:** Liang holds, but for English, 2023 and 91 essays: 61.3% (20). In **Spanish**, three detectors falsely accused 1, 3 and 7 of 30 (21): this is the source for the report. In Czech, no systematic bias (23), though one later detector still flags 23.1% of Liang's essays (22). Asking several makes a false accusation likelier (24). The best case for them is 25. For people writing Spanish as a *second* language: nothing found, in either search.
+- **Are detectors unfair to second-language writers?** Disputed for English. Sixteen detectors mostly flag learners more, but the effect is “typically small” (32). On matched essays, 7 of 9 flag learners *less* (33): a preprint by a high-school student, written with an AI assistant's help. In it, short texts and texts polished by AI are flagged more. Don't write that detectors are simply biased against them.
 - **AI and consciousness:** a 2023 report suggests that no current system is conscious (16); Chalmers gave under about 10% (17); a late 2025 paper offers a method, not a verdict (18); Seth ties consciousness to life (19).
 - **False Plato:** seven lines in the raw answer. Two are loose versions of real passages (31 is one): check the invented line for that.
 - **Added:** Dharmakīrti (14), Zhuangzi's fish (03), Descartes's talking machine (04).

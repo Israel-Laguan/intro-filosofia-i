@@ -73,12 +73,15 @@ aesthetic judgement · disinterested · norm
 
 ## Findings
 
-From the run of 2026-12-24: [raw answer](../../../research/investigations/results/S-05-RU-03-raw.md) · [passages](../../../research/refs/RU-03.json). Still to be checked by a person. **Only reported:** 13.
+From the run of 2026-12-24: [raw answer](../../../research/investigations/results/S-05-RU-03-raw.md) · [passages](../../../research/refs/RU-03.json). Still to be checked by a person. **Only reported:** 13. A second search on 2026-12-25 used Consensus: 28 to 31 come from checking it. Its text isn't in the repository, because its terms forbid sharing.
 
 **In one honest sentence:** the few studies are small and disagree: some people with prosopagnosia judge attractiveness as others do, and some don't.
 
-- **Developmental (Sara's kind, if lifelong).** Le Grand 2006, full text: 5 of 8 did badly on at least one of two attractiveness tasks, 3 on neither (14). Carbon 2010, abstract only: 14 people, ratings like those of controls.
-- **Acquired.** Rezlescu, 4 people: two normal on every attractiveness test, two failed one of three (16). **Added:** Iaria 2008, 8 people and 19 controls: impaired as a group, though four kept some ability (15). Don't add the two kinds together.
+- **Developmental (Sara's kind, if lifelong).** Le Grand 2006, full text: 5 of 8 did badly on at least one of two attractiveness tasks, 3 on neither (14). Carbon 2010, abstract only: 14 people, ratings like those of controls. **Added:** J, one woman against 46, finds the same faces attractive, but she alone likes the less average ones more (28).
+- **Acquired.** Rezlescu, 4 people: two normal on every attractiveness test, two failed one of three (16). **Added:** Iaria 2008, 8 people and 19 controls: impaired as a group, though four kept some ability (15). One more case, PS, rates attractiveness normally (30). Don't add the two kinds together.
+- **Since 2004.** The first report already said that some agree with other people and some stray, and that one person's answers can change (29).
+- **Attraction isn't the same question.** In a survey, 44 people with prosopagnosia said that faces matter less in whom they are attracted to (31). Volunteers, and only a conference abstract: ask the reader with prosopagnosia.
+- **No later test found** of how people with prosopagnosia rate faces, after J in 2019.
 - **How common.** “2–2.5%” is disputed: 0.93% of 3,116 adults with the commonest criteria, 3.08% with mild cases (17).
 - **Nicolás's best evidence.** Averages agree across seven countries (20); men's and women's averages correlate at 0.99. **Against:** two people chosen at random agree on only 48% (18), and private taste is about 40% for faces (19). True of crowds, false of persons.
 - **Hume.** True judges in paragraph 23 (03), Sancho's kinsmen in 15 (02). “Beauty is no quality in things themselves” is a view that he reports and then limits (01). He changes Cervantes's story (05).

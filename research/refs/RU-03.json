@@ -304,5 +304,56 @@
     "quote": "a minimal use of materials enables the flow of forces to be made visible",
     "supports": "A stated reason why some bridges look right, with Billington's three words and a warning that they are not enough",
     "note": "The page holds only the abstract, and nothing but a page number follows it, so there is no end marker."
+  },
+  {
+    "id": "RU-03-28",
+    "work": "Wegrzyn et al., The hidden identity of faces: a case of lifelong prosopagnosia, BMC Psychology 7 (2019)",
+    "edition": "Europe PMC, full text",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6343346/fullTextXML",
+    "rights": "open licence",
+    "heading": "Increasing the averageness of a face normally increases its perceived attractiveness",
+    "next_heading": "Discussion and conclusions",
+    "quote": "J showed a prototypical preference for more average faces when it comes to attractiveness, but was the only person in the group to find less average faces more likable.",
+    "supports": "One woman with lifelong prosopagnosia against 46 women: the same idea of beauty, another idea of whom she likes",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6343346/",
+    "note": "CC BY. A single case and one task, on averaged faces."
+  },
+  {
+    "id": "RU-03-29",
+    "work": "Sadr, Duchaine and Nakayama, The perception of facial attractiveness in prosopagnosia, Journal of Vision 4:8 (2004), abstract",
+    "edition": "Crossref record 10.1167/4.8.914",
+    "url": "https://api.crossref.org/works/10.1167/4.8.914",
+    "rights": "copyright",
+    "heading": "\"abstract\":\"",
+    "next_heading": "\"type\":\"journal-article\"",
+    "quote": "either agreeing well with those of normal subjects or straying quite profoundly",
+    "supports": "The earliest report found: some cases agree with other people and some don't, and one person's answers can change over time",
+    "read_at": "https://doi.org/10.1167/4.8.914",
+    "note": "A conference abstract. It gives no number of people and doesn't say whether they were developmental or acquired cases."
+  },
+  {
+    "id": "RU-03-30",
+    "work": "Quadflieg et al., Normal face-based judgements of social characteristics despite severely impaired holistic face processing, Visual Cognition 20 (2012), abstract",
+    "edition": "UCLouvain repository record",
+    "url": "http://hdl.handle.net/2078.1/138847",
+    "rights": "copyright",
+    "heading": "Initial evidence indicates that face-based judgements",
+    "next_heading": "on social dimensions.Show moreAffiliations",
+    "quote": "PS provided ratings within the normal range for most of the social characteristics probed",
+    "supports": "One acquired case: attractiveness was among the normal ratings; only dominance wasn't",
+    "note": "Abstract only."
+  },
+  {
+    "id": "RU-03-31",
+    "work": "Trnková and Pfaus, What do people with prosopagnosia find sexually attractive?, The Journal of Sexual Medicine 22, supplement 2 (2025), abstract",
+    "edition": "Crossref record 10.1093/jsxmed/qdaf077.181",
+    "url": "https://api.crossref.org/works/10.1093/jsxmed/qdaf077.181",
+    "rights": "copyright",
+    "heading": "<jats:title>Results<",
+    "next_heading": "<jats:title>Conflicts of Interest<",
+    "quote": "those with prosopagnosia downplay physical and facial cues as important factors",
+    "supports": "44 people with prosopagnosia against 93 without: faces count for less in whom they are attracted to",
+    "read_at": "https://doi.org/10.1093/jsxmed/qdaf077.181",
+    "note": "A conference abstract of an online survey. Volunteers from social media, screened by questionnaire only. It asks what matters to them; it doesn't test how they rate faces."
   }
 ]

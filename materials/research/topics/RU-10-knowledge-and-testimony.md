@@ -77,19 +77,20 @@ epistemology · JTB · testimony · epistemic injustice · echo chamber
 
 ## Findings
 
-Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-10-raw.md) · [passages](../../../research/refs/RU-10.json), 34 of 34 found where they say. Numbers are passage IDs (01 = RU-10-01). Leads, not yet in the registry. **Quoted in another work:** 07, 08, 10, 11, 15, 22. **Only reported:** 13, 14.
+Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/results/S-05-RU-10-raw.md) · [passages](../../../research/refs/RU-10.json), 41 of 41 found where they say. Numbers are passage IDs (01 = RU-10-01). Leads, not yet in the registry. **Quoted in another work:** 07, 08, 10, 11, 15, 22, 40. **Only reported:** 13, 14, 41. Two searches on 2026-12-25 used Consensus: 35 to 41 come from checking them. Their text isn't in the repository, because its terms forbid sharing.
 
 **What changed**
 
 - **Russell's clock:** *Human Knowledge*, 1948 (07, second-hand). *Problems* XIII has a different case (06). Both attack “knowledge is true belief”, not JTB. The chapters (II.5 and II.11) are worked out from page numbers: check a copy.
-- **Gettier-style cases before Gettier:** Dharmottara, the mirage (10) and the fire with flies (13); Śrīharṣa, mist taken for smoke (14); Peter of Mantua (11), whose target has no justification condition. Whether they make Gettier's point is disputed: Stoltz says no (12). Write “similar cases”, not “the same argument”.
+- **Gettier-style cases before Gettier:** Dharmottara, the mirage (10) and the fire with flies (13); Śrīharṣa, mist taken for smoke (14); Peter of Mantua (11), whose target has no justification condition. Whether they make Gettier's point is disputed: Stoltz (12) and Potter (41) say no; Matilal says yes of Śrīharṣa (40). Write “similar cases”, not “the same argument”.
 - **Plato:** in the *Theaetetus* the definition is something Theaetetus once heard (02), and it fails (03). *Meno* 98 is nearer: the tie of the cause (05). The road to Larissa is at 97 (04).
 - **JTB as the old orthodoxy:** a legend, says Williamson (17). Zagzebski's recipe (15) works only if the added condition is independent of truth. Hetherington dissents another way (16).
 - **Hume and Reid:** Hume calls testimony necessary to life (19), but its credit comes from experience (18). Reid: children believe first (20, 21). Nyāya had a similar dispute (22).
 - **Fricker:** needs prejudice (23). An honest doubt about a witness isn't testimonial injustice.
 - **Experts:** status is a weak sign (28), and searching online can strengthen a false belief (34).
 - **Echo chambers:** Nguyen's own words are “bubble” and “chamber” (24). 129 studies don't agree (25).
-- **Forums:** no settled account of what draws people in (27). Rumours get support before they are checked (26), but that study is of Twitter.
+- **Forums:** no settled account of what draws people in (27). **Added:** men arrive angry and already know the words, and the anger still rises at first (36). The forum hardens those who already hate women (39) and isolates shy ones further (37, nine interviews). Most reject violence (39). Leaving is slow and partial (38). Rumours get support before they are checked (26), but that study is of Twitter.
+- **Don't write “loneliness causes it” or “the forum causes it”:** the largest survey can't tell what comes first (35), and no study was found that interviews the same people from joining to leaving.
 - **Safety factor:** correct the hook. It covers some uncertainty, not a wrong model or a bad design (33).
 - **Water:** quality changes fast (29), a clean test doesn't prove safety (30), and a series finds more (31). One test can't explain two years of illness. Drinkers can't judge for themselves (32).
 
