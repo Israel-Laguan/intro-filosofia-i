@@ -1,0 +1,34 @@
+# The people of the book and the form of each name. python3 tools/characters.py explains the commands.
+#
+# - id: anna
+#   book_name: Anna          # the form the prose uses
+#   aliases: [Hannah]        # other forms: the lint rejects them outside a gloss
+#   also: []                 # titles and other names that are fine
+#   gloss: Johanna           # beside the first mention in each chapter; empty if none is needed
+# The cast is in materials/characters/. Only the names that lose their accent when typed in a hurry are here.
+people:
+- id: nicolas
+  book_name: Nicolás
+  aliases: [Nicolas]
+  also: []
+  gloss: ''
+- id: andres
+  book_name: Andrés
+  aliases: [Andres]
+  also: []
+  gloss: ''
+- id: lucia
+  book_name: Lucía
+  aliases: [Lucia]
+  also: []
+  gloss: ''
+- id: joaquin
+  book_name: Joaquín
+  aliases: [Joaquin]
+  also: []
+  gloss: ''
+- id: tomas
+  book_name: Tomás
+  aliases: [Tomas]
+  also: []
+  gloss: ''

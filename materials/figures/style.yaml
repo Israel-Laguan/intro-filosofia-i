@@ -1,0 +1,44 @@
+# The one visual system: map.py, timeline.py and diagram.py read this file. Change a colour here and every
+# map, timeline and diagram follows when it is drawn again.
+
+font: Noto Serif          # the book's body face (tools/build/book.latex)
+fallback_fonts: [DejaVu Serif]
+size_pt: {label: 6.0, region: 5.4, sea: 6.0, legend: 5.6, graticule: 4.8, note: 5.6}
+
+colour:
+  land: "#F1EBDD"
+  sea: "#E3ECEF"
+  coast: "#8C8A84"
+  river: "#9FBACB"
+  lake: "#E3ECEF"
+  graticule: "#C9CCCC"
+  ink: "#2B2A28"           # labels, legend text, timeline axis
+  ink_soft: "#6E6B66"      # region and sea names, secondary text
+
+# One colour per volume, used for route lines and event marks. Add a line for each volume.
+volume:
+  I: "#A8432B"
+
+line:
+  stated: {dash: solid, label: "route the source states"}
+  inferred: {dash: dashed, label: "reconstructed or inferred"}
+  reported: {dash: dotted, label: "reported only"}
+route_width_pt: 1.1
+
+# Place markers, by the `reliability` column of the gazetteer. `legendary` places are never plotted.
+reliability:
+  visited: {face: "#2B2A28", edge: "#2B2A28", label: "visited"}
+  likely_visited: {face: "#8C8A84", edge: "#2B2A28", label: "probably visited"}
+  reported_only: {face: "#FFFFFF", edge: "#2B2A28", label: "reported only"}
+  uncertain: {face: "#FFFFFF", edge: "#8C8A84", label: "uncertain"}
+marker_pt: 3.2
+disputed_suffix: "?"
+
+# Timeline event kinds: shape and colour. Rename them to suit the book; map.py doesn't use them,
+# and the self-test of timeline.py needs text, print and map.
+event_kind:
+  text: {shape: circle, colour: "#2B2A28", label: "text"}
+  print: {shape: rectangle, colour: "#1F5A85", label: "printed edition"}
+  map: {shape: diamond, colour: "#B7871F", label: "map"}
+  life: {shape: circle, colour: "#1F5A85", label: "life"}
+  document: {shape: rectangle, colour: "#6E6B66", label: "document"}

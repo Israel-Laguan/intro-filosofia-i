@@ -1,0 +1,8 @@
+extends: existence
+message: "'%s' adds nothing here."
+level: warning
+ignorecase: true
+tokens:
+  - 'in order to'
+  - 'the fact that'
+  - 'at the end of the day'

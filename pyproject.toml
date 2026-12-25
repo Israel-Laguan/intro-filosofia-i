@@ -1,0 +1,20 @@
+[project]
+name = "book"
+version = "0.0.0"
+description = "Build and check the book"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10",
+    "pyyaml>=6",
+    "pytest>=8",
+    "pytest-xdist>=3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "toolchain: tests that invoke pandoc, lualatex, poppler, or chktex",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,94 @@
+# What tools/lint.py enforces in this book: which checks run, word lists and limits. The why is in VOICE-GUIDE.md.
+# These are starting values. Set the limits again after your model chapter: they should describe good pages
+# you have written, not a guess.
+#
+# A pattern is a Python regular expression. Write it in single quotes, with '' for an apostrophe;
+# start it with (?i) to ignore case. Quoted text is never searched, except for scaffolding.
+
+# Checks by kind of file. front-* and back-* files are "frontback"; a chapter whose file name contains a word in
+# `essays` is an "essay"; every other chapter is "narrative". A check that is not listed does not run.
+essays: []
+checks:
+  narrative: [filler, winking, unnamed_country, budgets, asides, quotes, recaps, length, sentence, scaffolding, citations, markers, names,
+              name_policy, captions, headings, cite_keys, epigraph_credit, unkeyed_scholars]
+  essay: [filler, winking, unnamed_country, length, sentence, scaffolding, citations, markers, names, captions, headings, cite_keys,
+          epigraph_credit, unkeyed_scholars]
+  frontback: [filler, winking, unnamed_country, length, scaffolding, citations, markers, names, captions, headings, cite_keys,
+              epigraph_credit, unkeyed_scholars]
+
+# tools/pre-commit always stops a new error of these checks, whatever the baseline allows.
+critical: [winking, unnamed_country, scaffolding, citations, cite_keys, epigraph_credit, unkeyed_scholars]
+
+# Never allowed outside quotation marks. Each entry is a check of its own; {} in the message is the match.
+banned:
+  filler:
+    message: 'filler: “{}”'
+    patterns:
+      - '(?i)\bin this chapter,? (we|I) will\b'
+      - '(?i)\bit is (important|worth) (to note|noting)\b'
+      - '(?i)\b(rich|vibrant) tapestry\b'
+      - '(?i)\bdelv(e|es|ed|ing) into\b'
+  winking:               # materials/README.md, rule 3: Gabriel records a clue and misreads it
+    message: 'the narrator winks: “{}”'
+    patterns:
+      - '(?i)\b(did not|didn[’'']t) (yet|then) (know|realise|understand)\b'
+      - '(?i)\b(did not|didn[’'']t) (know|realise|understand) (it )?(yet|then)\b'
+      - '(?i)\b(would|was to) (only )?later (learn|realise|discover|find out|understand)\b'
+      - '(?i)\blittle did (I|we) know\b'
+
+# Allowed up to `limit` times in a chapter.
+budgets:
+  - message: '“However” ×{n} (> {limit}) at {lines}'
+    limit: 4
+    patterns: ['\bHowever\b']
+attribution:   # "Smith then says": the limit is for each verb
+  limit: 4
+  subjects: ['[Hh]e', '[Ss]he', '[Tt]hey']
+  verbs: [says, explains, adds, insists, notes, tells, describes, mentions, reports, records, claims, remarks,
+          observes, writes, declares, argues]
+
+asides:        # paragraphs that open with a dash
+  words: 80
+  per_chapter: 4
+  exit: '\b(Anyway|[Bb]ack to|[Rr]eturning to)\b'
+quotes:        # marked quotations: *“…”*
+  words: 25
+  per_chapter: 8
+  per_paragraph: 2
+recaps:
+  open: '^(So far|In the (last|previous) chapter)'
+  close: '[Tt]his chapter has'
+length:        # words, [least, most]
+  narrative: [200, 5000]
+  essay: [200, 5000]
+  frontback: [0, 1500]
+  unwritten: warning     # a chapter that is only its headings; make it `error` before the first release
+sentence_words: 25   # average; a warning
+
+# Working notes that must not reach the reader; searched in the whole file, Notes included.
+scaffolding:
+  - '\b(TODO|TBD|FIXME)\b'
+  - '(?i)placeholder'
+  - '(?i)\bas an AI\b'
+  - '◆'                  # proposed, not approved: see plans/idea.md
+  - '\[(verify|verified|specialist)\]'   # tags of research/leads/
+
+notes:
+  stub_words: 6          # a shorter Note gets a warning
+epigraph_credit:
+  forms: ['\((?:c\. )?\d{4}\)|\*\((adapted|tradition)\)\*\s*$']
+  message: 'epigraph credit needs a dated source, such as “Author, Title (1903)”, or *(adapted)* / *(tradition)*'
+
+# Names. The forms are in research/gazetteer.csv, research/registry/characters.yaml and name-keys.csv.
+names:
+  not_places: []         # capitalised words that are not misspelt places
+
+# More checks to switch on when the book needs them:
+#
+# - `verbatim` and `quote_verify`, for a book that retells or quotes a text in research/refs/. They look for copied
+#   sentences, and for quotations that are not in the text.
+#     base_text: {name: Smith, files: [smith.txt], ngram: 7, verbatim_pct: 15}
+# - `tags`, for a tag line such as **[V]** under the title of each chapter in some folders.
+#     tags: {allowed: [V, R], folders: [vol-1/], where: Volume I chapters only}
+# - `openers`, which warns when paragraphs in a row open the same way.
+# - checks of your own: tools/local/README.md

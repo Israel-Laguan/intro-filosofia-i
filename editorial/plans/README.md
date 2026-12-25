@@ -1,0 +1,57 @@
+# Planning board
+
+The one place to see what is decided, what is open, and what is ready to work on.
+
+```mermaid
+flowchart LR
+  I[Idea] --> P[Plan]
+  P -->|open questions| S[Spikes]
+  S -->|dated decision| F[Feedback:<br/>update the plan]
+  F --> T[Tasks]
+  T -->|lint + human read| D[Done]
+  T -.new questions.-> S
+```
+
+1. **Idea.** [`idea.md`](idea.md): what the book is, for whom, and its outline.
+2. **Plan.** Strategy documents in this folder say what we want and why.
+3. **Spikes.** Each question the plan can't answer by assumption gets a short investigation: a prototype, a measurement, some research or a decision. Write it from the [template](templates/spike.md) into `spikes/`.
+4. **Feedback.** Closing a spike updates the plan and the decision log.
+5. **Tasks.** Only then are tasks written, one file per chapter ([template](templates/chapter.md)) or per area that crosses chapters ([template](templates/cross.md)). Until then, those files hold a backlog.
+
+## Spikes
+
+◆ These come from what the notes themselves leave open. None has started.
+
+| ID | Question | Status | Gates |
+|---|---|---|---|
+| S-01 | What does Gabriel sound like? Write one model chapter, then settle the [voice guide](../VOICE-GUIDE.md), which is all ◆ | open | every chapter |
+| S-02 | Which ◆ in [`materials/`](../../materials/README.md) does the author approve, change or drop? The names are provisional too | open | every chapter |
+| S-03 | Does Volume I follow the [course calendar](../../materials/world/course.md#calendar)? The files still have the order of the conversation: Diego speaks first in class but is Chapter I-15 | open | the numbering of Volume I |
+| S-04 | How does the book show its evidence: Notes and marks as the tools have them, or something in Gabriel's own voice? Then set the limits in [`rules.yaml`](../rules.yaml) | open | every chapter |
+| S-05 | Which of the [reading leads](../../research/leads/README.md) hold up? An AI tool wrote them from memory, and the notes don't show that a person has opened any of them | open | any chapter that names a work |
+| S-06 | Who reads the chapters that need somebody with first-hand knowledge? They are tagged `[specialist]` in the leads | open | those chapters |
+| S-07 | Whose name goes on the title page, given that Gabriel's is already in the title? Which licence, and what does the copyright page say about AI? | open | the first release |
+
+## Tasks
+
+| File | What | Status |
+|---|---|---|
+
+## Conventions
+
+- **IDs.** Spikes are `S-01`. Chapters are `I-07`, front matter `I-F1`, back matter `I-B1`. Tasks add a number: `I-07.T3`.
+- **Status.** Spikes go `open → in progress → closed`. Files and tasks go `backlog → ready → in progress → review → done`.
+- **Commits.** One task per commit where practical, with its ID first: `I-07.T3: rewrite the harbour chapter`.
+
+**To close a spike:** write its findings and dated decision, update each plan it names, write the tasks it unblocks, then update this board.
+
+## Decision log
+
+| Date | Decision | From |
+|---|---|---|
+| 2026-12-24 | Three volumes about one course, *Introduction to Philosophy I*, in 2026. Each has its question as a title | the author, [conversation 6 to 8](../../research/investigations/results/conversation/08.md) |
+| 2026-12-24 | English first. The conversation is in Spanish | the author |
+| 2026-12-24 | A public university in an unnamed Latin American country, with a hard entrance exam. The students take engineering and need the credits | the author; [setting](../../materials/world/setting.md) |
+| 2026-12-24 | Mateo's brother studied the same degree and was killed. Mateo failed the entrance exam twice | the author; [Mateo](../../materials/characters/mateo.md) |
+| 2026-12-24 | Each character's notes say what every volume reveals and what is never told | the author; [disclosure](../../materials/story/disclosure.md) |
+| 2026-12-24 | The book moves onto the template | the author |

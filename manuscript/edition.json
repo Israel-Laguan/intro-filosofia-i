@@ -1,6 +1,10 @@
 {
   "version": "0.1.0",
+  "slug": "introduction-to-philosophy-1",
   "title": "Introduction to Philosophy I: Notes from the 2026 course — Gabriel Salcedo",
+  "author": "Israel Antonio Rosales Laguan",
+  "author_url": "https://github.com/Israel-Laguan",
+  "rights": "© 2026 Israel Antonio Rosales Laguan. All rights reserved.",
   "volumes": [
     {
       "id": "vol1",

@@ -1,0 +1,26 @@
+name: Image or tooling
+description: Report a problem with an image, a credit, a check or the build
+title: "[Tooling] "
+labels: ["tooling"]
+body:
+  - type: input
+    id: files
+    attributes:
+      label: Files
+      placeholder: e.g., tools/lint.py or manuscript/assets/maps/A1-overview.svg
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happens, and what should happen?
+      description: Include the command you ran and its output.
+    validations:
+      required: true
+  - type: textarea
+    id: ai
+    attributes:
+      label: AI tools used
+      description: Which tool and model, for what, and what a person checked. Write "none" if none.
+    validations:
+      required: true

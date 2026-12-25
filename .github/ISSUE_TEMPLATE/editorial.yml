@@ -1,0 +1,30 @@
+name: Fact, source or text
+description: Report a factual error, a missing or wrong source, a name, or a passage that could read better
+title: "[Editorial] "
+labels: ["editorial"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Volume, chapter or file
+      placeholder: e.g., manuscript/vol-1/ch-01-example.md (Note 2)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs changing, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources you have opened
+      description: Author, title, year, and a DOI, URL or catalogue record. Wikipedia and unchecked AI citations don't count.
+  - type: textarea
+    id: ai
+    attributes:
+      label: AI tools used
+      description: Which tool and model, for what, and what a person checked. Write "none" if none.
+    validations:
+      required: true
