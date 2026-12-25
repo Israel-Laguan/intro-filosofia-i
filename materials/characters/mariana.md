@@ -11,11 +11,11 @@
 ## Topics
 
 - **The problem:** does the origin of a belief count against it?
-- **Tools:** origin versus justification; the genetic fallacy; testimony; disagreement among equals.
-- **Leads:** al-Ghazālī on children growing up in their parents' religion; Mill on the Londoner who would have been a Buddhist in Peking; today's debunking arguments.
-- **Engineering hook ◆:** Building codes. You follow them before you understand them, and that does not make them wrong.
-- **Hardest objection:** hers. "Why is it that when I agree with my mother I was taught to think that way, but when I agree with you I learned to think for myself?"
-- **Where it stands:** that a belief's origin alone does not refute it is *well established*. What knowing the origin should do to our confidence is *open*.
+- **Tools:** origin versus justification; the genetic fallacy; testimony; disagreement among equals. ◆ Two limits: an origin does count when it is of a kind that tends to produce error (RU-13-07), and whether the other person is an equal can itself be disputed (RU-13-14; RU-13-15, reported).
+- **Leads:** al-Ghazālī on Christian, Jewish and Muslim children growing up in their parents' religion: it starts his search for certainty and refutes no religion (RU-07-10, RU-13-04). Mill, *On Liberty*, ch. II, on the Churchman in London who would have been a Buddhist or a Confucian in Peking: his target is anybody who feels infallible, not religion (RU-13-01, RU-13-02). Today's debunking arguments: White doubts them more than he defends them (RU-13-12), and Elga says that it depends (RU-13-13). ◆ Also Montaigne, who makes the point as a Catholic (RU-13-03); Pascal, who answers it as a believer (RU-13-05); Sidgwick on when origins count (RU-13-07).
+- **Engineering hook ◆:** Building codes. You follow them before you understand them, and that does not make them wrong. A code says what to do, not what is true, so it fits a rule of life better than a creed. Codes are also revised after failures: what would count as a failure here? (RU-13, Findings; no passage.) `[specialist]` engineer.
+- **Hardest objection:** hers. "Why is it that when I agree with my mother I was taught to think that way, but when I agree with you I learned to think for myself?" ◆ The best reply: would that upbringing have given you the belief whether or not it was true (from RU-13-07)? It applies to Gabriel as well (RU-13-08, RU-13-09).
+- **Where it stands:** that a belief's origin alone does not refute it is *well established*. What knowing the origin should do to our confidence is *open* (RU-13-12, RU-13-13). ◆ Whether a free person can choose obedience is *reformulated*: is it the choice that must be free, or the life chosen? And must acting for yourself mean resisting (RU-13-25)?
 - **Goes on to:** II-2, II-10, III-3.
 
 ## Story
@@ -59,6 +59,22 @@
 She takes her parents' religion more seriously than they do.
 - **Clue ◆:** her reading requests are for monastic rules and not for critics of religion, and she speaks of the nuns at her residence as friends. Gabriel files both under "curiosity".
 - **How Gabriel learns:** she asks him for a reference letter, and tells him what it is for.
+
+## From the research ◆
+
+From [RU-13](../research/topics/RU-13-inherited-belief-and-religion.md) and [RU-07](../research/topics/RU-07-transmission-to-1500.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **Feb 17:** Gabriel brings Mill as an argument against her faith, which Mill's line is not (RU-13-01). *Corrections* in Volume I says so. Esteban asks what would count as a failure; she asks it back. Keep Sidgwick's reply for November.
+- **Mar–May:** she borrows Benedict's *Rule* from Gabriel, and it comes back with a pencil mark at ch. 58, on how newcomers are tested and may leave (RU-13-16). He files it under curiosity. Volume I does not say what the chapter is about.
+- **Aug 18 or 25:** if she says that origins never matter, Tomás asks about somebody who was paid to say it. She concedes: some causes tend to error (RU-13-07).
+- **Late October:** Gabriel imagines an escape, and a door that shuts at once. She tells him that there are stages and that a novice may leave (RU-13-18), and that her tradition gives parents no veto unless they truly need her support (RU-13-17). She does not report what was said at home.
+- **Nov 3:** he offers Sidgwick's test (RU-13-07) and it turns on him: somebody taught him, too, that growing up means leaving. He does not win. Mahmood (RU-13-25) can help him later, but she writes about a mosque movement, not nuns.
+- **Do not say of belief:** that the genetic fallacy settles it, or dates from 1934; that al-Ghazālī was first, or refuted religion; that leaving the faith is growing up; that evil disproves God, or is solved (RU-13-23, RU-13-24); that Clifford condemns childhood belief (RU-13-10); "most philosophers". Never quote Field's al-Ghazālī (RU-07-11).
+- **Do not say of her:** that upbringing explains her faith, or that keeping it proves anything. Church law does not show what life in a community is like.
+- **Weak support:** another author's report for RU-13-15 and RU-13-23; an unpublished paper for RU-13-13. Vavova, Schoenfield, Mogensen and Plantinga's book: abstracts only. Not opened: Street, Christensen, Kelly, Alston, Mackie, Rowe, *Politics of Piety*.
+- **Still open, III-3:** al-Ghazālī's children are an ancestor of Gabriel's argument, not of her objection, and he is planned for Feb 17 already. Either III-3 reads on in the same book, where he describes unbelief by imitation (no passage ID yet; needs one and a specialist), or he is saved for III-3, or her ancestor is Pascal (RU-13-05) and moves to III-4.
+- **Still open, the rest:** what the money in "The sums" is, since a debt she cannot repay would bar her (can. 644, on the page of RU-13-18) and hint at what is never disclosed; why a teacher's letter is needed; whether the problem of evil is taught on Nov 3, with Mateo in the room and Bruno that same day.
+- **Who must read it:** `[specialist]` a practising Catholic woman, ideally with experience of religious life, for I-1, late October and II-10; a specialist in Arabic philosophy, for III-3; the clinical psychologist who reads II-10; an engineer, for the hook.
 
 ## Disclosure ◆
 
