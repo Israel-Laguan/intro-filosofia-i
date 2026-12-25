@@ -12,7 +12,7 @@
 
 - **The problem:** if forgiving is a duty, is it still forgiving?
 - **Tools:** forgiving, excusing, forgetting, reconciling; resentment as self-respect; what an apology changes.
-- **Leads:** Butler on resentment; Strawson on reactive attitudes; Murphy and Hampton; Arendt, for whom forgiving undoes the past and promising binds the future.
+- **Leads:** Butler on resentment; P. F. Strawson on reactive attitudes; Murphy and Hampton; Arendt, for whom forgiving undoes the past and promising binds the future.
 - **Engineering hook ◆:** Repairing a failed joint is possible. Declaring that it never failed is falsifying the record.
 - **Hardest objection:** ◆ Bruno's joke, which is not only a joke: "What if she isn't sorry?"
 - **Where it stands:** that forgiving differs from excusing is *well established*. Whether it is ever owed is *open*.

@@ -49,7 +49,7 @@
 | ◆ Feb 17 | Three nearly identical [first pages](../story/assignments.md): Nicolás's, Renata's and his. He sold them the other two | Assumes Diego wrote it and the other two copied |
 | ◆ Feb–Nov | Sells study notes, taken from Camila's and shortened by him | Finds a copy in June and is flattered |
 | Jun 9 | "With all due respect, have you people actually resolved anything?" | The origin of Volume II |
-| Early Sep | Dismantles Bruno's best argument, then looks worried | |
+| Early Sep | Dismantles Bruno's best argument, then looks worried ◆ Could be Bruno's "it ends, so it doesn't matter": Diego spots the hidden premise (RU-01-13), and Bruno drops it without defending it | |
 | ◆ Sep 15 | Has his [sixty points](../world/course.md#the-points). Stops coming | Disappointed; had thought he liked it |
 | ◆ Oct 6–13 | Comes to both ethics classes, for no marks. Best contributions of the block | Asks if he has miscounted |
 | ◆ Nov 12 | Goes before the academic committee and says that several "errors" in Ricardo's report were in his abridged notes, not in Gabriel's classes. Nobody would have found out | Asks him why. He shrugs |

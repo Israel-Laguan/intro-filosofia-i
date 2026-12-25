@@ -43,7 +43,7 @@ Forty-two, narrator of all three volumes. Teaches philosophy to engineering stud
 | Jan | The evaluations. "He could do a podcast for falling asleep" | The experiment |
 | ◆ Feb 3 | They get up and leave while he is talking | He starts counting who stays |
 | Feb–Jun | Teaches. Files each student under a type | He is wrong about most of them |
-| ◆ Feb 17–24 | Twelve of twenty [first pages](../story/assignments.md) are not theirs. He accuses Felipe, wrongly | Changes how he sets work. Learns about the detector error from Ricardo's report on Nov 12 |
+| ◆ Feb 17–24 | Twelve of twenty [first pages](../story/assignments.md) are not theirs. He accuses Felipe, wrongly | Changes how he sets work. Sees the detector error in Ricardo's report on Oct 8 and concedes it before the committee on Nov 12 |
 | May 26 | Mateo says how his brother died | He remembers the example he used in March |
 | Jun | Diego's question | He makes a list of what he does not know |
 | Jul | Reorganises the course | |
@@ -68,6 +68,17 @@ Forty-two, narrator of all three volumes. Teaches philosophy to engineering stud
 | Elena ◆ | Is sentimental | Does the hardest job in the room |
 | Ricardo | Is his disciple | Is his examiner |
 | Bruno | Is maturing | Is going under |
+| Camus ◆ | Sisyphus is cheerful advice and where Camus refuses suicide | Refuses suicide earlier, at the end of "La liberté absurde" (RU-01-01), as a question of logic; the Sisyphus ending is not cheerful (RU-01-02). Corrected in Vol. I's corrections and in III-6 |
+| Frankl ◆ | Spent years in Auschwitz; the "why and how" line is his | Days in Auschwitz, not years (RU-01-16, RU-01-17); the line is Nietzsche's, with "almost" (RU-01-15). Ricardo corrects both in Vol. III |
+| Experience machine ◆ | Proves pleasure isn't everything, and nobody would plug in | A hedonist rejects the quick refutation (RU-01-06) and answers depend on how you ask (RU-01-05, RU-01-31 to -35). Camila shakes it in I-8, he lowers the label in II-7, and Vol. I's *Corrections* says so |
+| Mill ◆ | Gave up on happiness (if he says it in I-8) | Still held happiness is the end of life, but thought you miss it by aiming at it (RU-01-07, RU-01-08). Corrected in Vol. I's *Corrections* if he says it at all |
+| Aristotle ◆ | Says Aristotle proposed the double penalty for the drunk man (I-13) | Aristotle reports it as a lawgiver's practice (*EN* III.5, RU-02-03; *Politics* II.12 gives it to Pittacus, RU-02-07). Corrected in Vol. I's *Corrections* |
+| Strawson ◆ | Treats P. F. Strawson and Galen Strawson as one author (I-13) | Father and son, holding different views (RU-02-08, RU-02-09). Corrected in Vol. III (III-6) |
+| Hume ◆ | Put beauty only in the mind | Reports "no quality in things themselves" and then limits it: beauty is a feeling, but some qualities are fitted to cause it (RU-03-01, RU-03-04). Corrected in Vol. I's *Corrections* and in III-4 |
+| Widdows ◆ | Recommends beauty as a duty (or takes Sara as an example of it) | Describes beauty working as an ethical ideal and duty for many people, not recommending that it should (RU-03-12; Introduction only). Corrected in I-12 or Vol. I's *Corrections* |
+| Sara (Sep 22–29) ◆ | Has rules because she can't see beauty | The few studies are small and disagree: some people with prosopagnosia judge attractiveness as others do and some don't (RU-03-14, RU-03-28, RU-03-29), so they cannot tell him about her. Takes it back by II-9 |
+| First-person authority (Apr 7) ◆ | Prepares it as "you know yourself best", leaving Samuel with something to prove | What others owe a speaker is not the same as who knows best (RU-04-01, RU-04-02). Samuel's question about signatures shifts it in class; the third sense (RU-04-03, abstract only) waits for Vol. III |
+| Hobbes on family duty (Oct) ◆ | Thinks Hobbes settles Samuel's second question | A known fault does not cancel a promise (RU-16-09), but Samuel never signed — obligations shift with whether the bond is a promise, a role (RU-16-27) or a friendship (RU-16-39, reported) |
 
 ## The cost ◆
 

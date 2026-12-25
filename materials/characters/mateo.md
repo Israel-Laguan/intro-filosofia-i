@@ -12,11 +12,11 @@
 ## Topics
 
 - **The problem:** when someone dies, what is the sentence "he does not exist" about?
-- **Tools:** absence of experience versus experience of absence; whom death harms; how we can refer to what is not there; the difference between "he died" and "he was killed".
-- **Leads:** Epicurus and Lucretius; Nagel on death as deprivation; Cholbi on grief.
-- **Engineering hook ◆:** When a structure fails there is a report, a cause and a name. He keeps waiting for the report.
+- **Tools:** absence of experience versus experience of absence; whom death harms; how we can refer to what is not there; the difference between "he died" and "he was killed". ◆ Pegasus never existed and Martín did, so talking about him is a separate problem (RU-05-16, RU-05-17). Epicurus is weakest on "he was killed": for him the evil of injustice lies in the wrongdoer's fear (RU-05-05).
+- **Leads:** Epicurus and Lucretius; Nagel on death as deprivation; Cholbi on grief. ◆ Epicurus did not forbid grief: what he rules out is pitying the dead (RU-05-03, RU-05-04, RU-05-06). Lucretius starts at III.830, with the mirror at 972–975 (RU-05-07 to -09), and is harder on mourners (RU-05-10). Of Nagel only the opening was read (RU-05-13); his reply on symmetry is second-hand, and criticised there (RU-05-15), so use Yehezkel, who is open to read (RU-05-14). For Cholbi use the 2021 article, abstract only: grief is about the lost relationship (RU-05-18). For III-1 only, Zhuangzi, who is moved first and drums later (RU-05-11, RU-05-12).
+- **Engineering hook ◆:** When a structure fails there is a report. It gives a probable cause (RU-05-24). It may name a firm, but it is not made to assign blame (RU-05-25). It can also say that the cause will probably never be known, and why (RU-05-23). He expects a cause and a name, and keeps waiting for the report.
 - **Hardest objection:** his silence. A good distinction can be a way of not answering.
-- **Where it stands:** *open*, and Gabriel says so. Whether his brother is "somewhere" is passed on to II-10 without a promise.
+- **Where it stands:** *open*, and Gabriel says so. Whether his brother is "somewhere" is passed on to II-10 without a promise. ◆ By question: whether death is bad for the one who dies is *open* (RU-05-01, RU-05-14, RU-05-15), and so is whether anything comes after it; how to speak truly about him is *partly resolved* (RU-05-16, RU-05-17); a right way or length to grieve is *reformulated* (RU-05-18, RU-05-22).
 - **Goes on to:** II-5, II-8, II-10, III-1.
 
 ## Why he sat the exam a third time ◆
@@ -40,7 +40,7 @@ So it began as an excuse to get through one particular day. Then term started, a
 - **Believes, wrongly:** that a philosopher might know where Martín is. It is not stupid, and nobody treats it as if it were.
 - **How he talks:** little, and literally. He uses the present tense for his brother and then corrects it. "He likes… he liked."
 
-**The year from his side.** The first day he hears the silence after the surname and knows that these are the people from the stories: Diego who copies, Lucía who is tired, Valentina who gives orders. They do not know what to say, and he does not help them. For weeks he collects things to tell Martín about them. He sits through a class on misfortune, one on forgiveness and one with a comic mugger. After May 26 it is easier, because he no longer has to hold his face still. In Calculus he sits behind an empty chair. He has watched his mother stop laughing at things for a year, so when Bruno's jokes begin to arrive half a second late, he hears it at once.
+**The year from his side.** The first day he hears the silence after the surname and knows that these are the people from the stories: Diego who copies, Lucía who is tired, Valentina who gives orders. They do not know what to say, and he does not help them. For weeks he collects things to tell Martín about them. He sits through a class on misfortune, one on forgiveness, one with a comic mugger, and one quoting Aristotle on dying in wretchedness. After May 26 it is easier, because he no longer has to hold his face still. In Calculus he sits behind an empty chair. He has watched his mother stop laughing at things for a year, so when Bruno's jokes begin to arrive half a second late, he hears it at once.
 
 **Scenes to build**
 
@@ -57,9 +57,9 @@ So it began as an excuse to get through one particular day. Then term started, a
 | Feb 3 | ◆ At "Arango", several second-years look up and then at each other | Notes a popular surname. ◆ Tucks Mateo's sheet towards the bottom of the stack and keeps choosing "easier" questions until May 26 |
 | ◆ Feb 17 | Three lines, his own: he would do it for one day back, and would not care who found out. His [first page](../story/assignments.md) is the shortest | Writes "too brief" on it |
 | Mar 3 | ◆ Nicolás's session: misfortune or injustice? Mateo starts to speak and stops | Moves on; time is short |
-| Mar 24 | ◆ Felipe's session. Gabriel uses a mugger as his example, twice, with a voice | Thinks it is lively |
+| Mar 24 | ◆ Felipe's session. Gabriel uses a mugger ("your money or your life") to illustrate Aristotle's "mixed" acts under threat (RU-02-01), twice, with a comic voice | Thinks it is lively |
 | ◆ May | Valentina's campaign for safe night buses has a banner with Martín's name. Mateo asks her to take it down. She does | Hears there was "a disagreement about a banner" |
-| May 26 | His session. He spends four minutes trying to ask whether his brother is anywhere. Then he says how he died | Closes the book. Remembers the mugger |
+| May 26 | His session. He spends four minutes trying to ask whether his brother is anywhere. Then he says how he died | Closes the book. Remembers the mugger, and Aristotle's line from the week before |
 | Jul | ◆ Gabriel rereads his March notes and leaves them as they are | |
 | Sep 15 | In the metaphysics class, answers someone else's question about names: "You can still be told off by one" | |
 | ◆ Oct | Notices that Bruno has stopped coming to Calculus II, then that he has stopped being funny. Says so | Listens a week late |
@@ -78,6 +78,21 @@ There is no trick. The reader slowly learns what half the room already knew: the
 - The violence is never described. It is ordinary, and that is the horror of it.
 - The killer stays unknown. The book does not speculate about who he was or where he came from.
 - Mateo is not a lesson about violence, and his passing the exam is not a triumph over it.
+
+## From the research ◆
+
+From [RU-05](../research/topics/RU-05-death-absence-and-grief.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **May 26 (I-7), the wrong death:** Gabriel's card answers the fear of one's own death (RU-05-01, RU-05-08). Mateo is asking about somebody else's. Gabriel knows that a brother died, not how.
+- **May 26, the report:** Mateo may say that when something falls there is a report. Nobody corrects him in the room; the Note does (RU-05-23 to -25).
+- **After May 26:** somebody asks Mateo how his parents are, and nobody asks how he is. Gabriel writes it down and misses it. Brothers, sisters and friends are often offered no help (RU-05-32, 24 interviews).
+- **Sep 15 (II-5):** Gabriel reaches for Pegasus (RU-05-16). Ricardo objects that Pegasus was never there to be named (RU-05-17). Mateo's line about names follows, with no gloss.
+- **III-1:** Gabriel rereads Epicurus and corrects himself: the wise man does feel grief (RU-05-03), and little is said about the person wronged (RU-05-05). Volume I's *Corrections* can say the first part sooner.
+- **Do not say:** that a conviction brings peace or that justice doesn't help (studies disagree: RU-05-21, RU-05-27, RU-05-28); "closure", as a fact or as a refuted myth (RU-05-33); any normal length for grief (RU-05-22); five stages (RU-05-19, RU-05-20); that coffee, therapy or no longer asking has healed him. No study explains him.
+- **Thin evidence:** abstracts only, RU-05-18, -20, -22, -31, -33; another author's report, RU-05-15, -19, -27, -28; also second-hand, RU-05-03 and -06. No passage is stored for "harmed or wronged", and "absence of experience" is Gabriel's phrase, not a quotation.
+- **Still open, May 26 and Jun 2:** how near "waiting for the report" may come to saying whether anyone was charged; whether Gabriel says Epicurus aloud; when he says "open", since I-7 ends without its last section; whether Mateo's silence on Jun 2 stays as drafted.
+- **Still open, later:** whether II-8 (Oct 20) discusses an injustice with nobody to answer for it; whether "somewhere" comes up on Nov 3 or waits for Nov 24; whether anyone offers Mateo help.
+- **Who must read it:** `[specialist]` somebody bereaved by violence, or a clinician who works with them: I-7, I-13 and II-5, and also I-8 and I-20, where he is in the room.
 
 ## Disclosure ◆
 

@@ -11,12 +11,12 @@
 ## Topics
 
 - **The problem:** if he could not help it, whom am I angry at?
-- **Tools:** cause, excuse, justification; compulsion versus weakness; responsibility without blame.
-- **Leads:** Aristotle on the drunk man's responsibility; Frankfurt's unwilling addict; Strawson; Pickard on responsibility without blame.
-- **Engineering hook ◆:** Fatigue. A part that breaks under a load it had carried a thousand times. What do you call the last load?
-- **Hardest objection:** ◆ Daniela's, one week after her own session: "Understanding him doesn't oblige you to be fine."
-- **Where it stands:** *partly resolved*. Control comes in degrees and so does responsibility. How to measure either is *open*.
-- **Goes on to:** II-6, II-7, III-5.
+- **Tools:** cause, excuse, justification; compulsion versus weakness; responsibility without blame. ◆ Two kinds of blame: detached and affective. Only the affective kind harms treatment (RU-02-12). Weakness feels remorse and can be cured; settled vice cannot (RU-02-06).
+- **Leads:** Aristotle on the drunk man's responsibility; Frankfurt's unwilling addict; P. F. Strawson on resentment (RU-02-08) and, separately, his son Galen, for whom nobody is ultimately responsible (RU-02-09); Pickard on responsibility without blame. ◆ Aristotle reports the double penalty, he does not propose it (RU-02-03), and his drunk man acts *in* ignorance, not *because of* it (RU-02-02). Frankfurt is known only through another author's report (RU-02-11). Pickard writes about treatment, not families (RU-02-12). Add both sides on addiction: Heyman for choice (RU-02-21), Heilig for disease (RU-02-20, RU-02-36).
+- **Engineering hook ◆:** Fatigue. A part that breaks under a load it had carried a thousand times. What do you call the last load? It need not be bigger than the others: a crack has grown to a critical size (RU-02-30). The comparison stops there. Metal does not heal, choose or apologise. `[specialist]` engineer.
+- **Hardest objection:** ◆ Daniela's, one week after her own session: "Understanding him doesn't oblige you to be fine." ◆ A second one tests his own question: is "cannot" true? Even defenders of the disease model say that control is impaired, not absent (RU-02-19, RU-02-36).
+- **Where it stands:** *partly resolved*. Control comes in degrees and so does responsibility. How to measure either is *open*. ◆ "In degrees" is Pickard's view (RU-02-13, RU-02-14), not a consensus: Galen Strawson rejects the starting point (RU-02-09). No passage covers measuring.
+- **Goes on to:** II-6, II-7, III-5, III-6. ◆ II-6 adds little for him: the brain studies time small movements, not addiction (RU-02-15). For III-5 (1800–1900): Ferri (RU-02-26), Dostoevsky (RU-02-27) and William James on hard and soft determinism (RU-02-28). For III-6 (20th century): separating P. F. and Galen Strawson (RU-02-08, RU-02-09).
 
 ## Story
 
@@ -34,7 +34,7 @@
 **Scenes to build**
 
 - **The corridor** (late February; Gabriel tells it against himself later). "Did you write this, Felipe?" "I don't know."
-- **The notebook** (March; Esteban tells it later). Felipe writes the page on his knee during the bus ride, waking only to copy out a sentence before the stop.
+- **The notebook** (mid-February, Feb 10–17; Esteban tells it in November, after the committee). Felipe writes the page on his knee during the bus ride, waking only to copy out a sentence before the stop.
 
 **By December.** He passes the course and sleeps on the bus a little less.
 
@@ -44,24 +44,38 @@
 | --- | --- | --- |
 | ◆ Late Feb | Writes [his own first page](../story/assignments.md). Gabriel asks him in the corridor whether he did. "I don't know" | Believes a detector. Gives him the lowest pass |
 | Mar 24 | His session. Speaks of his father in the past tense | Assumes the worst |
-| ◆ Apr | His father is alive, and three years sober | Corrects a note |
-| ◆ Sep | It was easier before. A sober father apologises and has to be answered | |
-| Oct 6–13 | Says one sentence in the ethics block that Gabriel uses in every later course | |
-| Nov 12 | Ricardo's report cites the February detector error | Realises he misjudged Felipe's page |
+| ◆ Apr | Felipe himself corrects Gabriel in one brief line: his father is alive, and three years sober | Corrects a note |
+| Oct 6–13 | In the ethics block, says one quiet sentence that stays with Gabriel for years: sobriety is harder, because a sober father apologises and has to be answered | |
+| Nov 12 | Ricardo's report cites the February detector error (first seen Oct 8; conceded before the committee Nov 12); afterwards Esteban tells Gabriel about the bus notebook | Realises he misjudged Felipe's page |
 | Nov 24 | Hands in a brief, careful final sheet | |
 
 ## The surprise
 
 ◆ Sobriety turns out to be the harder part, and the page Gabriel accused him of copying was written on his knee on the bus.
 - **Clue ◆:** in February he says "I don't know" to avoid arguing with an adult; Esteban and Tomás saw him write the page.
-- **How Gabriel learns:** in November, when Ricardo's report flags the detector error.
+- **How Gabriel learns:** in November, when Gabriel concedes Ricardo's detector point before the committee (first seen Oct 8), and Esteban then tells him he saw Felipe write the page on the bus.
+
+## From the research ◆
+
+From [RU-02](../research/topics/RU-02-control-and-free-will.md) and, for detectors only, [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **Mar 24:** Gabriel can read out Aristotle's hard line, that a man who has lost all self-control can no longer be otherwise (RU-02-05). Felipe says nothing. In April Gabriel corrects his note. One sober father does not refute Aristotle, who also calls weakness curable (RU-02-06).
+- **The word "cannot":** somebody may ask "Couldn't, or didn't?" (RU-02-14). Felipe's "I don't know" is honest this time. The class questions the word; nobody rules on his father.
+- **October:** treating someone as a case to be managed leaves out resentment and forgiveness (RU-02-08). That may be why a sober father is harder. It is our reading, for Gabriel's notes. Felipe never explains it.
+- **Without blame:** made for clinicians (RU-02-12). Said to a son, it can sound like an order. Daniela can say so in her own words.
+- **Nov 12:** in one 2025 test, three detectors wrongly accused 1, 3 and 7 of 30 people's texts in Spanish (RU-09-21). Ricardo's question: "How many honest pages does it accuse?" No figures or product names in dialogue.
+- **Gabriel's mistakes:** the double penalty as Aristotle's own idea, and one Strawson instead of two. Volume I's corrections can fix the first, Volume III (III-6) the second.
+- **Do not say of detectors:** that they are simply biased against second-language writers. It is disputed (RU-09-20, RU-09-32, RU-09-33), and not his case. Nor that good writing caused the flag: that prejudice is Gabriel's.
+- **Do not say of addiction:** that most people recover, or that three years means safe. The figures conflict (RU-02-22, RU-02-37, abstracts only). Nor that it is pure choice or pure disease. That sobriety is harder is Felipe's experience, not a finding.
+- **Settled ◆:** the drunk man stays as Aristotle's textbook *EN* III.5 example, never naming what the father was addicted to; Esteban tells Gabriel in November (after Nov 12) that Felipe wrote the February page on the bus; Gabriel sees the detector error in Ricardo's report on Oct 8 and concedes it publicly on Nov 12; Ricardo logged the detector from Gabriel's Feb 24 mention and keeps *"an instrument with no stated margin of error"*; the mugger illustrates Aristotle's "mixed" acts under threat (*EN* III.1, RU-02-01); the notebook scene is dated mid-February (Feb 10–17); "sobriety is harder" sits in October (II-7, Oct 6–13); Felipe himself corrects Gabriel in April; `III-5` covers Ferri, Dostoevsky and William James, while the two-Strawsons correction sits in `III-6`.
+- **Who must read it:** `[specialist]` an adult child of a parent with an addiction, for I-13 and II-7; an addiction clinician, for any claim about control or recovery; an engineer, for fatigue.
 
 ## Disclosure ◆
 
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
-| I | Half asleep; one paragraph too good for the boy Gabriel thinks he is; the past tense; "I don't know" | Mar 24: his father's addiction. Apr: his father is alive and sober |
-| II | — | Sep: that sobriety is harder. Nov 12: the detector error flagged in Ricardo's report |
+| I | Half asleep; one paragraph too good for the boy Gabriel thinks he is; the past tense; "I don't know" | Mar 24: his father's addiction. Apr: his father is alive and sober (Felipe's own brief correction) |
+| II | — | Oct 6–13: that sobriety is harder. Oct 8 / Nov 12: the detector error in Ricardo's report (conceded Nov 12), followed by Esteban telling Gabriel about the bus notebook |
 | III | — | Nothing. He simply finishes the course |
 
 **Never disclosed**

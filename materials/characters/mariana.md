@@ -46,6 +46,7 @@
 | Feb 17 | Defends her upbringing better than he attacks it | She will come round |
 | ◆ Feb 17 | Notes at the top of her [first page](../story/assignments.md) that the machine corrected the spelling | The only one who says so |
 | Mar–May | Asks for reading. Tense with Samuel | They are arguing about religion |
+| ◆ Apr 7 | Objects in Samuel's session; gets half an answer (RU-04-18) and keeps her point that somebody had to teach the child to speak | |
 | May | It was about money: he owed her a month of lunches | Embarrassed |
 | Aug–Sep | Argues with her parents; reads things they have never heard of | It is working |
 | ◆ Sep–Oct | Repeating Calculus I. Stops doing the reading, and apologises for it, which nobody else does | Fears he is losing her to her parents |

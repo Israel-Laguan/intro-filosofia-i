@@ -51,10 +51,11 @@ It starts three years later, in 2029, and keeps 2026 as the reference date for w
 | Joaquín | A dilemma at work on AI systems | III-7 |
 | Valentina | A policy proposal she wants torn apart | III-5 or III-6 |
 | Nicolás | Thanks, for something Gabriel does not remember | III-6, with "What I would have answered Nicolás today" |
-| Samuel | ◆ An invoice for shelving, with a note on the back | A passing mention |
+| Samuel | ◆ An invoice for shelving, with a note on the back | III-3 (philosophical return); passing mention |
 | Bruno | A question at a talk | III-6, unannounced |
 | Six of them | A photograph in a restaurant. ◆ Mariana, Samuel, Esteban, Tomás, Daniela and Isabel, the last two side by side. Elena took it | A discussion of friendship |
 | Mateo | Himself: they still have coffee. ◆ He has stopped asking for the answer | Throughout, briefly |
+| Camila | ◆ A passing mention (what reaches him to be settled in draft) | III-1 |
 | The rest | Nothing, as is normal | |
 
 **Volume III ends** on the first day of a new course: twenty-four students, and one of them asks him what philosophy is for.

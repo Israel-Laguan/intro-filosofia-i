@@ -61,6 +61,12 @@ For him it is not a betrayal. It is the homework.
 - **Clue ◆:** from August he writes down the time as well as the sentence.
 - **How Gabriel learns:** a formal letter.
 
+## From the research ◆
+
+From [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **Volume III bibliography:** Ricardo corrects Gabriel's two Frankl mistakes — Frankl was in Auschwitz for days, not years (RU-01-16, RU-01-17), and the "why and how" line is Nietzsche's, with "almost" (RU-01-15). Keep it in Ricardo's exact, dated register: checking the original text without making a speech about it.
+
 ## Disclosure ◆
 
 | Volume | On the page, unexplained | Said outright |

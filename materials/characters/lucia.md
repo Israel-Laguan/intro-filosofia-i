@@ -14,7 +14,7 @@
 - **Tools:** debt versus gratitude; special obligations; what is required versus what is admirable; who cares for the carer.
 - **Leads:** Jane English on what grown children owe; Confucian filial duty; Kittay and Held on care.
 - **Engineering hook ◆:** Maintenance. Nobody opens a bridge twice, and somebody has to look after it for fifty years.
-- **Hardest objection:** ◆ Samuel's. "And if they don't meet theirs?"
+- **Hardest objection:** ◆ Samuel's. "And if they don't meet theirs?" (Must sound general on Apr 21; she can hand it back to him in October.)
 - **Where it stands:** the model of children as debtors is *widely criticised*. Where the limit falls is *open*.
 - **Goes on to:** II-7, III-1.
 

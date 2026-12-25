@@ -12,11 +12,11 @@
 
 - **The problem:** does something have to last in order to matter?
 - **Tools:** duration, purpose, value, experience; purpose *of* life versus purposes *in* life; what follows from doubt and what does not.
-- **Leads:** Camus; Frankl; Nagel on the absurd; Williams on the tedium of immortality; Scheffler on the afterlife of others.
-- **Engineering hook ◆:** The safety factor. Nobody knows the real load, so you build for more than you expect. You do build.
-- **Hardest objection:** his own: "That's different." "Probably. But I need you to explain what the difference is."
-- **Where it stands:** "it ends, therefore it does not matter" is a *poor inference*. Whether life has a meaning beyond those we give it is *open*.
-- **Goes on to:** II-7, II-12, III-6.
+- **Leads:** Camus; Frankl; Nagel on the absurd; Williams on the tedium of immortality; Scheffler on the afterlife of others. ◆ Start from Nagel (RU-01-03). For the other side, add Schopenhauer: what ends had no value in itself (RU-01-13). Frankl, Williams and Scheffler have not been opened: names only for now.
+- **Engineering hook ◆:** The safety factor. Nobody knows the real load, so you build for more than you expect. You do build. The margin also allows for mistakes in the theory (RU-11-30), but it does not rescue a bad design (RU-10-33, aircraft only).
+- **Hardest objection:** his own: "That's different." "Probably. But I need you to explain what the difference is." ◆ Speaker of the second line is still open (Bruno or Gabriel). Stronger form, in Bruno's quiet register: "You've shown that the argument fails, not that anything matters."
+- **Where it stands:** "it ends, therefore it does not matter" is a *poor inference*. Whether life has a meaning beyond those we give it is *open*. ◆ The first inference fails, but the premise it needs, that only what lasts has value, is disputed, not refuted (RU-01-03, RU-01-13).
+- **Goes on to:** II-7, II-12, III-6. ◆ Also II-10, where the Nov 3 conversation happens.
 
 ## Story
 
@@ -27,7 +27,7 @@
 - **Wants:** company, noise, one more round.
 - **Is afraid of:** the room when he gets back to it.
 - **Believes, wrongly:** that if he stopped being funny, people would leave.
-- **How he talks:** in voices. He finds the joke before the end of your sentence. When it matters he becomes polite, and that is the sign.
+- **How he talks:** fast and rhythmic in Feb–Jun, in voices and callbacks, finding the joke before the end of your sentence ("We're four, come on, we've always been four—don't make it weird."). In Aug–Sep he turns sharper, taking arguments apart on request, then by late September his jokes arrive half a second late and he repeats old stories from home (Sara hears the change in his voice; Mateo hears the timing). By Oct–Nov he goes sparse and unnervingly polite ("Honestly, professor…") — that is the sign. When pressed on an argument he gives it up without defending it, and on Nov 3 he needs only the spare line he has ("That's for bridges, professor."), never an explanation of why a bridge is different from a life.
 
 **The year from his side.** *Written from the outside on purpose. The writer should know how it looks and not claim to know why.* Until June he is what he seems, and it is real: he truly likes them all, and he likes Gabriel. The skeleton is affectionate. From August he is praised for something new. He can take any argument apart, and people bring him theirs, and nobody asks what he does with the pieces. The comedy night had a date and a poster. He lets the date go by. He still rings home from the stairs with the week's story, and Sara notices that he has told it before. He stops going to the subjects where someone would ask, and then to the ones where nobody would.
 
@@ -35,7 +35,7 @@
 
 - **The group** (February; Nicolás tells it). "We're four. We've always been four." He met them a minute ago.
 - **The poster** (October; Gabriel). It is still up by the canteen, with last month's date. Gabriel thinks that somebody ought to take it down.
-- **Sunday's match** (Nov 3; Gabriel). They talk about football for forty minutes. Then Gabriel walks with him to the student support office and sits outside.
+- **Sunday's match** (Nov 3; Gabriel). Bruno stays quiet and polite, answers the safety factor with only "That's for bridges, professor.", and Gabriel drops the argument. They talk about football for forty minutes. Then Gabriel walks with him to the student support office and sits outside.
 
 **By December.** He is coming to class. He makes one joke, a small one, and nobody laughs too much.
 
@@ -62,6 +62,21 @@ The clue is that there is no clue, only a change Gabriel admires. Philosophy may
 - No single conversation cures him. Help outside the classroom is part of the story, not a footnote.
 - The book does not decide whether the course harmed him. Gabriel has to live with not knowing.
 - No detail of methods, no romanticising, no dramatic reveal. Have the chapter read by someone with clinical experience before publishing.
+
+## From the research ◆
+
+From [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **June 2:** Gabriel can turn the argument round. If the far future makes today not matter, the far future does not matter today either (RU-01-03). It fits his brisk, joke-making Volume I voice and wins the laugh, so he thinks the question is settled. (Open story question: Jun 2 is one week after May 26, with Mateo in the room.)
+- **Early September:** the argument Diego takes apart could be this one. He finds the hidden premise (RU-01-13), and Bruno drops the argument flatly without defending it. Gabriel records Diego's worried look without explaining it.
+- **Nov 3:** Bruno keeps "That's for bridges, professor." spare without explaining the bridge/life distinction. Going with him matters more than winning the argument. WHO tells school staff to refer a distressed student in person (RU-01-22, from 2000, for schools). Gabriel does not know the guide. He just goes.
+- **Gabriel's mistakes:** in June he may offer Sisyphus as cheerful advice. In fact Camus refuses suicide earlier in the essay (RU-01-01), and the ending is not cheerful (RU-01-02). Corrected in Volume I's corrections and in III-6.
+- **Frankl:** he was in Auschwitz for days, not years (RU-01-16, RU-01-17). The "why and how" line is Nietzsche's, with "almost" (RU-01-15). Ricardo can correct both in Volume III.
+- **Do not say:** that a text cures, or that he should look for a purpose. Having a sense of meaning goes with lower risk; searching for one does not clearly help (RU-01-23).
+- **Do not explain him:** the study of nihilism in students (RU-01-30, abstract only) is for the clinical reader, never for a scene. In III-6, Gabriel rereads Camus (RU-01-01, RU-01-02) and corrects himself plainly in Volume III's sober voice; keep Bruno's question at the talk in his returned, funny register and away from Camus.
+- **Do not promise safety:** a content warning does not make a scene safe (RU-01-19).
+- **Still open:** whether Gabriel recommends any reading (no guide we opened covers giving Camus to somebody in distress), the speaker of "I need you to explain what the difference is", when the safety factor first appears, the course label, any reader helpline note, and Mateo's reaction on Jun 2.
+- **Who must read it:** `[specialist]` a clinical psychologist, before II-10 is drafted: every scene with him, and any reading list. An engineer, for the safety factor.
 
 ## Disclosure ◆
 

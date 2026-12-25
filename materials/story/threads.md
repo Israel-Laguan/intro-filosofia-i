@@ -27,7 +27,7 @@ He was in first year in 2025 and was killed on his way home. His classmates are 
 1. February: they recognise the surname (Valentina, Lucía and Diego were his [study group](groups.md#the-surveying-crew)) and say nothing. Gabriel sees the looks.
 2. March: the class discusses misfortune, forgiveness and impulse with him sitting there. Gabriel's example is a mugger.
 3. May: Valentina's campaign for safe night buses uses Martín's name. She means well, and he was her friend too. Mateo asks her to take it down.
-4. May 26: Mateo tells the class. Three earlier sessions look different.
+4. May 26: Mateo tells the class. Four earlier sessions look different (including May 19, where Gabriel quoted Aristotle on dying in wretchedness, RU-01-11).
 5. October 20: one year.
 
 **The question it forces:** who may speak for the dead, and is an injustice still one if nobody is ever found to answer for it?
@@ -93,7 +93,8 @@ They signed up for the easy elective together in December. In January Isabel pul
 4. August: a third of the applications to Valentina's fund open with the same sentence. She has to decide whether that says anything about need.
 5. September: Andrés and Lucía's identical mistake.
 6. October: the false Joaquín.
-7. November 24: eighteen sheets by hand, and he knows them all.
+7. ◆ November 12: Gabriel concedes the detector point from Ricardo's report (first seen Oct 8, logged from Gabriel's Feb 24 mention), and Esteban then tells him Felipe wrote his page on the bus.
+8. November 24: eighteen sheets by hand, and he knows them all.
 
 **The question it forces:** what makes words yours? It is Mariana's question about beliefs, asked about sentences.
 

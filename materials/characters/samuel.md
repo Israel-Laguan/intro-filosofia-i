@@ -11,12 +11,12 @@
 ## Topics
 
 - **The problem:** "who I am" hides several questions: what I feel, how I am classified, what others owe me.
-- **Tools:** first-person authority; social categories; recognition; private identity versus legal identity.
-- **Leads:** Appiah on the ethics of identity; Hacking on "making up people"; Bettcher on first-person authority.
-- **Engineering hook ◆:** Who may sign for a structure? Authority to declare something is not the same as knowing it.
-- **Hardest objection:** Mariana's. If parents have no say in who a child is, what exactly is raising one?
-- **Where it stands:** *reformulated*. Each of the separate questions has better answers than the original did.
-- **His second question (Oct):** "Can I have obligations to someone who deliberately refuses to meet theirs to me?" *Open.*
+- **Tools:** first-person authority, which is more than one idea ◆ (what we owe a speaker is not the same as who knows best, RU-04-01); social categories, made by us and still real (RU-04-08, RU-04-14, RU-04-16); recognition (◆ no passage covers it yet); private identity versus legal identity (a document shows a status and is not the status, RU-04-08).
+- **Leads:** Appiah on identities as "scripts" (*The Ethics of Identity*, ch. 1, RU-04-06); Hacking on "making up people" (two essays, 1986 and 2006; the "looping effect" is from 1995, RU-04-04, RU-04-05); Bettcher on first-person authority, through her own encyclopedia entry (RU-04-01). ◆ Also Austin on signatures (RU-04-07) and, for October, Hobbes (RU-16-09) and Epictetus (RU-16-27, RU-16-28).
+- **Engineering hook ◆:** Who may sign for a structure? Authority to declare something is not the same as knowing it, though a signature also claims competence (RU-04-26, one country's model rules).
+- **Hardest objection:** Mariana's. If parents have no say in who a child is, what exactly is raising one? ◆ The reply: they have a say, and it shrinks as the child gains judgement (RU-04-18). The argument about categories is a separate one (RU-04-14, RU-04-15).
+- **Where it stands:** *reformulated*. Each of the separate questions has better answers than the original did. ◆ Each is still disputed (RU-04-03, abstract only).
+- **His second question (Oct):** "Can I have obligations to someone who deliberately refuses to meet theirs to me?" *Open.* ◆ It changes with the bond: a promise, a role or a friendship (RU-16-09, RU-16-27, RU-16-39).
 - **Goes on to:** II-4, II-5, II-7, III-3.
 
 ## Story
@@ -34,7 +34,7 @@
 
 **Scenes to build**
 
-- **The corridor** (March; Gabriel overhears). "No, sir, the manager is speaking." He talks an unpaid supplier into two more weeks, then goes back in and asks what recognition is.
+- **The corridor** (Apr 7; Gabriel overhears). "No, sir, the manager is speaking." He talks an unpaid supplier into two more weeks, then goes back in and asks what recognition is.
 - **Coins** (May; Mariana tells it, later he does). He pays her back in small change from the till and counts it out loud, so that neither of them can be generous about it.
 - **The contract** (November; he shows Gabriel). His father reads it standing up, at the counter, and asks for the pen.
 
@@ -62,11 +62,27 @@ The father who will not use his name depends on his signature.
 - **Clue ◆:** he answers supplier calls in the corridor as "the manager". Gabriel assumes a part-time job.
 - **How Gabriel learns:** Mariana, annoyed, mentions the money.
 
+## From the research ◆
+
+From [RU-04](../research/topics/RU-04-identity-names-speech-acts.md) and [RU-16](../research/topics/RU-16-why-be-moral-and-family-duty.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **Apr 7, Gabriel's mistake:** he prepares "you know yourself best", which leaves Samuel with something to prove (RU-04-02). Samuel's question about signatures moves it to what others owe him when he says it (RU-04-01). He had also written Samuel's part for him, like one of Appiah's scripts (RU-04-06). The third sense of authority (RU-04-03, abstract only) waits for Volume III.
+- **Apr 7, the class:** Mariana gets half an answer (RU-04-18) and keeps her point: somebody had to teach the child to speak. If a student says "constructed" means "made up", Samuel answers: "Money's made up too. Try not paying." Samuel or Ricardo says where the hook stops: others can inspect a structure. Identity needs no licence.
+- **Sep 8:** Kripke's story starts with parents naming a baby (RU-04-10, through a handout). Gabriel begins it, sees Samuel and changes to a bridge. "The manager" is the better example: a signature ties written words to whoever acts (RU-04-07; don't print its link).
+- **Oct 6–13:** a known fault does not cancel a promise (RU-16-09); a role does not depend on how well the other plays it (RU-16-27); between friends, "owe" may be the wrong word (RU-16-39, reported). Gabriel thinks Hobbes settles it. Samuel: "I never signed." Lucía can hand him back his line from Apr 21, which must sound general in April. No general answer was found.
+- **November:** his father's signature approves a document with Samuel's name on it (RU-04-19). It does not say why. Kant's honest shopkeeper, used in October, makes the same point (RU-16-11). Gabriel concludes nothing.
+- **The contract:** signing in the name he uses is plausible (RU-04-19, RU-04-20). Set forms and registries may ask for more (RU-04-21, RU-04-23). These are examples, not a general rule.
+- **Do not say of names:** Frege's two names for one star, applied to him; Kripke as proof that the first name is the true one; Confucius (RU-04-24) as support for chosen names; Hermogenes (RU-04-25) as Plato's verdict; Boethius (RU-04-12) as a view about chosen identity.
+- **Do not say of him:** that he was allowed to sign as the manager (nothing covers it); Epictetus as advice, since the same passage tells a son to bear blows (RU-16-27); anything from the studies of young carers (RU-16-47 to RU-16-54); that trans lives are a modern invention, or that old societies had our categories (RU-04-17).
+- **Not covered:** recognition as respect, family businesses, unpaid work for a parent. **Not opened:** Bettcher 2009, Hacking 1986, Searle 1995, Kripke's book, Stock's *Material Girls* and her 2022 article.
+- **Still open:** whether the argument about categories is held with him in the room (II-5); how the contract avoids the former name; "double" of what; whether the share ties him to the shop's debts.
+- **Who must read it:** `[specialist]` a trans man, every chapter in which Samuel speaks; a lawyer, for the contract and the share; an engineer, for the hook.
+
 ## Disclosure ◆
 
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
-| I | Supplier calls in the corridor as "the manager" | Apr 7: that he is trans, plainly, in his own words, as something already known and not as a reveal. May: the shop and the debt |
+| I | Supplier calls in the corridor as "the manager" | Apr 7: that he is trans, plainly, in his own words, as something already known and not as a reveal. May: the shop, the debt, and that his father will not use his name |
 | II | A job offer he mentions as if it were bad news | Oct: his second question. Nov: the partnership contract, in his own name, signed by his father without comment |
 | III | — | An invoice with a note on the back. In the photograph of six |
 

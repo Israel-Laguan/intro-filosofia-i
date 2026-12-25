@@ -49,7 +49,7 @@
 | ◆ Sep 29 | Last class. Tells nobody he is leaving | Notes that he shook hands |
 | Early Oct | Gone: an international scholarship | Finds out from the registrar |
 | ◆ Oct 1–13 | Keeps answering in the group chat, wittier than usual (for two weeks, during the exam crunch) | Hears he is "in great form" |
-| ◆ Oct 13 | [Sara](sara.md) says that is not Joaquín. It was a model trained on his own messages | The class is furious, then unsure at what; Gabriel hears it and brushes it off as a mind-block footnote while drafting his defence |
+| ◆ Oct 13 | [Sara](sara.md) says that is not Joaquín; the others open the chat and check. It was a model trained on his own messages | The class is furious, then unsure at what; Gabriel hears it and brushes it off as a mind-block footnote while drafting his defence |
 | ◆ Nov | Writes to apologise. The class argues over whether he wrote it | |
 
 ## The surprise

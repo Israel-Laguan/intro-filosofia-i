@@ -46,12 +46,12 @@ Tension follows a curve: a slow upward slope in Volume I, a quieter dip in Augus
 | Mar 3–10 | Andrés's paid preparation | Mateo starts to speak and stops |
 | Mar 17 | Daniela was betrayed by a friend | The lease (first time); Sara passes Gabriel in the supermarket without greeting him |
 | Mar 24 | Felipe's father | The mugger; Sara calls Nicolás by another name after his haircut |
-| Apr 7 | Samuel, in his own words; Felipe's father is alive and sober | "The manager" |
+| Apr 7 | Samuel, in his own words; Felipe's father is alive and sober (Felipe's own brief correction) | "The manager" |
 | Apr 14 | | The glowing note about Ricardo |
 | Apr 21 | Nicolás has a girlfriend | "Someone"; Lucía describes her mother's day |
 | Apr 28 | | Elena's underlined word |
 | May 5 | Elena asked to leave the class | Sara's rules; Nicolás's outburst; Renata's sketches |
-| May 12 | Samuel's debt and the shop | The lease (second time); Daniela goes out |
+| May 12 | Samuel's debt, the shop, and that his father will not use his name | The lease (second time); Daniela goes out |
 | May 19 | | Gabriel has not handed in a sheet |
 | May 26 | **Martín was killed** | |
 | Jun 2 | | Bruno's skeleton drawing |
@@ -73,7 +73,7 @@ May 26 is the only heavy revelation of Volume I. Nothing else may compete with i
 | II-8 | Valentina's criteria (Oct 20); **Mariana's community** (late Oct) | The second-years sit near Mateo (one year); Mateo warns Gabriel about Bruno |
 | II-9 | Renata's canvases (Oct 27 — kept compact so nothing competes with Bruno); **Andrés and Lucía** (Oct 29) | |
 | II-10 | **Explosion (Nov 3–6):** Mariana's question (Nov 3); **Bruno** (Nov 3); the protest against Valentina (Nov 3–6) | Daniela lends a coat (during the Nov 3–6 rain/protest) |
-| II-11 | **Aftermath (Nov 10–12):** Nov 10 is shell-shocked quiet (abstract maths contrasts with the room — numbers are the only thing that has not broken); Nov 12 is the dry administrative reckoning (**Diego owns up**; the notes were Camila's). Drained exhaustion begins *after* Nov 12 | Isabel at the canteen table |
+| II-11 | **Aftermath (Nov 10–12):** Nov 10 is shell-shocked quiet (abstract maths contrasts with the room — numbers are the only thing that has not broken); Nov 12 is the dry administrative reckoning (**Diego owns up**; the notes were Camila's; after Gabriel concedes the detector error, Esteban tells him Felipe wrote his February page on the bus). Drained exhaustion begins *after* Nov 12 | Isabel at the canteen table |
 | II-12 | **Gabriel's own question** | |
 | Closing | Mateo's notebook | The envelope |
 | December | **Daniela and Isabel** | |
