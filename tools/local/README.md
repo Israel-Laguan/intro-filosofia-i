@@ -11,4 +11,6 @@ def c_no_dragons(doc, ctx):
             yield "warning", line, "is this dragon in the sources?"
 ```
 
+`passages.py` opens the URL of every passage in `research/refs/RU-*.json` and checks that the words are there, in the chapter that the entry names. Run `python3 tools/local/passages.py check`.
+
 Tests for this book's data go in `tests/local/`.

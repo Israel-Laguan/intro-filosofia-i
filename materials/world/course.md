@@ -19,7 +19,7 @@ Gabriel prepares a hundred minutes. He has about fifty-five.
 
 It is the first thing that happens in the story. On February 3, with Gabriel halfway through a sentence, students start standing up and walking out. Nobody apologises, because nobody thinks it is rude.
 
-- ◆ He takes it as a verdict on philosophy. Nineteen students walk out: 8:45 is the next engineering block across campus, the second-years lead the exit to their own lectures, Lucía leaves for her mother, and the nine Civil first-years run for Calculus I behind a locked door. It takes him weeks to learn about the locked door.
+- ◆ He takes it as a verdict on philosophy. Nineteen students walk out: 8:45 is the next engineering block across campus, the second-years lead the exit to their own lectures, Lucía leaves for her mother, and the nine Civil first-years run for Calculus I behind a locked door. Last year's elective ran in an afternoon slot, and his bruised pride stops him from asking why they leave until Feb 24.
 - ◆ The last sheets are handed over in the doorway. Some of the best questions of the year were written standing up.
 - ◆ [Elena](../characters/elena.md) is the only one still seated. Gabriel is grateful and takes her for an ally. She is finishing a sentence.
 
@@ -46,7 +46,7 @@ It is the first thing that happens in the story. On February 3, with Gabriel hal
 
 - **Who drops philosophy for maths:** Nicolás and Tomás, afraid of failing Calculus II; Mariana and Sara, repeating Calculus I and unable to fail it twice. They like the class. That is not the point.
 - **Who does not:** Ricardo, who can do both, and Isabel, whom everyone expected to be the first.
-- **How Gabriel takes it:** hurt in April. In September he asks a student to put the exercise sheet away, looks at it, and cannot do it. From then on the last fifteen minutes are for whatever they need to finish, and he stays in the room.
+- **How Gabriel takes it:** hurt in April — ◆ where his irritation over Calculus sheets under desks collides directly with Elena's request to leave his class (`May 5`), escalating his mid-semester crisis of authority before May 26. In September he asks a student to put the exercise sheet away, looks at it, and cannot do it. From then on the last fifteen minutes are for whatever they need to finish, and he stays in the room.
 - **What it hides:** in October half the class is pale, silent and behind. Bruno looks like one of them.
 
 ## Copying and the machine
@@ -96,7 +96,7 @@ One class a week, on Tuesdays. ◆ That makes sixteen teaching sessions in the f
 | Apr 7 | [Samuel](../characters/samuel.md) | |
 | Apr 14 | [Ricardo](../characters/ricardo.md) | The date of Gabriel's glowing note about him |
 | Apr 21 | [Lucía](../characters/lucia.md) | |
-| Apr 28 | [Joaquín](../characters/joaquin.md) and [Elena](../characters/elena.md) | Whose inner life counts |
+| Apr 28 | [Joaquín](../characters/joaquin.md) and [Elena](../characters/elena.md) | Whose inner life counts — Elena's objection (*"You ask that about people. I get asked it about dogs"*) fuses both sheets into one 55-minute debate ◆ |
 | May 5 | [Sara](../characters/sara.md) and [Renata](../characters/renata.md) | Beauty and art; Nicolás says too much |
 | May 12 | [Isabel](../characters/isabel.md) | Eight weeks after Daniela, on purpose |
 | May 19 | [Camila](../characters/camila.md) | |
@@ -105,6 +105,8 @@ One class a week, on Tuesdays. ◆ That makes sixteen teaching sessions in the f
 | Jun 9 | Closing | Diego: "Have you people actually resolved anything?" |
 
 The manuscript still lists the students in the order of the conversation. Renumber Volume I once this order is approved.
+
+◆ Once S-03 is approved, Volume I opens directly on February 3 (with explicit chapters for Feb 3 and Jun 9, and `Syllabus and Learning Objectives` moved to Back Matter or excerpted briefly inside Feb 3).
 
 ### Second semester (Volume II)
 
@@ -148,6 +150,8 @@ They see each other in other courses, and Gabriel does not. When two students kn
 2. **Preparation notes:** Gabriel alone, with his prejudices and the pages he deletes.
 3. **The conversation:** the class interrupts.
 4. **What was left pending:** what we can say, what we distinguished, what is still disputed, what he would change.
+
+◆ Break this four-beat template deliberately at least three times in Volume I to prevent format fatigue: **Feb 24** (hijacked by the AI-page projection), **Apr 28** (disrupted by the half-empty room and the lettuce-joke misstep), and **May 26** (ends without Beat 4 when Gabriel closes the book).
 
 ## Where an answer can stand
 

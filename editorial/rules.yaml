@@ -9,15 +9,19 @@
 # `essays` is an "essay"; every other chapter is "narrative". A check that is not listed does not run.
 essays: []
 checks:
-  narrative: [filler, winking, unnamed_country, budgets, asides, quotes, recaps, length, sentence, scaffolding, citations, markers, names,
-              name_policy, captions, headings, cite_keys, epigraph_credit, unkeyed_scholars]
-  essay: [filler, winking, unnamed_country, length, sentence, scaffolding, citations, markers, names, captions, headings, cite_keys,
-          epigraph_credit, unkeyed_scholars]
-  frontback: [filler, winking, unnamed_country, length, scaffolding, citations, markers, names, captions, headings, cite_keys,
-              epigraph_credit, unkeyed_scholars]
+  narrative: [filler, winking, winking_hindsight, unnamed_country, british_english, therapy_speak, not_x_but_y,
+              cast_accents_in_dialogue, disclosure, budgets, asides, quotes, recaps, openers, length, sentence,
+              scaffolding, citations, markers, names, name_policy, captions, headings, cite_keys, epigraph_credit,
+              unkeyed_scholars]
+  essay: [filler, winking, winking_hindsight, unnamed_country, british_english, therapy_speak, not_x_but_y,
+          cast_accents_in_dialogue, length, sentence, scaffolding, citations, markers, names, captions, headings,
+          cite_keys, epigraph_credit, unkeyed_scholars]
+  frontback: [filler, winking, unnamed_country, british_english, therapy_speak, cast_accents_in_dialogue, length,
+              scaffolding, citations, markers, names, captions, headings, cite_keys, epigraph_credit, unkeyed_scholars]
 
 # tools/pre-commit always stops a new error of these checks, whatever the baseline allows.
-critical: [winking, unnamed_country, scaffolding, citations, cite_keys, epigraph_credit, unkeyed_scholars]
+critical: [winking, unnamed_country, british_english, therapy_speak, cast_accents_in_dialogue, disclosure,
+           scaffolding, citations, cite_keys, epigraph_credit, unkeyed_scholars]
 
 # Never allowed outside quotation marks. Each entry is a check of its own; {} in the message is the match.
 banned:
@@ -35,6 +39,14 @@ banned:
       - '(?i)\b(did not|didn[’'']t) (know|realise|understand) (it )?(yet|then)\b'
       - '(?i)\b(would|was to) (only )?later (learn|realise|discover|find out|understand)\b'
       - '(?i)\blittle did (I|we) know\b'
+      - '(?i)\b(had no idea|if only I had known|had I known)\b'
+      - '(?i)\b(weeks|months|years) later,? I (would|realised|learned|understood|found out)\b'
+      - '(?i)\bit would be (weeks|months) before\b'
+      - '(?i)\b(unbeknownst|for the last time)\b'
+  therapy_speak:
+    message: 'therapy language: “{}”'
+    patterns:
+      - '(?i)\b(hold(?:ing)? space|safe space|unresolved (grief|trauma)|emotional labou?r|unpack(?:ing)? (?:his|her|their|my) (?:grief|trauma|feelings)|gaslight(?:ing|ed)?|self[- ]care)\b'
 
 # Allowed up to `limit` times in a chapter.
 budgets:

@@ -34,7 +34,7 @@ Forty-two, narrator of all three volumes. Teaches philosophy to engineering stud
 - **Two calendars** (December). He lays October's diary beside the attendance list and reads across.
 - **The student card** (Volume III). He enrols in a course. He sits near the door, sees the lecturer look up when someone leaves, and stays.
 
-**By December.** He files nineteen sheets, since Nicolás kept his, and adds one of his own.
+**By December.** He files nineteen sheets (◆ the seventeen returned on Nov 24 plus Renata's and Joaquín's unreturned Feb 3 originals), since Nicolás kept his, and adds one of his own.
 
 ## Arc
 

@@ -65,7 +65,7 @@ Who studies with whom is in [the study groups](../story/groups.md).
 | Pair | Bond | Who knows |
 | --- | --- | --- |
 | Mariana and Samuel | Become close friends; he owed her money | The class |
-| Esteban and Tomás | Friends since childhood ◆ | Nobody asks until October |
+| Esteban and Tomás | Friends since childhood ◆ | Nobody asks until late September |
 | Daniela and Isabel | Broken best friends ◆ | Nobody in the class; Gabriel in December |
 | Andrés and Lucía | A couple ◆ | Only Isabel, until October 29 |
 | Andrés and Valentina | Friends; everyone assumes more | Everyone, wrongly |
@@ -89,4 +89,4 @@ Who studies with whom is in [the study groups](../story/groups.md).
 
 ## Overdone if we are not careful
 
-Nearly everyone has something hidden, which is a lot for one classroom. The conversation asked that some of them simply finish the course. If it feels crowded in draft, cut in this order: Felipe's story, Camila's mediocre paper, Lucía's mother. Nothing else depends on those three.
+Nearly everyone has something hidden, which is a lot for one classroom. The conversation asked that some of them simply finish the course. If it feels crowded in draft, cut in this order: Felipe's broader backstory (◆ keep the February detector error, since Ricardo's Nov 12 committee win depends on it), Camila's mediocre paper, Lucía's mother. Nothing else depends on those three.
