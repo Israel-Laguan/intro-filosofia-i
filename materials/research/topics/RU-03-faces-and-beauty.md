@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-12** | `ch-12-sara` | session of May 5 | Sara's session, shared with Renata; Nicolás's outburst |
+| **I-15** | `ch-15-sara` | session of May 5 | Sara's session, shared with Renata; Nicolás's outburst |
 | **II-6** | Philosophy of mind | Sep 22, 29 | Sara says that she can't recognise faces (Sep 22) |
 | **II-9** | Aesthetics | Oct 27 | taste and beauty norms |
 | **III-4** | Volume III | 1500–1800 | Hume and Kant on taste |
@@ -56,7 +56,7 @@ Two bridges with the same load and cost, and one looks right. Ask whether engine
 
 ## Verification and specialist flags
 
-- `[specialist]` A person with prosopagnosia reads I-12, II-6 and the Oct 13 scene.
+- `[specialist]` A person with prosopagnosia reads I-15, II-6 and the Oct 13 scene.
 - Don't write that Sara can't judge beauty. The evidence that turned up in a search is small and mixed.
 - What she sees in a mirror is never disclosed. Gabriel must not explain it from an article.
 

@@ -20,14 +20,14 @@ flowchart LR
 
 ## Spikes
 
-◆ These come from what the notes themselves leave open. None has started.
+◆ These come from what the notes themselves leave open.
 
 | ID | Question | Status | Gates |
 |---|---|---|---|
-| S-01 | What does Gabriel sound like? Write one model chapter, then settle the [voice guide](../VOICE-GUIDE.md), which is all ◆ | open | every chapter |
-| S-02 | Which ◆ in [`materials/`](../../materials/README.md) does the author approve, change or drop? The names are provisional too | open | every chapter |
-| S-03 | Does Volume I follow the [course calendar](../../materials/world/course.md#calendar)? The files still have the order of the conversation: Diego speaks first in class but is Chapter I-15 | open | the numbering of Volume I |
-| S-04 | How does the book show its evidence: Notes and marks as the tools have them, or something in Gabriel's own voice? Then set the limits in [`rules.yaml`](../rules.yaml) | open | every chapter |
+| S-01 | What does Gabriel sound like? Write one model chapter, then settle the [voice guide](../VOICE-GUIDE.md), which is all ◆. The model is I-19 (Mateo); the guide settles once a person has read it and II-1 for voice | in progress | every chapter |
+| S-02 | Which ◆ in [`materials/`](../../materials/README.md) does the author approve, change or drop? All approved, 2026-12-26 | closed | every chapter |
+| S-03 | Does Volume I follow the [course calendar](../../materials/world/course.md#calendar)? Yes, since 2026-12-26: see the decision log | closed | the numbering of Volume I |
+| S-04 | How does the book show its evidence: Notes and marks as the tools have them, or something in Gabriel's own voice? Notes with five marks: see the decision log. The limits in [`rules.yaml`](../rules.yaml) stay as they are | closed | every chapter |
 | S-05 | Which of the [reading leads](../../research/leads/README.md) hold up? An AI tool wrote them from memory, and the notes don't show that a person has opened any of them | open | any chapter that names a work |
 | S-06 | Who reads the chapters that need somebody with first-hand knowledge? They are tagged `[specialist]` in the leads | open | those chapters |
 | S-07 | Whose name goes on the title page, given that Gabriel's is already in the title? Which licence, and what does the copyright page say about AI? | open | the first release |
@@ -36,6 +36,12 @@ flowchart LR
 
 | File | What | Status |
 |---|---|---|
+| [II-01](tasks/chapters/II-01-logic.md) | II-1, Logic: the pilot for Volume II | review |
+| [II-02](tasks/chapters/II-02-epistemology.md) | II-2, Epistemology | review |
+| [II-03](tasks/chapters/II-03-philosophy-of-science.md) | II-3, Philosophy of science | review |
+| [II-04](tasks/chapters/II-04-philosophy-of-language.md) | II-4, Philosophy of language | review |
+| [II-05](tasks/chapters/II-05-metaphysics.md) | II-5, Metaphysics | review |
+| [II-06](tasks/chapters/II-06-philosophy-of-mind.md) | II-6, Philosophy of mind | review |
 
 ## Conventions
 
@@ -55,3 +61,12 @@ flowchart LR
 | 2026-12-24 | Mateo's brother studied the same degree and was killed. Mateo failed the entrance exam twice | the author; [Mateo](../../materials/characters/mateo.md) |
 | 2026-12-24 | Each character's notes say what every volume reveals and what is never told | the author; [disclosure](../../materials/story/disclosure.md) |
 | 2026-12-24 | The book moves onto the template | the author |
+| 2026-12-26 | Volume I follows the course calendar, with no new chapters: February 3 goes in I-F1 and June 9 in I-B4 | the author; S-03 |
+| 2026-12-26 | In Volume II, August 4 opens II-1; November 24 and December go in II-B5. Front and back matter may run to 4,000 words | the author |
+| 2026-12-26 | Chapters of Volumes II and III run 2,500 to 4,000 words | the author |
+| 2026-12-26 | Notes correct plain slips of fact. Gabriel's errors of judgement or interpretation wait for *Corrections* or Volume III | the author; part of S-04 |
+| 2026-12-26 | Every ◆ in `materials/` is approved as it stood that day. New proposals are marked “◆ new” with a date | the author; S-02 |
+| 2026-12-26 | The model chapter is I-19, Mateo | the author; S-01 |
+| 2026-12-26 | Notes keep the marks ✓ ~ ✗ ◇ ?. ✗ now means that Gabriel got it wrong and the Note puts it right | the author; S-04 |
+| 2026-12-26 | Drafting goes on from II-1 to II-2, II-3 and II-4. This is a go-ahead, not a finished voice read of II-1 | the author |
+| 2026-12-26 | Drafting goes on to II-5 and II-6, on the same terms | the author |

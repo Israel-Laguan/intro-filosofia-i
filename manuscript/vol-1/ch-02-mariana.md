@@ -1,4 +1,4 @@
-# Chapter I-1
+# Chapter I-2
 ## How Do I Know Whether I Really Believe Something or Was Just Taught to Believe It?
 
 ---
@@ -33,7 +33,7 @@ I wrote the date and her question on the board, then turned to the room.
 
 "Start with building codes," I said. "In your first year you follow a code before you understand every derivation behind it. Does that make the code wrong?"
 
-Nobody said yes. From the middle row, Esteban leaned forward with his pen up.
+Nobody said yes. From the back row, Esteban leaned forward with his pen up.
 
 "No, because a code gets tested," he said. "If a beam fails, they rewrite the code. What would count as a failure here?"
 
@@ -51,9 +51,9 @@ I glanced at Mariana, expecting her to push back. Instead she nodded calmly.
 
 I stood with the chalk in my hand. I had prepared two paragraphs explaining Mill's observation and nothing immediately after it.
 
-"Well," I said, "Mill's point is that mere accident decided which tradition you received [1]. Wait—to be fair to him, his target is anybody who feels infallible, not religion alone. He says that someone who knows only their own side of a case knows little of that, and should hear the other side from people who actually believe it."
+"Well," I said, "Mill's point is that mere accident decided which tradition you received [1]. He also says that someone who knows only their own side of a case knows little of that, and should hear the other side from people who actually believe it."
 
-In the second row, Camila tapped her pen twice against her desk. "Two things: first, isn't that just saying where the belief came from doesn't prove it's false? Second, shouldn't it at least lower your confidence if you only hold it because of geography?"
+Two seats along from Mariana, Camila tapped her pen twice against her desk. "Two things: first, isn't that just saying where the belief came from doesn't prove it's false? Second, shouldn't it at least lower your confidence if you only hold it because of geography?"
 
 "You have split the problem cleanly," I said. "Hume drew that line back in 1757, between a belief's foundation in reason and its origin in human nature [2]. Showing where a belief came from does not, by itself, refute it. Seven centuries before Mill, al-Ghazālī noticed that Christian, Jewish and Muslim children grow up only in their parents' religion [3]. He did not use that to refute religion; it started his search for certainty. Montaigne made a similar observation as a Catholic, warning against belief held only by custom [4]."
 
@@ -97,7 +97,7 @@ Next Tuesday belonged to Esteban and Tomás, who wanted to know whom we can trus
 
 ## Notes
 
-[1] ✗ My preparation notes treated Mill's line as an argument against inherited religion. In *On Liberty* (1859), ch. II, Mill attacks confidence in one's own infallibility: *“the same causes which make him a Churchman in London, would have made him a Buddhist or a Confucian in Pekin”*, and adds that *“He who knows only his own side of the case, knows little of that”* [@mill1859liberty].
+[1] ✓ John Stuart Mill, *On Liberty* (1859), ch. II: *“the same causes which make him a Churchman in London, would have made him a Buddhist or a Confucian in Pekin”*, and, later in the chapter, *“He who knows only his own side of the case, knows little of that”* [@mill1859liberty].
 
 [2] ✓ David Hume separates *“that concerning its foundation in reason, and that concerning its origin in human nature”* in the Introduction to *The Natural History of Religion* (1757) [@hume1757natural].
 

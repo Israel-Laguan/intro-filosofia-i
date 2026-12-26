@@ -531,5 +531,31 @@
   "quote": "reached on 7 May 2026 and entered into force on 27 July 2026",
   "supports": "A law on AI, changed in 2026",
   "note": "A living page: it may change. One region's law only."
+ },
+ {
+  "id": "RU-18-43",
+  "work": "PhilPapers Survey 2020: foundations of mathematics",
+  "heading": "\"environmental_ethics\"",
+  "next_heading": "\"hard_problem_of_consciousness\"",
+  "quote": "\"logicism\": 11.8, \"structuralism\": 21.2",
+  "supports": "11.8% accept or lean towards logicism; no view has a majority",
+  "note": "The authors' own page refused an automated visit on 2026-12-26: compare the figures there",
+  "edition": "Results as an open data file (CC BY-NC 4.0)",
+  "url": "https://huggingface.co/datasets/gmpj/philpapers-survey-2020/raw/main/philpapers-survey-2020.json",
+  "rights": "open licence",
+  "read_at": "https://survey2020.philpeople.org/survey/results/all"
+ },
+ {
+  "id": "RU-18-44",
+  "work": "PhilPapers Survey 2020: logic",
+  "heading": "\"knowledge\"",
+  "next_heading": "\"metaontology\"",
+  "quote": "\"classical\": 53.6, \"non_classical\": 26.4",
+  "supports": "53.6% accept or lean towards classical logic",
+  "note": "The authors' own page refused an automated visit on 2026-12-26: compare the figures there",
+  "edition": "Results as an open data file (CC BY-NC 4.0)",
+  "url": "https://huggingface.co/datasets/gmpj/philpapers-survey-2020/raw/main/philpapers-survey-2020.json",
+  "rights": "open licence",
+  "read_at": "https://survey2020.philpeople.org/survey/results/all"
  }
 ]

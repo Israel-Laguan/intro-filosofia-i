@@ -1,4 +1,4 @@
-# Chapter I-8
+# Chapter I-18
 ## How Can I Know Whether I Am Wasting My Life?
 
 ---
@@ -117,7 +117,7 @@ At the bottom of the class pile waited Mateo's question for next Tuesday.
 
 [1] ✓ Robert Nozick introduces the experience machine in *Anarchy, State, and Utopia* (1974). I have not opened Nozick's book; his shortened reasons (*“We want to do certain things … we want to be a certain way”*) are quoted here via Roger Crisp [@crisp_wellbeing, sec. 4.1].
 
-[2] ✗ My May 19 confidence — and the *well established* label I wrote on the board — overstates the case. As Crisp notes, a hedonist objects to dismissing the view on a quick run-through [@crisp_wellbeing, sec. 4.1]. Empirical studies also shift with how the question is worded [@coskerrowland2017experience; @buscicchi_experience, secs. 10–11]: Felipe De Brigard's scenarios, Dan Weijers's wording, and Frank Hindriks and Igor Douven's pill variant are reported in those two sources rather than opened directly. *Partly resolved* is the fairer label.
+[2] ? A hedonist objects to dismissing the view on a quick run-through, as Roger Crisp notes [@crisp_wellbeing, sec. 4.1].
 
 [3] ✓ Aristotle rejects amusement as the end of life in *Nicomachean Ethics* X.6 (numbered Book X, ch. V in D. P. Chase's translation) [@aristotle_ne_chase].
 
