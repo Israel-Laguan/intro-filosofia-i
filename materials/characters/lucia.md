@@ -70,10 +70,10 @@ From [RU-16](../research/topics/RU-16-why-be-moral-and-family-duty.md). Proposal
 - **Apr 21, the lunch:** he reads that food without reverence is not enough (RU-16-20). She says how her mother likes her lunch, and he hears devotion. In September her brother makes it perfectly well; nobody connects the two. The line compares carers to dogs and horses, and the Chinese has a second reading: `[specialist]` Sinologist and carer first.
 - **Oct 6, optional:** a father has stolen a sheep; should his son report him? Confucius says that each conceals the other's misconduct (RU-16-21). Valentina asks whose sheep it was. No gloss: nothing is out until Oct 29.
 - **September:** the research adds nothing about being needed. Leave the scene as it is.
-- **Notes in I-6:** filial duty includes telling parents they are wrong (RU-16-19, RU-16-24), though Mencius warns against it (RU-16-22). Care ethics is not ethics for women (RU-16-41).
+- **Notes in I-12:** filial duty includes telling parents they are wrong (RU-16-19, RU-16-24), though Mencius warns against it (RU-16-22). Care ethics is not ethics for women (RU-16-41).
 - **Do not say:** that caring ruined her life or made her stronger; anything about her from the studies of young carers (RU-16-47 to RU-16-54); 76.2% as care for parents (RU-16-44); Epictetus as advice, since he tells a son to bear blows (RU-16-27); that her omission was or wasn't a lie.
 - **Weak support:** another author's report, RU-16-39, -40; abstracts, RU-16-50 to -54; an interview, RU-16-42. Not opened: English, Keller, Kittay's and Held's books.
-- **Who must read it:** `[specialist]` somebody who has cared for a parent since their teens, I-6 and II-7; a Sinologist, for the *Analects* and Mencius.
+- **Who must read it:** `[specialist]` somebody who has cared for a parent since their teens, I-12 and II-7; a Sinologist, for the *Analects* and Mencius.
 
 ## Disclosure ◆
 

@@ -15,7 +15,8 @@ Elsewhere: the [voice guide](../editorial/VOICE-GUIDE.md) ◆, the [reading lead
 ## What is settled and what is proposed
 
 - **No mark:** it comes from the planning [conversation](../research/investigations/results/conversation/) or from later instructions by the author.
-- **◆:** a new proposal, not yet approved. Change or drop freely.
+- **◆:** it began as a proposal. **The author approved every ◆ in this folder as it stood on 2026-12-26** (S-02), so treat those as settled. The files in `research/topics/` are still leads to check: approval doesn't make a source true.
+- **A proposal made after that date** is marked “◆ new” with its date, and isn't settled until the author says so.
 
 When the conversation contradicts itself, the last message wins.
 

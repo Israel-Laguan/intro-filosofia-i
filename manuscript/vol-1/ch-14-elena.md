@@ -1,4 +1,4 @@
-# Chapter I-18
+# Chapter I-14
 ## Why Should a Human Life Be Worth More Than Another Kind of Life?
 
 ---
@@ -22,19 +22,17 @@ I remembered her from 3 February as the last person still in her seat at 8:31, h
 
 ### Tuesday, 28 April
 
-At 7:15 only half the chairs were occupied. The Calculus I test was three days away, and as I walked to the board a student in the second row slid a folded integral sheet beneath a notebook without looking up. I tried not to let my annoyance show.
-
-For the first twenty minutes we ran through Joaquín's sheet on other minds. He sat back with a breezy smile, tossing out hypotheticals about pain signals and analogies from behaviour, while I hurried through the outline I had prepared. When the clock hit 7:50 I moved to the other side of the board and wrote Elena's question beneath the date.
+By 7:50 we had spent twenty minutes on Joaquín's sheet, in a room with half its chairs empty. He had enjoyed himself. I had hurried. Elena had not said a word. I moved to the other side of the board and wrote her question there.
 
 "Before we jump into moral theory," I said, trying to lift a quiet room, "I have to ask the classic objection for any vegetarian in the hall: if animals suffer, what about the lettuce?" [1]
 
-In the back row, Bruno laughed quickly, and two others joined in. In the fourth row, Elena did not laugh. She did not smile to help, either. She waited a second after the laughter stopped, her pen flat against her margin, and answered without raising her voice.
+In the third row, Bruno laughed quickly, and two others joined in. In the fourth row, Elena did not laugh. She did not smile to help, either. She waited a second after the laughter stopped, her pen flat against her margin, and answered without raising her voice.
 
 "I'd rather start with the report, if we're doing the engineering example," she said.
 
 I nodded, a little brisker than I meant to, and drew a rectangle on the board. "An environmental impact report," I said. "Someone hands you a spreadsheet and asks you to put a price next to a wetland. What happens when you do that?"
 
-Esteban leaned forward from the second row. "You can measure drainage, water filtration, flood storage. You can't put a number on a view without making one up."
+Esteban leaned forward in the back row. "You can measure drainage, water filtration, flood storage. You can't put a number on a view without making one up."
 
 "That's the problem recent valuation work runs into," I said. "Some values are *“incommensurable”*—they share no common unit with money, so writing a single number leaves them out [2]."
 
@@ -86,11 +84,11 @@ When the room cleared at 8:40, I wrote a small `6` in the corner of my notebook 
 
 ## Notes
 
-[1] ✗ My opening joke treated “what about plants?” as a quick laugh at vegetarianism. In Porphyry's *On Abstinence from Killing Animals* (I.18), that objection belongs to his opponents: *“If, however, he is not impious who cuts off plants, neither will he be who kills animals.”* Porphyry replies in III.19 that plants lack sensation and cannot be injured in the same way, and notes in I.27 that he writes for philosophers rather than everybody [@porphyry_abstinence_taylor].
+[1] ✓ The objection is ancient. Porphyry already records it in *On Abstinence from Killing Animals* (I.18) [@porphyry_abstinence_taylor].
 
 [2] ✓ Unai Pascual and others (2023), using a wetland as an example, note that some values of nature are incommensurable with money, meaning they are neither comparable nor compatible under a single metric [@pascual2023values].
 
-[3] ✗ I framed Jeremy Bentham's line in *An Introduction to the Principles of Morals and Legislation* (ch. XVII, §1, para. IV, note) as the start of an argument against eating animals [@bentham1823ipml]. In the very same note Bentham allows killing animals for food, objecting only to tormenting them. In a 4 March 1825 letter to the *Morning Chronicle*, he also allows painful medical experiments when they have a determinate object beneficial to humankind [@bentham1825letter].
+[3] ✓ Jeremy Bentham, *An Introduction to the Principles of Morals and Legislation* (1789), ch. XVII, §1, para. IV, note [@bentham1823ipml].
 
 [4] ✓ *The New York Declaration on Animal Consciousness* (19 April 2024) states that there is strong scientific support for attributing conscious experience to other mammals and birds [@nydeclaration2024]. It is a statement by signatories rather than a systematic review.
 

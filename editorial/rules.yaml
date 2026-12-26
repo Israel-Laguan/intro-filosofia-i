@@ -73,7 +73,7 @@ recaps:
 length:        # words, [least, most]
   narrative: [200, 5000]
   essay: [200, 5000]
-  frontback: [0, 1500]
+  frontback: [0, 4000]   # II-B5 holds November 24 and December
   unwritten: warning     # a chapter that is only its headings; make it `error` before the first release
 sentence_words: 25   # average; a warning
 
