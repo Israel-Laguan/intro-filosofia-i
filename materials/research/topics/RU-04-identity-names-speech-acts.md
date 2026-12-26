@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-2** | `ch-02-samuel` | session of Apr 7 | Samuel's session, which Gabriel prepared wrongly |
+| **I-10** | `ch-10-samuel` | session of Apr 7 | Samuel's session, which Gabriel prepared wrongly |
 | **II-4** | Philosophy of language | Sep 8 | signatures, names and what words do; *Ricardo's Dictionary* |
 | **II-5** | Metaphysics | Sep 15 | social kinds |
 | **II-7** | Ethics and metaethics | Oct 6, 13 | Samuel's second question; see [RU-16](RU-16-why-be-moral-and-family-duty.md) |

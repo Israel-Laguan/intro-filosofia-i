@@ -62,7 +62,7 @@
 
 From [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **Apr 28, Mill's gap:** Gabriel prepares Mill as someone who simply assumed. Joaquín finds the gap: "So you see the start and the end, and you make up the middle." Mill says nearly that (RU-09-02). Gabriel reads the page afterwards, and a Note in I-11 corrects him. Elena's line then lands harder.
+- **Apr 28, Mill's gap:** Gabriel prepares Mill as someone who simply assumed. Joaquín finds the gap: "So you see the start and the end, and you make up the middle." Mill says nearly that (RU-09-02). Gabriel reads the page afterwards, and a Note in I-13 corrects him. Elena's line then lands harder.
 - **Sep 22, why he is brilliant:** in April Gabriel says that Turing's test detects a mind. Joaquín: "Technically, he didn't answer the question. He swapped it" (RU-09-08). Gabriel checks. Joaquín says nothing about the chat or about being replaced.
 - **Sep 22 or 29, his wrong belief:** if you can't tell the difference, there isn't one. Its best form is the functionalist's: if the organisation is right, the material does not matter (RU-09, opposing view; no passage). But that is about what goes on inside, not only what shows in a chat. Frankish's view is a different one (RU-09-13). Neither side wins.
 - **Oct 13, seen later:** "nobody could tell" is what he believes. In Turing's game the judge knows there is something to find; here nobody was judging. Ricardo noticed the algebra and explained it away. Sara looked, and saw. This is our reading, not a finding. Sara or Camila says it on Nov 17, or Gabriel in III-7; never Gabriel on Oct 13.

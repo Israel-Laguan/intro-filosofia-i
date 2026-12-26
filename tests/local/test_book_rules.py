@@ -38,7 +38,7 @@ def test_the_trial_page_passes():
     ("It was not a classroom; it was a courtroom.", "not_x_but_y", "vol-1/ch-01-test.md"),
     ("She had prosopagnosia.", "disclosure", "vol-2/ch-05-test.md"),
     ("He filed a nonconformity report.", "disclosure", "vol-2/ch-06-test.md"),
-    ("His brother Martín was killed in a robbery.", "disclosure", "vol-1/ch-03-test.md"),
+    ("His brother Martín was killed in a robbery.", "disclosure", "vol-1/ch-18-test.md"),
     ("I walked Bruno to student support.", "disclosure", "vol-2/ch-09-test.md"),
     ("The Ring of Gyges [verify] comes first.", "scaffolding", "vol-1/ch-01-test.md"),
 ])
