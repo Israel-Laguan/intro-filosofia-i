@@ -1,4 +1,4 @@
-# Chapter I-19
+# Chapter I-11
 ## Are There Truths That Would Hold Even If Nobody Existed?
 
 ---
@@ -84,7 +84,7 @@ At 8:25 the first zips began to close along the rows. Ricardo did not reach for 
 When the room cleared at 8:40, I stood at the board for a moment and bracketed three lines beneath Ricardo's question:
 
 - *Proving results within given axioms and rules* — **demonstrated under stated assumptions**.
-- *Whether 1 counts as a prime* — **a matter of definition** (ours to settle; seven's divisors are not).
+- *Whether 1 counts as a prime* — **reformulated** (a question about our definition, which is ours to settle; seven's divisors are not).
 - *Whether numbers exist independently of minds* — **open** (truth without us and existence of numbers remain separate questions).
 
 Beside the date in my notebook, I wrote `11`.
@@ -105,7 +105,7 @@ Beside the date in my notebook, I wrote `11`.
 
 [5] ✓ In *Republic* VI, 510c, Plato describes mathematicians as treating their starting assumptions as absolute and giving no further account of them [@plato_republic_shorey].
 
-[6] ✗ My 14 April presentation read *Meno* 85d as settling that mathematical truth is recovered from within [@plato_meno_lamb]. Immediately afterwards, at *Meno* 86b, Socrates cautions that he cannot confidently assert most of the points he made in support of his argument [@plato_meno_lamb].
+[6] ✓ Plato, *Meno* 85d [@plato_meno_lamb]: Socrates asks whether the boy will recover the knowledge out of himself without being taught.
 
 [7] ✓ Paraphrased from Gottlob Frege, *Die Grundlagen der Arithmetik* (1884), §§ 26, 57, 61, and 96 [@frege1884grundlagen]. The text consulted is the German first edition; English translations are my own and not quoted verbatim.
 

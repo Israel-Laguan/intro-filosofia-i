@@ -15,7 +15,7 @@
 - **Leads:** Camus; Frankl; Nagel on the absurd; Williams on the tedium of immortality; Scheffler on the afterlife of others. ◆ Start from Nagel (RU-01-03). For the other side, add Schopenhauer: what ends had no value in itself (RU-01-13). Frankl, Williams and Scheffler have not been opened: names only for now.
 - **Engineering hook ◆:** The safety factor. Nobody knows the real load, so you build for more than you expect. You do build. The margin also allows for mistakes in the theory (RU-11-30), but it does not rescue a bad design (RU-10-33, aircraft only).
 - **Hardest objection:** his own: "That's different." "Probably. But I need you to explain what the difference is." ◆ Speaker of the second line is still open (Bruno or Gabriel). Stronger form, in Bruno's quiet register: "You've shown that the argument fails, not that anything matters."
-- **Where it stands:** "it ends, therefore it does not matter" is a *poor inference*. Whether life has a meaning beyond those we give it is *open*. ◆ The first inference fails, but the premise it needs, that only what lasts has value, is disputed, not refuted (RU-01-03, RU-01-13).
+- **Where it stands:** "it ends, therefore it does not matter" is *refuted*, as an inference. Whether life has a meaning beyond those we give it is *open*. ◆ The first inference fails, but the premise it needs, that only what lasts has value, is disputed, not refuted (RU-01-03, RU-01-13).
 - **Goes on to:** II-7, II-12, III-6. ◆ Also II-10, where the Nov 3 conversation happens.
 
 ## Story

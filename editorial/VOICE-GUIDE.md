@@ -105,7 +105,7 @@ Run these 12 questions on every finished chapter:
 <!-- TEST_PASSAGE_START -->
 At 7:00 on Tuesday morning there were five people in the room. I wrote the course title on the board anyway, underlined it twice, and tried not to look at the door.
 
-The door opened every two minutes between 7:15 and 7:30. Wet umbrellas, heavy bags, a milk carton that rolled under a desk and stayed there. When I reached the middle of the register and read out *Arango*, two students in the third row looked up at the same time and glanced across at each other. Nobody said a word. I paused, assumed it was a common surname, and kept reading.
+The door opened every two minutes between 7:15 and 7:30. Wet umbrellas, heavy bags, a milk carton that rolled under a desk and stayed there. When I reached the middle of the register and read out *Arango*, two students in the second row looked up at the same time and glanced across at each other. Nobody said a word. I paused, assumed it was a common surname, and kept reading.
 
 By 7:35 all twenty were seated. I handed out a single sheet of paper to each desk and wrote the prompt beneath the course title: *What question would you like someone to be able to answer for you?*
 

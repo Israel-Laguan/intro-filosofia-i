@@ -10,8 +10,8 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-10** | `ch-10-daniela` | session of Mar 17 | Daniela's session; the lease, first time |
-| **I-16** | `ch-16-isabel` | session of May 12 | Isabel's session, eight weeks later; the lease again |
+| **I-8** | `ch-08-daniela` | session of Mar 17 | Daniela's session; the lease, first time |
+| **I-17** | `ch-17-isabel` | session of May 12 | Isabel's session, eight weeks later; the lease again |
 | **II-5** | Metaphysics | Sep 15 | “let off by *her*” |
 | **II-7** | Ethics and metaethics | Oct 6, 13 | “I've worked it out”, and it is no |
 | **III-1** | Volume III | c. 200–50 BC | the Growing Argument; King Milinda |
