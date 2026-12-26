@@ -57,7 +57,7 @@ Joaquín sat straighter, clearly enjoying himself, and scribbled another short n
 
 "And John Searle's Chinese Room, in 1980, pushed back," I added. "Someone inside a room follows a rulebook to pass out correct answers in a language they don't understand. Searle used that to prove machines cannot think [6]."
 
-From the second row, Esteban cut across. "Okay, source? Because neuroscience maps brain activity to pain every week. Doesn't that settle whether someone's feeling it?"
+From the back row, Esteban cut across. "Okay, source? Because neuroscience maps brain activity to pain every week. Doesn't that settle whether someone's feeling it?"
 
 "It settles part of the problem," I said. "Which brain activity goes with consciousness has been transferred to neuroscience. That doesn't mean the whole puzzle is closed. Thomas Nagel framed the gap by asking what it is like for a bat to experience its world — something objective scans leave out [7]. David Chalmers calls this the hard problem: why is the performance of all those brain functions accompanied by experience at all [8]?"
 
@@ -69,15 +69,9 @@ In the third row, Bruno grinned over his folded arms. "So either you're all real
 
 A few people laughed, and at 7:50 I stepped across to the right side of the board to open Elena's half on animal suffering. We worked through the environmental impact report, Bentham, Singer, Regan, Kant, Williams, and Diamond while the Calculus sheets crept back into view along the edges of the desks.
 
-Near 8:20, Joaquín tilted his chair back again, pleased to tie both halves of the morning together.
+Near 8:20 Joaquín tried to tie both halves of the morning together by asking his own question again, this time about a dog. Elena answered him in two sentences. I copied them down with her sheet, where they belong.
 
-"Technically, though," he said, "if we're talking about whether something suffers, how do we even know another person is conscious, let alone a dog?"
-
-The room paused. In the fourth row, Elena turned slightly in her seat, waited a long beat, and spoke evenly.
-
-"You ask that about people. I get asked it about dogs, and nobody means it as a puzzle."
-
-Nobody answered for several seconds. Joaquín's grin thinned and disappeared, and he looked down at his desk. I thought briefly of Zhuangzi and his friend by the river, arguing over whether you can know the happiness of fish [10] — a doubt that stays a puzzle only while nothing depends on it.
+He did not write anything in his margin. I thought briefly of Zhuangzi and his friend by the river, arguing over whether you can know the happiness of fish [10] — a doubt that stays a puzzle only while nothing depends on it.
 
 Before I could draw a line back to Mill, zips began to close along the front rows. It was 8:25.
 

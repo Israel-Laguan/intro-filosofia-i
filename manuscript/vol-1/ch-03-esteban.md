@@ -77,7 +77,7 @@ Esteban gave a short, reluctant laugh. "All right, source: somebody else."
 
 "That puts you in the same boat as everyone in this room," I said [8]. "The interesting question, as Susan Haack puts it, isn't whether science deserves respect. It's when our deference to science goes too far [9]."
 
-I wiped the right half of the board to hand the morning over to Tomás's safety certificate. At 8:25 the zips began to close along the rows for the locked Calculus I door.
+I wiped the right half of the board to hand the morning over to Tomás's safety certificate.
 
 ### What was left pending
 
@@ -94,7 +94,7 @@ In the margin beside Esteban's name I left a small question mark, and tucked his
 
 ## Notes
 
-[1] ✗ My preparation note assumed that self-refutation ends Esteban's argument. It defeats the claim only as a bare sentence. Rudolf Carnap, as reported by Thomas Uebel, treated his significance criterion as a proposal rather than an empirical claim [@uebel_vienna_circle, sec. 3.6]. James Ladyman defends a stance resting on *“the track record of science compared to other forms of inquiry”* [@ladyman2018scientism, sec. 3].
+[1] ? Whether the slogan can be saved is disputed. James Ladyman defends a stance resting on *“the track record of science compared to other forms of inquiry”* [@ladyman2018scientism, sec. 3].
 
 [2] ✓ In *A Treatise of Human Nature* (1739), 1.3.6.11, David Hume writes: *“We suppose, but are never able to prove, that there must be a resemblance betwixt those objects, of which we have had experience”* [@hume1739treatise]. Neither that section nor the parallel passage in the *Enquiry* uses the word *induction*. In *An Enquiry concerning Human Understanding* (1748), 4.19, he calls the circular defence *“evidently going in a circle, and taking that for granted, which is the very point in question”* [@hume1748enquiry].
 

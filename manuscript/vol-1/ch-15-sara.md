@@ -25,7 +25,7 @@ On Tuesday, 5 May, she shared the morning with Renata, whose sheet on art and co
 
 ### Tuesday, 5 May
 
-At 7:10 Sara was already seated in the front row, phone face down beside her notebook. Two rows back, Elena sat straight and polite, her textbook open to the exact page without a pencil mark in the margin. She nodded once when our eyes met and did not smile.
+At 7:10 Sara was already seated in the front row, phone face down beside her notebook. Three rows back, Elena sat straight and polite, her textbook open to the exact page without a pencil mark in the margin. She nodded once when our eyes met and did not smile.
 
 I wrote Sara's question beneath the date and stepped back from the board.
 
@@ -79,9 +79,9 @@ Nicolás looked down at his desk. He kept half his point, and did not push for t
 
 "Wait," I said, checking the clock. It was 8:10, and Renata's sketches were still waiting. "One more name before we switch. Heather Widdows argues that beauty has become a kind of moral duty — something people are expected to work towards, and she practically recommends treating it as an ethical ideal [10]." I glanced towards the front row, where Sara's phone lay silent beside her wrist.
 
-Renata shifted her chair in the middle row, holding two small charcoal sketches flat against her chest.
+Sara turned her phone over, looked at the time, and turned it back. "Is that it?" she asked. It did not sound rude. She seemed to want to know whether there was more.
 
-"His shoulders are tilted in mine," she said softly, glancing at the board. "That's why it looks wrong." She held both sheets up so the aisle could see. "I brought two. One is mine, and one is a copy. Which one is the work?"
+"For today," I said, and gave the rest of the morning to Renata.
 
 At 8:25, zips began to close along the rows as the Civil first-years watched the clock for Calculus.
 

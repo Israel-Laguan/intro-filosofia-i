@@ -15,6 +15,18 @@
 
 Gabriel prepares a hundred minutes. He has about fifty-five.
 
+## Who sits where
+
+◆ Taken from the drafts of Volume I. People keep their seats, so a change is information: write it down when it happens.
+
+| Row | Who |
+| --- | --- |
+| Front | Mariana, Camila, Sara (on the aisle) |
+| Second | Valentina and Lucía side by side, Diego, Isabel (by the window). All second-years |
+| Third, or “middle” | Andrés, Nicolás beside Bruno, Samuel, Renata, Ricardo (by the window) |
+| Fourth | Joaquín, Elena, Mateo (by the window) |
+| Back | Esteban and Tomás side by side, Felipe in the corner, Daniela two rows from the window |
+
 ## They leave while he is talking
 
 It is the first thing that happens in the story. On February 3, with Gabriel halfway through a sentence, students start standing up and walking out. Nobody apologises, because nobody thinks it is rude.

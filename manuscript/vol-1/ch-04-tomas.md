@@ -40,7 +40,7 @@ I paused. "I drafted them and asked the machine to tidy up the wording."
 
 A ripple of laughter went across the desks. I closed the projector without pretending to be above it. I punished nobody. I told them only that I had asked a question and received twelve answers from someone who was not in the room. From March, I said, short pieces would be written in class by hand, ten lines at a time; for anything longer they could use the machine if they attached the whole conversation and marked where they disagreed with it.
 
-By the time the notebooks settled, we had lost twenty minutes. I wrote *Tomás* and *Esteban* on the board and drew a rectangle beneath them.
+By the time the notebooks settled, we had lost twenty minutes. Esteban's half came first: what science can prove, and five claims that he crossed out one after another. It was almost eight when I wiped the right side of the board and drew a rectangle on it for Tomás.
 
 "A safety certificate," I said. "Someone hands you a stamped sheet saying the water or the concrete passed inspection. What do you ask?"
 
@@ -78,7 +78,7 @@ When I packed my folder that morning, I wrote down where Tomás's question stood
 
 - *Whether we can do without testimony* — **well established** (we cannot).
 - *Whether testimony needs independent support* — **open**.
-- *How a layperson should choose between experts* — **partly resolved** (there are usable signs, though qualifications and track records are often poor ones).
+- *How a layperson should choose between experts* — **partly resolved** (there are usable signs, and none of them is a guarantee).
 - *What to do when experts disagree* — **open**.
 
 I slipped Tomás's blue-ink sheet into the folder beside the attendance list and pulled out Nicolás's sheet for next Tuesday, about luck and the chances people are born with.
@@ -89,12 +89,12 @@ I slipped Tomás's blue-ink sheet into the folder beside the attendance list and
 
 [1] ✓ The World Health Organization's *Guidelines for Drinking-water Quality* (4th ed. with addenda, sec. 4.3.2) notes that *“The more frequently the water is examined for faecal indicator organisms, the more likely it is that contamination will be detected”* [@who_dwq_4ed].
 
-[2] ✗ My preparation notes cast David Hume as the sceptic whom Thomas Reid answers. In *An Enquiry concerning Human Understanding* (1748), sec. X, part I, Hume actually calls reasoning from testimony *“more common, more useful, and even necessary to human life”*, though he grounds its credit in observation of how far reports conform to facts [@hume1748enquiry].
+[2] ✓ David Hume, *An Enquiry concerning Human Understanding* (1748), sec. X, part I, grounds the credit of testimony in our observation of how far reports conform to facts [@hume1748enquiry].
 
 [3] ✓ In *An Inquiry into the Human Mind* (1764), ch. VI, sec. XXIV, Thomas Reid writes that credulity *“is unlimited in children, until they meet with instances of deceit and falsehood”*, and argues that without that initial trust children would be incapable of instruction [@reid1764inquiry].
 
-[4] ✗ My class notes treated credentials and looking a claim up as sufficient for a layperson. Burgman et al. (2011) find that *“qualifications, track records and experience often are poor guides to the performance of scientific experts”* [@burgman2011expert]. Aslett et al. (2024, abstract only) report that online searches to evaluate misinformation can increase its perceived veracity [@aslett2024searches].
+[4] ? How far these signs can be relied on is debated. Mark Burgman and others compared experts' standing with their performance in 2011 [@burgman2011expert].
 
 [5] ? In the abstract to “Echo Chambers and Epistemic Bubbles” (2020), C. Thi Nguyen distinguishes the two by noting that *“in echo chambers, other voices are actively undermined”* [@nguyen2020echo]. In a 2025 preprint reviewing 129 studies, Hartmann et al. report a lack of consensus on how common echo chambers are [@hartmann2025echo].
 
-[6] ✗ Calling *isnād* a simple “chain of custody” oversimplifies classical *ḥadīth* criticism. In Muslim's *Ṣaḥīḥ* Introduction, Ibn al-Mubārak is reported as stressing that without chains of transmission anyone could say anything [@muslim_sahih_intro_ar]. Ibn al-Ṣalāḥ's *Muqaddima* requires five conditions covering the chain, the uprightness and accuracy of the reporters, and the content itself; he adds that calling a report “sound” does not mean certain truth, nor does “not sound” mean proved false [@ibn_al_salah_muqaddima_ar]. Both Arabic Wikisource pages name no edition, so neither is quoted directly here. Historical reliability remains disputed: Joseph Schacht, quoted in Alajmi and El-Sharawy (2010), is deeply sceptical of legal *ḥadīth* [@alajmi2010isnad], whereas Görke, Motzki, and Schoeler (2012) argue that comparing chains and wording together can date some reports earlier than the surviving collections [@gorke2012first].
+[6] ~ In the Introduction to Muslim's *Ṣaḥīḥ*, Ibn al-Mubārak is reported as stressing that without chains of transmission anyone could say anything [@muslim_sahih_intro_ar]. The Arabic page consulted names no edition, so it is not quoted here. The comparison with a chain of custody is mine.

@@ -26,7 +26,7 @@ At 7:09, while only four students were in the room, Mariana stopped beside my de
 
 "I thought I should tell you I wasn't ignoring Samuel last month," she said. "We've been tense about money, not religion. He borrowed a month of lunches from me in mid-March to cover a supplier invoice his father forgot at the hardware shop."
 
-I set my chalk down. I had spent six weeks filing their silence under theology.
+I set my chalk down. I had spent nearly two months filing their silence under theology.
 
 "He paid me back this morning at the canteen table," Mariana went on. "In small change from the till. He counted every coin out loud so neither of us could be generous about it."
 
@@ -82,7 +82,7 @@ Isabel looked down at her open page. She did not restart her sentence this time.
 
 "And Hannah Arendt puts the same point in a single line," I said, glancing towards the clock. "Promising ties down an uncertain future, and *“no one can forgive himself and no one can feel bound by a promise”* made only to themselves [12]. Without somebody else there, the promise has nothing to hold on to."
 
-At 8:25 the zips started to close along the rows for 8:45 Calculus I. Isabel gathered her pages neatly and walked out beside her surveying crew. At 8:40 I checked the attendance sheet and wrote `12` beside the date in my notebook.
+At 8:25 the zips started to close along the rows for 8:45 Calculus I. Isabel gathered her pages neatly and walked out beside her surveying crew. In the doorway Lucía was hunting for her bus card. Andrés, who drives, told her not to hurry: hers left four minutes later now, from the far stop. I made a note of his manners. At 8:40 I checked the attendance sheet and wrote `12` beside the date in my notebook.
 
 ### What was left pending
 

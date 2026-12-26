@@ -40,7 +40,7 @@ In the second row, Lucía glanced at her watch and looked back at the board. She
 
 "I look after my mother," she said. "Before class it's tablets at seven, breakfast on the table, lunch in the fridge with a label on the box so she doesn't mix up the day. At eleven I call from the corridor between lectures to make sure she ate."
 
-The room stayed quiet for a beat. In the third row, Camila shifted in her chair.
+The room stayed quiet for a beat. In the front row, Camila turned round in her chair.
 
 "Wait, and what do you do?" Camila asked.
 

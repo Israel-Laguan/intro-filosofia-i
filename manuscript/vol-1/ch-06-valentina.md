@@ -39,7 +39,7 @@ I had prepared three minutes on courage. Valentina didn't give me thirty seconds
 
 I tapped the sketch of the wall. "One national society published an advisory opinion on almost that exact case [2]. A subconsultant hired only to look at the pavement noticed a defect in a bridge wall. The board said telling the client and keeping the notes was right, leaving a guess out of the final report was right, and following up afterwards was part of the job."
 
-"So nobody gets a medal for saying something," Bruno muttered from the second row. "You just send a polite email and keep the receipt."
+"So nobody gets a medal for saying something," Bruno muttered from the third row. "You just send a polite email and keep the receipt."
 
 "More than silence," I said, "and less than heroism."
 
@@ -57,7 +57,7 @@ I glanced at the clock and brought in the last author on my sheet.
 
 "Martin Luther King, Jr. made a sharp version of that complaint in his *Letter from Birmingham Jail*," I said [5]. "He was frustrated with moderates who preferred quiet over justice — people who stay out of a fight, or tell others to wait, because they say they are too busy or the timing is wrong."
 
-The room stayed quiet for a beat. Then, from the third row, Lucía looked down at her watch and spoke in a voice barely loud enough to reach the desk.
+The room stayed quiet for a beat. Then, from the seat beside Valentina, Lucía looked down at her watch and spoke in a voice barely loud enough to reach the desk.
 
 "Some of us aren't neutral," she said. "We're busy."
 
