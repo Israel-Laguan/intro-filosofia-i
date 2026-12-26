@@ -1,6 +1,6 @@
 # Research units ◆
 
-◆ Everything in this folder is a proposal. It splits the [reading leads](../../../research/leads/README.md) into 18 units, each small enough to research in one run. **All 18 were researched on 2026-12-24**, by AI agents. Every passage was found in the place it claims, and another AI pass read at least 10 of each unit in context. No person has read them yet, nothing is in the registry, and spike S-05 on the [planning board](../../../editorial/plans/README.md) stays open.
+◆ Everything in this folder is a proposal. It splits the [reading leads](../../../research/leads/README.md) into units, each small enough to research in one run. **The first 18 were researched on 2026-12-24 and RU-19 to RU-22 on 2026-12-26**, by AI agents. Every passage was found in the place it claims, and another AI pass read at least 10 of each unit in context. No person has read them yet, nothing is in the registry, and spike S-05 on the [planning board](../../../editorial/plans/README.md) stays open.
 
 This folder is full of spoilers.
 
@@ -28,8 +28,12 @@ Run them in this order. The number is the place in the queue.
 | [RU-16 Why be moral, and debts nobody signed](RU-16-why-be-moral-and-family-duty.md) | Diego, Lucía | I-1, I-12, II-7, II-12, III-1 | The straw-man egoist | checked |
 | [RU-17 Art, copies and forgeries](RU-17-art-copies-forgeries.md) | Renata | I-16, II-9, III-6 | Dickie misread; naming the copy | checked |
 | [RU-18 1500–2026: the missing history, and progress](RU-18-modern-history-and-progress.md) | Ricardo, Gabriel | III-4, III-5, III-6, III-7, III-8, II-12 | Triumph or defeat; hinting at a country | checked |
+| [RU-19 Philosophy of language](RU-19-language.md) | — | II-4 | Grice and Kripke known only through other works; Indian sources need a specialist | checked |
+| [RU-20 Philosophy of mind](RU-20-mind.md) | — | II-6 | Mary as proof of a soul; most modern texts known only through other works | checked |
+| [RU-21 Ethics and metaethics](RU-21-ethics.md) | — | II-7 | Sounding smug towards egoists, relativists or nihilists | checked |
+| [RU-22 Arguments about God](RU-22-god.md) | Mariana, Bruno | II-10 | Clinical safety; believers must recognise their position; claims about the Big Bang | checked |
 
-**Why this order.** RU-01 to RU-05 could hurt a reader or misrepresent real people. RU-06 to RU-08 hold the most dates and technical claims. RU-09 to RU-17 mostly check known texts. RU-18 gathers the others, though its survey part (“How many is most?”) can be run whenever a chapter needs a figure.
+**Why this order.** RU-01 to RU-05 could hurt a reader or misrepresent real people. RU-06 to RU-08 hold the most dates and technical claims. RU-09 to RU-17 mostly check known texts. RU-19 to RU-22 were added later, for gaps in Volume II. RU-18 gathers the others, though its survey part (“How many is most?”) can be run whenever a chapter needs a figure.
 
 **Status** goes `not started → raw saved → checked → in registry`. Change it here and in the unit.
 
@@ -79,6 +83,10 @@ Research it once, in the owner's unit. The others link to it.
 | Porphyry; Darwin on animals | RU-12 | RU-07, RU-18 |
 | Frege: numbers · sense and reference | RU-08 · RU-04 | RU-18 |
 | Survey of philosophers; progress | RU-18 | RU-02, RU-08, RU-10 |
+| Grice, Kripke, speech acts beyond signatures | RU-19 | RU-04 |
+| Descartes on mind and body; Mary; perception | RU-20 | RU-09, RU-18 |
+| Consequentialism, virtue, care; realism and anti-realism | RU-21 | RU-16 |
+| Arguments for and against God, except Anselm and evil (RU-13) | RU-22 | RU-07, RU-13 |
 
 ## Audit of the leads
 
@@ -137,6 +145,9 @@ For spike S-06. **New** means that the leads had no flag.
 | Somebody who has run a student aid fund. **New** | II-8 | RU-14 |
 | Carer since their teens | I-12, II-7 | RU-16 |
 | Painting conservator. **New** | II-9 | RU-17 |
+| Reader of Sanskrit; reader of classical Chinese; reader of Arabic. **New** | II-4, II-6, II-7, II-10 | RU-19 to RU-22 |
+| Metaethicist. **New** | II-7 | RU-21 |
+| Cosmologist. **New** | II-10 | RU-22 |
 | Engineer, for every hook. **New** | all | all |
 
 ## Dictionary terms by unit
@@ -163,6 +174,10 @@ For *Ricardo's Dictionary*. Each unit checks the glosses of its own terms.
 | RU-16 | egoism (two kinds) · moral realism · universalise · filial piety |
 | RU-17 | institutional theory · open concept · autographic / allographic · aura |
 | RU-18 | teleology · analytic / continental · metaphilosophy · historicism |
+| RU-19 | definite description · rigid designator · implicature · illocution · language-game · derivative meaning · jargon |
+| RU-20 | identity theory · behaviourism · multiple realisability · causal closure · epiphenomenon · panpsychism · sense-data |
+| RU-21 | consequentialism · deontology · *prima facie* duty · virtue · care ethics · metaethics · expressivism · error theory · constructivism · moral relativism |
+| RU-22 | contingent / necessary · sufficient reason · kalām · natural theology · fideism · fine-tuning |
 
 ## For the author to decide
 
