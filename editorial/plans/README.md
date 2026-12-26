@@ -36,6 +36,7 @@ flowchart LR
 
 | File | What | Status |
 |---|---|---|
+| [II-01](tasks/chapters/II-01-logic.md) | II-1, Logic: the pilot for Volume II | review |
 
 ## Conventions
 

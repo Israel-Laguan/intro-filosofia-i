@@ -4,7 +4,7 @@ Generated from `manuscript/bibliography.bib` by `tools/sources_index.py`; do not
 
 Status is the comment above each entry: **confirmed** (a record was opened: catalogue, DOI, publisher page or the text), **unconfirmed** (claimed, not checked), **known** (standard work, no record opened). Trust rules: `research/investigations/README.md`. Name → key map: `research/registry/name-keys.csv`.
 
-Totals: confirmed 182 · **182 entries**
+Totals: confirmed 191 · **191 entries**
 
 | Key | Citation | Status | Access | Cited in |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Totals: confirmed 182 · **182 entries**
 | `aristotle_ne_chase` | Aristotle; Chase, D. P. (trans.). n.d.. *Nicomachean Ethics*. | **confirmed** | [link](https://www.gutenberg.org/cache/epub/8438/pg8438.txt) | I-09, I-12, I-18 |
 | `aristotle_ne_ross` | Aristotle; Ross, W. D. (trans.). n.d.. *Nicomachean Ethics*. | **confirmed** | [link](http://classics.mit.edu/Aristotle/nicomachaen.1.i.html) | I-18 |
 | `aristotle_politics_ellis` | Aristotle; Ellis, William (trans.). n.d.. *Politics*. | **confirmed** | [link](https://www.gutenberg.org/cache/epub/6762/pg6762.txt) | I-09 |
+| `aristotle_prior_jenkinson` | Aristotle; Jenkinson, A. J. (trans.). n.d.. *Prior Analytics*. | **confirmed** | [link](https://classics.mit.edu/Aristotle/prior.1.i.html) | II-01 |
 | `aronson_camus` | Aronson, Ronald. n.d.. *Albert Camus*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/camus/) | I-B2 |
 | `aslett2024searches` | Aslett, K.; others. 2024. “Online searches to evaluate misinformation can increase its perceived veracity”. *Nature* 625. | **confirmed** · (abstract only) | [link](https://ideas.repec.org/a/nat/nature/v625y2024i7995d10.1038_s41586-023-06883-y.html) | — |
 | `augustine_enchiridion` | Augustine; Shaw, J. F. (trans.). n.d.. *Enchiridion*. | **confirmed** · (Shaw translation on New Advent, RU-15-26) | [link](https://www.newadvent.org/fathers/1302.htm) | I-08 |
@@ -28,6 +29,7 @@ Totals: confirmed 182 · **182 entries**
 | `bentham1825letter` | Bentham, Jeremy; Bowring, John (ed.). 1842. “Letter to the Editor of the Morning Chronicle (4 March 1825)”. In *The Works of Jeremy Bentham, vol. X*. | **confirmed** · (Bowring ed., Works, vol. X, 1842; Animal Rights Library transcription, no page numbers cited) | [link](https://www.animal-rights-library.com/texts-c/bentham02.pdf) | I-B2 |
 | `bettcher2018tables` | Bettcher, Talia Mae. 2018. *When Tables Speak: On the Existence of Trans Philosophy*. In *Daily Nous*. | **confirmed** | [link](https://dailynous.com/2018/05/30/tables-speak-existence-trans-philosophy-guest-talia-mae-bettcher/) | I-10 |
 | `bettcher_feminism_trans` | Bettcher, Talia Mae. 2025. *Feminist Perspectives on Trans Issues*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/feminism-trans/) | I-10 |
+| `bloch2006binary` | Bloch, Joshua. 2006. *Extra, Extra - Read All About It: Nearly All Binary Searches and Mergesorts are Broken*. | **confirmed** | [link](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) | II-01 |
 | `boxill_reparations` | Boxill, Bernard; Corlett, J. Angelo. n.d.. *Black Reparations*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/black-reparations/) | I-05, I-07 |
 | `brake_parenthood` | Brake, Elizabeth; Millum, Joseph. n.d.. *Parenthood and Procreation*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/parenthood/) | I-10 |
 | `burgman2011expert` | Burgman, M.; others. 2011. “Expert Status and Performance”. *PLoS ONE* 6. | **confirmed** | [link](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022998) | I-04 |
@@ -37,6 +39,7 @@ Totals: confirmed 182 · **182 entries**
 | `butler1736identity` | Butler, Joseph. 1736. “Dissertation I: Of Personal Identity”. In *The Analogy of Religion*. | **confirmed** · (The Analogy of Religion, Project Gutenberg no. 53346, RU-15-13) | [link](https://www.gutenberg.org/cache/epub/53346/pg53346.txt) | I-17 |
 | `caldwell2012prime` | Caldwell, Chris K.; Xiong, Yeng. 2012. “What Is the Smallest Prime?”. *Journal of Integer Sequences* 15. | **confirmed** | [link](https://cs.uwaterloo.ca/journals/JIS/VOL15/Caldwell1/cald5.pdf) | I-11 |
 | `camus1942sisyphe` | Camus, Albert. 1942. *Le Mythe de Sisyphe*. Paris: Gallimard. | **confirmed** · (Gallimard 1942; UQAM text checked in RU-01-01, EU link omitted) |  | I-B2, I-20 |
+| `carroll1895tortoise` | Carroll, Lewis. 1895. “What the Tortoise Said to Achilles”. *Mind* 4. | **confirmed** | [link](https://en.wikisource.org/wiki/What_the_Tortoise_Said_to_Achilles) | II-01 |
 | `castro2013dickie` | Castro, Sixto J. 2013. “George Dickie, la teoría institucional y las instituciones artísticas”. *Fedro* 12. | **confirmed** · (Fedro 12, indirect source for Dickie 1974/1993, RU-17-03) | [link](https://revistascientificas.us.es/index.php/fedro/article/download/12655/10881/42376) | I-16 |
 | `cfr_49_831_4` | Code of Federal Regulations. n.d.. *49 CFR § 831.4: Nature of investigation*. | **confirmed** | [link](https://www.law.cornell.edu/cfr/text/49/831.4) | I-19 |
 | `chalmers1995facing` | Chalmers, David J. 1995. “Facing Up to the Problem of Consciousness”. *Journal of Consciousness Studies* 2. | **confirmed** · (author's page, RU-09-12) | [link](https://consc.net/papers/facing.html) | I-13 |
@@ -50,6 +53,7 @@ Totals: confirmed 182 · **182 entries**
 | `danto1993brillo` | Danto, Arthur C. 1993-09. “Andy Warhol's Brillo Box”. *Artforum*. | **confirmed** · (Artforum, September 1993, RU-17-01) | [link](https://www.artforum.com/features/andy-warhols-brillo-box-204255/) | I-16 |
 | `descartes1637discourse` | Descartes, René; Veitch, John (trans.). 1637. *Discourse on the Method*. | **confirmed** · (Project Gutenberg no. 59, RU-09-04) | [link](https://www.gutenberg.org/cache/epub/59/pg59.txt) | I-13 |
 | `diamond1978eating` | Diamond, Cora. 1978. “Eating Meat and Eating People”. *Philosophy* 53. | **confirmed** · (opening extract only, Cambridge Core) | [link](https://www.cambridge.org/core/journals/philosophy/article/eating-meat-and-eating-people/57E476CFD77C812F51CBE3EA8F1531EE) | I-14 |
+| `dijkstra_ewd303` | Dijkstra, Edsger W. n.d.. *On the Reliability of Programs (EWD303)*. In *E. W. Dijkstra Archive, University of Texas at Austin*. | **confirmed** | [link](https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD303.html) | II-01 |
 | `diogenes_laertius_yonge` | Diogenes Laertius; Yonge, C. D. (trans.). 1853. *Lives of the Eminent Philosophers*. | **confirmed** · (Yonge translation, Project Gutenberg no. 57342, RU-15-01) | [link](https://www.gutenberg.org/cache/epub/57342/pg57342.txt) | I-17 |
 | `duhem1906theorie` | Duhem, Pierre. 1906. *La Théorie physique: son objet et sa structure*. | **confirmed** · (French Wikisource, 1906 edition) | [link](https://fr.wikisource.org/wiki/La_Th%C3%A9orie_physique/SECONDE_PARTIE/Chapitre_VI/II) | I-03 |
 | `elga2008lucky` | Elga, Adam. 2008. *Lucky to Be Rational*. | **confirmed** · (unpublished conference paper, 6 June 2008) | [link](https://swh.princeton.edu/~adame/papers/bellingham-lucky.pdf) | I-02 |
@@ -81,7 +85,7 @@ Totals: confirmed 182 · **182 entries**
 | `hobbes1651leviathan` | Hobbes, Thomas. 1651. *Leviathan*. | **confirmed** · (Project Gutenberg no. 3207, RU-16-07 and RU-16-08) | [link](https://www.gutenberg.org/cache/epub/3207/pg3207.txt) | I-01, I-12 |
 | `hume1739treatise` | Hume, David. 1739. *A Treatise of Human Nature*. | **confirmed** · (Hume Texts Online, first-edition text) | [link](https://davidhume.org/texts/t/1/3/6) | I-03 |
 | `hume1740treatise` | Hume, David. 1740. *A Treatise of Human Nature*. | **confirmed** · (Project Gutenberg no. 4705, RU-15-15) | [link](https://www.gutenberg.org/cache/epub/4705/pg4705.txt) | I-17 |
-| `hume1748enquiry` | Hume, David. 1748. *An Enquiry concerning Human Understanding*. | **confirmed** | [link](https://www.gutenberg.org/cache/epub/9662/pg9662.txt) | I-B2, I-03, I-04 |
+| `hume1748enquiry` | Hume, David. 1748. *An Enquiry concerning Human Understanding*. | **confirmed** | [link](https://www.gutenberg.org/cache/epub/9662/pg9662.txt) | I-B2, I-03, I-04, II-01 |
 | `hume1757natural` | Hume, David. 1757. *The Natural History of Religion*. In *Hume Texts Online*. | **confirmed** | [link](https://davidhume.org/texts/n/0) | I-02 |
 | `hume1757taste_1757` | Hume, David. 1757. *Of the Standard of Taste*. In *Four Dissertations*. | **confirmed** · (1757 Four Dissertations first edition, Wikisource; differs from 1777 wording) | [link](https://en.wikisource.org/wiki/Of_the_Standard_of_Taste) | I-B2 |
 | `hume1757taste` | Hume, David. 1757. *Of the Standard of Taste*. In *Hume Texts Online*. | **confirmed** · (1777 edition, Hume Texts Online) | [link](https://davidhume.org/texts/empl1/st) | I-B1, I-B2, I-15 |
@@ -113,7 +117,7 @@ Totals: confirmed 182 · **182 entries**
 | `luper_death` | Luper, Steven. n.d.. *Death*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/death/) | I-19 |
 | `macdonald_ayer` | Macdonald, Graham; Tuboly, Ádám Tamás; Krishnan, Nikhil. n.d.. *Alfred Jules Ayer*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/ayer/) | I-03 |
 | `mack_nozick` | Mack, Eric. n.d.. *Robert Nozick's Political Philosophy*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/nozick-political/) | I-05, I-07 |
-| `magnus_forallx` | Magnus, P. D.; Button, Tim; others. n.d.. *forall x: Calgary*. Open Logic Project. | **confirmed** | [link](https://forallx.openlogicproject.org/forallxyyc.pdf) | I-B1, I-11 |
+| `magnus_forallx` | Magnus, P. D.; Button, Tim; others. n.d.. *forall x: Calgary*. Open Logic Project. | **confirmed** | [link](https://forallx.openlogicproject.org/forallxyyc.pdf) | I-B1, I-11, II-01 |
 | `maimonides_repentance` | Maimonides; O'Levy, Immanuel (trans.). n.d.. *Mishneh Torah: Laws of Repentance*. | **confirmed** · (O'Levy translation, RU-15-27) | [link](https://www.panix.com/~jjbaker/MadaT.html) | I-08 |
 | `manson1964fatigue` | Manson, S. S. 1964. *Interpretive Report on Cumulative Fatigue Damage in the Low Cycle Range*. | **confirmed** | [link](https://ntrs.nasa.gov/api/citations/19640020692/downloads/19640020692.pdf) | I-09 |
 | `mckenna_compatibilism` | McKenna, Michael; Coates, D. Justin. n.d.. *Compatibilism*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/compatibilism/) | I-09 |
@@ -135,6 +139,7 @@ Totals: confirmed 182 · **182 entries**
 | `nydeclaration2024` | New York Declaration on Animal Consciousness. 2024. *The New York Declaration on Animal Consciousness*. | **confirmed** · (declaration website) | [link](https://sites.google.com/nyu.edu/nydeclaration/declaration) | I-14 |
 | `palmer1998parfit` | Palmer, Daniel E. 1998. *Parfit, the Reductionist View, and Moral Commitment*. In *Twentieth World Congress of Philosophy*. | **confirmed** · (Paideia archive, indirect source for Parfit 1984 in RU-15-19) | [link](https://www.bu.edu/wcp/Papers/PPer/PPerPalm.htm) | I-17 |
 | `pascual2023values` | Pascual, Unai; others. 2023. “Diverse values of nature for sustainability”. *Nature* 620: 813–823. | **confirmed** · (Karlsruhe repository copy, CC BY 4.0) | [link](https://publikationen.bibliothek.kit.edu/1000162260/151335909) | I-14 |
+| `philpapers2020` | Bourget, David; Chalmers, David. 2020. *The 2020 PhilPapers Survey: Results*. | **confirmed** · (figures read in an open copy of the results; the survey's own page refused an automated visit) | [link](https://survey2020.philpeople.org/survey/results/all) | II-01 |
 | `pickard2011responsibility` | Pickard, Hanna. 2011. “Responsibility Without Blame: Empathy and the Effective Treatment of Personality Disorder”. *Philosophy, Psychiatry, & Psychology* 18. | **confirmed** | [link](https://www.hannapickard.com/uploads/3/1/5/5/31550141/06_18.3pickard_2.pdf) | I-09 |
 | `pickard2017addiction` | Pickard, Hanna. 2017. “Responsibility without Blame for Addiction”. *Neuroethics* 10. | **confirmed** | [link](https://www.hannapickard.com/uploads/3/1/5/5/31550141/responsibilitywithoutblameaddiction_-_pickard.pdf) | I-09 |
 | `plato_meno_lamb` | Plato; Lamb, W. R. M. (trans.). n.d.. *Meno*. | **confirmed** | [link](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DMeno%3Asection%3D85d) | I-11 |
@@ -145,10 +150,13 @@ Totals: confirmed 182 · **182 entries**
 | `porphyry_abstinence_taylor` | Porphyry; Taylor, Thomas (trans.). 1823. *On Abstinence from Killing Animals*. | **confirmed** · (Book I; Book III at https://www.tertullian.org/fathers/porphyry_abstinence_03_book3.htm) | [link](https://www.tertullian.org/fathers/porphyry_abstinence_01_book1.htm) | I-14 |
 | `prichard1912mistake` | Prichard, H. A. 1912. “Does Moral Philosophy Rest on a Mistake?”. *Mind* 21. | **confirmed** · (ditext.com HTML text of Mind N.S. 21, 1912, RU-16-16) | [link](https://www.ditext.com/prichard/mistake.html) | I-01 |
 | `quine1948what` | Quine, W. V. 1948. “On What There Is”. *Review of Metaphysics* 2. | **confirmed** | [link](https://en.wikisource.org/wiki/On_What_There_Is) | I-11 |
+| `raatikainen_goedel` | Raatikainen, Panu. n.d.. *Gödel's Incompleteness Theorems*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/goedel-incompleteness/) | II-01 |
 | `regan2004preface` | Regan, Tom. 2011. *Preface to The Case for Animal Rights (2004 edition, extract)*. In *On the Human, National Humanities Center*. | **confirmed** · (extract only, National Humanities Center) | [link](https://nationalhumanitiescenter.org/on-the-human/2011/05/regan-preface/) | I-14 |
 | `reid1764inquiry` | Reid, Thomas. 1764. *An Inquiry into the Human Mind*. | **confirmed** | [link](https://en.wikisource.org/wiki/An_Inquiry_into_the_Human_Mind) | I-B2, I-03, I-04 |
 | `reynolds1769discourses` | Reynolds, Joshua. 1769. *Seven Discourses on Art*. | **confirmed** · (Project Gutenberg no. 2176, RU-17-24) | [link](https://www.gutenberg.org/cache/epub/2176/pg2176.txt) | I-16 |
 | `richardson_rawls` | Richardson, Henry S. n.d.. *John Rawls*. In *Internet Encyclopedia of Philosophy*. | **confirmed** | [link](https://iep.utm.edu/rawls/) | I-05, I-07 |
+| `russell1902frege` | Russell, Bertrand; Woodward, B. (trans.). 1902. *Letter to Gottlob Frege, 16 June 1902*. In *Bertrand Russell Archives Catalogue Entry and Research System, record 53946*. | **confirmed** | [link](https://bracers.mcmaster.ca/53946) | II-01 |
+| `russell_pluralism` | Russell, Gillian; Blake-Turner, Christopher. n.d.. *Logical Pluralism*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/logical-pluralism/) | II-01 |
 | `sandel2020merit` | Sandel, Michael J. 2021-01-05. *The Tyranny of Merit (excerpt)*. In *The Harvard Gazette*. | **confirmed** · (publisher excerpt, Harvard Gazette) | [link](https://news.harvard.edu/gazette/story/2021/01/the-myth-of-meritocracy-according-to-michael-sandel) | I-07 |
 | `sander_staudt_care` | Sander-Staudt, Maureen. n.d.. *Care Ethics*. In *Internet Encyclopedia of Philosophy*. | **confirmed** · (IEP, RU-16-41) | [link](https://iep.utm.edu/care-ethics/) | I-12 |
 | `schmidtz_hayek` | Schmidtz, David; Boettke, Peter. n.d.. *Friedrich Hayek*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/friedrich-hayek/) | I-05 |
@@ -163,6 +171,7 @@ Totals: confirmed 182 · **182 entries**
 | `stock2019ignoring` | Stock, Kathleen. 2019. *Ignoring Differences Between Men and Women Is the Wrong Way to Address Gender Dysphoria*. In *Quillette*. | **confirmed** | [link](https://quillette.com/2019/04/11/ignoring-differences-between-men-and-women-is-the-wrong-way-to-address-gender-dysphoria/) | I-10 |
 | `strawson1962freedom` | Strawson, P. F. 1962. “Freedom and Resentment”. *Proceedings of the British Academy* 48. | **confirmed** · (text checked on Honderich mirror in RU-02-08; British Academy URL refused script and needs human check) | [link](https://www.thebritishacademy.ac.uk/publishing/proceedings-british-academy/proceedings-volumes-1-111/48/strawson/) | I-09 |
 | `strawson1998luck` | Strawson, Galen. 1998. “Luck Swallows Everything”. *Times Literary Supplement*. | **confirmed** | [link](https://www.naturalism.org/philosophy/free-will/luck-swallows-everything) | I-B1, I-09 |
+| `tennant_logicism` | Tennant, Neil. n.d.. *Logicism and Neologicism*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/logicism/) | II-01 |
 | `teton1976report` | Independent Panel to Review Cause of Teton Dam Failure. 1976. *Report on Failure of Teton Dam*. | **confirmed** | [link](https://damfailures.org/sites/default/files/wp-pdf/IR_Independent-Investigation_Teton.pdf) | I-19 |
 | `thoreau1849resistance` | Thoreau, Henry David. 1849. *Resistance to Civil Government*. | **confirmed** · (Project Gutenberg no. 71, under its later title) | [link](https://www.gutenberg.org/cache/epub/71/pg71.txt) | I-06 |
 | `thornton_popper` | Thornton, Stephen. n.d.. *Karl Popper*. In *Stanford Encyclopedia of Philosophy*. | **confirmed** | [link](https://plato.stanford.edu/entries/popper/) | I-03 |
