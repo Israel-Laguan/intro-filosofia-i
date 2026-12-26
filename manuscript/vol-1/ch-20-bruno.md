@@ -108,7 +108,7 @@ Nine Civil first-years stood up at once in a clatter of chairs and groans, still
 
 On the board, I drew a bracket round the two lines we had separated:
 
-- *It ends, therefore it does not matter* — **a poor inference**. The leap fails, though the premise behind it (that only what lasts has value) is disputed, not refuted.
+- *It ends, therefore it does not matter* — **refuted**, as an inference. The premise behind it, that only what lasts has value, is disputed.
 - *Whether life has a meaning beyond those we give it* — **open**.
 
 I had prepared three pages of warnings for myself about not tidying up the ending, and by 8:42 I was already pleased with how cleanly the morning had landed. In the top corner of my notebook, beside the date, I wrote a small `20`.
@@ -129,4 +129,4 @@ Diego was the last one out. He paused at the doorway with his bag over one shoul
 
 [3] ? Schopenhauer puts the pessimist's premise in "The Vanity of Existence": *"Were it of any value in itself, anything unconditioned and absolute, it could not thus end in mere nothing."* [@schopenhauer1890vanity]. Philosophers dispute whether value requires permanence.
 
-[4] ✗ My cheerful June summary flattens Camus. He refuses suicide earlier in *Le Mythe de Sisyphe*, at the end of "La liberté absurde", treating it as a question of logic rather than a person in crisis [@camus1942sisyphe]. As Ronald Aronson notes, the Sisyphus ending is neither cheerful advice nor despair [@aronson_camus, sec. 3.4].
+[4] ~ Albert Camus, *Le Mythe de Sisyphe* (1942), the closing pages [@camus1942sisyphe]. The summary is mine.

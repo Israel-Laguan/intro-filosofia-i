@@ -15,7 +15,7 @@
 - **Leads:** Camus; Frankl; Nagel on the absurd; Williams on the tedium of immortality; Scheffler on the afterlife of others. ◆ Start from Nagel (RU-01-03). For the other side, add Schopenhauer: what ends had no value in itself (RU-01-13). Frankl, Williams and Scheffler have not been opened: names only for now.
 - **Engineering hook ◆:** The safety factor. Nobody knows the real load, so you build for more than you expect. You do build. The margin also allows for mistakes in the theory (RU-11-30), but it does not rescue a bad design (RU-10-33, aircraft only).
 - **Hardest objection:** his own: "That's different." "Probably. But I need you to explain what the difference is." ◆ Speaker of the second line is still open (Bruno or Gabriel). Stronger form, in Bruno's quiet register: "You've shown that the argument fails, not that anything matters."
-- **Where it stands:** "it ends, therefore it does not matter" is a *poor inference*. Whether life has a meaning beyond those we give it is *open*. ◆ The first inference fails, but the premise it needs, that only what lasts has value, is disputed, not refuted (RU-01-03, RU-01-13).
+- **Where it stands:** "it ends, therefore it does not matter" is *refuted*, as an inference. Whether life has a meaning beyond those we give it is *open*. ◆ The first inference fails, but the premise it needs, that only what lasts has value, is disputed, not refuted (RU-01-03, RU-01-13).
 - **Goes on to:** II-7, II-12, III-6. ◆ Also II-10, where the Nov 3 conversation happens.
 
 ## Story
@@ -76,7 +76,7 @@ From [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not ev
 - **Do not explain him:** the study of nihilism in students (RU-01-30, abstract only) is for the clinical reader, never for a scene. In III-6, Gabriel rereads Camus (RU-01-01, RU-01-02) and corrects himself plainly in Volume III's sober voice; keep Bruno's question at the talk in his returned, funny register and away from Camus.
 - **Do not promise safety:** a content warning does not make a scene safe (RU-01-19).
 - **Still open:** whether Gabriel recommends any reading (no guide we opened covers giving Camus to somebody in distress), the speaker of "I need you to explain what the difference is", when the safety factor first appears, the course label, any reader helpline note, and Mateo's reaction on Jun 2.
-- **Who must read it:** `[specialist]` a clinical psychologist, before II-10 is drafted: every scene with him, and any reading list. An engineer, for the safety factor.
+- **Who must read it:** `[specialist]` a clinical psychologist, before publication: every scene with him, and any reading list. II-10 waits for a checked answer to [SP-01](../../research/investigations/specialists/SP-01-clinical-psychologist.prompt.md). An engineer, for the safety factor.
 
 ## Disclosure ◆
 

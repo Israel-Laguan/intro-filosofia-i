@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-1** | `ch-01-mariana` | session of Feb 17 | Mariana's session: “Yes. And?” |
+| **I-2** | `ch-02-mariana` | session of Feb 17 | Mariana's session: “Yes. And?” |
 | **II-2** | Epistemology | Aug 18, 25 | disagreement and higher-order doubt |
 | **II-10** | Philosophy of religion | Nov 3 | her question to Gabriel's face |
 | **III-3** | Volume III | c. 600–1500 | al-Ghazālī's medieval ancestor of the birthplace observation (RU-07-10) |
@@ -60,7 +60,7 @@ Building codes. You follow them before you understand them, and that doesn't mak
 
 ## Verification and specialist flags
 
-- `[specialist]` A practising Catholic woman, ideally with experience of religious life, reads I-1 and II-10.
+- `[specialist]` A practising Catholic woman, ideally with experience of religious life, reads I-2 and II-10.
 - Gabriel's bias shows and isn't corrected in Volume II.
 - Check how discernment works before anyone enters a community, in general terms: stages, sums, study.
 - Whether she would have entered with the money is never disclosed.

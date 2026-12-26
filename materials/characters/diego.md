@@ -72,8 +72,8 @@ From [RU-16](../research/topics/RU-16-why-be-moral-and-family-duty.md). Proposal
 - **Feb 10, the column:** Gabriel says that nobody *can* see the missing steel. A second-year in Civil corrects him (RU-16-45). Diego: "Fine. Nobody *will*." Then his "not worse off", unexplained.
 - **Feb 10, the Fool:** Hobbes's Fool says it "sometimes also with his tongue" (RU-16-07); Diego has put it on a signed sheet. Told that cheats live by other people's mistakes (RU-16-08), he says: "People make mistakes."
 - **Oct 6–13, the admission:** Gabriel has reread Hume and Sidgwick since June and reads out that they had no proof either (RU-16-10, RU-16-15). "So that's a no." He does not win.
-- **Gabriel's mistakes:** he gives the ring story as Plato's view, and the ring to Gyges. A Note in I-15 and III-1 correct both (RU-16-01, RU-16-02). Plato's own reply on the undetected wrongdoer (RU-16-05) waits for III-1. *Ricardo's Dictionary* needs three egoisms, not two (RU-16-35).
-- **A Note in I-15, not dialogue:** Glaucon predicts that anyone would steal (RU-16-03). In experiments people lie much less than they could, for small stakes (RU-16-38).
+- **Gabriel's mistakes:** he gives the ring story as Plato's view, and the ring to Gyges. A Note in I-1 and III-1 correct both (RU-16-01, RU-16-02). Plato's own reply on the undetected wrongdoer (RU-16-05) waits for III-1. *Ricardo's Dictionary* needs three egoisms, not two (RU-16-35).
+- **A Note in I-1, not dialogue:** Glaucon predicts that anyone would steal (RU-16-03). In experiments people lie much less than they could, for small stakes (RU-16-38).
 - **Optional, game theory:** Joaquín says that being nice was proved to pay. It won two tournaments, not all (RU-16-37), and repeated play guarantees nothing (RU-16-36).
 - **Nov 12:** no philosopher, study or Note beside it. Above all not Plato on the wrongdoer who is caught (RU-16-05), nor Kant's shopkeeper (RU-16-11, kept for Samuel in II-7 / November): either would be the moral he asks Gabriel not to draw.
 - **Do not say:** why he did it; that he is an egoist; that Hume or Sidgwick approves of the knave; that anybody settled "why not?"; that the column would fall.
