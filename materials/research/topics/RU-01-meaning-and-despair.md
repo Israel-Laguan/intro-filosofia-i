@@ -11,7 +11,7 @@
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
 | **I-20** | `ch-20-bruno` | session of Jun 2 | Bruno's session: everybody laughs |
-| **I-8** | `ch-08-camila` | session of May 19 | Camila's session, which turns on Gabriel |
+| **I-18** | `ch-18-camila` | session of May 19 | Camila's session, which turns on Gabriel |
 | **II-7** | Ethics and metaethics | Oct 6, 13 | living well versus feeling good |
 | **II-10** | Philosophy of religion | Nov 3 | the conversation with Bruno, the same day as Mariana's question |
 | **II-12** | Metaphilosophy | Nov 17 | Gabriel's own question |
@@ -63,7 +63,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 
 ## Verification and specialist flags
 
-- `[specialist]` A clinical psychologist reads I-8 (Mill's crisis and Nozick's machine with Bruno in the room; do not show Bruno's vote), I-20, II-10 and every scene with Bruno. This gates the drafting of II-10, not only its publication.
+- `[specialist]` A clinical psychologist reads I-18 (Mill's crisis and Nozick's machine with Bruno in the room; do not show Bruno's vote), I-20, II-10 and every scene with Bruno. This gates the drafting of II-10, not only its publication.
 - `[specialist]` Ask the same reader about the reading list: the planning conversation has Gabriel recommend Camus and Frankl to Bruno (`04.md:431`), and Camus opens on suicide.
 - No methods, no diagnosis, no single conversation that cures. See the handling notes on [Bruno's sheet](../../characters/bruno.md#handling).
 - What was happening at Bruno's home stays open, for the writer too. Research must not fill it.

@@ -1,4 +1,4 @@
-# Chapter I-13
+# Chapter I-9
 ## How Guilty Can Someone Be If They Cannot Control Their Impulses?
 
 ---
@@ -28,7 +28,7 @@ I unfolded his sheet on Monday evening and laid it beside my notebook.
 
 ### Tuesday, 24 March
 
-At 7:12 Nicolás slipped into the third row with a fresh haircut, damp at the neck from the rain. As he reached past Sara for a spare chair, she glanced up without smiling.
+At 7:12 Nicolás came in with a fresh haircut, damp at the neck from the rain. As he reached past Sara in the front row for a spare chair, she glanced up without smiling.
 
 "Diego, you dropped your bus card," she said flatly.
 
@@ -64,7 +64,7 @@ The past tense sat in the room. I lowered the chalk slightly. I assumed the wors
 
 "I'm sorry, Felipe," I said. "When someone says *cannot*, it's hard to tell what sits inside the word."
 
-In the middle row, Esteban tapped his pen once against his desk. "Wait," he said. "Couldn't, or didn't? Those aren't the same thing. If you put a choice in front of someone and change the cost, people adjust. Even when it's bad."
+Two seats along from Felipe, Esteban tapped his pen once against his desk. "Wait," he said. "Couldn't, or didn't? Those aren't the same thing. If you put a choice in front of someone and change the cost, people adjust. Even when it's bad. And before anybody asks, there's a paper. I read this one."
 
 "I don't know," Felipe said.
 
@@ -84,7 +84,7 @@ I added a third name at the bottom of the board, slightly too low.
 
 "Hanna Pickard suggests a way through [8]: responsibility without blame. You can hold someone accountable for what they did without pouring anger onto them."
 
-One row behind the front, Daniela looked up from her open diary. Her session on forgiveness was exactly a week old, and her voice came out clipped and dry.
+Near the back, Daniela looked up from her open diary. Her session on forgiveness was exactly a week old, and her voice came out clipped and dry.
 
 "Understanding him doesn't oblige you to be fine," she said.
 

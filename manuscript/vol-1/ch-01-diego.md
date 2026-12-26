@@ -1,4 +1,4 @@
-# Chapter I-15
+# Chapter I-1
 ## If Something Benefits Me and I Am Never Caught, Why Not Do It?
 
 ---
@@ -35,7 +35,7 @@ In the second row, Valentina sat up straighter and clicked her pen once. She was
 
 I paused with the chalk raised.
 
-From the third row, Diego leaned back with his arms folded. "Define 'caught'," he said.
+From the same row, Diego leaned back with his arms folded. "Define 'caught'," he said.
 
 Half the room laughed before I could finish smiling. It was the first laugh I had got all year, and it was not mine.
 
@@ -43,7 +43,7 @@ Half the room laughed before I could finish smiling. It was the first laugh I ha
 
 I waved that last line aside as a spare loophole. "We'll come back to harm in a minute," I said. "First, an old version of your ring-fence. Plato tells the story of Gyges, a shepherd who finds a ring that makes him invisible [2]. Once nobody can watch him, he takes what he wants. Plato's claim is plain: put that ring on a just man and an unjust man, and neither would keep his hands off what isn't his [3]."
 
-In the second row, Camila raised two fingers lightly against her notebook. "Two things," she said, speaking fast. "First, whether getting away with it makes an act right. Obviously not. Second, why someone who doesn't care about right should care anyway."
+In the front row, Camila raised two fingers lightly against her notebook. "Two things," she said, speaking fast. "First, whether getting away with it makes an act right. Obviously not. Second, why someone who doesn't care about right should care anyway."
 
 "That splits the question in two," I said, grateful for the clean edge. I wrote *Hobbes, Leviathan (1651), ch. XV* underneath Plato. "Thomas Hobbes meets a version of Diego in his chapter on justice. He calls him the Fool. The Fool says in his heart there is no such thing as justice, *“and sometimes also with his tongue”*."
 
@@ -65,7 +65,7 @@ Joaquín sat back, looking mildly pleased that he had made me work for it.
 
 "Or you can reject the demand for proof altogether," I added. "H. A. Prichard argued in 1912 that asking someone to prove why you ought to do your duty is itself a mistake [7]."
 
-I set the chalk down on the tray and looked across to the third row.
+I set the chalk down on the tray and looked across at Diego.
 
 Diego did not hesitate. "You've told me why it's wrong," he said. "I asked why not."
 

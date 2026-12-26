@@ -68,13 +68,13 @@ From [RU-03](../research/topics/RU-03-faces-and-beauty.md). Proposals, not evide
 - **May 5, "did we learn":** half an answer, for Gabriel's notes. In one study of twins, differences between people came mostly from their surroundings, not their genes (RU-03-18). That does not explain what they share. His theory that her phone taught her is weak: in one study social media use made no difference (RU-03-20).
 - **May 5, the bridge:** the hook can be hers. In the better one you can see where the load goes (RU-03-27). Somebody else gives Socrates's answer: if it works, it is beautiful (RU-03-25).
 - **Sep 22–29:** Gabriel's diary decides that she has rules because she can't see beauty. He then reads that the studies disagree (RU-03-14, RU-03-28) and cannot tell him about her. He takes it back by II-9.
-- **Gabriel's other mistakes:** that Hume put beauty only in the mind (RU-03-01), for Volume I's corrections and III-4; that Widdows recommends the duty, or that Sara is an example of it (RU-03-12), for I-12 or those corrections.
+- **Gabriel's other mistakes:** that Hume put beauty only in the mind (RU-03-01), for Volume I's corrections and III-4; that Widdows recommends the duty, or that Sara is an example of it (RU-03-12), for I-15 or those corrections.
 - **Do not say of the condition:** that she can't judge beauty, or judges it like everyone else; that it is bad eyesight, rudeness, poor memory or a gift; that it affects 1 person in 50 (nearer 1 in 100 with the commonest criteria, RU-03-17). Never add lifelong and acquired cases together (RU-03-15, RU-03-16, RU-03-30).
 - **Do not say of beauty:** that the golden ratio explains it (RU-03-22), or that evolution has settled it (RU-03-21, RU-03-24). No percentages in dialogue.
 - **Do not link** Hume's wine tasters, mocked and then proved right (RU-03-02), with Oct 13. It would be a wink, and would make her gifted.
 - **Weak support:** abstracts only for Carbon 2010 (no passage), RU-03-27 and RU-03-29 to -31; another author's report for Bourdieu (RU-03-13) and Billington (RU-03-27); one person for RU-03-28.
 - **Not covered:** daily life. No passage supports the haircuts, clothes, voices or crowds.
-- **Who must read it:** `[specialist]` a person with prosopagnosia, for I-12, II-6 and the Oct 13 scene; an engineer, for the bridge.
+- **Who must read it:** `[specialist]` a person with prosopagnosia, for I-15, II-6 and the Oct 13 scene; an engineer, for the bridge.
 
 ## Disclosure ◆
 
