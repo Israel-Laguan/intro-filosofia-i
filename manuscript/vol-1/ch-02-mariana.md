@@ -1,4 +1,4 @@
-# Chapter I-1
+# Chapter I-2
 ## How Do I Know Whether I Really Believe Something or Was Just Taught to Believe It?
 
 ---

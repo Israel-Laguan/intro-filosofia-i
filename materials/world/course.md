@@ -89,7 +89,7 @@ One class a week, on Tuesdays. ◆ That makes sixteen teaching sessions in the f
 | Feb 17 | [Mariana](../characters/mariana.md) | Gabriel's first wrong guess about a person |
 | Feb 24 | [Esteban](../characters/esteban.md) and [Tomás](../characters/tomas.md) | Two ways of distrusting |
 | Mar 3 | [Nicolás](../characters/nicolas.md) | The class starts arguing with itself |
-| Mar 10 | [Andrés](../characters/andres.md) and [Valentina](../characters/valentina.md) | The same argument, now about money |
+| Mar 10 | [Valentina](../characters/valentina.md) and [Andrés](../characters/andres.md) | The same argument, now about money |
 | Mar 17 | [Daniela](../characters/daniela.md) | Forgiving someone |
 | Mar 24 | [Felipe](../characters/felipe.md) | Whether there is anything to forgive |
 | Mar 31 | No class: Holy Week | |
@@ -104,9 +104,7 @@ One class a week, on Tuesdays. ◆ That makes sixteen teaching sessions in the f
 | Jun 2 | [Bruno](../characters/bruno.md) | Everybody laughs |
 | Jun 9 | Closing | Diego: "Have you people actually resolved anything?" |
 
-The manuscript still lists the students in the order of the conversation. Renumber Volume I once this order is approved.
-
-◆ Once S-03 is approved, Volume I opens directly on February 3 (with explicit chapters for Feb 3 and Jun 9, and `Syllabus and Learning Objectives` moved to Back Matter or excerpted briefly inside Feb 3).
+Volume I follows this order (S-03, decided 2026-12-26). When two students share a session, the one who speaks first comes first: Esteban before Tomás, Valentina before Andrés. February 3 is told in *Before We Begin* (I-F1), and June 9 closes the volume in *Final Evaluation* (I-B4).
 
 ### Second semester (Volume II)
 
@@ -126,6 +124,8 @@ The manuscript still lists the students in the order of the conversation. Renumb
 | Nov 10 | II-11 Philosophy of mathematics |
 | Nov 17 | II-12 Metaphilosophy |
 | Nov 24 | Closing: the sheets come back |
+
+August 4 opens II-1. November 24 and December are told in *Final Evaluation* (II-B5).
 
 ## Who meets where else ◆
 

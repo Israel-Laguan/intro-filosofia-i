@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-17** | `ch-17-tomas` | session of Feb 24 | Tomás's half of the session with Esteban |
+| **I-4** | `ch-04-tomas` | session of Feb 24 | Tomás's half of the session with Esteban |
 | **II-2** | Epistemology | Aug 18, 25 | Esteban's definition; the retracted study; Nicolás's safety factor |
 | **III-3** | Volume III | c. 600–1500 | chains of transmission |
 | **III-7** | Volume III | 2000 to today | echo chambers |

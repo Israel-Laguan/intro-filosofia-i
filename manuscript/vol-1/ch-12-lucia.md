@@ -1,4 +1,4 @@
-# Chapter I-6
+# Chapter I-12
 ## How Far Do My Obligations to My Family Go?
 
 ---

@@ -65,11 +65,11 @@ She wins, and winning is what puts her on the other side of a protest.
 
 From [RU-14](../research/topics/RU-14-luck-property-fair-shares.md) and [RU-12](../research/topics/RU-12-moral-status-and-triage.md). Proposals, not evidence.
 
-- **Mar 10, the engineer:** I-4 takes the first half of the class, I-5 the second. She answers with steps: write it down, tell whoever is in charge, go back and ask (RU-14-29, RU-14-30). Gabriel had prepared something about courage.
+- **Mar 10, the engineer:** I-6 takes the first half of the class, I-7 the second. She answers with steps: write it down, tell whoever is in charge, go back and ask (RU-14-29, RU-14-30). Gabriel had prepared something about courage.
 - **Mar 10, "We're busy":** Lucía does not say why, and Gabriel does not ask. Young, heard on Mar 3, is a short callback (RU-14-17, RU-14-36, RU-14-37). Thoreau is the way out that Valentina refuses (RU-14-22, RU-14-38, RU-14-39).
 - **September, the shelter:** there the decision rests on no single person (RU-12-26, RU-12-27); she reads 112 forms alone. She tells it; nobody names a standard.
 - **Oct 20:** the flute goes to whoever plays best (RU-14-19), so what is a meal card for? That counts against merit; it does not rank people who are all in need. By now she holds the power she spoke about in March (RU-14-17, RU-14-36).
-- **Notes in I-4:** King answers critics of his campaign, not busy people (RU-14-23); "impartial, not neutral" is Gabriel's own distinction.
+- **Notes in I-6:** King answers critics of his campaign, not busy people (RU-14-23); "impartial, not neutral" is Gabriel's own distinction.
 - **Do not say:** that neutrality is proved to be complicity; that a code is a law; that a lottery is the fair answer; that shelter, hospital and fund are one problem; whether her criteria were right; that a study explains her.
 - **Weak support:** quoted elsewhere, RU-14-23; abstract only, RU-14-20, on medicine; one society's advice, about a defect in a bridge wall, RU-14-30. Nothing covers scoring, appeals, publishing a list or declaring an interest: a gap.
 - **Who must read it:** `[specialist]` somebody who has run a student aid fund (II-8, II-10); a rights lawyer before any words of King's.

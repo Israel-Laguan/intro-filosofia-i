@@ -1,4 +1,4 @@
-# Chapter I-11
+# Chapter I-13
 ## How Do I Know That Other People Are Conscious?
 
 ---
