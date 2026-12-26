@@ -63,7 +63,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 
 ## Verification and specialist flags
 
-- `[specialist]` A clinical psychologist reads I-18 (Mill's crisis and Nozick's machine with Bruno in the room; do not show Bruno's vote), I-20, II-10 and every scene with Bruno. This gates the drafting of II-10, not only its publication.
+- `[specialist]` A clinical psychologist reads I-18 (Mill's crisis and Nozick's machine with Bruno in the room; do not show Bruno's vote), I-20, II-10 and every scene with Bruno. A checked answer to [SP-01](../../../research/investigations/specialists/SP-01-clinical-psychologist.prompt.md) lets II-10 be drafted; the psychologist still reads before publication.
 - `[specialist]` Ask the same reader about the reading list: the planning conversation has Gabriel recommend Camus and Frankl to Bruno (`04.md:431`), and Camus opens on suicide.
 - No methods, no diagnosis, no single conversation that cures. See the handling notes on [Bruno's sheet](../../characters/bruno.md#handling).
 - What was happening at Bruno's home stays open, for the writer too. Research must not fill it.

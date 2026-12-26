@@ -37,6 +37,7 @@ A new question found along the way becomes a spike. It is never settled silently
 | Change a fact or a Note | [`facts.md`](research/registry/facts.md); the voice guide's sections on Notes and citations |
 | Use a name | [`gazetteer.csv`](research/gazetteer.csv) for places, [`characters.yaml`](research/registry/characters.yaml) for people |
 | Add or check a source | [`sources.md`](research/registry/sources.md); the [research rules](research/investigations/README.md) |
+| Ask a specialist, or use an answer | [`specialists/`](research/investigations/specialists/README.md) |
 | Place an image | [`ATTRIBUTIONS.md`](manuscript/assets/ATTRIBUTIONS.md) |
 | Change the tools | [`tools/build/README.md`](tools/build/README.md); the tests of the part you touch |
 | Release | [`PUBLISHING.md`](editorial/PUBLISHING.md) |

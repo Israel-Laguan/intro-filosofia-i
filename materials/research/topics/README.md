@@ -128,27 +128,7 @@ Made on 2026-12-24. Line numbers are those of the files **before** the correctio
 
 ## Readers to find
 
-For spike S-06. **New** means that the leads had no flag.
-
-| Reader | Chapters | Unit |
-| --- | --- | --- |
-| Clinical psychologist | I-20, II-10, every scene with Bruno | RU-01 |
-| Adult child of a parent with an addiction; addiction clinician | I-9, II-7 | RU-02 |
-| Person with prosopagnosia | I-15, II-6, II-7 | RU-03 |
-| Trans man | every chapter with Samuel | RU-04 |
-| Somebody bereaved by violence, or a clinician who works with them. **New** | I-19, I-9, II-5 | RU-05 |
-| Specialists in early Indian, early Chinese and Arabic philosophy. **New** | III-1, III-3 | RU-06, RU-07 |
-| Logician. **New** | I-11, II-1, II-11 | RU-08 |
-| Somebody who knows online grievance forums; water engineer. **New** | II-6 to II-9 | RU-10 |
-| Shelter vet; reader from disability ethics. **New** | I-14, II-7, II-8 | RU-12 |
-| Practising Catholic woman | I-2, II-10 | RU-13 |
-| Somebody who has run a student aid fund. **New** | II-8 | RU-14 |
-| Carer since their teens | I-12, II-7 | RU-16 |
-| Painting conservator. **New** | II-9 | RU-17 |
-| Reader of Sanskrit; reader of classical Chinese; reader of Arabic. **New** | II-4, II-6, II-7, II-10 | RU-19 to RU-22 |
-| Metaethicist. **New** | II-7 | RU-21 |
-| Cosmologist. **New** | II-10 | RU-22 |
-| Engineer, for every hook. **New** | all | all |
+They are in one place, each with a prompt to run or send: [questions for specialists](../../../research/investigations/specialists/README.md).
 
 ## Dictionary terms by unit
 

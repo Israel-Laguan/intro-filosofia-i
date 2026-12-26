@@ -76,7 +76,7 @@ From [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not ev
 - **Do not explain him:** the study of nihilism in students (RU-01-30, abstract only) is for the clinical reader, never for a scene. In III-6, Gabriel rereads Camus (RU-01-01, RU-01-02) and corrects himself plainly in Volume III's sober voice; keep Bruno's question at the talk in his returned, funny register and away from Camus.
 - **Do not promise safety:** a content warning does not make a scene safe (RU-01-19).
 - **Still open:** whether Gabriel recommends any reading (no guide we opened covers giving Camus to somebody in distress), the speaker of "I need you to explain what the difference is", when the safety factor first appears, the course label, any reader helpline note, and Mateo's reaction on Jun 2.
-- **Who must read it:** `[specialist]` a clinical psychologist, before II-10 is drafted: every scene with him, and any reading list. An engineer, for the safety factor.
+- **Who must read it:** `[specialist]` a clinical psychologist, before publication: every scene with him, and any reading list. II-10 waits for a checked answer to [SP-01](../../research/investigations/specialists/SP-01-clinical-psychologist.prompt.md). An engineer, for the safety factor.
 
 ## Disclosure ◆
 

@@ -29,7 +29,7 @@ flowchart LR
 | S-03 | Does Volume I follow the [course calendar](../../materials/world/course.md#calendar)? Yes, since 2026-12-26: see the decision log | closed | the numbering of Volume I |
 | S-04 | How does the book show its evidence: Notes and marks as the tools have them, or something in Gabriel's own voice? Notes with five marks: see the decision log. The limits in [`rules.yaml`](../rules.yaml) stay as they are | closed | every chapter |
 | S-05 | Which of the [reading leads](../../research/leads/README.md) hold up? An AI tool wrote them from memory, and the notes don't show that a person has opened any of them | open | any chapter that names a work |
-| S-06 | Who reads the chapters that need somebody with first-hand knowledge? They are tagged `[specialist]` in the leads | open | those chapters |
+| S-06 | Who reads the chapters that need somebody with first-hand knowledge? They are tagged `[specialist]` in the leads. The questions are in [`specialists/`](../../research/investigations/specialists/README.md) | open | those chapters |
 | S-07 | Whose name goes on the title page, given that Gabriel's is already in the title? Which licence, and what does the copyright page say about AI? | open | the first release |
 
 ## Tasks
@@ -75,3 +75,4 @@ flowchart LR
 | 2026-12-26 | Drafting goes on to II-5 and II-6, on the same terms | the author |
 | 2026-12-26 | Drafting goes on to II-7 and II-8, on the same terms | the author |
 | 2026-12-26 | Drafting goes on to II-9, on the same terms | the author |
+| 2026-12-26 | Questions for specialists are kept in one place as prompts for deep research. A checked answer unblocks drafting, II-10 included. A person still reads those chapters before publication | the author; S-06; [the prompts](../../research/investigations/specialists/README.md) |

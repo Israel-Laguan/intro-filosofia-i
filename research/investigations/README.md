@@ -2,7 +2,7 @@
 
 AI research is a **lead, not a source**. These rules turn leads into facts the book can use.
 
-1. **Ask.** Write the question as a spike, with a prompt that stands on its own: the tool can't see this repository. Ask for a table of findings with a verdict (confirmed, corrected, disputed, not found), the sources with a DOI or stable link, and how sure it is. Say that "not found" is a good answer and that Wikipedia, blogs and unseen page numbers are not allowed.
+1. **Ask.** Write the question as a spike, with a prompt that stands on its own: the tool can't see this repository. Ask for a table of findings with a verdict (confirmed, corrected, disputed, not found), the sources with a DOI or stable link, and how sure it is. Say that "not found" is a good answer and that Wikipedia, blogs and unseen page numbers are not allowed. Questions for somebody with professional or first-hand knowledge are ready to paste in [`specialists/`](specialists/README.md).
 2. **Keep.** Paste the whole answer into `results/S-NN-raw.md`, headed with the tool, the model and the date. Never edit it afterwards.
 3. **Check.** Open at least 10 of its citations, or all of them if there are fewer. Write the share that held up in the spike. If it is under 80%, ask again with stricter instructions instead of rescuing the answer.
 4. **Record.** Only checked results go into the registry. A gap becomes a new question, never a guess.
