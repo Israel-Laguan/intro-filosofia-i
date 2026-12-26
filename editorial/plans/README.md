@@ -37,6 +37,9 @@ flowchart LR
 | File | What | Status |
 |---|---|---|
 | [II-01](tasks/chapters/II-01-logic.md) | II-1, Logic: the pilot for Volume II | review |
+| [II-02](tasks/chapters/II-02-epistemology.md) | II-2, Epistemology | review |
+| [II-03](tasks/chapters/II-03-philosophy-of-science.md) | II-3, Philosophy of science | review |
+| [II-04](tasks/chapters/II-04-philosophy-of-language.md) | II-4, Philosophy of language | review |
 
 ## Conventions
 
@@ -63,3 +66,4 @@ flowchart LR
 | 2026-12-26 | Every ◆ in `materials/` is approved as it stood that day. New proposals are marked “◆ new” with a date | the author; S-02 |
 | 2026-12-26 | The model chapter is I-19, Mateo | the author; S-01 |
 | 2026-12-26 | Notes keep the marks ✓ ~ ✗ ◇ ?. ✗ now means that Gabriel got it wrong and the Note puts it right | the author; S-04 |
+| 2026-12-26 | Drafting goes on from II-1 to II-2, II-3 and II-4. This is a go-ahead, not a finished voice read of II-1 | the author |
