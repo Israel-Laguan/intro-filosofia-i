@@ -33,7 +33,7 @@ If you find others, and you will, write them in the margin with the date.
 
 [4] ✓ Bentham, *An Introduction to the Principles of Morals and Legislation* (1789), ch. XVII, §1, para. IV, note [@bentham1823ipml]. In a letter of 1825 to the *Morning Chronicle* he also accepts painful experiments that have a definite and useful purpose [@bentham1825letter].
 
-[5] ✓ Hume, “Of the Standard of Taste” (1757) [@hume1757taste].
+[5] ✓ Hume, “Of the Standard of Taste” (1757) [@hume1757taste]. The first edition also allows that certain qualities in objects are fitted by nature to produce those feelings [@hume1757taste_1757].
 
 [6] ? Roger Crisp gives the hedonist's complaint about *“a quick run-through”* [@crisp_wellbeing, sec. 4.1]. On how the wording changes the answers, see Rach Cosker-Rowland [@coskerrowland2017experience] and the studies reported by Lorenzo Buscicchi [@buscicchi_experience, secs. 10–11].
 

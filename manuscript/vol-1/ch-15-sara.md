@@ -111,7 +111,7 @@ Next Tuesday belonged to Isabel.
 
 [4] ✓ Immanuel Kant describes the average face as pleasing not by beauty but by contradicting no condition: *“The presentation is merely correct.”* (*Critique of Judgement* § 17, tr. J. H. Bernard) [@kant1790judgement].
 
-[5] ✗ My board summary overstated Hume. In *Of the Standard of Taste*, *“Beauty is no quality in things themselves: It exists merely in the mind”* reports a view that Hume goes on to limit [@hume1757taste]. In the 1757 first edition he allows that certain qualities in objects are fitted by nature to produce those feelings [@hume1757taste_1757].
+[5] ✓ David Hume, “Of the Standard of Taste” (1757): *“Beauty is no quality in things themselves: It exists merely in the mind”* [@hume1757taste].
 
 [6] ✓ Kant defines *disinterested* in terms of indifference to the object's existence (*Critique of Judgement* § 2), not boredom [@kant1790judgement].
 

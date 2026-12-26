@@ -52,7 +52,7 @@ A small raised number sends you to the Notes. Each Note opens with a sign that s
 | --- | --- |
 | ✓ | Corroborated |
 | ~ | Plausible |
-| ✗ | Probably wrong. Often it was I who said it |
+| ✗ | I got this wrong, and the Note puts it right |
 | ◇ | Legend or hearsay |
 | ? | Contested among scholars |
 
