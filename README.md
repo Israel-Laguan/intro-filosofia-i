@@ -10,7 +10,7 @@ Twenty engineering students take an easy elective at seven in the morning. The t
 | II. [Discussion](manuscript/vol-2/README.md) | What have we figured out as humanity? |
 | III. [Final Paper](manuscript/vol-3/README.md) | How did we get here? |
 
-**Status:** planned, not drafted. The chapters are headings only.
+**Status:** the 20 student chapters of Volume I are drafted and wait for a human read. Everything else is headings only.
 
 ## What is where
 
