@@ -67,7 +67,7 @@
 
 From [RU-12](../research/topics/RU-12-moral-status-and-triage.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **Lettuce, III-2:** Gabriel reads Porphyry and finds that his joke was the opponents' line, and had an answer (RU-12-08, RU-12-09). A Note in I-18 may say so, and correct any slip on Bentham or Kant (RU-12-01 to -05).
+- **Lettuce, III-2:** Gabriel reads Porphyry and finds that his joke was the opponents' line, and had an answer (RU-12-08, RU-12-09). A Note in I-14 may say so, and correct any slip on Bentham or Kant (RU-12-01 to -05).
 - **The cage, II-7:** she says the line after the shelter is out in II-5 (not on Apr 28, so it does not hint at the shelter early). Gabriel puts Regan's lifeboat to it (RU-12-16); leave her the case where both lose the same.
 - **The list:** she records intake and assists the vet; she does not decide. Published guidance ranks no lives, weighs welfare and resources, and puts the decision on no single person (RU-12-26, RU-12-27). Triage is mostly intake (RU-12-28). She speaks from practice.
 - **Disability comparison, Vol. III only:** keep the "marginal cases" comparison out of Apr 28. Address it only in Volume III alongside Kittay and Sunaura Taylor (RU-12-21, -22, -31 to -34), after the `[specialist]` read.

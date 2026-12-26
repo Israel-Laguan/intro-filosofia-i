@@ -1,4 +1,4 @@
-# Chapter I-18
+# Chapter I-14
 ## Why Should a Human Life Be Worth More Than Another Kind of Life?
 
 ---

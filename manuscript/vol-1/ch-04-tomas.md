@@ -1,4 +1,4 @@
-# Chapter I-17
+# Chapter I-4
 ## How Can I Know That the People Who Inform Me Are Telling the Truth?
 
 ---
