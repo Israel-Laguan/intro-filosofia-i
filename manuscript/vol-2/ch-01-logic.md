@@ -282,7 +282,7 @@ He seemed to find that satisfactory. He gave me a small bow and went back to his
 
 At 8:25 the zips went. Esteban told me on his way past that he had a definition of knowledge for next week and that it was better than mine. I hadn't given them mine. Lucía stayed until half past, for the second week in a row. In April she would have been at the bus stop by then, and I allowed myself some of the credit.
 
-> *11 August.* A very good class, one awkward moment apart. Bruno took to pieces in four minutes an argument that some of my colleagues have never got to the bottom of, and he did it with the chalk in his hand. There is a real maturity there that I didn't see in the first semester. Must find Ricardo's handbook.
+> *11 August.* A very good class, one awkward moment apart. Bruno took to pieces in four minutes an argument that some of my colleagues have never got to the bottom of, and he did it with the chalk in his hand. I must bring him more of them. Must find Ricardo's handbook.
 
 ### What was left pending
 
