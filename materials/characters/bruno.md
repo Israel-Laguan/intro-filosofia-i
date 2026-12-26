@@ -68,7 +68,7 @@ The clue is that there is no clue, only a change Gabriel admires. Philosophy may
 From [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not evidence: no person has checked the passages yet.
 
 - **June 2:** Gabriel can turn the argument round. If the far future makes today not matter, the far future does not matter today either (RU-01-03). It fits his brisk, joke-making Volume I voice and wins the laugh, so he thinks the question is settled. (Open story question: Jun 2 is one week after May 26, with Mateo in the room.)
-- **Early September:** the argument Diego takes apart could be this one. He finds the hidden premise (RU-01-13), and Bruno drops the argument flatly without defending it. Gabriel records Diego's worried look without explaining it.
+- **Early September:** the argument Diego takes apart is this one. He finds the hidden premise (RU-01-13), and Bruno drops the argument flatly without defending it. Gabriel records Diego's worried look without explaining it.
 - **Nov 3:** Bruno keeps "That's for bridges, professor." spare without explaining the bridge/life distinction. Going with him matters more than winning the argument. WHO tells school staff to refer a distressed student in person (RU-01-22, from 2000, for schools). Gabriel does not know the guide. He just goes.
 - **Gabriel's mistakes:** in June he may offer Sisyphus as cheerful advice. In fact Camus refuses suicide earlier in the essay (RU-01-01), and the ending is not cheerful (RU-01-02). Corrected in Volume I's corrections and in III-6.
 - **Frankl:** he was in Auschwitz for days, not years (RU-01-16, RU-01-17). The "why and how" line is Nietzsche's, with "almost" (RU-01-15). Ricardo can correct both in Volume III.

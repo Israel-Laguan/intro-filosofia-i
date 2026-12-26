@@ -40,15 +40,15 @@ Tension follows a curve: a slow upward slope in Volume I, a quieter dip in Augus
 | When | Said outright | Clue to plant |
 | --- | --- | --- |
 | Feb 3 | Mateo's brother died (a one-line context note on his sheet, without saying how) | The looks at "Arango"; who stays seated |
-| Feb 10 | | Diego's "worse off"; Mateo does not pay for notes |
+| Feb 10 | | Diego's "worse off" |
 | Feb 17 | The first pages are not theirs | Isabel's "in January"; Mateo's three lines; Mariana and the nuns; three identical pages, one of them Diego's |
 | Feb 24 | The locked Calculus door | Esteban finishes Tomás's sentence; the water jug; Reid's line on deceit and Tomás's "And after that?" (RU-10-20, kept separate from the water jug); Felipe's good paragraph |
-| Mar 3–10 | Andrés's paid preparation | Mateo starts to speak and stops |
+| Mar 3–10 | Andrés's paid preparation | Mateo starts to speak and stops; Lucía's "We're busy"; Mateo does not pay for Diego's notes |
 | Mar 17 | Daniela was betrayed by a friend | The lease (first time); Sara passes Gabriel in the supermarket without greeting him |
 | Mar 24 | Felipe's father | The mugger; Sara calls Nicolás by another name after his haircut |
 | Apr 7 | Samuel, in his own words; Felipe's father is alive and sober (Felipe's own brief correction) | "The manager" |
 | Apr 14 | | The glowing note about Ricardo; Mariana returns Benedict's *Rule* with a pencil mark at ch. 58 (Mar–May, RU-13-16) |
-| Apr 21 | Nicolás has a girlfriend | "Someone"; Lucía describes her mother's day |
+| Apr 21 | Nicolás has a girlfriend; Lucía looks after her mother | "Someone"; Lucía describes her mother's day and not her own |
 | Apr 28 | | Elena's underlined word |
 | May 5 | Elena asked to leave the class | Sara's rules; Nicolás's outburst; Renata's sketches |
 | May 12 | Samuel's debt, the shop, and that his father will not use his name | The lease (second time); Daniela goes out |
@@ -68,13 +68,13 @@ May 26 is the only heavy revelation of Volume I. Nothing else may compete with i
 | II-3 | Renata leaves | Ricardo goes quiet (quiet dip: II-3 to II-5; breaks it once on Sep 15 for the Pegasus objection) |
 | II-4 | Identical AI-generated opening lines in Valentina's grant applications used as a quiet philosophy-of-language case study (meaning/reference without intent) | |
 | II-5 | Elena's shelter | Isabel's "her" |
-| II-6 | Sara and faces; **the water** (late Sep) | Joaquín shakes hands; Bruno "matures"; Sara notes Bruno's voice has changed; Diego stops coming; two essays with one mistake |
-| II-7 | Laura (Oct 6); the report (Oct 8); **the false Joaquín unmasked by Sara** (Oct 13 — Gabriel brushes it off, tunnel-visioned on Ricardo's report) | "Joaquín" in great form (Oct 1–13); Diego at a class he does not need |
+| II-6 | Sara and faces; **the water** (late Sep) | Joaquín shakes hands; Bruno "matures"; Sara notes Bruno's voice has changed; Diego stops coming; two essays with one mistake; Lucía stops apologising, then looks worse, not better |
+| II-7 | Laura (Oct 6); the report (Oct 8); **the false Joaquín unmasked by Sara** (Oct 13 — Gabriel brushes it off, tunnel-visioned on Ricardo's report) | "Joaquín" in great form (Oct 1–13); Diego at a class he does not need; Isabel writes down Daniela's reasons (Oct 13); ◆ optional: the stolen-sheep case on Oct 6 (RU-16-21, no gloss before Oct 29) |
 | II-8 | Valentina's criteria (Oct 20); **Mariana's community** (late Oct; she tells Gabriel there are stages, a novice may leave, RU-13-18, and her tradition gives parents no veto unless they truly need her support, RU-13-17) | The second-years sit near Mateo (one year); Mateo warns Gabriel about Bruno |
 | II-9 | Renata's canvases (Oct 27 — kept compact so nothing competes with Bruno); **Andrés and Lucía** (Oct 29) | |
 | II-10 | **Explosion (Nov 3–6):** Mariana's question (Nov 3); **Bruno** (Nov 3); the protest against Valentina (Nov 3–6) | Daniela lends a coat (during the Nov 3–6 rain/protest) |
 | II-11 | **Aftermath (Nov 10–12):** Nov 10 is shell-shocked quiet (abstract maths contrasts with the room — numbers are the only thing that has not broken); Nov 12 is the dry administrative reckoning (**Diego owns up**; the notes were Camila's; after Gabriel concedes the detector error, Esteban tells him Felipe wrote his February page on the bus). Drained exhaustion begins *after* Nov 12 | Isabel at the canteen table |
-| II-12 | **Gabriel's own question** | |
+| II-12 | **Gabriel's own question**; Lucía's Wednesday (that being needed was also hers, via Camila from September) and her re-application (thirty-ninth, via Valentina) | |
 | Closing | Mateo's notebook | The envelope |
 | December | **Daniela and Isabel** | |
 

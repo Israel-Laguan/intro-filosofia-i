@@ -44,7 +44,7 @@ They leave while he is talking. He believes it is about philosophy, then learns 
 
 **Nicolás, Ricardo, Gabriel, Bruno.** August to November.
 
-In the epistemology block Gabriel asks how anyone can act without certainty. Nicolás answers as if it were obvious: nobody knows the real load, so you design for more and you build. Ricardo gives the number. It is the best answer Gabriel hears all year, and it comes from their degree and not from his. He repeats it to Bruno in November, and Bruno tells him that is for bridges.
+On August 18 (the first epistemology session) Gabriel asks how anyone can act without certainty. Nicolás answers as if it were obvious: nobody knows the real load, so you design for more and you build. Ricardo gives the number. It is the best answer Gabriel hears all year, and it comes from their degree and not from his. He repeats it to Bruno in November, and Bruno tells him that is for bridges.
 
 **The question it forces:** how do you build a conviction you know might be wrong?
 
@@ -79,7 +79,7 @@ In the epistemology block Gabriel asks how anyone can act without certainty. Nic
 
 **Daniela, Isabel.** February to December.
 
-They signed up for the easy elective together in December. In January Isabel pulled out of the studio. Leaving the course would cost either of them the credits, so both stay. Two sheets about one broken promise, answered eight weeks apart. From November they eat at the same table, because Mariana does not know. The reader can solve it in May. Gabriel solves it in December. He quoted Arendt to one about forgiving and to the other about promising, and never put the two together.
+They signed up for the easy elective together in December. In January Isabel pulled out of the studio. Leaving the course would cost either of them the credits, so both stay. Two sheets about one broken promise, answered eight weeks apart. From November they eat at the same table, because Mariana does not know. The reader can solve it in May. Gabriel solves it in December. He quoted Arendt's pairing of forgiving and promising to Daniela in March, returned to Arendt on promising for Isabel in May, and never put the two together. In September, when Isabel says she wants to be let off "by her", Gabriel assumes she means her earlier self — even though his own Arendt quotation rules out being bound by a promise made only to oneself (RU-15-20).
 
 **The question it forces:** can both be right?
 

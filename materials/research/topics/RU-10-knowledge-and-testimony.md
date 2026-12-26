@@ -91,7 +91,7 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **Echo chambers:** Nguyen's own words are “bubble” and “chamber” (24). 129 studies don't agree (25).
 - **Forums:** no settled account of what draws people in (27). **Added:** men arrive angry and already know the words, and the anger still rises at first (36). The forum hardens those who already hate women (39) and isolates shy ones further (37, nine interviews). Most reject violence (39). Leaving is slow and partial (38). Rumours get support before they are checked (26), but that study is of Twitter.
 - **Don't write “loneliness causes it” or “the forum causes it”:** the largest survey can't tell what comes first (35), and no study was found that interviews the same people from joining to leaving.
-- **Safety factor:** correct the hook. It covers some uncertainty, not a wrong model or a bad design (33).
+- **Safety factor:** refine the hook. It covers some uncertainty and (per Hansson, RU-11-30) some modelling or theoretical error, not a bad design (33). `[specialist]` structural engineer to confirm.
 - **Water:** quality changes fast (29), a clean test doesn't prove safety (30), and a series finds more (31). One test can't explain two years of illness. Drinkers can't judge for themselves (32).
 
 **Status labels:** all four hold. In a 2020 survey 23.61% still accepted or leaned towards JTB, so say “as a definition” with *refuted*.

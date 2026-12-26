@@ -26,7 +26,7 @@ Class dates come from [the course calendar](../world/course.md#calendar). ◆ ma
 | --- | --- | --- | --- |
 | July | | He reorganises the course. ◆ Those from the provinces go home; Bruno comes back late | |
 | Aug 4–11 | Opening; logic | 112 applications for 37 grants, ◆ many of them written by the machine. Lucía sets limits at home | Ricardo asks "how many?" |
-| Aug 18–25 | Epistemology: Esteban's definition. ◆ Nicolás explains the safety factor | ◆ Tomás checks the study | He has been quoted a retracted paper since March |
+| Aug 18–25 | Epistemology: Esteban's definition and ◆ Nicolás's safety factor (Aug 18) | ◆ Tomás checks the study (Aug 25) | Esteban has been quoting a paper since March that was retracted in May ◆ |
 | Sep 1–8 | Science; language | ◆ Renata leaves; Daniela takes her chair in the canteen. Samuel gets a job offer. ◆ II-4 language uses identical AI-generated grant openings as a low-temperature seminar case study (meaning/reference without intent) | Ricardo has gone quiet |
 | Sep 15–29 | Metaphysics; mind. ◆ The last fifteen minutes become study time | ◆ Second maths crunch, until late October. Diego has his points and stops coming. ◆ Sara's condition. Bruno stops organising, ◆ and stops going to Calculus II. ◆ Visit to the water treatment plant (late Sep). ◆ Joaquín's last class (Sep 29) | Bruno seems more mature |
 | Oct 1–8 | Ethics. ◆ Diego comes back for it | ◆ Ricardo's report. Joaquín gone, ◆ still chatting. Laura leaves Nicolás | He starts preparing a defence |
@@ -49,7 +49,7 @@ It starts three years later, in 2029, and keeps 2026 as the reference date for w
 | Ricardo | Corrections to a chapter, then the bibliography | Throughout |
 | Mariana | A letter asking for reading; the birthplace observation turns out to be medieval (al-Ghazālī) and her reply to it has an ancestor in Pascal ◆ | III-3, III-4 ◆ |
 | Joaquín | A dilemma at work on AI systems | III-7 |
-| Valentina | A policy proposal she wants torn apart | III-5 or III-6 |
+| Valentina | A policy proposal she wants torn apart | III-5 ◆ |
 | Nicolás | Thanks, for something Gabriel does not remember | III-6, with "What I would have answered Nicolás today" |
 | Samuel | ◆ An invoice for shelving, with a note on the back | III-3 (philosophical return); passing mention |
 | Bruno | A question at a talk | III-6, unannounced |

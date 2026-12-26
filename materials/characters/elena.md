@@ -10,12 +10,17 @@
 
 ## Topics
 
-- **The problem:** what property would do the work, and do all humans have it?
-- **Tools:** moral status; the capacity to suffer; species membership; the same consideration versus the same treatment.
-- **Leads:** Porphyry on abstinence; Bentham's "can they suffer?"; Singer; Regan; Kant's indirect duties; Williams on the human prejudice; Diamond.
-- **Engineering hook ◆:** Environmental impact reports, where somebody has to write a number next to a wetland.
-- **Hardest objection:** ◆ hers, to her own side: "Equal value doesn't tell me which one gets the cage."
-- **Where it stands:** that animal suffering matters morally is *well established*. Whether all lives weigh the same is *open*.
+- **The problem:** what property would do the work, and do all humans have it? ◆ One answer rejects the premise: no inner trait makes us equal (RU-12-21). The comparison with disabled people is disputed, not a neutral puzzle (RU-12-22, RU-12-31 to -34).
+- **Tools:** moral status; the capacity to suffer; species membership; the same consideration versus the same treatment (RU-12-15). ◆ Equal value is a further claim: Regan holds it; Singer gives up the equal value of human life (RU-12-17, RU-12-31).
+- **Leads:** Porphyry on abstinence; Bentham's "can they suffer?"; Singer; Regan; Kant's indirect duties; Williams on the human prejudice; Diamond. ◆ And Sunaura Taylor, who defends animals without the disability comparison (RU-12-32).
+  - ◆ Porphyry answers "what about plants?": they do not feel. He writes for philosophers, not for everybody (RU-12-08 to -10).
+  - ◆ Bentham is not arguing for vegetarianism: he allows eating animals, and painful experiments with a real aim (RU-12-01 to -03).
+  - ◆ Kant: duties *regarding* animals, owed to oneself; he still condemns cruelty (RU-12-04 to -06).
+  - ◆ Regan: equal value, yet the dog leaves the lifeboat (RU-12-16, RU-12-17).
+  - ◆ Neither Williams nor Diamond excuses cruelty (RU-12-18 to -20).
+- **Engineering hook ◆:** Environmental impact reports, where somebody has to write a number next to a wetland. Some values have no common unit with money (RU-12-24).
+- **Hardest objection:** ◆ hers, to her own side: "Equal value doesn't tell me which one gets the cage." Half right: defenders answer with the lesser harm or a coin (RU-12-16, RU-12-23). It bites when both would lose the same.
+- **Where it stands:** that animal suffering matters morally is *well established*. Whether all lives weigh the same is *open*. ◆ The science supports that mammals and birds feel (RU-12-25); why that matters is philosophy's step.
 - **Goes on to:** II-7, III-2, III-5.
 
 ## Story
@@ -57,6 +62,18 @@
 ◆ She asked about the worth of lives because on Saturdays she has to act as if she knew.
 - **Clue:** on her sheet, "should be worth" is underlined; she says "put down", never "put to sleep".
 - **How Gabriel learns:** Valentina tells the class; Elena wishes she had not.
+
+## From the research ◆
+
+From [RU-12](../research/topics/RU-12-moral-status-and-triage.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **Lettuce, III-2:** Gabriel reads Porphyry and finds that his joke was the opponents' line, and had an answer (RU-12-08, RU-12-09). A Note in I-18 may say so, and correct any slip on Bentham or Kant (RU-12-01 to -05).
+- **The cage, II-7:** she says the line after the shelter is out in II-5 (not on Apr 28, so it does not hint at the shelter early). Gabriel puts Regan's lifeboat to it (RU-12-16); leave her the case where both lose the same.
+- **The list:** she records intake and assists the vet; she does not decide. Published guidance ranks no lives, weighs welfare and resources, and puts the decision on no single person (RU-12-26, RU-12-27). Triage is mostly intake (RU-12-28). She speaks from practice.
+- **Disability comparison, Vol. III only:** keep the "marginal cases" comparison out of Apr 28. Address it only in Volume III alongside Kittay and Sunaura Taylor (RU-12-21, -22, -31 to -34), after the `[specialist]` read.
+- **Do not say:** that plants are proved to feel nothing; that Singer makes animals and humans equal in every way (RU-12-15); that dogs and cages stand for disabled people or hospital triage (RU-12-32, RU-12-39); that disabled lives are just as happy or worse (RU-12-35 to -40); that strain explains her (RU-12-29, RU-12-30); that a volunteer decides; how many animals.
+- **Weak support:** RU-12-06, -07, -18, -29 and -32 are quoted elsewhere; -23 is another author's report, from 2026; -17, -20, -30, -31 and -33 to -38 are abstracts or extracts; -19 is Grau, not Williams. Not opened: Singer's or Regan's book, Williams, Taurek.
+- **Who must read it:** `[specialist]` a shelter vet or experienced volunteer (II-7, II-8, what a volunteer may do); a reader from disability ethics (the comparison); a Kant scholar before quoting §17 on experiments.
 
 ## Disclosure ◆
 

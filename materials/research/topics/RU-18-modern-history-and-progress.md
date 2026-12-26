@@ -99,7 +99,7 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **Friedman:** Davos as the split is his thesis, called “somewhat speculative” (39).
 - **2001–2026:** a dated table is in the raw answer, with rival theories of consciousness tested together (40), an AI law (42) and AI minds (41).
 - **Myths:** the stove is half true, and he asked for objections (11). Observation is older (23, 22). Lack of consensus as failure is disputed, not false.
-- **III-8 table:** drafted in the raw answer, one line for each unit.
+- **III-8 table:** drafted in the raw answer, one line for each unit. Correction to the scientism line (RU-11): the sentence is refuted, but the stance stays open (RU-11-20).
 
 **Status labels:** all four hold. For the third, only the *count* was transferred, not what a majority proves.
 

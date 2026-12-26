@@ -97,7 +97,7 @@ Beside the date in my notebook, I wrote `10`.
 
 My own notes still held half an answer to *did we learn*. The twin study pointed to surroundings over genes for the differences between people, without explaining what crowds hold in common; privately I still wondered whether Sara's phone had taught her most of what she called rules.
 
-Next Tuesday belonged to Isabel, eight weeks after Daniela.
+Next Tuesday belonged to Isabel.
 
 ---
 
@@ -119,6 +119,6 @@ Next Tuesday belonged to Isabel, eight weeks after Daniela.
 
 [8] ✓ Vojtěch Fiala and colleagues found that group averages of facial attractiveness and trustworthiness agree across seven geographically distant countries [@fiala2026social]. The same study also weakens my private theory about Sara's phone: self-reported social media use made no difference to that consensus.
 
-[9] ✓ Laura Germine and colleagues found that selecting two participants at random produced only 48% agreement, and that differences in taste came mostly from environments rather than genes [@germine2015preferences]. That claim rests on a single study of twins.
+[9] ✓ Germine and colleagues found that selecting two participants at random produced only 48% agreement, and that differences in taste came mostly from environments rather than genes [@germine2015preferences]. That claim rests on a single study of twins.
 
 [10] ✗ My classroom phrasing overstated Widdows. In *Perfect Me: Beauty as an Ethical Ideal* (2018), she describes how working towards beauty standards functions as a moral duty for many people; she does not recommend it, and Sara is not an example of it [@widdows2018perfect]. Only the publisher's sample Introduction was opened.

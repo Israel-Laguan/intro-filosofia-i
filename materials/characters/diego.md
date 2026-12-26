@@ -10,12 +10,16 @@
 
 ## Topics
 
-- **The problem:** two questions in one. Why is it wrong? And why should I care?
-- **Tools:** prudence versus morality; free riding; universalising; reasons that do not depend on getting caught.
-- **Leads:** Plato's Ring of Gyges; Hobbes's Fool; Kant; Gauthier; Scanlon.
-- **Engineering hook ◆:** You can leave steel out of a column. Once the concrete is poured nobody will see it.
-- **Hardest objection:** his own, all year: "You've told me why it's wrong. I asked why not."
-- **Where it stands:** *reformulated*. That going undetected does not make something right is *well established*. Whether everyone has a reason to be moral is *open*.
+- **The problem:** two questions in one. Why is it wrong? And why should I care? ◆ The second asks what I have *reason* to do. It does not say that everyone is selfish, or ought to be (RU-16-35).
+- **Tools:** prudence versus morality (◆ Kant grants that a false promise may pay, RU-16-12); free riding; universalising; reasons that do not depend on getting caught (◆ RU-16-05).
+- **Leads:** Plato's Ring of Gyges; Hobbes's Fool; Kant; Gauthier (◆ name only: not opened, no passage stored); Scanlon (◆ one phrase, quoted elsewhere, RU-16-33). ◆ Also Hume, Sidgwick, Prichard and Williams.
+  - ◆ The ring belongs to an ancestor of Gyges in book II (RU-16-02) and to Gyges in book X (RU-16-06). Glaucon argues a case that is not his own (RU-16-01). Plato replies in book IX (RU-16-05).
+  - ◆ Hobbes: a cheat lives by other people's mistakes (RU-16-08). Weakest against one who keeps quiet (our reading).
+  - ◆ His best allies are not villains. Hume may not convince the knave (RU-16-10). Sidgwick finds no proof that duty and self-interest agree (RU-16-15). Kant cannot explain why morality interests us (RU-16-13). Williams: a report only (RU-16-32).
+  - ◆ Prichard, against him: asking for a proof is the mistake (RU-16-16).
+- **Engineering hook ◆:** You can leave steel out of a column. Once the concrete is poured, nobody will *look*. Not "nobody can see it": radar can map steel, within limits (RU-16-45, on bridge decks). `[specialist]` engineer.
+- **Hardest objection:** his own, all year: "You've told me why it's wrong. I asked why not." ◆ Nothing we found answers it. Leave it standing.
+- **Where it stands:** *reformulated*. That going undetected does not make something right is *well established*, ◆ if anything is right or wrong (RU-16-34, reported). Whether everyone has a reason to be moral is *open*.
 - **Goes on to:** II-7, II-12, III-1.
 
 ## Story
@@ -49,7 +53,7 @@
 | ◆ Feb 17 | Three nearly identical [first pages](../story/assignments.md): Nicolás's, Renata's and his. He sold them the other two | Assumes Diego wrote it and the other two copied |
 | ◆ Feb–Nov | Sells study notes, taken from Camila's and shortened by him | Finds a copy in June and is flattered |
 | Jun 9 | "With all due respect, have you people actually resolved anything?" | The origin of Volume II |
-| Early Sep | Dismantles Bruno's best argument, then looks worried ◆ Could be Bruno's "it ends, so it doesn't matter": Diego spots the hidden premise (RU-01-13), and Bruno drops it without defending it | |
+| Early Sep | Dismantles Bruno's best argument, then looks worried ◆ Bruno's "it ends, so it doesn't matter": Diego spots the hidden premise (RU-01-13), and Bruno drops it without defending it | |
 | ◆ Sep 15 | Has his [sixty points](../world/course.md#the-points). Stops coming | Disappointed; had thought he liked it |
 | ◆ Oct 6–13 | Comes to both ethics classes, for no marks. Best contributions of the block | Asks if he has miscounted |
 | ◆ Nov 12 | Goes before the academic committee and says that several "errors" in Ricardo's report were in his abridged notes, not in Gabriel's classes. Nobody would have found out | Asks him why. He shrugs |
@@ -60,6 +64,21 @@
 ◆ He answers his own sheet by doing something, and declines to discuss it.
 - **Clue ◆:** he never charges Mateo for the notes. In February he asks whether it counts if the other person is not worse off.
 - **How Gabriel learns:** he is in the room.
+
+## From the research ◆
+
+From [RU-16](../research/topics/RU-16-why-be-moral-and-family-duty.md). Proposals, not evidence: no person has checked the passages yet.
+
+- **Feb 10, the column:** Gabriel says that nobody *can* see the missing steel. A second-year in Civil corrects him (RU-16-45). Diego: "Fine. Nobody *will*." Then his "not worse off", unexplained.
+- **Feb 10, the Fool:** Hobbes's Fool says it "sometimes also with his tongue" (RU-16-07); Diego has put it on a signed sheet. Told that cheats live by other people's mistakes (RU-16-08), he says: "People make mistakes."
+- **Oct 6–13, the admission:** Gabriel has reread Hume and Sidgwick since June and reads out that they had no proof either (RU-16-10, RU-16-15). "So that's a no." He does not win.
+- **Gabriel's mistakes:** he gives the ring story as Plato's view, and the ring to Gyges. A Note in I-15 and III-1 correct both (RU-16-01, RU-16-02). Plato's own reply on the undetected wrongdoer (RU-16-05) waits for III-1. *Ricardo's Dictionary* needs three egoisms, not two (RU-16-35).
+- **A Note in I-15, not dialogue:** Glaucon predicts that anyone would steal (RU-16-03). In experiments people lie much less than they could, for small stakes (RU-16-38).
+- **Optional, game theory:** Joaquín says that being nice was proved to pay. It won two tournaments, not all (RU-16-37), and repeated play guarantees nothing (RU-16-36).
+- **Nov 12:** no philosopher, study or Note beside it. Above all not Plato on the wrongdoer who is caught (RU-16-05), nor Kant's shopkeeper (RU-16-11, kept for Samuel in II-7 / November): either would be the moral he asks Gabriel not to draw.
+- **Do not say:** why he did it; that he is an egoist; that Hume or Sidgwick approves of the knave; that anybody settled "why not?"; that the column would fall.
+- **Weak support:** reports, RU-16-32, -34; quoted elsewhere, RU-16-33; encyclopedias, RU-16-35 to -37; a 2016 discussion paper, RU-16-38. No passage for the check before the pour. Not opened: Gauthier, Scanlon, Williams, Mackie.
+- **Who must read it:** `[specialist]` an engineer, for the column and the check before the pour; a moral philosopher, for Williams and Scanlon.
 
 ## Disclosure ◆
 

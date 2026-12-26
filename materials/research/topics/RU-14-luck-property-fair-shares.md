@@ -27,7 +27,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 | --- | --- | --- |
 | Are misfortune and injustice different things? | *well established* |  |
 | What do we owe people harmed by plain bad luck? | *open* |  |
-| Can guilt be inherited by birth? | *refuted* | His sheet says widely *rejected*; the author picks the label |
+| Can guilt be inherited by birth? | *reformulated* | Guilt is widely denied; repair is argued about (RU-14-07, RU-14-25) |
 | Does undeserved advantage create duties? | *open* |  |
 | Can an omission be blameworthy? | *well established* | How much each person must do is open |
 | Is there one right way to share out what isn't enough? | *open* | Need, merit, odds of success, lottery |
@@ -96,11 +96,12 @@ Run on 2026-12-24 by an AI agent. [Raw answer](../../../research/investigations/
 - **Third question:** the raw answer proposes *reformulated*, not *refuted*: guilt and repair are two questions.
 - **Proudhon and Marx:** 11–14. Both spare personal belongings; Marx mocks “fair distribution”.
 - **Luck egalitarianism:** Cohen (15). Anderson's letter to the ugly is a parody that rejects it (16, authorised Portuguese translation).
-- **Young:** the privileged owe more, not because they are to blame (17). **Srinivasan:** 27. **Singer:** 21. **Sandel:** 26.
-- **Added:** Ambedkar on birth and effort (18), Aristotle's flutes (19), Thoreau on not supporting a wrong (22), Lincoln against breaking bad laws (24).
+- **Young:** the privileged owe more, not because they are to blame (17); with limited energy, focus where you have capacity to influence (36), and those harmed often have unique insights into the sources (37). **Srinivasan:** 27. **Singer:** 21. **Sandel:** 26.
+- **Added:** Ambedkar on birth and effort (18), Aristotle's flutes (19), Thoreau on not supporting a wrong (22, 38, 39), Lincoln against breaking bad laws (24).
 - **37 grants:** no single principle is enough (20). A lottery among those who qualify has a published case.
 - **Engineer and crack:** the international model code says tell the authority (29). A real opinion on a bridge says tell the client, keep the notes, follow up (30).
 - **King:** protected; the Estate licenses it through Intellectual Properties Management. No open full copy found states a permission (23 is the King Institute's quotation).
 - **Grievance forums:** studies of posts describe the talk, not the men (28). The paper names forums: don't link it.
+- **Conflict of interest and silence (addendum, 2026-12-26):** [raw answer](../../../research/investigations/results/S-05-RU-14-conflict-of-interest-raw.md) · [Consensus raw](../../../research/investigations/results/S-05-RU-14-conflict-of-interest-consensus-raw.md) (15 of 15 DOIs resolved via Crossref; `Pines 2020` has no DOI; `Dynel`/`Sah` issue years are 2020/2019). Locke warns against judging one's own or a friend's case (31). Omitting a statement is not strictly a lie unless silence is a pre-agreed signal (32), yet intentionally withholding relevant information can be as morally problematic as lying when intentions and consequences match (35, clinical analogy), the appearance of a conflict undermines public trust (33), and specific institutional roles require impartiality (34).
 
 **Not accessible online:** the books of Rawls, Hayek, Nozick, Dworkin and Young; Anderson in English; Thompson; the *Lancet* article beyond its abstract.

@@ -10,13 +10,13 @@
 
 ## Topics
 
-- **The problem:** can you owe something without being guilty of anything?
-- **Tools:** guilt, responsibility, obligation, benefit; inheritance; legitimate property.
-- **Leads:** Locke and Nozick on property; Rawls on undeserved advantages; Young's forward-looking responsibility.
-- **Engineering hook ◆:** A company inherits a badly built bridge along with the profits. What has the new owner inherited?
-- **Hardest objection:** Nicolás's. Then why is only your kind of luck up for discussion?
-- **Where it stands:** inheriting guilt by birth is widely *rejected*. Whether undeserved advantage creates duties is *open*.
-- **Goes on to:** II-8, III-4, III-5.
+- **The problem:** can you owe something without being guilty of anything? ◆ Ask two things apart: guilt, and repair (RU-14-07, RU-14-25).
+- **Tools:** guilt, responsibility, obligation, benefit; inheritance; legitimate property. ◆ A fair contest versus a fair start (RU-14-18).
+- **Leads:** ◆ Locke: labour gives property where "enough, and as good" is left (RU-14-05), and extreme need gives a title to another's plenty (RU-14-08). ◆ Hayek: no distributive justice "where no one distributes" (RU-14-03). ◆ Nozick: a fixed pattern of shares means undoing free choices (RU-14-04). ◆ Rawls: natural luck is neither just nor unjust; what institutions do with it is (RU-14-01). ◆ Young: those who benefit should join efforts to change things, without being to blame (RU-14-17). ◆ Ambedkar: an unequal start selects the privileged, not the able (RU-14-18).
+- **Engineering hook ◆:** A company inherits a badly built bridge along with the profits. What has the new owner inherited? Perhaps the repair, not the guilt (RU-14-07).
+- **Hardest objection:** Nicolás's. Then why is only your kind of luck up for discussion? ◆ Rawls and Cohen don't limit luck to money either (RU-14-01, RU-14-15).
+- **Where it stands:** ◆ whether guilt is inherited by birth is *reformulated*: guilt is widely denied, repair is argued about (RU-14-07, RU-14-25). Whether undeserved advantage creates duties is *open*. ◆ Young says yes, Nozick no (RU-14-17, RU-14-04).
+- **Goes on to:** II-8, III-4, III-5; ◆ III-6 for the argument only (Rawls and Nozick), not for him.
 
 ## Story
 
@@ -29,11 +29,11 @@
 - **Believes, wrongly:** that being open about his money means he has nothing left to declare.
 - **How he talks:** in polite, finished arguments. He gives you the best version of your own point before answering it. "Let me put it the way you should have."
 
-**The year from his side.** He enjoys Valentina, who is the first person to insult him to his face with footnotes. Everyone assumes the rest, and he lets them because it covers something else. Lucía does not argue. She holds the other end of the tape and one Saturday asks whether he has ever had to be anywhere. He starts driving her home. In September he turns down his family's donation in front of everyone, and his mother does not call him for a month. He is proud of that. In late August or early September he sees Lucía's application on Valentina's desk, with a line missing, and turns the page.
+**The year from his side.** He enjoys Valentina, who is the first person to insult him to his face with footnotes. Everyone assumes the rest, and he lets them because it covers something else. Lucía does not argue. She holds the other end of the tape and one Saturday asks whether he has ever had to be anywhere. He starts driving her home. In September he turns down his family's donation in front of everyone, and his mother does not call him for a month. He is proud of that. In late August or early September he sees Lucía's application on Valentina's desk — the line about help at home filled in with her old answer, leaving out her brother — and turns the page.
 
 **Scenes to build**
 
-- **The receipt** (Mar 10; in class). Valentina asks what the preparation cost. He could say that he does not know. He gives the figure.
+- **The receipt** (Mar 10; in class). Valentina asks what the preparation cost. He could say that he does not know. He gives the figure. ◆ Gabriel writes that he gave it, not what it was.
 - **The conditions** (September; Valentina tells it). He reads his mother's letter aloud and stops at the clause about photographs. "I used to take them."
 - **The filing** (November; Gabriel sees him through the office door). He resigns at nine and stays until six, putting the papers in order for whoever comes next.
 
@@ -57,6 +57,21 @@
 Twice over: he is competent, and he is compromised.
 - **Clue ◆:** although he drives in, he knows Lucía's exact bus route and waits near the gate at 8:25. Gabriel writes it down as good manners.
 - **How Gabriel learns:** with everyone else, from the group chat, secondhand.
+
+## From the research ◆
+
+From [RU-14](../research/topics/RU-14-luck-property-fair-shares.md). Proposals, not evidence.
+
+- **Mar 10, the opening:** start from the receipt and the bridge. Rawls, Hayek, Nozick and Young were heard on Mar 3: a short callback at most. His family paid for the preparation, not the foundation, which waits until August.
+- **Mar 10, the receipt:** he did sit the same exam. Valentina's answer is about what it selects (RU-14-18). Even a fair contest makes winners forget who helped them, and that covers all twenty (RU-14-26).
+- **Mar 10, the bridge:** Locke keeps guilt from the children and lets the father's goods repair damage, "perhaps" (RU-14-07). He is writing about war: say so in the Note. Gabriel does not know about the family firm; Andrés turns stiffly polite and Gabriel takes it for losing.
+- **September, the conditions:** if need gives a title (RU-14-08), a thank-you letter is the wrong thing to ask for. Our reading; Locke means extreme want. Nobody quotes him here.
+- **August, the offer:** Gabriel can take it for Young's answer in practice (RU-14-17). No hint of what follows.
+- **III-4:** Gabriel can correct his simple Locke, with the disputed "waste" land (RU-14-06, RU-14-09, RU-14-10).
+- **Do not say:** that inherited guilt is disproved; that Hayek thinks markets reward merit; any amount of money; that a study explains him.
+- **Late Aug–Sep, the silence:** omitting the tie is not strictly a lie unless silence is a pre-agreed signal (RU-14-32), but intentionally withholding relevant information can be equally problematic (RU-14-35), nobody should judge a friend's case (RU-14-31), and institutional roles require impartiality (RU-14-34). Even without cheating, the appearance of a conflict undermines public trust (RU-14-33).
+- **Weak support:** quoted in other works, RU-14-01, -03, -04, -15; reported in another work, RU-14-33; abstract only, RU-14-20.
+- **Who must read it:** `[specialist]` somebody who has run a student aid fund, for II-8, also on declaring an interest.
 
 ## Disclosure ◆
 

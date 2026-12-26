@@ -20,7 +20,7 @@ US_LEXIS = re.compile(
     r"catalog|gray|enroll(?:ed|ing)?)\b",
     re.I,
 )
-UNACCENTED_CAST = re.compile(r"\b(Nicolas|Andres|Lucia|Joaquin|Tomas|Martin)\b")
+UNACCENTED_CAST = re.compile(r"\b(Nicolas|Andres|Lucia|Joaquin|Tomas|Martin(?! Luther\b))\b")
 HINDSIGHT = re.compile(r"\b(looking back|in hindsight|with hindsight)\b", re.I)
 NOT_X_BUT_Y = re.compile(
     r"\b(it|this|that|he|she) (was not|wasn['’]t|is not|isn['’]t) "

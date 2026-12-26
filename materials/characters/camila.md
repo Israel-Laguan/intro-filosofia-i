@@ -48,13 +48,13 @@
 | May 19 | Her session turns on him | Goes home and does his accounts |
 | ◆ Oct 29 | Means to send Lucía a private reply and posts it in the group chat | |
 | Nov | Resigns as representative | Expects tears, gets a list of errata |
-| Nov 17 | Talks with him about his question after class | |
+| Nov 17 | Talks with him about his question after class ◆ (and tells him what Lucía confided in September, before Oct 29) | |
 
 ## The surprise
 
 ◆ Her notes are behind Diego's whole business, and her one careless message sets off the November protest.
 - **Clue ◆:** in April she stops lending her notes in class, without explaining why.
-- **How Gabriel learns:** in November, when the committee compares Diego's notes with Ricardo's report.
+- **How Gabriel learns:** ◆ in November, when Diego owns up before the committee to the abridged notes (and Camila's name on them).
 
 ## From the research ◆
 

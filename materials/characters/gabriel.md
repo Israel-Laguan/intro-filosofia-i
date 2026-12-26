@@ -87,10 +87,33 @@ Forty-two, narrator of all three volumes. Teaches philosophy to engineering stud
 | Gödel (Aug 11) ◆ | Says some truths can never be proved, and "every consistent system" (dated 1931) | Missing "in that system" (RU-08-19) and the theorem's conditions (RU-08-15, reported; RU-08-16); some consistent theories are complete (RU-08-18). Meets the first point in Ricardo's report on Oct 8; "every consistent system" stays in II-1 and is corrected in Vol. II's *Corrections* or III-6 |
 | Plato's *Meno* (Apr 14) ◆ | Reads the slave-boy passage as if it settled the matter (RU-08-01) | Socrates immediately warns he will not vouch for most of the argument (RU-08-02). Learns it from Ricardo's question or from the report |
 | Frege ◆ | Says Frege proved his thesis on numbers | Frege calls it probable, not proved (RU-08-11). Waits for III-5 |
-| "Most philosophers" (Aug 11) ◆ | Says a view was "abandoned by most philosophers", with no figure | 7,685 philosophers were asked and 1,785 answered (RU-18-01, reported); the Notes say "accept or lean towards", and a count shows agreement, not who is right (RU-18-04). Looks it up in October or finds it in the report |
+| "Most philosophers" (Aug 11) ◆ | Says a view was "abandoned by most philosophers", with no figure | 7,685 philosophers were asked and 1,785 answered (RU-18-01, reported); the Notes say "accept or lean towards", and a count shows agreement, not who is right. Philosophers also guess each other's views badly (RU-18-04, abstract). Looks it up in October or finds it in the report |
 | Mill on other minds (Apr 28) ◆ | Prepares Mill's argument from analogy as someone who simply assumed | Mill saw the gap himself: he observes the body and behaviour, not the feeling between them (RU-09-01, RU-09-02). Joaquín points it out in class; Gabriel checks the page afterwards, and a Note in I-11 corrects him |
 | Turing (Apr 28) ◆ | Says that Turing's test detects a mind | Turing replaces "Can machines think?" with a question about a game (RU-09-08). Joaquín corrects him on Sep 22 and Gabriel checks |
 | Searle ◆ | Says Searle proved machines can't think | Searle's target is programs, not machines — no program by itself is sufficient (RU-09-10, abstract only). Corrected in Vol. I's *Corrections* or III-7 |
+| Scientism (Feb 24) ◆ | Assumes self-refutation ends Esteban's argument | Only refutes the claim as a sentence; offered as a stance on science's record it survives (RU-11-20). Corrected by II-3 or in Vol. I's *Corrections* |
+| Popper ◆ | Says Popper gave a test of meaning (if he says it) | Popper's falsifiability marks off science, not meaning, and the untestable may still enlighten (RU-11-12, quoted elsewhere; RU-11-13, reported). Corrected in Vol. I's *Corrections* or II-3 if he says it |
+| Plato's *Theaetetus* ◆ | Calls "justified true belief" Plato's definition (if he says it) | In the *Theaetetus* it is something Theaetetus once heard and it fails (RU-10-02, RU-10-03). Corrected in a Note in II-2 if he says it |
+| Porphyry and the lettuce joke (Apr 28) ◆ | Opens Elena's session with a joke about lettuce, taking it for an easy laugh | In Porphyry's *On Abstinence*, "what about plants?" is the opponents' line, and he answers that plants do not feel (RU-12-08, RU-12-09). A Note in I-18 may say so (and correct any slip on Bentham or Kant, RU-12-01 to -05); Gabriel discovers it in III-2 |
+| King (Mar 10) ◆ | Uses King's "white moderate" against people who say they are too busy | King is answering critics who tell the campaign to "wait", not people with no time (RU-14-23). Corrected in a Note in I-4 |
+| Neutral versus impartial (Mar 10) ◆ | Presents "impartial, not neutral" as an established philosophical distinction | It is his own distinction: no source opened settles it. Noted in I-4 |
+| Ring of Gyges (Feb 10) ◆ | Presents the ring story as Plato's view and gives the ring to Gyges | Glaucon argues a case that is not his own (RU-16-01), and in book II the ring belongs to an ancestor of Gyges, not to Gyges (RU-16-02; Gyges in book X, RU-16-06). Corrected in a Note in I-15 and in III-1 |
+| Hobbes's Fool (Feb 10) ◆ | Treats Hobbes's reply to the Fool as settling Diego's "why not?" | Hobbes answers with prudence — a cheat lives by other people's mistakes (RU-16-08) — which is weakest against one who keeps quiet; Diego's question stays open, and Gabriel rereads Hume and Sidgwick by October (RU-16-10, RU-16-15) |
+| Filial debt and obedience (Apr 21) ◆ | Comes ready to knock down a debt model few defend, and treats Confucian filial duty as blind obedience | The debt model is mostly a target for critics (RU-16-39, reported; Seneca answers Aristotle, RU-16-25, RU-16-26), and Confucian duty includes telling parents they are wrong (RU-16-19, RU-16-24; though Mencius warns against it, RU-16-22). Corrected in a Note in I-6 and in III-1 |
+
+## From the research ◆
+
+Leads, not evidence. Write for Gabriel only what he has read by then.
+
+- **Progress (Jun 9, Nov 17, III-8):** partly resolved. Some is granted; agreement on the big questions is missing (RU-18-03, RU-18-05).
+- **Against him:** still the same disputes (RU-18-07, RU-18-10); or whatever got solved left (RU-18-09, partly). He wins neither outright.
+- **"How many?":** say "accept or lean towards", of those who answered, mostly English-speaking (RU-18-01, reported).
+- **III-1:** one embassy, witnesses who differ (RU-06-01, RU-06-02, RU-06-06). Cicero calls Latin richer, not poorer (RU-06-09).
+- **III-4:** Descartes asked for critics and promised replies (RU-18-11). The two-camps story is late (RU-18-12, RU-18-14).
+- **III-8:** say the seven labels are the book's own. Scientism needs both halves (RU-11-20). Leave room to disagree.
+- **Do not say:** that a majority proves anything; that Sulla closed the schools (RU-06-16); why no Epicurean went; anything after 2026.
+- **Open:** whether II-12 sounds like his own answer; which Latin American authors, if any, without pointing to a country.
+- **Readers:** specialists in early India and China for III-1 [specialist].
 
 ## The cost ◆
 

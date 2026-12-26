@@ -12,7 +12,7 @@ Twenty names on an engineering elective and one teacher. Names are provisional. 
 | [Lucía](lucia.md) | Family duty | The devoted daughter | Hurt at not being needed ◆ | II |
 | [Mateo](mateo.md) | Ceasing to exist | The quiet mourner | The one who sees others disappearing | End of I |
 | [Camila](camila.md) | Wasting one's life | The top student | Afraid of falling from first ◆ | II |
-| [Esteban](esteban.md) | Science and proof | The sceptic | Shaped by the same water test as Tomás ◆ | Chorus |
+| [Esteban](esteban.md) | Science and proof | The sceptic | Shaped by the same water contamination and series of tests as Tomás ◆ | Chorus |
 | [Daniela](daniela.md) | Forgiveness | The betrayed friend | Speaking to someone in the room ◆ | End of II |
 | [Joaquín](joaquin.md) | Other minds | The AI enthusiast | Replaced by his own model ◆ | II |
 | [Sara](sara.md) | Beauty | Vain | Unable to recognise faces ◆ | II |

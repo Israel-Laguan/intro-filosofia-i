@@ -64,7 +64,7 @@ She takes her parents' religion more seriously than they do.
 
 From [RU-13](../research/topics/RU-13-inherited-belief-and-religion.md) and [RU-07](../research/topics/RU-07-transmission-to-1500.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **Feb 17:** Gabriel brings Mill as an argument against her faith, which Mill's line is not (RU-13-01). *Corrections* in Volume I says so. Esteban asks what would count as a failure; she asks it back. Keep Sidgwick's reply for November.
+- **Feb 17:** Gabriel brings Mill as an argument against her faith, which Mill's line is not (RU-13-01). *Corrections* in Volume I says so. Esteban asks what would count as a failure; she asks it back (the question may return on Sep 1, beside Duhem, RU-11-05). Keep Sidgwick's reply for November.
 - **Mar–May:** she borrows Benedict's *Rule* from Gabriel, and it comes back with a pencil mark at ch. 58, on how newcomers are tested and may leave (RU-13-16). He files it under curiosity. Volume I does not say what the chapter is about.
 - **Aug 18 or 25:** if she says that origins never matter, Tomás asks about somebody who was paid to say it. She concedes: some causes tend to error (RU-13-07).
 - **Late October:** Gabriel imagines an escape, and a door that shuts at once. She tells him that there are stages and that a novice may leave (RU-13-18), and that her tradition gives parents no veto unless they truly need her support (RU-13-17). She does not report what was said at home.

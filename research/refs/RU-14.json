@@ -389,7 +389,119 @@
     "heading": "Discussion:",
     "next_heading": "Conclusion:",
     "quote": "Engineer A has an obligation to follow through",
-    "supports": "A crack in a bridge outside the engineer's task: report it to the client, keep the notes, follow it up, and go further only if nothing is done",
+    "supports": "A defect in a bridge wall outside the engineer's task: report it to the client, keep the notes, follow it up, and go further only if nothing is done",
     "note": "Advisory opinion of one country's professional society"
+  },
+  {
+    "id": "RU-14-31",
+    "work": "Locke, Second Treatise of Government (1689), ch. II, § 13",
+    "edition": "Project Gutenberg no. 7370, the Second Treatise only. It prints the section numbers (“Sect. 13.”) used in every edition",
+    "url": "https://www.gutenberg.org/cache/epub/7370/pg7370.txt",
+    "rights": "public domain",
+    "heading": "Sect. 13.",
+    "next_heading": "Sect. 14.",
+    "quote": "it is unreasonable for men to be judges in their own cases, that self-love will make men partial to themselves and their friends",
+    "supports": "Why someone with a personal stake or tie must step aside from judging"
+  },
+  {
+    "id": "RU-14-32",
+    "work": "James Edwin Mahon, “The Definition of Lying and Deception”, Stanford Encyclopedia of Philosophy, section 1.1",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/lying-definition/",
+    "rights": "copyright",
+    "heading": "1.1 Statement Condition",
+    "next_heading": "1.2 Untruthfulness Condition",
+    "quote": "So-called ‘lies of omission’ (or ‘passive lying’ (Opie 1825)) are not lies",
+    "supports": "Remaining silent is not strictly a lie unless silence is a pre-agreed signal; it can still be deception or a breach of duty"
+  },
+  {
+    "id": "RU-14-33",
+    "work": "Seumas Miller, “Corruption”, Stanford Encyclopedia of Philosophy, section 2.3.2",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/corruption/",
+    "rights": "copyright",
+    "heading": "2.3.2 Thompson: Individual versus Institutional Corruption",
+    "next_heading": "2.3.3 Lessig’s Dependence Corruption",
+    "quote": "the appearance of a conflict of interest undermines public trust",
+    "supports": "On Thompson's institutional view, the appearance of a conflict of interest damages trust even without proof of individual wrongdoing",
+    "access": "reported in",
+    "original": {
+      "author": "Dennis Thompson",
+      "work": "Ethics in Congress: From Individual to Institutional Corruption",
+      "year": 1995
+    }
+  },
+  {
+    "id": "RU-14-34",
+    "work": "Troy Jollimore, “Impartiality”, Stanford Encyclopedia of Philosophy, section 2.1",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/impartiality/",
+    "rights": "copyright",
+    "heading": "2.1 The impartial point of view",
+    "next_heading": "2.2 The ideal observer theory",
+    "quote": "impartiality seems mostly to be required in the context of specific roles",
+    "supports": "Personal partiality is normal in daily life, but specific institutional roles require impartiality"
+  },
+  {
+    "id": "RU-14-35",
+    "work": "Caitríona L. Cox and Zoë B. McC. Fritz, “Should non-disclosures be considered as morally equivalent to lies within the doctor–patient relationship?”, Journal of Medical Ethics 42 (2016), 632–635",
+    "edition": "Europe PMC full text, CC BY 4.0",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5099315/fullTextXML",
+    "rights": "open licence",
+    "heading": "We have not argued that non-disclosures are always wrong",
+    "next_heading": "Footnotes",
+    "quote": "What we conclude is that we should treat decisions to intentionally withhold relevant information as equally morally problematic as decisions to lie.",
+    "supports": "Intentionally withholding relevant information can be as morally problematic as lying when intentions and consequences match (clinical analogy)",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099315/"
+  },
+  {
+    "id": "RU-14-36",
+    "work": "Young, “Political Responsibility and Structural Injustice”, Lindley Lecture (2003)",
+    "edition": "University of Kansas repository, handle 1808/12416, deposited as open access",
+    "url": "https://kuscholarworks.ku.edu/server/api/core/bitstreams/3a22f09c-efb4-4037-814d-cf3d84a02f8f/content",
+    "rights": "copyright",
+    "heading": "Kinds and Degrees of Responsibility",
+    "next_heading": "have been published in",
+    "quote": "they should focus on those where they have more capacity to influence structural processes",
+    "supports": "When energy and resources are limited, focus on the injustices where you have more capacity to influence the processes (supports both Lucía's objection and Valentina's later power over the fund)",
+    "read_at": "https://hdl.handle.net/1808/12416",
+    "note": "A scan with recognition mistakes. “Next heading” is the start of the list of lectures printed after the text"
+  },
+  {
+    "id": "RU-14-37",
+    "work": "Young, “Political Responsibility and Structural Injustice”, Lindley Lecture (2003)",
+    "edition": "University of Kansas repository, handle 1808/12416, deposited as open access",
+    "url": "https://kuscholarworks.ku.edu/server/api/core/bitstreams/3a22f09c-efb4-4037-814d-cf3d84a02f8f/content",
+    "rights": "copyright",
+    "heading": "Kinds and Degrees of Responsibility",
+    "next_heading": "have been published in",
+    "quote": "often have unique insights into its social sources",
+    "supports": "Those harmed by structural injustice have the greatest interest in ending it and often have unique insights into its social sources and the effects of proposed remedies",
+    "read_at": "https://hdl.handle.net/1808/12416",
+    "note": "A scan with recognition mistakes. “Next heading” is the start of the list of lectures printed after the text"
+  },
+  {
+    "id": "RU-14-38",
+    "work": "Thoreau, “Resistance to Civil Government” (1849)",
+    "edition": "Project Gutenberg no. 71, under its later title",
+    "url": "https://www.gutenberg.org/cache/epub/71/pg71.txt",
+    "rights": "public domain",
+    "heading": "On the Duty of Civil Disobedience",
+    "next_heading": "END OF THE PROJECT GUTENBERG EBOOK",
+    "quote": "It is not a man’s duty, as a matter of course, to devote himself to the eradication of any, even the most enormous wrong; he may still properly have other concerns to engage him",
+    "supports": "No duty to fight every wrong; a person may properly have other concerns to engage them",
+    "note": "The essay has no chapters"
+  },
+  {
+    "id": "RU-14-39",
+    "work": "Thoreau, “Resistance to Civil Government” (1849)",
+    "edition": "Project Gutenberg no. 71, under its later title",
+    "url": "https://www.gutenberg.org/cache/epub/71/pg71.txt",
+    "rights": "public domain",
+    "heading": "On the Duty of Civil Disobedience",
+    "next_heading": "END OF THE PROJECT GUTENBERG EBOOK",
+    "quote": "If I devote myself to other pursuits and contemplations, I must first see, at least, that I do not pursue them sitting upon another man’s shoulders.",
+    "supports": "Having other concerns is permitted only if you are not living off the wrong",
+    "note": "The essay has no chapters"
   }
 ]

@@ -16,7 +16,7 @@
 - **Engineering hook ◆:** A sensor reports pain-like signals. At what point does the reading stop being a reading? A better question: what was it calibrated against? For pain, only what people say (RU-09, raw answer; no passage). `[specialist]` engineer.
 - **Hardest objection:** Elena's. "You ask that about people. I get asked it about dogs, and nobody means it as a puzzle." ◆ It does not prove that dogs feel. It shows that the doubt is a puzzle only while nothing depends on it. Zhuangzi's friend asks the same about fish (RU-09-03).
 - **Where it stands:** *open*. The study of brain activity linked to consciousness has been *transferred*; why there is experience at all has not. ◆ What is open is how we justify the belief, not whether your friends feel. *Transferred* does not mean settled. Whether passing for a person in chat shows a mind is *reformulated* (RU-09, status labels; no passage).
-- **Goes on to:** II-6, III-7. ◆ Also II-12: what makes words yours?
+- **Goes on to:** II-6, III-7. ◆ Also II-7 (Oct 1–13: the false Joaquín unmasked) and II-12 (what makes words yours?).
 
 ## Story
 

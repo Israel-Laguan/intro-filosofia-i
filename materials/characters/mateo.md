@@ -44,7 +44,7 @@ So it began as an excuse to get through one particular day. Then term started, a
 
 **Scenes to build**
 
-- **Notes** (March; Mateo tells it in Volume II). Diego puts a set on his desk. Mateo reaches for his wallet. "They're last year's," says Diego. They are not.
+- **Notes** (March; ◆ Gabriel sees it in passing, without realising Diego charges everyone else). Diego puts a set on his desk. Mateo reaches for his wallet. "They're last year's," says Diego. They are not.
 - **"He's stopped being funny"** (October; to Gabriel, in the doorway). Gabriel says that people grow up. Mateo says, "No. I know what this is."
 - **The same bus** (Nov 24; in the page he hands in). The night of the results he took the long way home, past the stop, so as to have told him somewhere.
 
