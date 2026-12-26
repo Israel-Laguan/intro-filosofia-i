@@ -83,16 +83,16 @@ There is no trick. The reader slowly learns what half the room already knew: the
 
 From [RU-05](../research/topics/RU-05-death-absence-and-grief.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **May 26 (I-7), the wrong death:** Gabriel's card answers the fear of one's own death (RU-05-01, RU-05-08). Mateo is asking about somebody else's. Gabriel knows that a brother died, not how.
+- **May 26 (I-19), the wrong death:** Gabriel's card answers the fear of one's own death (RU-05-01, RU-05-08). Mateo is asking about somebody else's. Gabriel knows that a brother died, not how.
 - **May 26, the report:** Mateo may say that when something falls there is a report. Nobody corrects him in the room; the Note does (RU-05-23 to -25).
 - **After May 26:** somebody asks Mateo how his parents are, and nobody asks how he is. Gabriel writes it down and misses it. Brothers, sisters and friends are often offered no help (RU-05-32, 24 interviews).
 - **Sep 15 (II-5):** Gabriel reaches for Pegasus (RU-05-16). Ricardo objects that Pegasus was never there to be named (RU-05-17). Mateo's line about names follows, with no gloss.
 - **III-1:** Gabriel rereads Epicurus and corrects himself: the wise man does feel grief (RU-05-03), and little is said about the person wronged (RU-05-05). Volume I's *Corrections* can say the first part sooner.
 - **Do not say:** that a conviction brings peace or that justice doesn't help (studies disagree: RU-05-21, RU-05-27, RU-05-28); "closure", as a fact or as a refuted myth (RU-05-33); any normal length for grief (RU-05-22); five stages (RU-05-19, RU-05-20); that coffee, therapy or no longer asking has healed him. No study explains him.
 - **Thin evidence:** abstracts only, RU-05-18, -20, -22, -31, -33; another author's report, RU-05-15, -19, -27, -28; also second-hand, RU-05-03 and -06. No passage is stored for "harmed or wronged", and "absence of experience" is Gabriel's phrase, not a quotation.
-- **Still open, May 26 and Jun 2:** how near "waiting for the report" may come to saying whether anyone was charged; whether Gabriel says Epicurus aloud; when he says "open", since I-7 ends without its last section; whether Mateo's silence on Jun 2 stays as drafted.
+- **Still open, May 26 and Jun 2:** how near "waiting for the report" may come to saying whether anyone was charged; whether Gabriel says Epicurus aloud; when he says "open", since I-19 ends without its last section; whether Mateo's silence on Jun 2 stays as drafted.
 - **Still open, later:** whether II-8 (Oct 20) discusses an injustice with nobody to answer for it; whether "somewhere" comes up on Nov 3 or waits for Nov 24; whether anyone offers Mateo help.
-- **Who must read it:** `[specialist]` somebody bereaved by violence, or a clinician who works with them: I-7, I-13 and II-5, and also I-8 and I-20, where he is in the room.
+- **Who must read it:** `[specialist]` somebody bereaved by violence, or a clinician who works with them: I-19, I-9 and II-5, and also I-18 and I-20, where he is in the room.
 
 ## Disclosure ◆
 

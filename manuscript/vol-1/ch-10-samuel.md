@@ -1,4 +1,4 @@
-# Chapter I-2
+# Chapter I-10
 ## Who Has the Authority to Decide Who I Am?
 
 ---

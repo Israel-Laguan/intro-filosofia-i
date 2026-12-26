@@ -1,4 +1,4 @@
-# Chapter I-14
+# Chapter I-16
 ## Why Are Some Works Considered Art and Others Not?
 
 ---

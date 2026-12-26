@@ -50,7 +50,7 @@ The [voice guide](editorial/VOICE-GUIDE.md) decides. These points matter most:
 - Open on a concrete detail, not a recap. End on something that leads into the next chapter.
 - Invent no speech, events or private thoughts. Attribute doubtful figures.
 - Quote for flavour, not for information, and only words you can find in `research/refs/` or another text you have opened.
-- Put `[n]` right after the claim it covers. Each Note opens with one verdict: ✓ corroborated, ~ plausible, ✗ probably wrong, ◇ legend or hearsay, ? contested.
+- Put `[n]` right after the claim it covers. Each Note opens with one verdict: ✓ corroborated, ~ plausible, ✗ Gabriel got this wrong, and the Note puts it right, ◇ legend or hearsay, ? contested.
 
 ## What counts as true
 
@@ -109,13 +109,13 @@ Branch from `staging` and open the pull request to `staging`, never to `main`. F
 
 *Introduction to Philosophy I* is a trilogy for ordinary readers. Gabriel Salcedo, a philosophy teacher, answers the questions of twenty engineering students during one course in 2026, and narrates it himself. The people are invented; the philosophy is real, and the trust rules above apply to it in full.
 
-- **Nothing is drafted yet.** `manuscript/` holds headings only.
+- **What is drafted:** all of Volume I: the 20 student chapters and the front and back matter. No person has read it for voice yet. In Volume II, II-1 to II-8 are drafted, also unread; the rest, and Volume III, hold headings only.
 - **Spoilers:** `materials/` gives away the whole story. Never quote it in a public issue or pull request.
-- **What is settled:** in `materials/`, `research/leads/` and the voice guide, a ◆ on a heading covers everything under it. No mark means the author decided it. See [`materials/README.md`](materials/README.md).
+- **What is settled:** in `materials/`, `research/leads/` and the voice guide, a ◆ on a heading covers everything under it. No mark means the author decided it. The author approved the ◆ in `materials/` as they stood on 2026-12-26; the leads and the voice guide are still proposals. See [`materials/README.md`](materials/README.md).
 - **Before any scene:** the [disclosure plan](materials/story/disclosure.md) and the sheet in [`materials/characters/`](materials/characters/README.md) of *everyone* who appears.
 - **Gabriel knows only what he sees, reads or is told.** He never winks at what comes later.
 - **The country is never named or hinted at:** no currency, slang, real places or institutions. See [the setting](materials/world/setting.md).
 - **Philosophy:** the works in [`research/leads/`](research/leads/README.md) come from an AI tool. A tag there, `[verified]` included, doesn't replace opening the source.
 - **Language:** English first, although the planning conversation is in Spanish. No Spanish edition unless the author asks.
 - **Spelling:** British English. The students' speech is still a proposal: see the voice guide.
-- **Model chapter:** none yet.
+- **Model chapter:** [I-19, Mateo](manuscript/vol-1/ch-19-mateo.md).

@@ -101,7 +101,7 @@ def c_disclosure(doc, ctx):
             yield "error", ln, "premature disclosure: Sara's face-blindness before II-6"
         if (vol == 1 or (vol == 2 and ch < 7)) and NONCONFORMITY.search(p):
             yield "error", ln, "premature disclosure: Ricardo's nonconformity report before II-7"
-        if vol == 1 and ch < 16 and MARTIN_KILLING.search(p) and MARTIN_REF.search(p):
+        if vol == 1 and ch < 19 and MARTIN_KILLING.search(p) and MARTIN_REF.search(p):
             yield "error", ln, "premature disclosure: how Martín died before Mateo's chapter"
         if (vol == 1 or (vol == 2 and ch < 10)) and BRUNO_SUPPORT.search(p) and BRUNO_REF.search(p):
             yield "error", ln, "premature disclosure: Bruno's student support before II-10"

@@ -1,0 +1,491 @@
+[
+  {
+    "id": "RU-21-01",
+    "work": "Jeremy Bentham, An Introduction to the Principles of Morals and Legislation, ch. IV",
+    "edition": "University of Texas online text",
+    "url": "https://laits.utexas.edu/poltheory/bentham/ipml/ipml.c04.html",
+    "rights": "public domain",
+    "heading": "Value of a Lot of Pleasure or Pain, how to be Measured",
+    "next_heading": "[Up to:]",
+    "quote": "It is not to be expected that this process should be strictly pursued previously to every moral judgment, or to every legislative or judicial operation.",
+    "supports": "Bentham himself doesn't expect the sum to be worked out before every decision (para. VI). He wants it kept in view"
+  },
+  {
+    "id": "RU-21-02",
+    "work": "J. S. Mill, Utilitarianism, ch. II",
+    "edition": "Project Gutenberg no. 11224, from the seventh edition (Longmans, Green, 1879)",
+    "url": "https://www.gutenberg.org/cache/epub/11224/pg11224.txt",
+    "rights": "public domain",
+    "heading": "CHAPTER II.",
+    "next_heading": "CHAPTER III.",
+    "quote": "As between his own happiness and that of others, utilitarianism requires him to be as strictly impartial as a disinterested and benevolent spectator.",
+    "supports": "The standard is everybody's happiness, not the agent's own. Utilitarianism isn't egoism"
+  },
+  {
+    "id": "RU-21-03",
+    "work": "J. S. Mill, Utilitarianism, ch. IV",
+    "edition": "Project Gutenberg no. 11224, from the seventh edition (Longmans, Green, 1879)",
+    "url": "https://www.gutenberg.org/cache/epub/11224/pg11224.txt",
+    "rights": "public domain",
+    "heading": "CHAPTER IV.",
+    "next_heading": "CHAPTER V.",
+    "quote": "In like manner, I apprehend, the sole evidence it is possible to produce that anything is desirable, is that people do actually desire it.",
+    "supports": "The step in Mill's 'proof' that Moore attacks (see 19). Mill says in the same chapter that it isn't proof in the ordinary sense"
+  },
+  {
+    "id": "RU-21-04",
+    "work": "R. Y. Chappell, D. Meissner and W. MacAskill (eds.), An Introduction to Utilitarianism, “Elements and Types of Utilitarianism”",
+    "edition": "authors' open textbook, utilitarianism.net",
+    "url": "https://utilitarianism.net/types-of-utilitarianism/",
+    "rights": "copyright",
+    "heading": "Multi-level Utilitarianism Versus Single-level Utilitarianism",
+    "next_heading": "Global Utilitarianism and Hybrid Utilitarianism",
+    "quote": "they almost universally discourage using utilitarianism as a decision procedure",
+    "supports": "Present-day utilitarians separate what makes an act right from how to decide day to day"
+  },
+  {
+    "id": "RU-21-05",
+    "work": "R. Y. Chappell and D. Meissner, “The Separateness of Persons Objection” (2023), in An Introduction to Utilitarianism",
+    "edition": "authors' open textbook, utilitarianism.net",
+    "url": "https://utilitarianism.net/objections-to-utilitarianism/separateness-of-persons/",
+    "rights": "copyright",
+    "heading": "Resources and Further Reading\nIntroduction",
+    "next_heading": "Compensation\nThe standard",
+    "quote": "Utilitarianism does not take seriously the distinction between persons",
+    "supports": "Rawls's objection, in his own words, printed by two utilitarians who go on to answer it",
+    "access": "quoted in",
+    "original": {
+      "author": "John Rawls",
+      "work": "A Theory of Justice",
+      "year": 1971,
+      "page_reported": "p. 27"
+    },
+    "note": "Rawls's book isn't open. The page number is the article's"
+  },
+  {
+    "id": "RU-21-06",
+    "work": "Henry Sidgwick, The Methods of Ethics, 7th ed. (1907), Concluding Chapter, § 1",
+    "edition": "Project Gutenberg no. 46743",
+    "url": "https://www.gutenberg.org/cache/epub/46743/pg46743.txt",
+    "rights": "public domain",
+    "heading": "CONCLUDING CHAPTER",
+    "next_heading": "INDEX",
+    "quote": "It would be contrary to Common Sense to deny that the distinction between any one individual and any other is real and fundamental",
+    "supports": "The egoist's best case, stated by a utilitarian: I am concerned with my own life in a way in which I am not concerned with yours, and he can't see how to prove that this shouldn't count",
+    "note": "RU-16-15 is a later passage of the same chapter"
+  },
+  {
+    "id": "RU-21-07",
+    "work": "Sophie-Grace Chappell and Nicholas Smyth, “Bernard Williams”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/williams-bernard/",
+    "rights": "copyright",
+    "heading": "4. “The day cannot be too far off…”: Williams against utilitarianism",
+    "next_heading": "5. Internal and external reasons",
+    "quote": "It is to alienate him in a real sense from his actions",
+    "supports": "The integrity objection in Williams's own words: the demand cuts a person off from what their life is about. The article adds that Williams supposes the utilitarian to be right about Jim",
+    "access": "quoted in",
+    "original": {
+      "author": "Bernard Williams",
+      "work": "“A Critique of Utilitarianism”, in Smart and Williams, Utilitarianism: For and Against",
+      "year": 1973,
+      "page_reported": "pp. 116–117"
+    },
+    "note": "Williams's essay isn't open. The page numbers are the article's"
+  },
+  {
+    "id": "RU-21-08",
+    "work": "Anthony Skelton, “William David Ross”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/william-david-ross/",
+    "rights": "copyright",
+    "heading": "4.1 The Right",
+    "next_heading": "4.2 The Good",
+    "quote": "We think the principle ‘do evil to no one’ more pressing than the principle",
+    "supports": "Ross in his own words: not harming normally outweighs doing good, but not whatever the cost",
+    "access": "quoted in",
+    "original": {
+      "author": "W. D. Ross",
+      "work": "Foundations of Ethics",
+      "year": 1939,
+      "page_reported": "p. 75"
+    },
+    "note": "The sentence goes on to allow an exception when the good very substantially outweighs the evil. Never quote it without that. The page number is the article's"
+  },
+  {
+    "id": "RU-21-09",
+    "work": "Larry Alexander and Michael Moore, “Deontological Ethics”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+    "rights": "copyright",
+    "heading": "2.2 Patient-Centered Deontological Theories",
+    "next_heading": "2.3 Contractualist Deontological Theories",
+    "quote": "isn’t it moral to violate one when doing so prevents the violation of two",
+    "supports": "The best question against deontology, the 'paradox'. The article then gives the reply: the duty is personal to each agent"
+  },
+  {
+    "id": "RU-21-10",
+    "work": "Aristotle, Nicomachean Ethics II.1 (Bekker 1103a–b)",
+    "edition": "Project Gutenberg no. 8438, trans. D. P. Chase",
+    "url": "https://www.gutenberg.org/cache/epub/8438/pg8438.txt",
+    "rights": "public domain",
+    "heading": "BOOK II\nChapter I.",
+    "next_heading": "Chapter II.",
+    "quote": "by doing just actions we come to be just; by doing the actions of self-mastery we come to be perfected in self-mastery; and by doing brave actions brave",
+    "supports": "Virtue of character is acquired by practice, like building or playing the harp"
+  },
+  {
+    "id": "RU-21-11",
+    "work": "Aristotle, Nicomachean Ethics II.6 (Bekker 1106b36–1107a2)",
+    "edition": "Project Gutenberg no. 8438, trans. D. P. Chase",
+    "url": "https://www.gutenberg.org/cache/epub/8438/pg8438.txt",
+    "rights": "public domain",
+    "heading": "Chapter VI.\nVirtue then is",
+    "next_heading": "Chapter VII.",
+    "quote": "being in the relative mean, determined by reason, and[14] as the man of practical wisdom would determine",
+    "supports": "The mean is relative to us and fixed by judgement. It isn't an average",
+    "note": "Chase's chapter VI begins here; in the usual numbering II.6 begins earlier"
+  },
+  {
+    "id": "RU-21-12",
+    "work": "Aristotle, Nicomachean Ethics II.6 (Bekker 1107a8–12)",
+    "edition": "Project Gutenberg no. 8438, trans. D. P. Chase",
+    "url": "https://www.gutenberg.org/cache/epub/8438/pg8438.txt",
+    "rights": "public domain",
+    "heading": "Chapter VI.\nVirtue then is",
+    "next_heading": "Chapter VII.",
+    "quote": "But it must not be supposed that every action or every feeling is capable of subsisting in this mean state",
+    "supports": "Some things have no right amount: Aristotle names malevolence, shamelessness, envy, adultery, theft and homicide"
+  },
+  {
+    "id": "RU-21-13",
+    "work": "Rosalind Hursthouse and Glen Pettigrove, “Virtue Ethics”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+    "rights": "copyright",
+    "heading": "3. Objections to virtue ethics",
+    "next_heading": "4. Future Directions",
+    "quote": "specific action guidance could be found in rules employing the virtue and vice terms",
+    "supports": "Hursthouse's answer to 'virtue ethics never tells you what to do': do what is honest, don't do what is uncharitable",
+    "note": "The article credits the hint to Anscombe and the 'v-rules' to Hursthouse, On Virtue Ethics (1999)"
+  },
+  {
+    "id": "RU-21-14",
+    "work": "Christian Miller, “Empirical Approaches to Moral Character”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/moral-character-empirical/",
+    "rights": "copyright",
+    "heading": "1.2.2 Responses that Address Stage Two",
+    "next_heading": "1.2.3 Conclusion",
+    "quote": "Plato and Aristotle long ago thought that virtue is rare",
+    "supports": "Perhaps the most widely used reply to the situationists (Harman, Doris): experiments in which most people fall short don't refute a theory that expects most people to fall short"
+  },
+  {
+    "id": "RU-21-15",
+    "work": "Carol Gilligan, “Looking Back to Look Forward: Revisiting In a Different Voice”, Classics@ 9",
+    "edition": "Center for Hellenic Studies, Harvard, online journal",
+    "url": "https://classics-at.chs.harvard.edu/classics9-carol-gilligan-looking-back-to-look-forward-revisiting-in-a-different-voice/",
+    "rights": "copyright",
+    "heading": "Looking Back to Look Forward: Revisiting In a Different Voice",
+    "next_heading": "EU/EEA Privacy Disclosures",
+    "quote": "The different voice, then, is identified not by gender but by theme",
+    "supports": "Gilligan's own statement: care isn't defined as women's morality"
+  },
+  {
+    "id": "RU-21-16",
+    "work": "Sara Jaffee and Janet Shibley Hyde, “Gender differences in moral orientation: a meta-analysis”, Psychological Bulletin 126 (2000), abstract",
+    "edition": "abstract in Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:10989620&resultType=core&format=xml",
+    "rights": "copyright",
+    "heading": "Gender differences in moral orientation: a meta-analysis.",
+    "next_heading": "ppublish",
+    "quote": "small differences in the care orientation favoring females",
+    "supports": "The measured difference is small (d = -.28 for care, .19 for justice)",
+    "read_at": "https://pubmed.ncbi.nlm.nih.gov/10989620/",
+    "note": "Abstract only. DOI 10.1037/0033-2909.126.5.703"
+  },
+  {
+    "id": "RU-21-17",
+    "work": "Maureen Sander-Staudt, “Care Ethics”, Internet Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://iep.utm.edu/care-ethics/",
+    "rights": "copyright",
+    "heading": "a. Care Ethics as a Slave Morality",
+    "next_heading": "b. Care Ethics as Empirically Flawed",
+    "quote": "it provides an unsatisfactory base for a fully libratory ethic",
+    "supports": "An early objection: praising care without asking who cares for whom, and whether that is just, can leave an unfair arrangement in place",
+    "access": "reported in",
+    "original": {
+      "author": "Bill Puka, Claudia Card and Victoria Davion",
+      "work": "“The Liberation of Caring”, “Caring and Evil” and a third essay, as cited there",
+      "year": 1990
+    },
+    "note": "The article reports a family of critics (Puka 1990, Card 1990, Davion 1993). None of them was opened"
+  },
+  {
+    "id": "RU-21-18",
+    "work": "G. E. Moore, Principia Ethica (1903), § 13",
+    "edition": "Project Gutenberg no. 53430, from the 1922 reprint",
+    "url": "https://www.gutenberg.org/cache/epub/53430/pg53430.txt",
+    "rights": "public domain",
+    "heading": "=13.= In fact",
+    "next_heading": "=14.= ‘Good,’ then, is indefinable",
+    "quote": "whatever definition be offered, it may be always asked, with significance, of the complex so defined, whether it is itself good",
+    "supports": "The open question argument. Moore's words here are 'asked, with significance', not 'open question'"
+  },
+  {
+    "id": "RU-21-19",
+    "work": "G. E. Moore, Principia Ethica (1903), § 40",
+    "edition": "Project Gutenberg no. 53430, from the 1922 reprint",
+    "url": "https://www.gutenberg.org/cache/epub/53430/pg53430.txt",
+    "rights": "public domain",
+    "heading": "=40.= ‘Questions about ends,’ he says",
+    "next_heading": "=41.= Well, then, the first step",
+    "quote": "The fact is that ‘desirable’ does not mean ‘able to be desired’ as ‘visible’ means ‘able to be seen.’",
+    "supports": "Moore's objection to Mill's proof (03). Mill had said that ultimate ends don't admit of proof 'in the ordinary acceptation of the term'"
+  },
+  {
+    "id": "RU-21-20",
+    "work": "David Hume, A Treatise of Human Nature 3.1.1.27 (1740)",
+    "edition": "Hume Texts Online",
+    "url": "https://davidhume.org/texts/t/3/1/1",
+    "rights": "public domain",
+    "heading": "Moral Distinctions not deriv'd from Reason.",
+    "next_heading": "69.\nAs a proof",
+    "quote": "a reason should be given, for what seems altogether inconceivable, how this new relation can be a deduction from others, which are entirely different from it",
+    "supports": "What Hume says about 'is' and 'ought': he asks for the missing reason"
+  },
+  {
+    "id": "RU-21-21",
+    "work": "Graham Macdonald, Ádám Tamás Tuboly and Nikhil Krishnan, “Alfred Jules Ayer”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/ayer/",
+    "rights": "copyright",
+    "heading": "8. Ethics",
+    "next_heading": "Bibliography",
+    "quote": "was not that associated with subjectivism, that in making moral claims we are describing",
+    "supports": "Emotivism isn't the view that 'wrong' means 'I disapprove'. That would be a report, and could be true; Ayer's expression of feeling can't",
+    "access": "reported in",
+    "original": {
+      "author": "A. J. Ayer",
+      "work": "Language, Truth and Logic",
+      "year": 1936
+    },
+    "note": "Ayer's book is in copyright and no authorised open copy was found"
+  },
+  {
+    "id": "RU-21-22",
+    "work": "Mark van Roojen, “Moral Cognitivism vs. Non-Cognitivism”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/moral-cognitivism/",
+    "rights": "copyright",
+    "heading": "4.1 The Embedding Problem",
+    "next_heading": "4.1.1 A logic of attitudes",
+    "quote": "we would routinely commit a fallacy of equivocation in arguments",
+    "supports": "The hardest objection to expressivism: 'if stealing is wrong…' expresses no disapproval, yet the word must mean the same there",
+    "access": "reported in",
+    "original": {
+      "author": "P. T. Geach",
+      "work": "“Assertion”, Philosophical Review 74, 449–465",
+      "year": 1965,
+      "page_reported": "p. 449"
+    },
+    "note": "Geach's article isn't open. The page number is the article's"
+  },
+  {
+    "id": "RU-21-23",
+    "work": "Richard Joyce, “Moral Anti-Realism”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/moral-anti-realism/",
+    "rights": "copyright",
+    "heading": "3.2 Error Theory",
+    "next_heading": "3.3 Non-objectivism",
+    "quote": "the reasons that they give for doing or for not doing something are independent",
+    "supports": "The argument from queerness in Mackie's own words: objective values would give reasons whatever one wanted",
+    "access": "quoted in",
+    "original": {
+      "author": "J. L. Mackie",
+      "work": "The Miracle of Theism",
+      "year": 1982,
+      "page_reported": "p. 115"
+    },
+    "note": "Not from Ethics: Inventing Right and Wrong (1977), which isn't open. RU-16-34 is another passage of this article"
+  },
+  {
+    "id": "RU-21-24",
+    "work": "Folke Tersman, “Moral Disagreement”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/disagreement-moral/",
+    "rights": "copyright",
+    "heading": "3.1 The Argument from Relativity",
+    "next_heading": "3.2 Disagreement and Inaccessibility",
+    "quote": "more readily explained by the hypothesis that they reflect ways of life",
+    "supports": "Mackie's argument from relativity in his own words. He doesn't argue straight from disagreement to 'no moral facts'; he offers a better explanation of it. Tersman doubts that this explanation favours either side",
+    "access": "quoted in",
+    "original": {
+      "author": "J. L. Mackie",
+      "work": "Ethics: Inventing Right and Wrong",
+      "year": 1977,
+      "page_reported": "p. 37"
+    },
+    "note": "Mackie's book isn't open. The page number is the article's"
+  },
+  {
+    "id": "RU-21-25",
+    "work": "Friedrich Nietzsche, The Twilight of the Idols (1889), “The ‘Improvers’ of Mankind”, 1",
+    "edition": "Project Gutenberg no. 52263, trans. A. M. Ludovici",
+    "url": "https://www.gutenberg.org/cache/epub/52263/pg52263.txt",
+    "rights": "public domain",
+    "heading": "THE “IMPROVERS” OF MANKIND",
+    "next_heading": "THINGS THE GERMANS LACK",
+    "quote": "there are no such things as moral facts._ Moral judgment has this in common with the religious one, that it believes in realities which are not real.",
+    "supports": "A denial of moral facts long before Mackie, in one sentence",
+    "note": "The underscore marks the end of italics in the file. The German is in Project Gutenberg no. 7203: 'dass es gar keine moralischen Thatsachen giebt'"
+  },
+  {
+    "id": "RU-21-26",
+    "work": "John Hacker-Wright, “Philippa Foot”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/philippa-foot/",
+    "rights": "copyright",
+    "heading": "3. Against Moral Rationalism",
+    "next_heading": "4. Applied Ethics",
+    "quote": "can be convicted of villainy but not of inconsistency",
+    "supports": "The amoralist's best case, granted by a defender of morality: someone who sees no reason to obey is wicked, not illogical",
+    "access": "quoted in",
+    "original": {
+      "author": "Philippa Foot",
+      "work": "“Morality as a System of Hypothetical Imperatives”",
+      "year": 1972,
+      "page_reported": "p. 161 of Virtues and Vices"
+    },
+    "note": "Foot changed her mind later, in Natural Goodness (2001). Say so whenever this is used"
+  },
+  {
+    "id": "RU-21-27",
+    "work": "Andrew Sepielli, review of David Enoch, Taking Morality Seriously, Notre Dame Philosophical Reviews (2012)",
+    "edition": "journal's open page",
+    "url": "https://ndpr.nd.edu/reviews/taking-morality-seriously-a-defense-of-robust-realism/",
+    "rights": "copyright",
+    "heading": "Reviewed by",
+    "next_heading": "Search Reviews\nKeywords",
+    "quote": "belief in objective reasons is indispensable to deliberation",
+    "supports": "A present-day realist's argument: whoever deliberates already assumes that there are better and worse answers",
+    "access": "reported in",
+    "original": {
+      "author": "David Enoch",
+      "work": "Taking Morality Seriously: A Defense of Robust Realism",
+      "year": 2011
+    },
+    "note": "The book isn't open. The reviewer is critical of the argument"
+  },
+  {
+    "id": "RU-21-28",
+    "work": "Geoff Sayre-McCord, “Moral Realism”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/moral-realism/",
+    "rights": "copyright",
+    "heading": "2. Explanation",
+    "next_heading": "3. Metaphysics",
+    "quote": "many contend that moral realists face a “Darwinian Dilemma”",
+    "supports": "Street's Darwinian dilemma for the realist. The article goes on to give replies, Enoch's among them",
+    "access": "reported in",
+    "original": {
+      "author": "Sharon Street",
+      "work": "“A Darwinian Dilemma for Realist Theories of Value”, Philosophical Studies 127, 109–166",
+      "year": 2006
+    },
+    "note": "Street's article: only the Crossref record was opened, DOI 10.1007/s11098-005-1726-6"
+  },
+  {
+    "id": "RU-21-29",
+    "work": "Carla Bagnoli, “Constructivism in Metaethics”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/constructivism-metaethics/",
+    "rights": "copyright",
+    "heading": "3. Varieties of Humean Constructivism",
+    "next_heading": "4. Hybrid Constructivist Theories",
+    "quote": "Humeans maintain that an ideally coherent Caligula who values maximizing suffering is conceivable",
+    "supports": "The price of one kind of constructivism, accepted by Street. The Kantian kind (Korsgaard) refuses to pay it",
+    "access": "reported in",
+    "original": {
+      "author": "Sharon Street",
+      "work": "“What is Constructivism in Ethics and Metaethics?”",
+      "year": 2010,
+      "page_reported": "p. 371"
+    },
+    "note": "The title is to be checked in the article's bibliography"
+  },
+  {
+    "id": "RU-21-30",
+    "work": "Herodotus, Histories III.38",
+    "edition": "Project Gutenberg no. 2707, trans. G. C. Macaulay",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "rights": "public domain",
+    "heading": "38. It is clear to me therefore by every kind of proof that Cambyses",
+    "next_heading": "39. Now while Cambyses was marching upon Egypt",
+    "quote": "each race of men, after examining them all, would select those of his own people; thus all think that their own customs are by far the best",
+    "supports": "Everybody prefers their own customs. Herodotus uses it to condemn mocking other people's, which is itself a judgement",
+    "note": "In the story the Greeks burn their dead and the Callatians eat theirs. A Greek report about Indians, not an established fact"
+  },
+  {
+    "id": "RU-21-31",
+    "work": "Mozi, ch. 25, “Moderation in Burials” III (Chinese)",
+    "edition": "Chinese Wikisource",
+    "url": "https://zh.wikisource.org/wiki/墨子/節葬下",
+    "rights": "public domain",
+    "heading": "子墨子言曰：仁者之爲天下度也",
+    "next_heading": "此作品在全世界都属于公有领域",
+    "quote": "子墨子曰：此所謂便其習而義其俗者也。昔者越之東有𨌕沐之國者，其長子生，則解而食之，謂之宜弟。",
+    "supports": "The Mohist text starts from facts like those of Herodotus and draws the opposite lesson: being used to a practice doesn't make it right",
+    "note": "C. Fraser translates the phrase in the SEP article “Mohism” (deeming their habits convenient and their customs righteous). The peoples described may be legendary"
+  },
+  {
+    "id": "RU-21-32",
+    "work": "Mencius 2A6",
+    "edition": "Wikisource, The Chinese Classics vol. 2, translated by James Legge, with the Chinese",
+    "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03",
+    "rights": "public domain",
+    "heading": "公孫丑上",
+    "next_heading": "Retrieved from",
+    "quote": "if men suddenly see a child about to fall into a well, they will without exception experience a feeling of alarm and distress",
+    "supports": "The child at the well: morality begins in a feeling nobody calculates. The passage speaks of what everybody would feel, not of what they would do",
+    "note": "The page doesn't number the chapters"
+  },
+  {
+    "id": "RU-21-33",
+    "work": "Mencius 7A26",
+    "edition": "Wikisource, The Chinese Classics vol. 2, translated by James Legge, with the Chinese",
+    "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13",
+    "rights": "public domain",
+    "heading": "盡心上",
+    "next_heading": "Retrieved from",
+    "quote": "The principle of the philosopher Yang was \"Each one for himself.\" Though he might have benefited the whole kingdom by plucking out a single hair, he would not have done it.",
+    "supports": "An egoist and an impartialist (Mozi, in the next sentence) already face each other in ancient China. This is Yang's opponent speaking",
+    "note": "The page doesn't number the chapters; 26 was counted on the page"
+  },
+  {
+    "id": "RU-21-34",
+    "work": "Chris Gowans, “Moral Relativism”, Stanford Encyclopedia of Philosophy",
+    "edition": "current online version",
+    "url": "https://plato.stanford.edu/entries/moral-relativism/",
+    "rights": "copyright",
+    "heading": "8. Relativism and Tolerance",
+    "next_heading": "Bibliography",
+    "quote": "it has been claimed that, even if relativism does not justify tolerance, it would",
+    "supports": "Tolerance doesn't follow from relativism. Whether relativists are in fact more tolerant is a separate question, with some evidence for it"
+  },
+  {
+    "id": "RU-21-35",
+    "work": "PhilPapers Survey 2020: metaethics",
+    "edition": "Results as an open data file (CC BY-NC 4.0)",
+    "url": "https://huggingface.co/datasets/gmpj/philpapers-survey-2020/raw/main/philpapers-survey-2020.json",
+    "rights": "open licence",
+    "heading": "\"external_world\"",
+    "next_heading": "\"personal_identity\"",
+    "quote": "\"moral_realism\": 62.1, \"moral_anti_realism\": 26.1, \"other\": 11.8",
+    "supports": "62.1% accept or lean towards moral realism and 26.1% anti-realism: a majority, not a settlement",
+    "read_at": "https://survey2020.philpeople.org/survey/results/all",
+    "note": "Rounded copy, not compared with the authors' page. RU-18 owns the survey and says who was asked (RU-18-01) and warns that this file's “other” figures differ from the page"
+  }
+]

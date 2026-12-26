@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-14** | `ch-14-renata` | session of May 5 | Renata's half of the session with Sara; the two sketches |
+| **I-16** | `ch-16-renata` | session of May 5 | Renata's half of the session with Sara; the two sketches |
 | **II-9** | Aesthetics | Oct 27 | the two canvases |
 | **III-6** | Volume III | 1900–2000 | Duchamp to Danto |
 

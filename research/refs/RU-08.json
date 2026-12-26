@@ -351,5 +351,86 @@
     "next_heading": "Inductive arguments",
     "quote": "is sound if and only if it is both valid and all of its premises are true",
     "supports": "Valid and sound: logic checks the first, not the premises"
+  },
+  {
+    "id": "RU-08-29",
+    "work": "P. D. Magnus, T. Button and others, forall x: Calgary, ch. 2",
+    "edition": "Open Logic Project, CC BY 4.0",
+    "url": "https://forallx.openlogicproject.org/forallxyyc.pdf",
+    "rights": "open licence",
+    "heading": "Cases and types of validity",
+    "next_heading": "Sound arguments",
+    "quote": "An argument is invalid if and only if it is not valid, i.e., it has a counterexample.",
+    "supports": "One possible case with true premises and a false conclusion is enough to show that an argument is invalid"
+  },
+  {
+    "id": "RU-08-30",
+    "work": "Lewis Carroll, “What the Tortoise Said to Achilles”, Mind 4 (1895)",
+    "edition": "English Wikisource",
+    "url": "https://en.wikisource.org/wiki/What_the_Tortoise_Said_to_Achilles",
+    "rights": "public domain",
+    "heading": "WHAT THE TORTOISE SAID TO ACHILLES.",
+    "next_heading": "There are several millions more to come.",
+    "quote": "Unless I've lost count, that makes a thousand and one.",
+    "supports": "The regress: each rule that is written down as a premise needs another",
+    "note": "The story has no sections. The 'next heading' is the sentence that follows"
+  },
+  {
+    "id": "RU-08-31",
+    "work": "E. W. Dijkstra, “On the Reliability of Programs” (EWD303)",
+    "edition": "E. W. Dijkstra Archive, University of Texas at Austin, transcription",
+    "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD303.html",
+    "rights": "copyright",
+    "heading": "On the reliability of programs.",
+    "next_heading": "But as long as we regard the mechanism as a black box",
+    "quote": "to show the presence of bugs but never to show their absence",
+    "supports": "Testing can find a fault and can't prove that there is none",
+    "note": "No section titles. The 'next heading' is the sentence that follows"
+  },
+  {
+    "id": "RU-08-32",
+    "work": "Joshua Bloch, “Extra, Extra - Read All About It: Nearly All Binary Searches and Mergesorts are Broken” (2 June 2006)",
+    "edition": "Google Research blog",
+    "url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+    "rights": "copyright",
+    "heading": "Fast forward to 2006.",
+    "next_heading": "So what's the bug?",
+    "quote": "the binary search program that Bentley proved correct and subsequently tested",
+    "supports": "A program proved correct failed because the machine's whole numbers run out",
+    "note": "Bloch wrote one of the faulty versions himself. No section titles: the 'headings' are sentences around the passage. Bentley's book was not opened"
+  },
+  {
+    "id": "RU-08-33",
+    "work": "B. Russell, letter to G. Frege, 16 June 1902 (English translation by B. Woodward)",
+    "edition": "Bertrand Russell Archives, BRACERS record 53946",
+    "url": "https://bracers.mcmaster.ca/53946",
+    "rights": "copyright",
+    "heading": "Dear Colleague",
+    "next_heading": "With regard to many particular questions",
+    "quote": "complete agreement with you in all essentials",
+    "supports": "The letter is friendly, and raises one difficulty"
+  },
+  {
+    "id": "RU-08-34",
+    "work": "Neil Tennant, “Logicism and Neologicism”, Stanford Encyclopedia of Philosophy",
+    "edition": "Current online edition",
+    "url": "https://plato.stanford.edu/entries/logicism/",
+    "rights": "copyright",
+    "heading": "Logicist doctrines were espoused in two main forms",
+    "next_heading": "The doctrine of neo-logicism subsequently revived",
+    "quote": "at which point logicism went into decline",
+    "supports": "Logicism declined from about 1930 and was later revived in new forms",
+    "note": "From the introduction, which has no title. The 'headings' are the sentences around the passage"
+  },
+  {
+    "id": "RU-08-35",
+    "work": "Gillian Russell and Christopher Blake-Turner, “Logical Pluralism”, Stanford Encyclopedia of Philosophy",
+    "edition": "Current online edition",
+    "url": "https://plato.stanford.edu/entries/logical-pluralism/",
+    "rights": "copyright",
+    "heading": "substantive revision Thu Sep 14, 2023",
+    "next_heading": "1. Case-Based Logical Pluralism",
+    "quote": "relevant and paraconsistent logics say it is not",
+    "supports": "Logics disagree on whether a contradiction proves everything"
   }
 ]
