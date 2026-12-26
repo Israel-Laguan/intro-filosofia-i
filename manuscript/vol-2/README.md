@@ -2,7 +2,7 @@
 
 **Series:** *Introduction to Philosophy I*. Notes from the 2026 course — Gabriel Salcedo
 
-**Status:** II-1 to II-8 are drafted and wait for a human read. The rest is headings only.
+**Status:** II-1 to II-9 are drafted and wait for a human read. The rest is headings only.
 
 **Before drafting a chapter:** follow the [disclosure plan](../../materials/story/disclosure.md) for everyone who appears in it.
 

@@ -44,6 +44,7 @@ flowchart LR
 | [II-06](tasks/chapters/II-06-philosophy-of-mind.md) | II-6, Philosophy of mind | review |
 | [II-07](tasks/chapters/II-07-ethics.md) | II-7, Ethics and metaethics | review |
 | [II-08](tasks/chapters/II-08-political-philosophy.md) | II-8, Political philosophy | review |
+| [II-09](tasks/chapters/II-09-aesthetics.md) | II-9, Aesthetics | review |
 
 ## Conventions
 
@@ -73,3 +74,4 @@ flowchart LR
 | 2026-12-26 | Drafting goes on from II-1 to II-2, II-3 and II-4. This is a go-ahead, not a finished voice read of II-1 | the author |
 | 2026-12-26 | Drafting goes on to II-5 and II-6, on the same terms | the author |
 | 2026-12-26 | Drafting goes on to II-7 and II-8, on the same terms | the author |
+| 2026-12-26 | Drafting goes on to II-9, on the same terms | the author |
