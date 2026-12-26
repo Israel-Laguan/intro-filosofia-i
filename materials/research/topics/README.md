@@ -102,7 +102,7 @@ Made on 2026-12-24. Line numbers are those of the files **before** the correctio
 - **Samuel in Volume III.** His sheet says III-3 (`samuel.md:20`); `vol-3.md:9` said III-1; `ideas.md:20` gives both.
 - **Threads missing from `vol-3.md`:** Diego, Camila and Lucía in III-1, and Andrés in III-5, according to their sheets.
 - **Topics mixed with people.** `vol-3.md` listed “student returns”, but some of them never come back in person. The [timeline](../../story/timeline.md#volume-iii-final-paper) decides who does.
-- **Labels outside the seven:** *poor inference* (`ideas.md:28`, `bruno.md:18`), *rejected* (`ideas.md:26`, `andres.md:18`, `renata.md:18`), *widely criticised* (`lucia.md:18`). Left as they are.
+- **Labels outside the seven:** *poor inference* (`ideas.md:28`, `bruno.md:18`), *rejected* (`ideas.md:26`, `andres.md:18`, `renata.md:18`). Left as they are.
 - **What `[verified]` allows.** The leads said “safe to cite”. `AGENTS.md` says that a tag doesn't replace opening the source.
 
 ### Gaps

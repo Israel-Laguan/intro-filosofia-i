@@ -10,14 +10,14 @@
 
 ## Topics
 
-- **The problem:** is not acting a way of acting?
-- **Tools:** acts and omissions; complicity; duty to help versus duty not to harm; impartiality versus neutrality.
-- **Leads:** Singer on famine; King on the white moderate; Young on responsibility for structural injustice.
-- **Engineering hook ◆:** The engineer who sees the crack, says nothing and is not on the project.
-- **Hardest objection:** ◆ Lucía's. "Some of us aren't neutral. We're busy."
-- **Where it stands:** that omissions can be blameworthy is *well established*. How much each person must do is *open*.
-- **Her second question (Oct):** thirty-seven grants, a hundred and twelve applicants. Need, merit or odds of success? Help few fully or many a little?
-- **Goes on to:** II-8, III-5.
+- **The problem:** is not acting a way of acting? ◆ Ask three things apart: fighting a wrong, staying out of it, and living off it (RU-14-22, RU-14-38, RU-14-39).
+- **Tools:** acts and omissions; complicity; duty to help versus duty not to harm; impartiality versus neutrality (◆ our own distinction: no source opened settles it).
+- **Leads:** Singer on famine: ◆ a strong principle and a weaker one, about preventing harm rather than taking sides (RU-14-21). King on the white moderate: ◆ against those who say "wait", not those with no time (RU-14-23). Young on responsibility for structural injustice: ◆ how much falls to you depends on your position, not on blame (RU-14-17, RU-14-36). ◆ Thoreau: no duty to fight every wrong, but a duty not to support it (RU-14-22, RU-14-38).
+- **Engineering hook ◆:** The engineer who sees the crack, says nothing and is not on the project. The codes ask for more than silence and less than heroism: tell whoever is responsible, keep the notes, follow it up (RU-14-29, RU-14-30).
+- **Hardest objection:** ◆ Lucía's. "Some of us aren't neutral. We're busy." Young half agrees: act where you can do most. But those who are harmed often see best what to change (RU-14-36, RU-14-37).
+- **Where it stands:** that omissions can be blameworthy is *well established*. How much each person must do is *open*. ◆ So is whether failing to help is as bad as harming.
+- **Her second question (Oct):** thirty-seven grants, a hundred and twelve applicants. Need, merit or odds of success? Help few fully or many a little? ◆ *Open*: no single principle is enough (RU-14-20). Ask first what the grant is for (RU-14-19).
+- **Goes on to:** ◆ II-4 (the identical openings), ◆ II-7 (acts and omissions), II-8, III-5.
 
 ## Story
 
@@ -35,8 +35,8 @@
 **Scenes to build**
 
 - **The banner** (May; Gabriel hears half of it at once and the rest from Mateo). She folds it herself. Neither of them says very much.
-- **Number thirty-eight** (August; she tells the class on Oct 20). The first person below the line had one point fewer than the last above it. She has the point written down and can defend it.
-- **The megaphone** (Nov 3; Gabriel walks through it). Someone hands it to her to answer. She gives it back and pins the list to the door.
+- **Number thirty-eight** (September; she tells the class on Oct 20). The first person below the line had one point fewer than the last above it. She has the point written down and can defend it.
+- **The megaphone** (Nov 3; Gabriel walks through it). Someone hands it to her to answer. She gives it back and pins the list to the door: criteria and scores by number, no names.
 
 **By December.** She still runs the fund, publishes the criteria openly, and says "I don't know" more often in meetings.
 
@@ -45,21 +45,34 @@
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
 | ◆ Feb 17 | The machine writes her [first page](../story/assignments.md): she had a meeting | Lets it pass for a good cause, and notices that he has |
-| Feb–May | Campaign for student meals and ◆ safe night buses | Proud of her, a little too visibly |
+| Feb–May | Campaign for student meals and ◆ safe night buses, ◆ public from March | Proud of her, a little too visibly |
 | ◆ May | Takes down a banner with [Martín's](mateo.md) name because his brother asks her to. He had been her classmate | Hears half of it |
 | Jun | Her organisation wins | |
 | Aug | Applications open for the fund: 112 applications for 37 places, ◆ a third of them opening with the same machine-written sentence. Review runs through late August and September | Delighted; it is a perfect seminar case |
-| Sep | One applicant fought her campaign; a close classmate files an incomplete application | She stops finding his cases interesting |
-| ◆ Sep | Visits Elena's shelter to learn how someone else decides | Hears about it from the class |
+| Sep | One applicant fought her campaign; ◆ she reads a close classmate's application from August, and nothing shows that it is incomplete | She stops finding his cases interesting |
+| ◆ Sep | Visits Elena's shelter: Elena records and assists the vet rather than deciding, and the visit teaches Valentina that triage weighs welfare and resources without one person deciding alone (RU-12-26 to -28) | Hears about it from the class |
 | Oct 20 | Presents her criteria in the political philosophy class | |
 | Nov 3–6 | Students protest against her and her criteria | Finds he has no advice |
-| Nov | Reopens the list, publishes everything, stays | |
+| Nov | Reopens the list, ◆ ranks everybody again, publishes everything ◆ except names, stays | |
 
 ## The surprise
 
 She wins, and winning is what puts her on the other side of a protest.
 - **Clue ◆:** in March she says that whoever controls a budget should have to queue in the canteen.
 - **How Gabriel learns:** he walks through the protest on his way to class.
+
+## From the research ◆
+
+From [RU-14](../research/topics/RU-14-luck-property-fair-shares.md) and [RU-12](../research/topics/RU-12-moral-status-and-triage.md). Proposals, not evidence.
+
+- **Mar 10, the engineer:** I-4 takes the first half of the class, I-5 the second. She answers with steps: write it down, tell whoever is in charge, go back and ask (RU-14-29, RU-14-30). Gabriel had prepared something about courage.
+- **Mar 10, "We're busy":** Lucía does not say why, and Gabriel does not ask. Young, heard on Mar 3, is a short callback (RU-14-17, RU-14-36, RU-14-37). Thoreau is the way out that Valentina refuses (RU-14-22, RU-14-38, RU-14-39).
+- **September, the shelter:** there the decision rests on no single person (RU-12-26, RU-12-27); she reads 112 forms alone. She tells it; nobody names a standard.
+- **Oct 20:** the flute goes to whoever plays best (RU-14-19), so what is a meal card for? That counts against merit; it does not rank people who are all in need. By now she holds the power she spoke about in March (RU-14-17, RU-14-36).
+- **Notes in I-4:** King answers critics of his campaign, not busy people (RU-14-23); "impartial, not neutral" is Gabriel's own distinction.
+- **Do not say:** that neutrality is proved to be complicity; that a code is a law; that a lottery is the fair answer; that shelter, hospital and fund are one problem; whether her criteria were right; that a study explains her.
+- **Weak support:** quoted elsewhere, RU-14-23; abstract only, RU-14-20, on medicine; one society's advice, about a defect in a bridge wall, RU-14-30. Nothing covers scoring, appeals, publishing a list or declaring an interest: a gap.
+- **Who must read it:** `[specialist]` somebody who has run a student aid fund (II-8, II-10); a rights lawyer before any words of King's.
 
 ## Disclosure ◆
 
@@ -71,6 +84,6 @@ She wins, and winning is what puts her on the other side of a protest.
 
 **Never disclosed**
 
-- The names of those refused. Gabriel notes that he knows two of them.
+- The names of those refused. Gabriel notes that he knows two of them ◆ (they tell him themselves, in passing after the protest; the posted list has no names).
 - Whether her criteria were right.
 - What she said to Lucía.

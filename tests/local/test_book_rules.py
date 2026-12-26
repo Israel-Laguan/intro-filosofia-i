@@ -44,3 +44,7 @@ def test_the_trial_page_passes():
 ])
 def test_what_the_notes_forbid_is_caught(text, check, rel):
     assert check in found(text, rel)
+
+
+def test_martin_luther_king_is_not_flagged_as_cast_name():
+    assert "cast_accents_in_dialogue" not in found("Martin Luther King, Jr. wrote from jail.")

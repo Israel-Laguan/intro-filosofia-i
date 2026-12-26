@@ -36,7 +36,7 @@ Nobody thinks of it as cheating. It is an easy elective, it was due the same wee
 1. **He gets angry**, at home, for one evening.
 2. **He runs the pages through a detector.** It clears Joaquín and accuses Felipe.
 3. **He believes it.** Felipe is the boy who arrives late and says "I don't know", and his page has one beautiful paragraph. Gabriel asks him in the corridor whether he wrote it. Felipe says: "I don't know." Gabriel gives him the lowest pass and thinks he has been kind.
-4. **February 24.** He projects six pages without names and asks which ones a person wrote. The class gets half of them wrong. So does he. It is the session on whom to believe, and the best thing he does all month.
+4. **February 24.** He projects six pages without names and asks which ones a person wrote, mentioning in passing that he ran the batch through a detector (which Ricardo logs). The class gets half of them wrong. So does he. It is the session on whom to believe, and the best thing he does all month.
 5. **Joaquín raises his hand:** "Professor, did you write the instructions?" He had asked the machine to tidy them up.
 
 He punishes nobody. He says that he had asked a question and received twelve answers from someone who was not in the room.
@@ -56,7 +56,7 @@ He punishes nobody. He says that he had asked a question and received twelve ans
 | Sep–Oct | [Maths crunch](../world/course.md#when-maths-wins). Some go back to the machine and do not say so | Nicolás, Lucía, Andrés |
 | Sep 29 | Two essays with the same unusual mistake. Gabriel supposes one copied the other. They had written them at the same table | Andrés and Lucía |
 | Oct 1–13 | The machine stops writing essays and starts being a classmate (for two weeks, during the exam crunch) | [Joaquín](../characters/joaquin.md) |
-| Nov 12 | Ricardo's report includes the detector: "an instrument with no stated margin of error". He is right, and Gabriel concedes the point | Ricardo, Gabriel |
+| Nov 12 | Ricardo's report (received Oct 8, defended Nov 12) cites the detector Gabriel mentioned on Feb 24: "an instrument with no stated margin of error". He is right, and Gabriel concedes the point; afterwards Esteban tells Gabriel that Felipe wrote his page on the bus | Ricardo, Gabriel, Esteban |
 | Nov 24 | The final sheets, by hand. Gabriel covers the names and gets eighteen out of eighteen | Everyone left |
 
 ## Where else it shows

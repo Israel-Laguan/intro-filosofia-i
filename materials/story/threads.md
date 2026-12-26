@@ -27,7 +27,7 @@ He was in first year in 2025 and was killed on his way home. His classmates are 
 1. February: they recognise the surname (Valentina, Lucía and Diego were his [study group](groups.md#the-surveying-crew)) and say nothing. Gabriel sees the looks.
 2. March: the class discusses misfortune, forgiveness and impulse with him sitting there. Gabriel's example is a mugger.
 3. May: Valentina's campaign for safe night buses uses Martín's name. She means well, and he was her friend too. Mateo asks her to take it down.
-4. May 26: Mateo tells the class. Three earlier sessions look different.
+4. May 26: Mateo tells the class. Four earlier sessions look different (including May 19, where Gabriel quoted Aristotle on dying in wretchedness, RU-01-11).
 5. October 20: one year.
 
 **The question it forces:** who may speak for the dead, and is an injustice still one if nobody is ever found to answer for it?
@@ -44,7 +44,7 @@ They leave while he is talking. He believes it is about philosophy, then learns 
 
 **Nicolás, Ricardo, Gabriel, Bruno.** August to November.
 
-In the epistemology block Gabriel asks how anyone can act without certainty. Nicolás answers as if it were obvious: nobody knows the real load, so you design for more and you build. Ricardo gives the number. It is the best answer Gabriel hears all year, and it comes from their degree and not from his. He repeats it to Bruno in November, and Bruno tells him that is for bridges.
+On August 18 (the first epistemology session) Gabriel asks how anyone can act without certainty. Nicolás answers as if it were obvious: nobody knows the real load, so you design for more and you build. Ricardo gives the number. It is the best answer Gabriel hears all year, and it comes from their degree and not from his. He repeats it to Bruno in November, and Bruno tells him that is for bridges.
 
 **The question it forces:** how do you build a conviction you know might be wrong?
 
@@ -70,7 +70,7 @@ In the epistemology block Gabriel asks how anyone can act without certainty. Nic
 1. ◆ Diego sells shortened versions of Camila's notes from February.
 2. Ricardo, using what he learned in class, records what Gabriel gets wrong, in the format engineers use for a defective part. ◆ For the sessions he missed he relies on Diego's notes.
 3. ◆ October 1 he submits it. October 8 Gabriel is told.
-4. ◆ November 12, before the School of Engineering's academic committee, which has wondered before why it pays for this elective: some points are right, some misread, and some are Diego's abridgements.
+4. ◆ November 12, before the School of Engineering's academic committee, which has wondered before why it pays for this elective: some points are right, some misread, and some are well reasoned from a false premise taken from Diego's abridgements.
 5. ◆ Diego says so, although nobody would have found out. He already had [the points](../world/course.md#the-points) to pass, so he had nothing to gain from Gabriel either.
 
 **The question it forces:** what does a teacher owe the truth when he simplifies? Volume III is his answer.
@@ -79,7 +79,7 @@ In the epistemology block Gabriel asks how anyone can act without certainty. Nic
 
 **Daniela, Isabel.** February to December.
 
-They signed up for the easy elective together in December. In January Isabel pulled out of the studio. Leaving the course would cost either of them the credits, so both stay. Two sheets about one broken promise, answered eight weeks apart. From November they eat at the same table, because Mariana does not know. The reader can solve it in May. Gabriel solves it in December. He quoted Arendt to one about forgiving and to the other about promising, and never put the two together.
+They signed up for the easy elective together in December. In January Isabel pulled out of the studio. Leaving the course would cost either of them the credits, so both stay. Two sheets about one broken promise, answered eight weeks apart. From November they eat at the same table, because Mariana does not know. The reader can solve it in May. Gabriel solves it in December. He quoted Arendt's pairing of forgiving and promising to Daniela in March, returned to Arendt on promising for Isabel in May, and never put the two together. In September, when Isabel says she wants to be let off "by her", Gabriel assumes she means her earlier self — even though his own Arendt quotation rules out being bound by a promise made only to oneself (RU-15-20).
 
 **The question it forces:** can both be right?
 
@@ -93,7 +93,9 @@ They signed up for the easy elective together in December. In January Isabel pul
 4. August: a third of the applications to Valentina's fund open with the same sentence. She has to decide whether that says anything about need.
 5. September: Andrés and Lucía's identical mistake.
 6. October: the false Joaquín.
-7. November 24: eighteen sheets by hand, and he knows them all.
+7. ◆ November 12: Gabriel concedes the detector point from Ricardo's report (first seen Oct 8, logged from Gabriel's Feb 24 mention), and Esteban then tells him Felipe wrote his page on the bus.
+8. ◆ November: Joaquín writes to apologise; somebody wants to run the message through three detectors, Ricardo refuses (RU-09-21, RU-09-22, RU-09-24), and nobody finds out who wrote it.
+9. November 24: eighteen sheets by hand, and he knows them all.
 
 **The question it forces:** what makes words yours? It is Mariana's question about beliefs, asked about sentences.
 
@@ -101,7 +103,7 @@ They signed up for the easy elective together in December. In January Isabel pul
 
 **Esteban, Tomás, later Nicolás and Sara.** February to November.
 
-The same contaminated water ◆ taught one to trust tests and the other to distrust officials. They do not pretend to be strangers — everyone sees they share a bus and argue like old neighbours — but nobody knows where it came from. In August Tomás does the checking and Esteban does the believing. In late September a class visit to a water treatment plant makes them tell the story. In October Tomás also recognises, in the forums Nicolás reads, the technique that once worked on him.
+The same contaminated water ◆ taught one to trust tests and the other to distrust officials. They do not pretend to be strangers — everyone sees they share a bus and argue like old neighbours — but nobody knows where it came from. In August Tomás does the checking and Esteban does the believing. In late September a visit to a water treatment plant (Esteban, Tomás and Elena) ◆ leads the two friends to tell Gabriel and the class the story. In October Tomás also recognises, in the forums Nicolás reads, the technique that once worked on him.
 
 **The question it forces:** whom should I believe when I cannot check?
 

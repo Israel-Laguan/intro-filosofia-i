@@ -25,7 +25,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 | --- | --- | --- |
 | Is forgiving the same as excusing? | *well established* | It isn't |
 | Is forgiveness ever owed? | *open* |  |
-| Does changing cancel a promise? | *well established* | Not by itself |
+| Does changing cancel a promise? | *partly resolved* | Not by itself (RU-15-18, RU-15-19) |
 | What makes someone the same person over time? | *open* |  |
 | Who can release you from a promise? | *partly resolved* | Normally the person you made it to |
 

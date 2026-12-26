@@ -51,7 +51,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 
 ## Engineering hook
 
-Steel left out of a column (Diego). Hardened concrete can be surveyed with cover meters or radar, so “nobody *can* see it” is wrong and an engineering student may say so. “Nobody will *look*” is better, and nearer to his question. Maintenance (Lucía): nobody opens a bridge twice, and somebody looks after it for fifty years.
+Steel left out of a column (Diego). Hardened concrete can be surveyed with cover meters or radar, so “nobody *can* see it” is wrong and an engineering student may say so. “Nobody will *look*” is better, and nearer to his question. Maintenance (Lucía): nobody opens a bridge twice, and somebody looks after it for decades.
 
 ## Myths to avoid
 

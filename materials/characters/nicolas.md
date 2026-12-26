@@ -10,13 +10,13 @@
 
 ## Topics
 
-- **The problem:** can something be unjust if nobody did it and nobody has to fix it?
-- **Tools:** inequality, misfortune, injustice; rights versus wishes; what can be redistributed.
-- **Leads:** Rawls on the natural lottery; Hayek on whether only agents can be unjust; Anderson's critique of luck egalitarianism; Srinivasan on desire and politics.
+- **The problem:** can something be unjust if nobody did it and nobody has to fix it? ◆ Ask two things apart: the natural fact, and what people or institutions do with it (RU-14-01).
+- **Tools:** inequality, misfortune, injustice; rights versus wishes; what can be redistributed. ◆ Guilt versus owing repair (RU-14-17, RU-14-25).
+- **Leads:** Rawls on the natural lottery (RU-14-01); Hayek: no distributive justice "where no one distributes" (RU-14-03); Anderson against luck egalitarianism, including a parody letter to the ugly that she rejects (RU-14-16); Srinivasan: nobody is obliged to desire anybody, and who is desired is still political (RU-14-27).
 - **Engineering hook ◆:** Two identical beams on different soil. One cracks. Whose fault is the soil?
-- **Hardest objection:** Andrés's. "If being born rich isn't my fault, why does somebody have to correct that one?"
-- **Where it stands:** the distinction between misfortune and injustice is *well established*. What we owe to people harmed by plain bad luck is *open*.
-- **Goes on to:** II-7, II-8, II-9, III-6.
+- **Hardest objection:** Andrés's. "If being born rich isn't my fault, why does somebody have to correct that one?" ◆ Hayek and Nozick make it stronger (RU-14-03, RU-14-04).
+- **Where it stands:** the distinction between misfortune and injustice is *well established*; ◆ where one ends and the other begins is still argued over. What we owe to people harmed by plain bad luck is *open*.
+- **Goes on to:** II-2 (his safety factor, Aug 18), II-7, II-8, II-9, III-6.
 
 ## Story
 
@@ -29,7 +29,7 @@
 - **Believes, wrongly:** that being chosen will settle it.
 - **How he talks:** he apologises, then says something sharp. "Sorry, it's probably stupid, but…"
 
-**The year from his side.** Bruno decides to take charge of him, and it is the best thing that has happened to him in years: how to join a conversation, how to leave one, how to be bad at bowling. He meets Laura in the queue at the bus stop because she asks him something and he answers without rehearsing. She is funnier than he is. In June his old friends see a photograph and one of them makes a comment. He laughs along. From then on she is "someone", and he is always busy on Saturdays. When she works it out she does not shout. After that the forums tell him it was never his fault, and for three weeks this is very comfortable.
+**The year from his side.** Bruno decides to take charge of him, and it is the best thing that has happened to him in years: how to join a conversation, how to leave one, how to be bad at bowling. He meets Laura in the queue at the bus stop because she asks him something and he answers without rehearsing. She is funnier than he is. In June his old friends see a photograph and one of them makes a comment. He laughs along. ◆ He has called her "someone" since April, out of shyness; from then on he does it on purpose, and he is always busy on Saturdays. When she works it out she does not shout. After that the forums tell him it was never his fault, and for three weeks this is very comfortable. ◆ When Tomás turns up in November with a printed page of his own old messages, it starts something and cures nothing; leaving is gradual (RU-10-38, nine interviews).
 
 **Scenes to build**
 
@@ -48,11 +48,12 @@
 | Mar–Apr | ◆ Bruno drags him to things | Good for him |
 | Apr 21 | He has a girlfriend, ◆ Laura, from outside the class | Problem solved |
 | May 5 | Defends, too hard, the objective importance of beauty | Odd |
+| ◆ Aug 18 | Explains the safety factor as if it were obvious | The best answer he hears all year |
 | Aug–Sep | Never mentions her. ◆ Sara asks why | Nothing |
 | ◆ Sep–Oct | Does Calculus II exercises in the back row; hands in half an essay | Exams |
 | Early Oct | Laura learns he hides her from his friends. "Do you like me, or do you like having got a girlfriend?" | Ashamed of his own easy satisfaction in April |
 | Oct 6 | They break up; he caused it and says so | |
-| Oct–Nov | Finds forums that turn his old argument into a grievance. ◆ Tomás recognises the technique before Gabriel does | |
+| Oct–Nov | Finds forums that turn his old argument into a grievance. ◆ Tomás recognises the technique before Gabriel does; his visit starts something and does not cure him (RU-10-38) | |
 | Nov 24 | Asks to keep his sheet | |
 
 ## The surprise
@@ -60,6 +61,18 @@
 He gets what he wanted early, and it exposes him.
 - **Clue:** the May 5 outburst; ◆ he always says "someone", never her name.
 - **How Gabriel learns:** Nicolás tells him, badly, after class.
+
+## From the research ◆
+
+From [RU-14](../research/topics/RU-14-luck-property-fair-shares.md) and [RU-10](../research/topics/RU-10-knowledge-and-testimony.md). Proposals, not evidence.
+
+- **Mar 3:** Andrés can use Hayek; Rawls grants the first step (RU-14-01, RU-14-03). Anderson's letter may be in Gabriel's deleted pages (RU-14-16). Never aim it at Nicolás.
+- **Aug 18:** a safety factor does not make up for bad design (RU-10-33). It also allows for the theory being wrong (RU-11-30).
+- **November:** he brings his own argument; a forum can still isolate a shy person further (RU-10-37, nine interviews). Nobody says this aloud.
+- **III:** bad luck had no author; hiding Laura had one (our reading). Srinivasan can help Gabriel answer (RU-14-27), but that must not be what Nicolás thanks him for.
+- **Do not say:** that loneliness or a forum caused it (RU-10-27, RU-10-35); that men like him turn violent (RU-10-39); anything about his looks; a forum's name.
+- **Weak support:** quoted in other works, RU-14-01, -03, -04; Portuguese, RU-14-16; abstract only, RU-10-39; posts rather than people, RU-14-28.
+- **Who must read it:** `[specialist]` somebody who studies grievance forums, for II-7 to II-9.
 
 ## Disclosure ◆
 

@@ -26,7 +26,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 | --- | --- | --- |
 | Does something have to last in order to matter? | *refuted* | Only as an inference: “it ends, so it does not matter” doesn't follow. The sheet calls it a *poor inference*; the label is the author's to settle |
 | Does life have a meaning beyond those we give it? | *open* |  |
-| Can a pleasant life and a good life come apart? | *well established* | A hedonist objects, and the chapter has to say so |
+| Can a pleasant life and a good life come apart? | *partly resolved* | Aristotle separates the two (RU-01-12), but the hedonist's reply stands (RU-01-06) and the experience-machine experiments pull both ways (RU-01-05, RU-01-31 to -35) |
 | What makes a life worthwhile, and could anyone tell from inside it? | *open* | Also Gabriel's question |
 
 ## Primary texts to check
@@ -63,7 +63,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 
 ## Verification and specialist flags
 
-- `[specialist]` A clinical psychologist reads I-20, II-10 and every scene with Bruno. This gates the drafting of II-10, not only its publication.
+- `[specialist]` A clinical psychologist reads I-8 (Mill's crisis and Nozick's machine with Bruno in the room; do not show Bruno's vote), I-20, II-10 and every scene with Bruno. This gates the drafting of II-10, not only its publication.
 - `[specialist]` Ask the same reader about the reading list: the planning conversation has Gabriel recommend Camus and Frankl to Bruno (`04.md:431`), and Camus opens on suicide.
 - No methods, no diagnosis, no single conversation that cures. See the handling notes on [Bruno's sheet](../../characters/bruno.md#handling).
 - What was happening at Bruno's home stays open, for the writer too. Research must not fill it.
