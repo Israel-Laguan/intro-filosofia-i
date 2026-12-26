@@ -2,7 +2,7 @@
 
 **Series:** *Introduction to Philosophy I*. Notes from the 2026 course — Gabriel Salcedo
 
-**Status:** the 20 chapters are drafted, in the order of the course calendar, and wait for a human read. Front and back matter: not drafted.
+**Status:** the 20 chapters, in the order of the course calendar, and the front and back matter are drafted and wait for a human read.
 
 **Before drafting a chapter:** follow the [disclosure plan](../../materials/story/disclosure.md) for everyone who appears in it.
 
