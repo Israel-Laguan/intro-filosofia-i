@@ -68,7 +68,7 @@ From [RU-02](../research/topics/RU-02-control-and-free-will.md) and, for detecto
 - **Do not say of detectors:** that they are simply biased against second-language writers. It is disputed (RU-09-20, RU-09-32, RU-09-33), and not his case. Nor that good writing caused the flag: that prejudice is Gabriel's.
 - **Do not say of addiction:** that most people recover, or that three years means safe. The figures conflict (RU-02-22, RU-02-37, abstracts only). Nor that it is pure choice or pure disease. That sobriety is harder is Felipe's experience, not a finding.
 - **Settled ◆:** the drunk man stays as Aristotle's textbook *EN* III.5 example, never naming what the father was addicted to; Esteban tells Gabriel in November (after Nov 12) that Felipe wrote the February page on the bus; Gabriel sees the detector error in Ricardo's report on Oct 8 and concedes it publicly on Nov 12; Ricardo logged the detector from Gabriel's Feb 24 mention and keeps *"an instrument with no stated margin of error"*; the mugger illustrates Aristotle's "mixed" acts under threat (*EN* III.1, RU-02-01); the notebook scene is dated mid-February (Feb 10–17); "sobriety is harder" sits in October (II-7, Oct 6–13); Felipe himself corrects Gabriel in April; `III-5` covers Ferri, Dostoevsky and William James, while the two-Strawsons correction sits in `III-6`.
-- **Who must read it:** `[specialist]` an adult child of a parent with an addiction, for I-13 and II-7; an addiction clinician, for any claim about control or recovery; an engineer, for fatigue.
+- **Who must read it:** `[specialist]` an adult child of a parent with an addiction, for I-9 and II-7; an addiction clinician, for any claim about control or recovery; an engineer, for fatigue.
 
 ## Disclosure ◆
 
