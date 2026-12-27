@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Felipe (Mechanical Engineering, first year) |
+| **From** | Furthest suburb (three buses before seven) |
+| **Session** | Tuesday, 24 February 2026 (shared with Daniela) |
+| **Note on file** | Sits in the last row; answers "I don't know"; flagged by detector on 10 Feb |
+
 Felipe's sheet was folded into quarters, soft at the creases from a coat pocket, and written in small pencil letters that sloped slightly uphill. Across the top, beneath the date, he had asked: *How guilty can someone be if they cannot control their impulses?*
 
-First year, Mechanical Engineering, furthest suburb, three buses before seven. He came in near the back, rested one cheek against his knuckles while I talked, and answered questions with "I don't know." On 10 February, when the first batch of essays came in, a detector flagged his page. One paragraph in the middle was too clean, too exact, for the half-asleep boy in the last row. I stopped him in the corridor afterwards and asked whether he had written it.
+He came in near the back, rested one cheek against his knuckles while I talked, and answered questions with "I don't know." On 10 February, when the first batch of essays came in, a detector flagged his page. One paragraph in the middle was too clean, too exact, for the half-asleep boy in the last row. I stopped him in the corridor afterwards and asked whether he had written it.
 
 "I don't know," he said.
 

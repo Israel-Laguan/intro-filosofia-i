@@ -95,6 +95,9 @@ $endif$
 % ::: imagecredits (credits.py)
 \newenvironment{imagecredits}{\par\medskip\footnotesize\RaggedRight\setlength{\parindent}{0pt}%
   \setlength{\parskip}{0.35em}}{\par}
+% ::: hanging-indent (French margins / sangría francesa, e.g. APA references)
+\newenvironment{hangingindent}{\par\medskip\RaggedRight\setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.45em}\everypar={\hangindent=2em\hangafter=1}}{\par}
 % an image the build could not place (see book.lua)
 \newcommand\figplaceholder[2]{\fbox{\parbox[c][0.3\textheight][c]{0.95\linewidth}{\centering\footnotesize
   \texttt{#1}\\[0.5ex] #2}}}

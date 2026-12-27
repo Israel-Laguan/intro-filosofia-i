@@ -1,0 +1,50 @@
+% Starting from the Students' Questions, Volume I, front matter 2.
+% Sources: Curriculum design and classroom methods applied, Analysis of results,
+% Recommendations, I-1, II-1, II-7 and the final evaluation in Volume II.
+% Build with python3 tools/media/diagram.py C2. For the colour PNG, run
+% pdftocairo -png -singlefile -r 600 INPUT.pdf OUTPUT_PREFIX.
+\path (0,0) -- (11.43,0);
+\newfontfamily\figsans{Noto Sans}
+\definecolor{tealink}{HTML}{00685E}
+\definecolor{tealwash}{HTML}{DDF4EF}
+\definecolor{sea}{HTML}{204A88}
+\definecolor{sky}{HTML}{E6EFFC}
+\definecolor{clay}{HTML}{963B13}
+\definecolor{peach}{HTML}{FFEDD8}
+\definecolor{graphite}{HTML}{172E42}
+\begin{scope}[x=1bp,y=-1bp,
+  every node/.style={inner sep=0pt,outer sep=0pt,align=center,text=graphite,
+                     font=\figsans\fontsize{8.5bp}{11bp}\selectfont},
+  head/.style={font=\figsans\bfseries\fontsize{9.35bp}{11bp}\selectfont},
+  panel/.style={line width=.6bp,rounded corners=3bp},
+  link/.style={line width=.95bp,draw=graphite,line join=round},
+  flow/.style={link,-{Stealth[length=4.8bp,width=4.3bp]}}]
+% diagram.py runs LuaLaTeX from build/media/tex.
+\input{../../../materials/figures/diagrams/figure-2-details.tex}
+\tikzset{move/.style={font=\figsans\bfseries\fontsize{13bp}{15bp}\selectfont}}
+\foreach \x/\ink/\wash/\symbolname/\stage/\prompt in {
+  59.5/tealink/tealwash/minnow/Bait/\baitText,
+  167.5/sea/sky/fishhook/Hook/\hookText,
+  275.5/clay/peach/flyreel/Reel/\reelText}{
+  \draw[panel,draw=\ink,fill=\wash] (\x-46.5,.5) rectangle (\x+46.5,98);
+  \pic at (\x,20) {\symbolname};
+  \node[move,text=\ink] at (\x,44) {\stage};
+  \node at (\x,73) {\prompt};
+}
+\draw[flow] (106,49) -- (121,49);
+\draw[flow] (214,49) -- (229,49);
+\draw[link] (275.5,98) -- (275.5,110) -- (87,110);
+\draw[flow] (87,110) -- (87,123);
+\draw[flow] (248,110) -- (248,123);
+\draw[panel,draw=graphite!70,fill=graphite!4] (13,123) rectangle (161,176);
+\node[head] at (87,136) {Guided survey};
+\node at (87,158) {Which school of thought\\shares this view?};
+\draw[panel,draw=graphite!70,fill=graphite!4] (174,123) rectangle (322,176);
+\node[head] at (248,136) {Later discussions};
+\node at (248,158) {Can we cite the author\\in a new case?};
+% Both applications lead back to the student's original question.
+\draw[draw=tealink,line width=1.2bp,rounded corners=5bp,
+      -{Stealth[length=6bp,width=5.8bp]}]
+      (248,176) -- (248,189) -- (1,189) -- (1,49) -- (13,49);
+\draw[draw=tealink,line width=1.2bp] (87,176) -- (87,189);
+\end{scope}

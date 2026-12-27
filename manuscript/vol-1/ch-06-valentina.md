@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Valentina (Civil Engineering, second year) |
+| **From** | Another province (rented room near the southern gate) |
+| **Session** | Thursday, 19 February 2026 (shared with Andrés) |
+| **Note on file** | Organising canteen and night-bus campaign; underlined *neutral* twice |
+
 Valentina's sheet was folded into sharp quarters, with a bus-timetable margin stamped near the top: *Is it morally acceptable to stay neutral in the face of injustice?* When she left it on my desk back in February, she had already pulled out a pencil to underline the word *neutral* twice.
 
-She was in her second year of Civil Engineering, came from another province and shared a rented room near the southern gate. Since the start of February she had been organising a student campaign for canteen meals and safe night buses, and by the middle of the month the flyers were taped to every noticeboard in the corridor. I was proud of her, and probably showed it more than a lecturer on loan ought to. On 10 February the machine had written her first assignment because she had a meeting about the canteen petition. I let it pass for a good cause, and noticed right away that I had.
+Since the start of February she had been organising a student campaign for canteen meals and safe night buses, and by the middle of the month the flyers were taped to every noticeboard in the corridor. I was proud of her, and probably showed it more than a lecturer on loan ought to. On 10 February the machine had written her first assignment because she had a meeting about the canteen petition. I let it pass for a good cause, and noticed right away that I had.
 
 The week before her session I saw her stop near the end of the register queue in the canteen and tell a first-year which tray line ran out of rice before one o'clock. I put it down to activist thoroughness.
 

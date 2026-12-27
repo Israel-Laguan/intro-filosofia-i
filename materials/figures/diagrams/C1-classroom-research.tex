@@ -1,0 +1,67 @@
+% Starting from the Students' Questions, Volume I, front matter 2.
+% Source: Curriculum Design and Classroom Methods Applied.
+% The four stages belong to this course and spread the three phases of Restrepo
+% Gómez (2004) across it. The outer loop is the cycle in Carr and Kemmis (1986, p. 162).
+% Build with python3 tools/media/diagram.py C1, then render the PDF at 600 dpi
+% with pdftocairo -gray -png -singlefile -r 600 INPUT.pdf OUTPUT_PREFIX.
+\path (0,0) -- (11.43,0);
+\newfontfamily\figsans{Noto Sans}
+\begin{scope}[x=1bp,y=-1bp,
+  every node/.style={inner sep=0pt,outer sep=0pt,anchor=base west,
+                     font=\figsans\fontsize{8.7bp}{11bp}\selectfont},
+  cycle label/.style={font=\figsans\bfseries\fontsize{10bp}{12bp}\selectfont},
+  feedback/.style={line width=.75bp,-{Stealth[length=5.8bp,width=4.4bp]}},
+  phase/.style={font=\figsans\bfseries\fontsize{8.2bp}{10bp}\selectfont
+                \addfontfeatures{LetterSpace=6}},
+  date/.style={font=\figsans\fontsize{8.3bp}{10.5bp}\selectfont,text=black!85},
+  heading/.style={font=\figsans\bfseries\fontsize{9.5bp}{11bp}\selectfont},
+  rule/.style={line width=.42bp,draw=black!45}]
+% The four arrows form one continuous clockwise reading order.
+\node[cycle label] (plan) at (1,9) {Planning};
+\node[cycle label,anchor=base east] (act) at (323,9) {Action};
+\node[cycle label,anchor=base east] (observe) at (323,274) {Observation};
+\node[cycle label] (reflect) at (1,274) {Reflection};
+\draw[feedback] (52,5.6) -- (282,5.6);
+\draw[feedback] (317,17) -- (317,259);
+\draw[feedback] (254,270.6) -- (59,270.6);
+\draw[feedback] (7,259) -- (7,17);
+% Date column and descriptions share a baseline.
+\foreach \y in {72,148,212} {\draw[rule] (20,\y) -- (304,\y);}
+\node[phase] at (20,34) {STAGE 1};
+\node[date] at (20,48) {Jan 2026};
+\node[heading] at (87,34) {Deconstruction};
+\node at (87,48) {I reviewed the slides, lecture outlines and};
+\node at (87,59) {take-home essays from 2025.};
+\node[phase] at (20,87) {STAGE 2};
+\node[date] at (20,101) {3 Feb 2026};
+\node[heading] at (87,87) {Diagnostic opening};
+\node at (87,101) {Students wrote questions on ungraded sheets.};
+\node at (87,112) {The aim was to identify their concerns and};
+\node at (87,123) {trigger situational interest};
+\node[date] at (87,135) {(Chin \& Osborne, 2008; Hidi \& Renninger, 2006).};
+\node[phase] at (20,163) {STAGE 3};
+\node[date] at (20,177) {Feb–Mar};
+\node[date] at (20,188) {14 sessions};
+\node[heading] at (87,163) {Part I · Question-led discussions};
+\node at (87,177) {Practical problems replaced the historical lecture};
+\node at (87,188) {sequence. Students examined philosophers’ ideas};
+\node at (87,199) {by testing assumptions and weighing objections.};
+\node[phase] at (20,227) {STAGE 4};
+\node[date] at (20,241) {Apr–Jun};
+\node[date] at (20,252) {17 sessions};
+\node[heading] at (87,227) {Part II · Guided survey and closing reflection};
+\node at (87,241) {Students surveyed the branches of philosophy};
+\node at (87,252) {and revisited their questions in writing on 2 June.};
+% Practices and records span the term.
+\fill[black!7] (0,289) rectangle (324,352);
+\draw[line width=.8bp] (.45,289) -- (323.55,289);
+\draw[rule] (171,298) -- (171,343);
+\node[heading] at (9,305) {Classroom buffers};
+\node at (9,319) {15–20 min arrival buffer};
+\node at (9,330) {Main discussion ends before 8:25};
+\node at (9,341) {Lighter work during technical exams};
+\node[heading] at (181,305) {Qualitative records};
+\node at (181,319) {10-line handwritten exercises};
+\node at (181,330) {Preparation cards};
+\node at (181,341) {Teaching diaries};
+\end{scope}

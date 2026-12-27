@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Bruno (Civil Engineering, first year) |
+| **From** | Another province |
+| **Session** | Tuesday, 24 March 2026 |
+| **Note on file** | Arrives early; middle row; runs the group chat; drew a skeleton in the margin |
+
 In the bottom-right margin of Bruno's sheet, beneath his question, there was a pencil drawing of me as a skeleton. He had given me my spectacles, a thin ribcage, and a piece of chalk held slightly too high, as if I were about to correct a tibia. Across the top, in tidy block letters, he had written: *If we are all going to die, what does it matter what we do?*
 
-Since February, Bruno had been the easiest person in the room to recognise before I even turned round from the board. He arrived early, sat near the middle, and ran the group chat that I was not in. Twice a week I heard him on the stairs outside, phoning his family from another province and turning some minor disaster, a burnt pan or a queue at the office, into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in March.
+Since February, Bruno had been the easiest person in the room to recognise before I even turned round from the board. He arrived early, sat near the middle, and ran the group chat that I was not in. Twice a week I heard him on the stairs outside, phoning his family and turning some minor disaster, a burnt pan or a queue at the office, into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in March.
 
 ### Preparation notes — 23 March 2026
 

@@ -79,6 +79,8 @@ On the first day Gabriel hands out thirty-eight sheets and writes on the board:
 
 > What question would you like someone to be able to answer for you?
 
+Gabriel originally designs this as a classroom action-research intervention (*Bait, Hook and Reel*, drafted in APA 7th edition as I-F2 with Figures 1–2 and the working syllabus as its Annex) meant for a short teachers'-magazine article; the three volumes are its expanded, accessible notes and annexes.
+
 - It must be a question they are genuinely interested in.
 - They may write several if they are related.
 - They may ask about personal matters, or use fictional examples to protect their privacy.

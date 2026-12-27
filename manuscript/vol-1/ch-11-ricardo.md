@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Ricardo (Civil Engineering, first year) |
+| **From** | Another province |
+| **Session** | Tuesday, 3 March 2026 |
+| **Note on file** | Third row by the window; writes everything down; keeps a dated list of machine errors |
+
 Ricardo's sheet was ruled by hand along the margin, with the date in the top right corner and the question centred between two faint pencil lines: *Are there truths that would hold even if nobody existed?* No crossings-out, no flourishes, no exclamation mark.
 
-First year, Civil Engineering, from another province. He sat in the third row near the window and wrote down everything. In February he was one of the six who wrote his first assignment alone. Once in February, passing his desk to collect the ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming.
+He sat in the third row near the window and wrote down everything. In February he was one of the six who wrote his first assignment alone. Once in February, passing his desk to collect the ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming.
 
 ### Preparation notes — 2 March 2026
 

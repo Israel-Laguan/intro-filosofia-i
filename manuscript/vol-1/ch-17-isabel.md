@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Isabel (Civil Engineering, second year; switched from Industrial) |
+| **From** | The capital |
+| **Session** | Tuesday, 17 March 2026 (shared with Camila) |
+| **Note on file** | Warm, restarting; filed as somebody who does not finish things |
+
 Isabel's sheet had a crossed-out first line and a restart halfway across the margin, written in warm, rounded handwriting that tilted slightly upwards at the end of every sentence: *Do I have to keep the promises an earlier version of me made?*
 
-Second year, Civil Engineering, from the capital. She had started in Industrial and switched after a year, and everybody in her row seemed to have a story about something else she had dropped: the piano, a boyfriend, a weekend course. I had her down as somebody who didn't finish things. On 10 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
+She had started in Industrial and switched after a year, and everybody in her row seemed to have a story about something else she had dropped: the piano, a boyfriend, a weekend course. I had her down as somebody who didn't finish things. On 10 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
 
 ### Preparation notes — 16 March 2026
 

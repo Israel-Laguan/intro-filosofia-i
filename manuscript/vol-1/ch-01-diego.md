@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Diego (Industrial Engineering, second year) |
+| **From** | The capital |
+| **Session** | Thursday, 5 February 2026 |
+| **Note on file** | Arrived early; knows the building; lively hypothetical |
+
 Diego's sheet had no crossings-out, no margin notes, and a signature printed clearly beneath the question: *If something benefits me and I am never caught, why not do it?*
 
-I put it on top of the pile because it was the question everybody in the room would have an opinion on. Second year, Industrial Engineering, from the capital. He had arrived early enough on 3 February to tell two classmates which corridor had the good coffee and which lecturer never checked attendance. I took his question for a lively hypothetical, the kind a pragmatic student picks when he wants a good argument and an easy credit.
+I put it on top of the pile because it was the question everybody in the room would have an opinion on. He had arrived early enough on 3 February to tell two classmates which corridor had the good coffee and which lecturer never checked attendance. I took his question for the kind a pragmatic student picks when he wants a good argument and an easy credit.
 
 ### Preparation notes — 4 February 2026
 

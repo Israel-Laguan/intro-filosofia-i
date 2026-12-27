@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Elena (Environmental Engineering, first year) |
+| **From** | Another province |
+| **Session** | Tuesday, 10 March 2026 (shared with Joaquín) |
+| **Note on file** | Fourth row; last person writing on 3 Feb; polite, vegetarian; filed as an ally |
+
 Elena's sheet was folded once across the middle, in clean handwriting with generous margins: *Why should a human life be worth more than another kind of life?* The words *should be worth* were underlined with a single straight stroke.
 
-I remembered her from 3 February as the last person still in her seat at 8:31, hunched over her page and finishing a sentence while the rest of the room had already gone down the stairs. I had taken her for an ally. First year, Environmental Engineering, from another province. She sat in the fourth row, wore plain clothes, and did not eat meat. On 10 February she had turned in a brief, unadorned first assignment that received a middling mark, which I thought fair for an honest first draft. By March I was sure I knew what she had come for. She was polite, she minded about animals, and she was hoping for a sympathetic lecture.
+I remembered her from 3 February as the last person still in her seat at 8:31, hunched over her page and finishing a sentence while the rest of the room had already gone down the stairs. I had taken her for an ally. She sat in the fourth row, wore plain clothes, and did not eat meat. On 10 February she had turned in a brief, unadorned first assignment that received a middling mark, which I thought fair for an honest first draft. By March I was sure I knew what she had come for. She was polite, she minded about animals, and she was hoping for a sympathetic lecture.
 
 ### Preparation notes — 9 March 2026
 

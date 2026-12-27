@@ -50,4 +50,12 @@ The campaign wins on 1 June. In II-B5 the 112 applications, 37 grants and 36 rep
 
 ### II-FB.T4: a help page for Volume I
 - **Status:** review (I-B5, the same text as II-B6; change both together)
-- **Do:** the SP-01 decision asks for a pointer to help beside Camus in I-20. It is in Note 4 there, in the syllabus and at the end of the reading list.
+- **Do:** the SP-01 decision asks for a pointer to help beside Camus in I-20. It is in Note 4 there, in I-F3 (*From the Article to the Notes*), and at the end of the reading list.
+
+### II-FB.T5: align with Volume I's classroom-report framing
+- **Status:** ready
+- **Do:** check II-F1 (*A Note on What It Means to Know Something*) and II-B5 (*Final Evaluation*) against the revised I-F1 to I-F3 and S-09:
+  1. Keep all shared figures exact: 38 registered, 20 signed consents, 18 anonymous June evaluations, May attendance (`13` on 19 May, `10` on 26 May, `16` on 28 May, `36` on 2 June), and the 10-line handwritten exercises.
+  2. Decide whether II-F1 or II-B5 needs a brief, natural echo of the classroom-report / *Bait, Hook and Reel* framing (Volume II as the expanded Part II annex of I-F2) without repeating I-F1 or adopting I-F2's dry APA register.
+  3. Confirm that Gabriel's August–November consent visits in II-B5 match the institutional authorisation (Dean's office and humanities department) and pseudonym/review safeguards stated in I-F2.
+- **Done when:** II-F1 and II-B5 are checked against I-F1–I-F3, any needed continuity edits pass lint, and the author signs off on the human read.

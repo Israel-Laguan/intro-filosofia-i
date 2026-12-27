@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Lucía (Civil Engineering, second year) |
+| **From** | The capital |
+| **Session** | Thursday, 5 March 2026 |
+| **Note on file** | Second row by the aisle; checks her watch past eight; leaves at 8:25 sharp |
+
 Lucía's sheet was folded into neat quarters and pressed flat, with her question written near the top in small, upright pencil: *How far do my obligations to my family go?* No exclamation mark, no date, no margin note.
 
-Second year, Civil Engineering, from the capital. She sat near the aisle in the second row and glanced at her watch whenever the discussion drifted past eight. Every morning we met she packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 10 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
+She sat near the aisle in the second row and glanced at her watch whenever the discussion drifted past eight. Every morning we met she packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 10 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
 
 ### Preparation notes — 4 March 2026
 
