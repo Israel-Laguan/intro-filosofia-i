@@ -56,6 +56,7 @@ flowchart LR
 | [III-05](tasks/chapters/III-05-philosophical-explosion.md) | III-5, The Philosophical Explosion | review |
 | [III-06](tasks/chapters/III-06-philosophers-specialise.md) | III-6, The Philosophers Specialise | review |
 | [III-07](tasks/chapters/III-07-problems-we-inherited.md) | III-7, The Problems We Inherited | review |
+| [III-08](tasks/chapters/III-08-last-audit.md) | III-8, The Last Audit | review |
 
 ## Conventions
 

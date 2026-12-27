@@ -145,3 +145,4 @@ The checked facts the book relies on. A chapter that needs a date, a number or a
 | III05-01 | Frege claims to have made it probable, not proved, that arithmetic is analytic | ✓ | *Grundlagen* § 87 (RU-08-11) | III-5 |
 | III06-01 | Frankl was in Auschwitz for days; the “why” line is Nietzsche’s, with “almost” | ✓ | Viktor Frankl Institut; Pytell; *Götzen-Dämmerung* (RU-01-15 to -17) | III-6 |
 | III07-01 | 2020 PhilPapers: 7,685 invited, 1,785 answered; physicalism 51.9/32.1; free will 59.2/18.8/11.2 | ✓ | Dataset and readme (RU-18-01, -02; RU-20-32) | III-7 |
+| III08-01 | Scientism as a stance resting on science’s record survives the self-refutation reply | ~ | Ladyman 2018 §3 (RU-11-20) | III-8 |

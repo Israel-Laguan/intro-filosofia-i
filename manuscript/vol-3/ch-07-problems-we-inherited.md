@@ -5,7 +5,7 @@
 
 The message from Joaquín runs to a screen and a half and has no mistakes in it. Every comma is where a comma goes. I read it once for what it asks and once more for the commas, and then I don't write back. I telephone.
 
-It rings for a long time. I have not spoken to him since a handshake. I find that I am standing up, and that I have turned off the radio and then turned it on again very low, so that he will not think he has interrupted nothing.
+It rings for a very long time. I have not spoken to him since a handshake on his last day. I find that I am standing up, and that I have turned off the radio and then turned it on again very low, so that he will not think he has interrupted nothing.
 
 The company he works for has a program that answers its customers. It has been answering them well. They have now noticed that people stay calmer, and complain less, when the reply carries the name of a person who used to work there. He has been asked to make it sign as them. The people have agreed, on a form, for a small fee. One of them is him.
 
