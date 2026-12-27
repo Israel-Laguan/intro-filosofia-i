@@ -2,15 +2,15 @@
 
 *Introduction to Philosophy I* · Israel Antonio Rosales Laguan · Private editorial review · Contains spoilers
 
-[Open the 45 illustrated spreads](../../../output/pdf/interior-01/spreads.pdf) · [Passage register](../interior-v1/register.html) · [Cast and references](../interior-v1/cast.md) · [Pilot comparison](../interior-v1/compare.pdf) · [Production records](series.json)
+Open the 45 illustrated spreads (`build/proofs/pdf/interior-01/spreads.pdf`) · [Passage register](../interior-v1/register.html) · [Cast and references](../interior-v1/cast.md) · [Pilot comparison](../interior-v1/compare.pdf) · [Production records](series.json)
 
 Select a title on the first page of the spread collection. The heading above each spread returns to the index. These are the actual facing pages from the three proofs. The captions in the index stay outside the books.
 
 | Complete book | Pages | New pieces | First place to look |
 |---|---:|---:|---|
-| [I · Assignment](../../../output/pdf/interior-01/vol1.pdf) | 197 | 10 | p. 3, a pen, a piece of chalk and a laugh that belongs to Diego |
-| [II · Discussion](../../../output/pdf/interior-01/vol2.pdf) | 209 | 17 | p. 9, the chalk has changed hands |
-| [III · Final Paper](../../../output/pdf/interior-01/vol3.pdf) | 117 | 18 | p. 5, Gabriel reads past his stop |
+| I · Assignment (`build/proofs/pdf/interior-01/vol1.pdf`) | 197 | 10 | p. 3, a pen, a piece of chalk and a laugh that belongs to Diego |
+| II · Discussion (`build/proofs/pdf/interior-01/vol2.pdf`) | 209 | 17 | p. 9, the chalk has changed hands |
+| III · Final Paper (`build/proofs/pdf/interior-01/vol3.pdf`) | 117 | 18 | p. 5, Gabriel reads past his stop |
 
 ## Reading the sequence
 

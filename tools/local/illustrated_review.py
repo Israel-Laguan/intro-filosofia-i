@@ -12,7 +12,7 @@ import pymupdf as pdf
 
 BASE = Path('materials/visuals')
 FONTS = BASE / 'interior-v1/fonts'
-OUT = Path('output/pdf/interior-01')
+OUT = Path('build/proofs/pdf/interior-01')
 NAVY = (21/255, 34/255, 50/255)
 RED = (181/255, 49/255, 29/255)
 IVORY = (248/255, 243/255, 231/255)

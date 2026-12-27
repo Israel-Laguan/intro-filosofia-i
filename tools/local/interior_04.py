@@ -11,8 +11,8 @@ import interior_03 as third
 import interior_02_epub as reflow
 
 STUDIES = Path('materials/visuals/interior-v4')
-PRINT = Path('output/pdf/interior-04')
-EPUB = Path('output/epub/interior-04')
+PRINT = Path('build/proofs/pdf/interior-04')
+EPUB = Path('build/proofs/epub/interior-04')
 TRIAL = 'more-art'
 CASES = [
     (3, 37, 'III-5', 'Nine pages', 'Follow the edge of the fifth sheet. Where does the paper become a staircase?'),

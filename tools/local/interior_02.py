@@ -7,7 +7,7 @@ import sys
 import illustrated as first
 
 STUDIES = Path('materials/visuals/interior-v2')
-PRINT = Path('output/pdf/interior-02')
+PRINT = Path('build/proofs/pdf/interior-02')
 CHANGES = {int(x['id']): x for x in json.loads((STUDIES / 'changes.json').read_text())}
 
 

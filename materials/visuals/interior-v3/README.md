@@ -1,14 +1,14 @@
 # ◆ Interior proofs 03 · Four revised plates
 
-[Compare Proof 02 and Proof 03](../../../output/pdf/interior-03/compare.pdf) · [All 45 placements](placements.csv) · [Revision records](changes.json) · [Image credits](../../../manuscript/assets/ATTRIBUTIONS.md) · [Art direction](../interior-visual-identity.md)
+Compare Proof 02 and Proof 03 (`build/proofs/pdf/interior-03/compare.pdf`) · [All 45 placements](placements.csv) · [Revision records](changes.json) · [Image credits](../../../manuscript/assets/ATTRIBUTIONS.md) · [Art direction](../interior-visual-identity.md)
 
 The first four sheets show Proof 02 on the left and Proof 03 on the right, at the same scale. Use the link at the foot of each sheet to see the revised page beside its facing page and to return. The blank page facing the opening of III-8 belongs to the book.
 
 | Volume | Print | Reflowable | Where to look |
 | --- | --- | --- | --- |
-| I · Assignment | [PDF](../../../output/pdf/interior-03/vol1.pdf) | [EPUB](../../../output/epub/interior-03/vol1.epub) | All ten illustrations carried over |
-| II · Discussion | [PDF](../../../output/pdf/interior-03/vol2.pdf) | [EPUB](../../../output/epub/interior-03/vol2.epub) | pp. 13 and 127 |
-| III · Final Paper | [PDF](../../../output/pdf/interior-03/vol3.pdf) | [EPUB](../../../output/epub/interior-03/vol3.epub) | pp. 43 and 73, then p. 81 |
+| I · Assignment | PDF (`build/proofs/pdf/interior-03/vol1.pdf`) | EPUB (`build/proofs/epub/interior-03/vol1.epub`) | All ten illustrations carried over |
+| II · Discussion | PDF (`build/proofs/pdf/interior-03/vol2.pdf`) | EPUB (`build/proofs/epub/interior-03/vol2.epub`) | pp. 13 and 127 |
+| III · Final Paper | PDF (`build/proofs/pdf/interior-03/vol3.pdf`) | EPUB (`build/proofs/epub/interior-03/vol3.epub`) | pp. 43 and 73, then p. 81 |
 
 ## Reading the changes
 

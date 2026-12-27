@@ -12,7 +12,7 @@ from interior_02 import CHANGES, first, revise
 sys.path.insert(0, 'tools/build')
 import epub_images  # noqa: E402
 
-DEST = Path('output/epub/interior-02')
+DEST = Path('build/proofs/epub/interior-02')
 META = {int(x['id']): x for x in json.loads((first.PROOF / 'series.json').read_text())}
 META.update(CHANGES)
 

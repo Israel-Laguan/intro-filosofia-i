@@ -10,7 +10,7 @@ import sys
 
 PROOF = Path('materials/visuals/production-01')
 REGISTER = PROOF.parent / 'interior-v1/register.csv'
-OUTPUT = Path('output/pdf/interior-01')
+OUTPUT = Path('build/proofs/pdf/interior-01')
 ASSETS = Path('manuscript/assets')
 
 

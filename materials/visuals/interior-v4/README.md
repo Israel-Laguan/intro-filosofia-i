@@ -1,6 +1,6 @@
 # ◆ Interior proofs 04 · Five sheets, three steps
 
-[Proof 03 beside Proof 04](../../../output/pdf/interior-04/compare.pdf) · [Volume III with 18 and 21 illustrations](../../../output/pdf/interior-04/more-art/compare.pdf) · [Visual identity](../interior-visual-identity.md) · [Credits](../../../manuscript/assets/ATTRIBUTIONS.md)
+Proof 03 beside Proof 04 (`build/proofs/pdf/interior-04/compare.pdf`) · Volume III with 18 and 21 illustrations (`build/proofs/pdf/interior-04/more-art/compare.pdf`) · [Visual identity](../interior-visual-identity.md) · [Credits](../../../manuscript/assets/ATTRIBUTIONS.md)
 
 [Proof 05](../interior-v5/README.md) adopts the 21-illustration version of Volume III. Both Proof 04 versions remain here for comparison.
 
@@ -8,10 +8,10 @@ The first comparison shows the two revised pages. The second tests three additio
 
 | Interior | Print | Reflowable | Pages to compare |
 | --- | --- | --- | --- |
-| I · Assignment | [PDF](../../../output/pdf/interior-04/vol1.pdf) | [EPUB](../../../output/epub/interior-04/vol1.epub) | Carried forward from Proof 03 |
-| II · Discussion | [PDF](../../../output/pdf/interior-04/vol2.pdf) | [EPUB](../../../output/epub/interior-04/vol2.epub) | 13 and 127 |
-| III · Final Paper | [PDF](../../../output/pdf/interior-04/vol3.pdf) | [EPUB](../../../output/epub/interior-04/vol3.epub) | 43 and 73 |
-| III · Trial with three more drawings | [PDF](../../../output/pdf/interior-04/more-art/vol3.pdf) | [EPUB](../../../output/epub/interior-04/more-art/vol3.epub) | 28, 38 and 66 |
+| I · Assignment | PDF (`build/proofs/pdf/interior-04/vol1.pdf`) | EPUB (`build/proofs/epub/interior-04/vol1.epub`) | Carried forward from Proof 03 |
+| II · Discussion | PDF (`build/proofs/pdf/interior-04/vol2.pdf`) | EPUB (`build/proofs/epub/interior-04/vol2.epub`) | 13 and 127 |
+| III · Final Paper | PDF (`build/proofs/pdf/interior-04/vol3.pdf`) | EPUB (`build/proofs/epub/interior-04/vol3.epub`) | 43 and 73 |
+| III · Trial with three more drawings | PDF (`build/proofs/pdf/interior-04/more-art/vol3.pdf`) | EPUB (`build/proofs/epub/interior-04/more-art/vol3.epub`) | 28, 38 and 66 |
 
 ## What changed
 
