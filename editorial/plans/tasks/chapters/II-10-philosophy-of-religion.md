@@ -99,6 +99,6 @@ From [SP-17-raw.md](../../../../research/investigations/results/SP-17-raw.md) (1
 - **Do:** a practising clinical psychologist who works with university students reads **every scene with Bruno** (I-20, II-6 to II-10, and the return in II-11/II-12/III) before publication, using the six questions in Section 7 of `SP-01-raw.md`. A practising Catholic woman with experience of religious life reads Mariana's scene (and I-2, II-8, II-11), using the six questions in Section 7 of `SP-10-raw.md`. Somebody who has run a student hardship fund reads the protest (and II-2, II-4, II-8, II-9, II-12), using the six questions in Section 7 of `SP-11-raw.md`. A philosopher of religion and a cosmologist read the class and its Notes, using Section 7 of `SP-17-raw.md`.
 
 ### II-10.T3: the help page
-- **Status:** ready
+- **Status:** review (`vol-2/back-06-finding-help.md`, links checked 2026-12-27)
 - **Do:** Note 10 tells the reader that the back of the book says how to find a helpline. Write that page in Volume II's back matter, and name it in one line at the front.
 - **Done when:** the page exists, with the date on which its links were checked. Volume II must not be released before that.

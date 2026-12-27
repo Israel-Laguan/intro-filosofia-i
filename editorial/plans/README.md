@@ -48,6 +48,7 @@ flowchart LR
 | [II-10](tasks/chapters/II-10-philosophy-of-religion.md) | II-10, Philosophy of religion | review |
 | [II-11](tasks/chapters/II-11-philosophy-of-mathematics.md) | II-11, Philosophy of mathematics | review |
 | [II-12](tasks/chapters/II-12-metaphilosophy.md) | II-12, Metaphilosophy | review |
+| [II-F, II-B](tasks/cross/II-front-and-back.md) | Volume II, front and back matter | review |
 
 ## Conventions
 
@@ -90,3 +91,4 @@ flowchart LR
 | 2026-12-27 | Drafting goes on to II-10, on the same terms | the author |
 | 2026-12-27 | Drafting goes on to II-11, on the same terms | the author |
 | 2026-12-27 | Drafting goes on to II-12, on the same terms | the author |
+| 2026-12-27 | Drafting goes on to the front and back matter of Volume II, with a new last page, *Finding Help* (II-B6), on the same terms | the author |

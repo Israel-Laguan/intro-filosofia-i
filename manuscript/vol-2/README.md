@@ -2,7 +2,7 @@
 
 **Series:** *Introduction to Philosophy I*. Notes from the 2026 course — Gabriel Salcedo
 
-**Status:** All 12 chapters are drafted and wait for a human read. The front and back matter is headings only.
+**Status:** Everything is drafted: the 12 chapters and the front and back matter. It waits for a human read.
 
 **Before drafting a chapter:** follow the [disclosure plan](../../materials/story/disclosure.md) for everyone who appears in it.
 
@@ -27,3 +27,4 @@
 | [back-03-corrections.md](back-03-corrections.md) | Back Matter II-3 — *Corrections* |
 | [back-04-open-questions.md](back-04-open-questions.md) | Back Matter II-4 — *Open Questions* |
 | [back-05-final-evaluation.md](back-05-final-evaluation.md) | Back Matter II-5 — *Final Evaluation* |
+| [back-06-finding-help.md](back-06-finding-help.md) | Back Matter II-6 — *Finding Help* |
