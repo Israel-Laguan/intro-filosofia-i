@@ -3,19 +3,19 @@
 
 ---
 
-### Tuesday, 9 June
+### Thursday, 26 March
 
-The last class of the semester had no question. I had written *Review* in my diary and prepared eleven slides, with less text.
+The last class before the break had no question. I had written *Review* in my diary and prepared eleven slides, with less text.
 
-It had been a good week. On Wednesday the university gave way on the canteen meals and the night buses, and there was shouting in the corridor for most of an hour. Valentina's flyers were still up. Somebody had written *WON* across them with a thick marker, and she had gone round after them adding the date from which it would apply.
+The day before, Valentina had come round with another petition for the canteen meals and the night buses. I signed. She pointed to my name six lines further up the page.
 
-On Friday Samuel had handed in his long piece. The rule was that he could use the machine if he attached the whole conversation and marked where he disagreed with it. The conversation was forty pages long. It was about whether a father who has never paid his son for his work owes him a wage. The machine had begun by being reasonable, and Samuel had not let it. By page thirty it was asking him what he thought. I gave it the highest mark of the semester and wrote *this is what I meant* at the top. Then I crossed that out, because in February I hadn't known that I meant it.
+On Friday Samuel had handed in his long piece. The rule was that he could use the machine if he attached the whole conversation and marked where he disagreed with it. The conversation was forty pages long. It was about whether a father who has never paid his son for his work owes him a wage. The machine had begun by being reasonable, and Samuel had not let it. By page thirty it was asking him what he thought. I gave it the highest mark so far and wrote *this is what I meant* at the top. Then I crossed that out, because in February I hadn't known that I meant it.
 
 And on Monday, behind the radiator in the classroom, I found six stapled pages with the cover torn off. They were notes on my classes. Somebody had cut each of them down to half a side, with the names in bold. They had plainly been photocopied many times. I read them standing up. It is not every year that people pass your lectures round. Mill had become a single line, and it was very nearly what I had said. I put them in my bag to keep.
 
-At 7:04 on Tuesday, nine people came in together.
+At 7:04 on Thursday, nine people came in together.
 
-I noticed because they never did. The suburbs arrive at quarter past, and the ones with rooms near the campus drift in singly. These nine came through the door in one piece, with grey faces and wet hair, and sat down without going to separate corners first. The Calculus I final was at quarter to nine. They smelled, all of them, very slightly of soup.
+I noticed because they never did. The suburbs arrive at quarter past, and the ones with rooms near the campus drift in singly. These nine came through the door in one piece, with grey faces and wet hair, and sat down without going to separate corners first. The Calculus I midterm was at quarter to nine. They smelled, all of them, very slightly of soup.
 
 "Did you sleep?" I asked.
 
@@ -23,7 +23,7 @@ I noticed because they never did. The suburbs arrive at quarter past, and the on
 
 Even Diego laughed, when he arrived.
 
-I put up the first slide. It said *What have we learned?* and it had twenty bullet points, one for each of them. I had been looking forward to it. I began with Diego's own question from February, since he had opened the course, and explained that we had separated whether an act is wrong from whether everybody has a reason to care.
+I put up the first slide. It said *What have we learned?* and it had a bullet point for each pile of related questions. I had been looking forward to it. I began with Diego's own question from February, since he had opened the course, and explained that we had separated whether an act is wrong from whether everybody has a reason to care.
 
 "And the second part?" he said.
 
@@ -43,7 +43,7 @@ Camila, in the front row, was making small marks along the edge of her page, in 
 
 People laughed, and so did I. I moved to the next slide. Ricardo was writing. Mateo had his notebook closed in front of him, with both hands on the cover, and was watching me with great patience. I skipped his line. I said that we would return to it, and he nodded, as he had the first time I said so.
 
-By ten past eight I had got through fourteen of the twenty. I could feel the room being polite.
+By ten past eight I had got through fourteen of them. I could feel the room being polite.
 
 Diego put his hand up. I had not seen him do that before. In February he used to just start.
 
@@ -63,7 +63,7 @@ I said that it was an excellent question. I said that it depended on what one un
 
 "Take a bridge," Diego said. "You ask me whether it stands up, and there's an answer. Maybe I don't like it. But two thousand years ago some bridges fell down, and now we know why, and we don't build those. What don't you build any more?"
 
-I opened my mouth. I had a thesis, fifteen years of classes and a folder with twenty sheets in it. I thought of several very good books. I could have told him who had written against whom, and in what year. I tried to find one thing, only one, that I could put on the desk in front of him as he would have put a bridge, and say: this used to be a question, and we finished it.
+I opened my mouth. I had a thesis, fifteen years of classes and a folder with thirty-eight sheets in it. I thought of several very good books. I could have told him who had written against whom, and in what year. I tried to find one thing, only one, that I could put on the desk in front of him as he would have put a bridge, and say: this used to be a question, and we finished it.
 
 Outside, a bus shifted gears. Somebody's phone buzzed twice against a pencil case.
 

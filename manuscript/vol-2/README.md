@@ -9,7 +9,6 @@
 | File | Piece |
 | --- | --- |
 | [front-01-note-on-knowing.md](front-01-note-on-knowing.md) | Front Matter II-1 — *A Note on What It Means to Know Something* |
-| [front-02-syllabus.md](front-02-syllabus.md) | Front Matter II-2 — *Syllabus and Learning Objectives* |
 | [ch-01-logic.md](ch-01-logic.md) | Chapter II-1 — *Logic: What Can We Prove?* |
 | [ch-02-epistemology.md](ch-02-epistemology.md) | Chapter II-2 — *Epistemology: What Can We Know?* |
 | [ch-03-philosophy-of-science.md](ch-03-philosophy-of-science.md) | Chapter II-3 — *Philosophy of Science: What Can We Verify?* |

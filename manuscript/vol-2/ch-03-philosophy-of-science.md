@@ -13,9 +13,9 @@ Esteban had brought his own cable. He had also caught the early bus, which nobod
 
 We waited for the suburban buses, at his request. At half past seven he went and stood beside the screen with his hands behind his back. He had put on a shirt.
 
-### Tuesday, 1 September
+### Tuesday, 21 April
 
-"I was wrong, and here's how," said Esteban. "In March I read a study and I believed it. In May the journal took it back. I went on quoting it until last week, six times that I can remember, because once I'd checked it I never looked again."
+"I was wrong, and here's how," said Esteban. "In February I read a study and I believed it. In March the journal took it back. I went on quoting it until last week, six times that I can remember, because once I'd checked it I never looked again."
 
 He pressed a key. The slide had a table on it, with two columns.
 
@@ -177,7 +177,7 @@ Nobody spoke for a little while. I looked at Esteban, who was looking at the emp
 
 ### What was left pending
 
-At 8:25 they went. I had the board to myself, and I put up the list for next week.
+At 8:25 they went. I had the board to myself, and I put up the list for Thursday.
 
 - *A sentence that can't be checked means nothing* — **refuted**, in Ayer's version and in his repair of it. As a proposal it can't be.
 - *Whether one test separates science from everything else* — **partly resolved**. People agree about the cases and not about the test.
@@ -188,7 +188,7 @@ We hadn't reached the last one. I put it up anyway. I wrote *Philosophy of scien
 
 "Have you got a minute, professor?"
 
-It was Renata. In seven months I don't think that I had seen her stay behind once. She had her bag on her shoulder and a sheet of paper in her hand, held by the edges, as she held everything.
+It was Renata. In eleven weeks I don't think that I had seen her stay behind once. She had her bag on her shoulder and a sheet of paper in her hand, held by the edges, as she held everything.
 
 "I need a lecturer to sign it," she said.
 
@@ -200,7 +200,7 @@ I took it to be something for the library. It was a single page with the registr
 
 I sat down on the edge of the desk. I put the form beside me, face up, and I started to talk.
 
-I told her that everybody has a bad semester. I said that Calculus wasn't the measure of a person, and that I had known excellent engineers who had failed it twice. She had sat one of the hardest entrance exams there was, and she had passed it, and people had gone home in tears from that exam who would have given anything for her place. I said that it was easy to give up and very hard to come back. I believe that I mentioned my own second year. It was a good speech, on the whole. I had made it before.
+I told her that everybody has a bad run of marks. I said that Calculus wasn't the measure of a person, and that I had known excellent engineers who had failed it twice. She had sat one of the hardest entrance exams there was, and she had passed it, and people had gone home in tears from that exam who would have given anything for her place. I said that it was easy to give up and very hard to come back. I believe that I mentioned my own second year. It was a good speech, on the whole. I had made it before.
 
 She waited for me to finish. She stood with her head slightly on one side. When she was sure that I had, she held out the pen.
 
@@ -210,7 +210,7 @@ She waited for me to finish. She stood with her head slightly on one side. When 
 
 "In a restoration workshop. It's abroad. I'd put a picture of one of my copies up, with a note to say sorry for the hands. They wrote to ask for the rest of my folder. We spoke twice, and they've offered me a year's trial as a studio assistant."
 
-I said that this was wonderful, and I asked her whether it couldn't wait. She could finish the year, or the degree. She would have something behind her. They must get letters from people who can copy every day of the week.
+I said that this was wonderful, and I asked her whether it couldn't wait. She could finish the course, or the degree. She would have something behind her. They must get letters from people who can copy every day of the week.
 
 "It isn't copying," said Renata. "When you mend something there, it has to show. Anyone who looks closely has to be able to see which part is me. They won't let me near real paint for a year, not until I've got the chemistry and applied for the school. I'm starting with the stretchers and the notes [12]."
 

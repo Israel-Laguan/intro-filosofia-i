@@ -118,9 +118,9 @@ I turn it round so that Mateo can see. He looks for a long moment, and makes it 
 
 There was one sheet in the box that I had not set myself when I set the others. I wrote mine late, at the kitchen table, and filed it with theirs. I have answered it since, on one side of one page, in the library, with no coat on.
 
-I am not going to put it here. It is the only one of the twenty-one that nobody has to sit through.
+I am not going to put it here. Of the twenty questions I have been allowed to print, you have had to sit through every one. I can spare you mine.
 
-I will put this much, because it is about them and not about the answer. When I wrote it in 2026 I wrote it to be read by eighteen people on a Tuesday, and you can see them in it. The sentences look up. This one does not look up anywhere. I wrote it, read it over once for slips, found one, and put it in my pocket, and on the bus I did not take it out.
+I will put this much, because it is about them and not about the answer. When I wrote it in 2026 I wrote it to be read by thirty-six people on a Tuesday, and you can see them in it. The sentences look up. This one does not look up anywhere. I wrote it, read it over once for slips, found one, and put it in my pocket, and on the bus I did not take it out.
 
 ---
 

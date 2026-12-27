@@ -5,11 +5,11 @@
 
 Joaquín's sheet arrived folded into a narrow strip, written in quick, looping ink that slanted towards the right margin: *How do I know that other people are conscious?*
 
-First year, Systems Engineering, from the capital. He lived twenty minutes from campus and was still the last person through the door on most Tuesdays. He loved talking about artificial intelligence and treated every class like a game worth testing. On 24 February, when I projected six unnamed paragraphs and asked which of them a person had written, Joaquín had raised his hand and asked who had written the instructions. I had to admit that the machine had tidied them up. He smiled, satisfied, and wrote something in the corner of his page.
+First year, Systems Engineering, from the capital. He lived twenty minutes from campus and was still the last person through the door on most Tuesdays. He loved talking about artificial intelligence and treated every class like a game worth testing. On 12 February, when I projected six unnamed paragraphs and asked which of them a person had written, Joaquín had raised his hand and asked who had written the instructions. I had to admit that the machine had tidied them up. He smiled, satisfied, and wrote something in the corner of his page.
 
-On Tuesday, 28 April, he shared the morning with Elena. I flattened his sheet on Monday evening beside a thick stack of notes I already knew I would have to trim.
+On Tuesday, 10 March, he shared the morning with Elena. I flattened his sheet on Monday evening beside a thick stack of notes I already knew I would have to trim.
 
-### Preparation notes — 27 April 2026
+### Preparation notes — 9 March 2026
 
 > Shared session with Elena (*why is a human life worth more?*), right in the middle of the second Calculus I test crunch. Expect empty seats and folded integral sheets under the notebooks.
 >
@@ -23,7 +23,7 @@ On Tuesday, 28 April, he shared the morning with Elena. I flattened his sheet on
 >
 > Keep it moving so Elena gets her half.
 
-### Tuesday, 28 April
+### Tuesday, 10 March
 
 At 7:15 only half the chairs were occupied. The Calculus I test was three days away, and as I walked to the board a student in the second row slid a folded integral sheet beneath a notebook without looking up. I tried not to let it bother me.
 
@@ -83,7 +83,7 @@ When the room cleared at 8:40, I wrote a small `6` beside the date in my noteboo
 - *Whether passing for a person in chat shows a mind* — **reformulated** (as a test of humanlikeness rather than proof of a mind).
 - *How we justify the belief in other minds, and why there is experience at all* — **open** (what is open is the justification, not whether your friends feel).
 
-> *28 April.* Half the room skipped for Calculus. I like Joaquín, and I understood about half of what he said about why you can calibrate a sensor but not the word *pain*. I must pull Mill's volume off the shelf tonight and read chapter twelve properly.
+> *10 March.* Half the room skipped for Calculus. I like Joaquín, and I understood about half of what he said about why you can calibrate a sensor but not the word *pain*. I must pull Mill's volume off the shelf tonight and read chapter twelve properly.
 
 ---
 

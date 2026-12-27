@@ -31,6 +31,8 @@ flowchart LR
 | S-05 | Which of the [reading leads](../../research/leads/README.md) hold up? An AI tool wrote them from memory, and the notes don't show that a person has opened any of them | open | any chapter that names a work |
 | S-06 | Who reads the chapters that need somebody with first-hand knowledge? They are tagged `[specialist]` in the leads. The questions are in [`specialists/`](../../research/investigations/specialists/README.md) | open | those chapters |
 | S-07 | Whose name goes on the title page, given that Gabriel's is already in the title? Which licence, and what does the copyright page say about AI? | open | the first release |
+| S-08 | [Single-ciclo course (Feb–Jun), 38→20 consent framing, and Aug–Nov follow-ups](spikes/S-08-single-ciclo-and-consent.md): Variant B (33 sessions, Tue/Thu, Holy Week break), 38 enrolled / 20 consented / ~5 not meeting the minimum, and Valentina's aid-fund rollout moved to the Aug–Nov consent chase | closed | calendar and framing revisions across Vols I–III |
+| S-08a | [Paired mornings, working examples and the two fortnights](spikes/S-08a-calendar-follow-up.md) | closed | S08.T1–T5 |
 
 ## Tasks
 
@@ -58,6 +60,7 @@ flowchart LR
 | [III-07](tasks/chapters/III-07-problems-we-inherited.md) | III-7, The Problems We Inherited | review |
 | [III-08](tasks/chapters/III-08-last-audit.md) | III-8, The Last Audit | review |
 | [III-FB](tasks/cross/III-front-and-back.md) | Volume III: front and back matter | review |
+| [S08](tasks/cross/S08-single-ciclo-migration.md) | Single-ciclo (Feb–Jun) calendar, 38→20 consent framing, and Aug–Nov chase migration | review |
 
 ## Conventions
 
@@ -102,3 +105,5 @@ flowchart LR
 | 2026-12-27 | Drafting goes on to II-12, on the same terms | the author |
 | 2026-12-27 | Drafting goes on to the front and back matter of Volume II, with a new last page, *Finding Help* (II-B6), on the same terms | the author |
 | 2026-12-27 | Volume I gets its own *Finding Help* (I-B5), named in the syllabus and in the Note on Camus in I-20, and a revision of the chapters: repeated openings and gestures, slips of continuity, Gabriel's longest sentences in class. No change to the story | the author |
+| 2026-12-27 | S-08 decided: *Introduction to Philosophy I* runs as a single 4-month *ciclo* (Feb 3 – Jun 2, 2026, Tue/Thu, 33 sessions) with Holy Week (30 Mar – 5 Apr) between Vol I (16 sessions) and Vol II (17 sessions). 38 students enrolled, 20 consented to appear in the book, and ~5 missed the minimum credits despite Gabriel's leniency. In the second *ciclo* (Aug–Nov), Gabriel chases former students around campus (via lecturers and intermediaries) for page review and consent; those extra conversations carry the slower second-semester arcs, including Valentina's aid-fund rollout and protest | the author; [S-08](spikes/S-08-single-ciclo-and-consent.md) |
+| 2026-12-27 | S-08a approved. Group all questions, pair I-8/9 and I-17/18, use the bus and Gabriel’s instructions, debate draft criteria, preserve both fortnights and keep one II-B5. | the author, [S-08a](spikes/S-08a-calendar-follow-up.md) |

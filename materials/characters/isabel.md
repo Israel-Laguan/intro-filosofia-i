@@ -1,7 +1,7 @@
 # Isabel
 
 - **Her sheet:** *Do I have to keep the promises an earlier version of me made?*
-- **Background ◆:** Second year, Civil Engineering, from the capital. Began in Industrial, moved to Civil after a year. Signed up for this elective with Daniela in December.
+- **Background ◆:** Second year, Civil Engineering, from the capital. Began in Industrial, moved to Civil after a year. Signed up for this elective with Daniela in November.
 - **Study group ◆:** [the surveying crew](../story/groups.md#the-surveying-crew)
 
 - **First impression:** changes her mind and her life plan every few months.
@@ -34,13 +34,13 @@
 - **Believes, wrongly:** that if she explains the reason clearly enough, it will count as an apology.
 - **How she talks:** warmly, starting again halfway through. "No, wait. What I mean is…"
 
-**The year from her side.** She hands in a first page that confesses everything, and the teacher writes "nice image" beside it. In the crew she thinks they took her out of pity, so she never misses a Saturday. She does not miss a Tuesday either. She knows there are bets. Finishing this course is not the promise she broke, but it is the one she has. On Saturdays she sees Andrés and Lucía's hands on the tape and says nothing to anyone, since she of all people knows what it is to have something come out at the wrong time. After Mariana takes her by the arm to the canteen, she almost turns round at the door.
+**The year from her side.** She hands in a first page that confesses everything, and the teacher writes "nice image" beside it. In the crew she thinks they took her out of pity, so she never misses a Saturday. She does not miss a class either. She knows there are bets. Finishing this course is not the promise she broke, but it is the one she has. On Saturdays she sees Andrés and Lucía's hands on the tape and says nothing to anyone, since she of all people knows what it is to have something come out at the wrong time. After Mariana takes her by the arm to the canteen, she almost turns round at the door.
 
 **Scenes to build**
 
-- **The bets** (September; Diego tells Gabriel). He is giving odds. Isabel puts money on herself, and collects.
-- **"By her"** (Sep 15; in class). Gabriel thinks that it is a good example.
-- **The two tables** (November; Mariana tells it, puzzled). Nobody introduced them. Nobody said they knew each other.
+- **The bets** (April; Diego tells Gabriel). He is giving odds. Isabel puts money on herself, and collects.
+- **"By her"** (Apr 28; in class). Gabriel thinks that it is a good example.
+- **The two tables** (May; Mariana tells it, puzzled). Nobody introduced them. Nobody said they knew each other.
 
 **By December.** She finished something. She leaves an envelope and does not wait to see it collected.
 
@@ -49,40 +49,40 @@
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
 | Before Feb | Pulled out of the studio the week of the lease, because signing would have been a lie | Knows nothing |
-| ◆ Feb 17 | Her own [first page](../story/assignments.md): "I did, in January, and everyone found out" | Takes it for a figure of speech |
-| May 12 | Her session. Uses a "fictional example" about a lease | Admires the example |
-| Aug–Oct | The class bets on when she will drop the course. She never misses a session | Loses his own bet |
-| Sep 15 | In the metaphysics class: "I don't want to be let off for being someone else. I want to be let off by her" | Thinks "her" is the earlier self |
-| Nov | Her surveying crew stops speaking. Mariana brings her to the canteen table, where Daniela already sits | Knows nothing |
-| Nov 24 | Finishes. Leaves a second envelope for a classmate at reception | Does not ask |
+| ◆ Feb 10 | Her own [first page](../story/assignments.md): "I did, in January, and everyone found out" | Takes it for a figure of speech |
+| Mar 17 | Her session. Uses a "fictional example" about a lease | Admires the example |
+| Apr–May | The class bets on when she will drop the course. She never misses a session | Loses his own bet |
+| Apr 28 | In the metaphysics class: "I don't want to be let off for being someone else. I want to be let off by her" | Thinks "her" is the earlier self |
+| May 26 | Mariana brings her to the canteen table during exams | Glad Daniela has company |
+| Jun 2 | Finishes. Leaves a second envelope for a classmate at reception | Does not ask |
 
 ## The surprise
 
 ◆ Read alone, her question sounds like a cute paradox. Read next to Daniela's, it is a defence.
-- **Clue:** the lease, twice, eight weeks apart.
+- **Clue:** the lease, twice, three weeks apart.
 - **How Gabriel learns:** see [Daniela](daniela.md).
 
 ## From the research ◆
 
 From [RU-15](../research/topics/RU-15-promises-forgiveness-persistence.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **May 12, the old joke:** Gabriel tells the debtor's story and gives it to Epicharmus. Samuel, who owes Mariana money, laughs. A Note in I-17 and III-1 correct the source (RU-15-01, RU-15-02).
-- **May 12, no way out:** Locke does not help her, because she remembers meaning it (our reading of RU-15-10, RU-15-12). She says so inside her example.
+- **Mar 17, the old joke:** Gabriel tells the debtor's story and gives it to Epicharmus. Samuel, who owes Mariana money, laughs. A Note in I-17 and III-1 correct the source (RU-15-01, RU-15-02).
+- **Mar 17, no way out:** Locke does not help her, because she remembers meaning it (our reading of RU-15-10, RU-15-12). She says so inside her example.
 - **Her fear:** promising can help to make a steady self (RU-15-17). Nietzsche means the harsh training of humanity, not advice. Gabriel mentions it in passing and does not see that it matters to her.
-- **Sep 15, "her":** by his own Arendt quotation, a promise to an earlier self would not bind (RU-15-20). No Note points this out before December.
-- **Oct 13, her mistake:** explaining asks to be excused; forgiving starts from a wrong (our reading of RU-15-29). Daniela says it in general terms. Nobody applies it to Isabel.
-- **For the writer only:** she asks about release, but her promise is already broken. Hobbes puts release and forgiveness in one sentence (RU-15-09). Keep that link unsaid until December.
+- **Apr 28, "her":** by his own Arendt quotation, a promise to an earlier self would not bind (RU-15-20). No Note points this out before November.
+- **May 12, her mistake:** explaining asks to be excused; forgiving starts from a wrong (our reading of RU-15-29). Daniela says it in general terms. Nobody applies it to Isabel.
+- **For the writer only:** she asks about release, but her promise is already broken. Hobbes puts release and forgiveness in one sentence (RU-15-09). Keep that link unsaid until November.
 - **Do not say:** that Locke frees the forgetful (RU-15-11); that Kant covers every promise (RU-15-16); that not-self cancels debts (RU-15-08); that all our cells are replaced (RU-15-33); that she is unstable. Nothing about her real reason or the envelope.
 - **Weak support:** quoted in other works, RU-15-14, -18, -19, -20; an abstract, RU-15-33; another author's report, RU-15-05. Not opened: Parfit, Scanlon, Sedley.
-- **Still open:** whether May 12 teaches the release rule; Hobbes in I-17; what the example repeats from Mar 17; whether the debt comes out before Samuel's joke; whether Plutarch and Milinda fit the dates of III-1.
+- **Still open:** whether Mar 17 teaches the release rule; Hobbes in I-17; what the example repeats from Feb 24; whether the debt comes out before Samuel's joke; whether Plutarch and Milinda fit the dates of III-1.
 - **Who must read it:** `[specialist]` somebody with Parfit's and Arendt's books; a reader of Pali for Milinda (RU-15-07); a lawyer, for a change of owners.
 
 ## Disclosure ◆
 
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
-| I | "I did, in January" on her first page; a "fictional example" about a lease, on May 12 | Her reputation for quitting |
-| II | "I want to be let off by her"; an envelope left at reception | Nov: that she never missed a class. Dec: that the friend is Daniela |
+| I | "I did, in January" on her first page; a "fictional example" about a lease, on Mar 17 | Her reputation for quitting |
+| II | "I want to be let off by her"; an envelope left at reception | Jun: that she never missed a class. Nov: that the friend is Daniela |
 | III | The two of them side by side in the photograph | — |
 
 **Never disclosed**

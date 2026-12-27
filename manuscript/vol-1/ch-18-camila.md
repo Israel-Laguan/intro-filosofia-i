@@ -5,11 +5,11 @@
 
 Camila's sheet was ruled with a ruler. Not just the underline beneath the date, which I had seen other students manage against the edge of a student card, but a faint pencil margin down the left side so that her handwriting would keep straight. At the top, in small, rapid block letters, she had written: *How can I know whether I am wasting my life?*
 
-Since February she had been the easiest person to spot in the front row. She came from another province, had finished first in the entrance exam for Civil Engineering, and in the second week nobody else ran for class representative, so the job went to her. She arrived with the reading done, answered questions in numbered parts, and occasionally answered questions that had been addressed to somebody else. Up until April she used to slide her notebook across the aisle whenever a neighbour missed a diagram. Lately she kept it flat in front of her, closed when she was not writing.
+Since February she had been the easiest person to spot in the front row. She came from another province, had finished first in the entrance exam for Civil Engineering, and in the second week nobody else ran for class representative, so the job went to her. She arrived with the reading done, answered questions in numbered parts, and occasionally answered questions that had been addressed to somebody else. Until early March she used to slide her notebook across the aisle whenever a neighbour missed a diagram. Lately she kept it flat in front of her, closed when she was not writing.
 
-### Preparation notes — 18 May 2026
+### Preparation notes — 16 March 2026
 
-> Camila wants a criterion. She is used to being told what the rubric is and beating it, which makes tomorrow's question harder to answer cleanly than it looks. If I hand her a vague talk about "finding your own path", she will rightly tear it apart before seven twenty.
+> Camila wants a criterion. She is used to being told what the rubric is and beating it, which makes tomorrow's question harder to answer cleanly than it looks. If I hand her a vague talk about "finding your own path", she will rightly tear it apart before eight.
 >
 > Plan on half a card:
 >
@@ -20,13 +20,13 @@ Since February she had been the easiest person to spot in the front row. She cam
 >
 > Keep it brisk.
 
-### Tuesday, 19 May
+### Tuesday, 17 March
 
-At 7:08 Camila was already in the first row, pen uncapped, watching the clock on the back wall. She caught my eye as I set my bag down.
+Camila had been in the first row since eight minutes past seven, pen uncapped. When I finished with Isabel she held up two fingers.
 
-"Two things," she said. "First, are we covering the Aristotle excerpt or the whole book? Second, I checked the syllabus and there is no reading listed for next week."
+"Two things," she said. "First, are we covering the Aristotle excerpt or the whole book? Second, I checked the syllabus and there is no reading listed for Thursday."
 
-"The excerpt," I said. "And next week is Mateo's sheet, which I am still preparing."
+"The excerpt," I said. "And on Thursday is Mateo's sheet, which I am still preparing."
 
 I wrote her question beneath the date and stepped back from the board.
 
@@ -80,7 +80,7 @@ I left the silence alone. After a moment I read the lesson Mill took from it, th
 
 Camila sat up straighter, smoothing the edge of her page. When she spoke again, her voice was brisk.
 
-"Wait," she said. "In February you asked twenty of us for a question we wanted answered. You never handed one in."
+"Wait," she said. "In February you asked all of us for a question we wanted answered. You never handed one in."
 
 "I'm the teacher," I said, aiming for lightness. "I collect them."
 
@@ -94,11 +94,11 @@ The room stilled again. Across the aisle, Ricardo's pen paused above his margin.
 
 It was not loud, and it was not cruel, which made it worse. I looked down at the chalk dust on my thumb and wondered whether to explain what *depends* meant, then decided against it.
 
-At 8:25 the first zips began to pull across canvas backpacks. I let them pack.
+At 8:25 the first zips began to pull across canvas backpacks. Isabel went out beside her surveying crew. In the doorway Lucía was hunting for her bus card. Andrés, who drives, told her not to hurry. Hers left four minutes later now, from the far stop. I made a note of his manners.
 
 ### What was left pending
 
-When the chairs cleared at 8:40, I stood by the board and wrote the day's two lines cleanly underneath the date:
+At 8:40 I counted eleven still seated and wrote the day's two lines cleanly underneath the date.
 
 - *A pleasant life and a good life can come apart* — **well established**, though a hedonist will object.
 - *What makes a life worthwhile* — **open**.
@@ -107,7 +107,7 @@ Beside the date in the corner of my notebook, I wrote `11`.
 
 That afternoon, in my shared office across campus, I opened an old folder and counted what I had produced in fifteen years: six syllabuses, two departmental reports, and a thesis on what it takes to know something that had been cited four times, once by me. I closed the folder without writing anything on a fresh sheet.
 
-At the bottom of the class pile waited Mateo's question for next Tuesday.
+At the bottom of the class pile waited Mateo's question for Thursday.
 
 ---
 

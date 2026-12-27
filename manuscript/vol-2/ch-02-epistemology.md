@@ -17,7 +17,7 @@ Esteban had written it on the back of a bus ticket. He put the ticket on my desk
 
 I wrote my thesis on what it takes to know something. It took me six years and it runs to three hundred and twelve pages. I told Esteban that his definition was very interesting, and I put the ticket in my shirt pocket.
 
-### Tuesday, 18 August
+### Tuesday, 14 April
 
 The two columns were still on the board from the week before, with *Logic* in the first of them and the small question mark beside it. I wrote *Epistemology* on a sheet of paper, so as not to commit myself, and stuck it on the frame between the two.
 
@@ -109,13 +109,13 @@ I ought to have stopped there and looked at that with them, because they had got
 
 Nine stayed. I found the ticket in my pocket that evening when I was looking for my keys.
 
-### Preparation notes — 23 August 2026
+### Preparation notes — 14–15 April 2026
 
-> **Saturday.** *True, and from a test that works.* The clock doesn't touch it. The mirage doesn't touch it. I have been through chapter two of my thesis, which has eleven cases, and it deals with nine of them. I had forgotten how pleased I was with chapter two.
+> **Tuesday.** *True, and from a test that works.* The clock doesn't touch it. The mirage doesn't touch it. I have been through chapter two of my thesis, which has eleven cases, and it deals with nine of them. I had forgotten how pleased I was with chapter two.
 >
-> **Saturday, later.** What is a test "that works"? If he means one that never fails, there aren't any, and nobody knows anything. If he means one that hardly ever fails, then it fails sometimes. There's the door. Now I need somebody to walk through it.
+> **Tuesday, later.** What is a test "that works"? If he means one that never fails, there aren't any, and nobody knows anything. If he means one that hardly ever fails, then it fails sometimes. There's the door. Now I need somebody to walk through it.
 >
-> **Sunday, 1:40 a.m.** Concrete. They crush a standard-cured sample cylinder from the batch to check whether the concrete supplied meets its specified strength. Asked Andrés about it on Thursday. (He reminded me that a cylinder tests the batch, not the finished column, and that a lab normally averages two or three; close enough for my puzzle.)
+> **Wednesday, 1:40 a.m.** Concrete. They crush a standard-cured sample cylinder from the batch to check whether the concrete supplied meets its specified strength. Asked Andrés about it after class. (He reminded me that a cylinder tests the batch, not the finished column, and that a lab normally averages two or three; close enough for my puzzle.)
 >
 > A good laboratory. They have never mixed up a label. Today they do. The cylinder they crush is from another building's pour. It passes. The lab report clears the concrete for your column.
 >
@@ -123,9 +123,9 @@ Nine stayed. I found the ticket in my pocket that evening when I was looking for
 >
 > True. From a test that works. And nobody has tested your pour.
 >
-> **Sunday, breakfast.** It is only the old recipe: one stroke of bad luck, and then one of good luck to cancel it. I could have found it in an article. It took me the whole weekend because I kept wanting him to be right.
+> **Wednesday, breakfast.** It is only the old recipe: one stroke of bad luck, and then one of good luck to cancel it. I could have found it in an article. It took me the better part of a night because I kept wanting him to be right.
 
-### Tuesday, 25 August
+### Thursday, 16 April
 
 I did it with two pieces of chalk standing on end, for the columns. I told them about the laboratory, and the labels, and the test report. I admit that I did it slowly. When I got to *and the concrete in your column is sound* I looked at Esteban.
 
@@ -147,7 +147,7 @@ He looked at the two pieces of chalk. He took it for a while, moving his lips. T
 
 "That's annoying," Esteban said at last. "That's really annoying. How long did that take you?"
 
-"A weekend."
+"Most of a night."
 
 "Huh," he said, and I could see that this was some comfort to him. "So what's the fix?"
 
@@ -199,7 +199,7 @@ It was ten to eight and I was in an excellent mood. I moved on to other people.
 
 "I do that now," Esteban said. "I got caught, in February. I'd quoted a thing I never opened. So the next one, I opened it. The one about choices, when you change what they cost people. I've got the whole paper. The author's real, the journal's real, I read it twice."
 
-I remembered it. He had brought it up in March, when we were talking about Felipe's question, and it had been back so many times since then that some of the others could do his voice. It was a good study. I had come to nod when I heard it coming.
+I remembered it. He had brought it up in February, when we were talking about Felipe's question, and it had been back so many times since then that some of the others could do his voice. It was a good study. I had come to nod when I heard it coming.
 
 Tomás hadn't said anything. He was bending down to his bag. He took out a laptop with a cracked corner, opened it on his knees, and turned it round, not very far, so that only Esteban could see the screen.
 
@@ -211,13 +211,13 @@ The rest of us saw him read it. He read it with a sort of smile, waiting for the
 
 "Since when?" he said.
 
-"May."
+"March."
 
 "Where did you get this?"
 
-"It's the same page. It's where you got it. You just have to go back." Tomás was speaking so quietly that people in the front rows had turned round to listen. "I was only looking for something to annoy you with. I found it on Sunday."
+"It's the same page. It's where you got it. You just have to go back." Tomás was speaking so quietly that people in the front rows had turned round to listen. "I was only looking for something to annoy you with. I found it on Tuesday."
 
-"On *Sunday*? You sat next to me on the bus."
+"On *Tuesday*? You sat next to me on the bus."
 
 "I know. I thought I'd wait a day. And then I thought, not on the bus."
 
@@ -227,7 +227,7 @@ Nobody told her. It was Esteban who did it, in the end. He took the laptop on to
 
 "It's been retracted," he said. "The journal's taken it back. It says you can't rely on the data." He scrolled down, and up again. "It doesn't say what happened."
 
-I waited for the noise. They are twenty people of nineteen or thereabouts, he had been correcting them since February, and Bruno was sitting two rows in front of him with nothing to do. Nobody laughed. Bruno had looked round, and then he looked at his own hands.
+I waited for the noise. Most of them were nineteen or thereabouts. He had been correcting them since February, and Bruno was sitting two rows in front of him with nothing to do. Nobody laughed. Bruno had looked round, and then he looked at his own hands.
 
 "It might be nothing," said Tomás. "I mean, somebody could've just made a mistake."
 
@@ -235,7 +235,7 @@ I waited for the noise. They are twenty people of nineteen or thereabouts, he ha
 
 Tomás reached over and shut the laptop.
 
-I had chalk in my hand and nothing to do with it. I went back over what I had told them five minutes earlier. *What they've studied, where it was published, whether you can find it.* Esteban had done every one of those things, exactly as I had told him to, and the paper had passed every time [10]. Since March nineteen people had been listening to him quote it. I counted myself, which made twenty. One person had gone back to see whether it was still there, and he had done it to be a nuisance.
+I had chalk in my hand and nothing to do with it. I went back over what I had told them five minutes earlier. *What they've studied, where it was published, whether you can find it.* Esteban had done every one of those things, exactly as I had told him to, and the paper had passed every time [10]. Since February the whole room had been listening to him quote it. I had been listening too. One person had gone back to see whether it was still there, and he had done it to be a nuisance.
 
 "Does anybody check," I said, "after they've checked?"
 
@@ -249,7 +249,7 @@ At 8:25 there was the usual noise, only less of it. Andrés was waiting for Vale
 
 "My family has a foundation," he told her. "It's a small one. My mother runs it, and I've done the paperwork with her since I was sixteen. I could help you with the forms, if you'd like."
 
-She had an envelope in each hand. "Why?"
+She folded one of her petitions in half. "Why?"
 
 "Because I know where they go wrong. It's always the same two boxes."
 
@@ -257,7 +257,7 @@ She had an envelope in each hand. "Why?"
 
 "It's nothing to do with them. I'd come in on Thursdays. You'd tell me what to do."
 
-I have met a good many foundations, mostly from below, and I wondered what this one would want for its trouble. Then I heard him ask her how she was recording the ones that came in incomplete. She told him, and he said, very politely, that she would regret it by the fortieth, and explained why. She gave him one of the bundles to hold while she got out a pen. I thought, rather against my will, that he was going to be useful.
+I have met a good many foundations, mostly from below, and I wondered what this one would want for its trouble. Then I heard him ask her how she would record incomplete applications if they got the money. She told him, and he said, very politely, that she would regret it by the fortieth, and explained why. She gave him the petition to hold while she got out a pen. I thought, rather against my will, that he was going to be useful.
 
 ### What was left pending
 
@@ -266,7 +266,7 @@ I have met a good many foundations, mostly from below, and I wondered what this 
 - *Whether we could get by without taking other people's word* — **well established** that we couldn't.
 - *How somebody who isn't an expert should choose whom to believe* — **partly resolved**. There are signs. I had been teaching them as though they were guarantees.
 
-The sheet of paper had been hanging between the two columns for a week. I took it down and wrote *Epistemology* under *Not finished*. It was the first word in there, and it looked more at home than the other one did.
+The sheet of paper had been hanging between the two columns for two days. I took it down and wrote *Epistemology* under *Not finished*. It was the first word in there, and it looked more at home than the other one did.
 
 Twelve had stayed. By the time I had written the number down there was only one left, at the back, with his bag already on his shoulder.
 

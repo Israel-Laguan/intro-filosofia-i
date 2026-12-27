@@ -11,7 +11,7 @@ In the first book he sets out what can be said against him, and he does it fairl
 
 I got up and filled the kettle and didn't switch it on.
 
-On 28 April 2026 half my room was at a Calculus test. To the half that stayed I said that before we jumped into theory I had to ask the classic objection: what about the lettuce? A few of them laughed. Elena did not. That night I wrote in my notebook that the joke had warmed the room.
+On 10 March 2026 half my room was at a Calculus test. To the half that stayed I said that before we jumped into theory I had to ask the classic objection: what about the lettuce? A few of them laughed. Elena did not. That night I wrote in my notebook that the joke had warmed the room.
 
 I had known that the objection was old. I put that in the margin of my notes at the time, as a sort of credential. What I had not done was turn the pages to see what became of it.
 
@@ -115,7 +115,7 @@ I would not open with the lettuce. If somebody else in the room did, I would say
 
 Then I would have to tell her what his answer doesn't do. It gives a reason not to hurt an animal. It does not tell us that a calf's life weighs what hers weighs, and it does not tell us that it weighs less. Her question was about worth. I slid from it to suffering, with Bentham, because suffering was where I had something good to say.
 
-And I would give her a line from the first book that I find awkward. Porphyry is not, he explains, urging this on every kind of person. He is not writing for people in rough trades, or athletes, or soldiers, or sailors, or people who lead a busy life [19]. He is writing for the one who has time to ask what he is. I learned in September how she spends her Saturdays. There is not much time there to ask what you are. I don't know where he would have put her.
+And I would give her a line from the first book that I find awkward. Porphyry is not, he explains, urging this on every kind of person. He is not writing for people in rough trades, or athletes, or soldiers, or sailors, or people who lead a busy life [19]. He is writing for the one who has time to ask what he is. I learned in April how she spends her Saturdays. There is not much time there to ask what you are. I don't know where he would have put her.
 
 She never came to like me. I used to write that down as something that had happened to us both. I had one hour of hers that was meant to be about her question, and I spent the first part of it getting a laugh.
 
@@ -129,17 +129,17 @@ He's right. I leave the sentence in, with his number beside it.
 
 I gave her Arendt: that no one can forgive himself, that forgiving needs other people, and that without it we would be held to one deed for good. I was very pleased with it. I knew by then that something had been broken, and that she would not say much about it.
 
-The pages I read in the library that December have a part I did not have. Crime and willed evil, Arendt writes there, are rare; “trespassing is an everyday occurrence” [20]. The forgiveness in that passage is for the steady run of harm that people do one another by acting at all, much of it without knowing what they are doing. It is what lets ordinary life go on.
+The pages I read in the library that November have a part I did not have. Crime and willed evil, Arendt writes there, are rare; “trespassing is an everyday occurrence” [20]. The forgiveness in that passage is for the steady run of harm that people do one another by acting at all, much of it without knowing what they are doing. It is what lets ordinary life go on.
 
 What had happened to Daniela was not a crime. But I don't think it was the everyday thing either. Somebody pulled out of a thing the two of them had been about to sign for. That is not done without knowing it. I handed Daniela a sentence about the friction of living together as if it had been written for that.
 
 I knew another thing then that I didn't use properly. Augustine, whom I quoted to her, does not stop where I stopped. For him, refusing to forgive someone who repents and asks is a grave matter. The chapter before holds up something further, loving an enemy who asks for nothing, and treats it as higher and rarer [21].
 
-The same extract has a sentence for the other thing too. Revenge, on Arendt's account, keeps both people tied to the first wrong, and forgiving is what gets out of the tie [22]. I can see why I liked it. But Daniela had not proposed revenge. She had proposed to leave the thing exactly where it was, and to sit at the other end of the room from it. None of the pages I had open for her in March was about that.
+The same extract has a sentence for the other thing too. Revenge, on Arendt's account, keeps both people tied to the first wrong, and forgiving is what gets out of the tie [22]. I can see why I liked it. But Daniela had not proposed revenge. She had proposed to leave the thing exactly where it was, and to sit at the other end of the room from it. None of the pages I had open for her in February was about that.
 
-In October she told us she had worked it out, and gave her reasons, and Isabel wrote them down. I pushed for them. I got good ones. I remember being pleased that the class had produced a no, the way one is pleased with a student, and not stopping to think who was writing.
+In May she told us she had worked it out, and gave her reasons, and Isabel wrote them down. I pushed for them. I got good ones. I remember being pleased that the class had produced a no, the way one is pleased with a student, and not stopping to think who was writing.
 
-Today I would tell her that her *no*, when she gave it in October, did not need my permission, and that I cannot show her that she owed more. I would tell her that the authors who ask more are asking it in the name of something (a debt she has been let off herself, or a God) and that she is entitled to ask what, and whether she grants it. I would not tell her that it would do her good. I don't know that.
+Today I would tell her that her *no*, when she gave it in May, did not need my permission, and that I cannot show her that she owed more. I would tell her that the authors who ask more are asking it in the name of something (a debt she has been let off herself, or a God) and that she is entitled to ask what, and whether she grants it. I would not tell her that it would do her good. I don't know that.
 
 Ricardo's margin, the last of the month:
 

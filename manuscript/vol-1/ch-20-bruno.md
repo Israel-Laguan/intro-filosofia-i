@@ -5,11 +5,11 @@
 
 In the bottom-right margin of Bruno's sheet, beneath his question, there was a pencil drawing of me as a skeleton. He had given me my spectacles, a thin ribcage, and a piece of chalk held slightly too high, as if I were about to correct a tibia. Across the top, in tidy block letters, he had written: *If we are all going to die, what does it matter what we do?*
 
-Since February, Bruno had been the easiest person in the room to recognise before I even turned round from the board. He arrived early, sat near the middle, and ran the group chat that I was not in. Twice a week I heard him on the stairs outside, phoning his family from another province and turning some minor disaster, a burnt pan or a queue at the office, into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in June.
+Since February, Bruno had been the easiest person in the room to recognise before I even turned round from the board. He arrived early, sat near the middle, and ran the group chat that I was not in. Twice a week I heard him on the stairs outside, phoning his family from another province and turning some minor disaster, a burnt pan or a queue at the office, into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in March.
 
-### Preparation notes — 1 June 2026
+### Preparation notes — 23 March 2026
 
-> Last Tuesday sent everybody home quiet, and I am aware that tomorrow's question sits awkwardly close to it. I managed a hurried quarter of an hour with Mateo on Friday, gave him two titles and the student support office's details, and left it in his hands. I will not turn tomorrow into a continuation of his session. Bruno asked a different kind of question, in a different spirit, and the class could use a morning where nobody goes home heavy.
+> Last Thursday sent everybody home quiet, and I am aware that tomorrow's question sits awkwardly close to it. I managed a hurried quarter of an hour with Mateo this morning, gave him two titles and the student support office's details, and left it in his hands. I will not turn tomorrow into a continuation of his session. Bruno asked a different kind of question, in a different spirit, and the class could use a morning where nobody goes home heavy.
 >
 > I have crossed out two pages of textbook summaries. What I actually need fits on half a card:
 >
@@ -20,7 +20,7 @@ Since February, Bruno had been the easiest person in the room to recognise befor
 >
 > If we have ten minutes left at the end, I can mention **Camus** and Sisyphus. Keep it light — the rock goes up, it rolls back down, and you get on with your Tuesday. I apologised to Camus once already in my head for flattening him into a morning pep talk, and I am doing it again.
 
-### Tuesday, 2 June
+### Tuesday, 24 March
 
 At 7:05, Bruno was already standing at the board with my spare piece of chalk, shoulders slightly hunched, peering over imaginary spectacles.
 
@@ -109,13 +109,13 @@ On the board, I drew a bracket round the two lines we had separated:
 - *It ends, therefore it does not matter* — **refuted**, as an inference. The premise behind it, that only what lasts has value, is disputed.
 - *Whether life has a meaning beyond those we give it* — **open**.
 
-By 8:42 I was already pleased with how cleanly the morning had landed. In the top corner of my notebook, beside the date, I wrote a small `20`.
+By 8:42 I was already pleased with how cleanly the morning had landed. In the top corner of my notebook, beside the date, I wrote a small `38`.
 
 Diego was the last one out. He paused at the doorway with his bag over one shoulder, looked back at the chalk diagram on the board, and raised an eyebrow.
 
-"All right, professor," he said. "Next week is the last class of the semester, right? I'm bringing a question about all of these."
+"All right, professor," he said. "Thursday is the last class before the break, right? I'm bringing a question about all of these."
 
-"Good," I said. "Bring it Tuesday."
+"Good," I said. "Bring it Thursday."
 
 ---
 

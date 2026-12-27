@@ -5,13 +5,13 @@
 
 Renata's sheet had the cleanest lettering in the stack, every letter upright and evenly spaced between straight margins. Across the top, she had written: *Why are some works considered art and others not?*
 
-First year, Civil Engineering, from another province. She had mentioned in passing during March that she had wanted Fine Arts and her family had wanted a career, so she sat the entrance exam and passed it. On 17 February I had admired the handwriting on her first assignment even while marking it down as copied from Diego's page. She had not argued about the mark. I took her for an aspiring artist who wanted her work to count.
+First year, Civil Engineering, from another province. She had mentioned in passing during March that she had wanted Fine Arts and her family had wanted a career, so she sat the entrance exam and passed it. On 10 February I had admired the handwriting on her first assignment even while marking it down as copied from Diego's page. She had not argued about the mark. I took her for an aspiring artist who wanted her work to count.
 
-On Tuesday, 5 May, she shared the morning with Sara, taking the second half of the session after Sara's question on beauty.
+On Thursday, 12 March, she shared the morning with Sara, taking the second half of the session after Sara's question on beauty.
 
-### Preparation notes — 4 May 2026
+### Preparation notes — 11 March 2026
 
-> Shared session with Sara, and the last week of the maths crunch. Keep Renata's half tight.
+> Shared session with Sara, and the last few days of the maths crunch. Keep Renata's half tight.
 >
 > Plan on half a card:
 >
@@ -20,7 +20,7 @@ On Tuesday, 5 May, she shared the morning with Sara, taking the second half of t
 > 3. **Goodman against Bell and Lessing.** Does knowing something is a copy change how you look, or is appearance everything?
 > 4. **Vasari and China.** Andrea del Sarto's copy of Raphael, and the early Chinese critics on copying and tracing.
 
-### Tuesday, 5 May
+### Thursday, 12 March
 
 At 8:10, after Sara's question had been set aside, Renata shifted in the middle row with two small charcoal sketches flat against her chest.
 

@@ -5,11 +5,11 @@
 
 Daniela's sheet was written in tight, neat block capitals, each letter standing clear of its neighbours: *Is there any moral reason to forgive?*
 
-Second year, Industrial Engineering, from the capital; short, dry sentences, never a wasted word. On 17 February she had turned in her first assignment pasted straight from a website, the blue links still underlined across the middle of the page. After dealing with a dozen identical essays that evening, I had been too tired to be angry about that one.
+Second year, Industrial Engineering, from the capital; short, dry sentences, never a wasted word. On 10 February she had turned in her first assignment pasted straight from a website, the blue links still underlined across the middle of the page. After dealing with so many essays with the same opening that evening, I had been too tired to be angry about that one.
 
 I was still mildly out of sorts on Monday evening from something smaller. On Sunday I had spotted Sara by the bread aisle in the supermarket and lifted a hand without calling out. She looked straight at me and walked on. I told myself it was only a student pretending not to see her teacher at the weekend, and moved the folder closer to the lamp.
 
-### Preparation notes — 16 March 2026
+### Preparation notes — 23 February 2026
 
 > Daniela's question sounds personal. Keep it crisp and give her distinctions instead of advice.
 >
@@ -18,9 +18,9 @@ I was still mildly out of sorts on Monday evening from something smaller. On Sun
 > 3. **Butler and Arendt.** Joseph Butler treats resentment as a legitimate weapon against injury and argues that you can forgive without erasing all resentment. Then Hannah Arendt's pairing: forgiving undoes the past and promising ties down the future. Worth keeping both halves on the board.
 > 4. **Duty or gift?** Matthew's forgiven debt against Luke's condition and Augustine. Maimonides on granting forgiveness when asked. Then today's split: earned by remorse, or given freely and never owed.
 >
-> Watch the clock. Eight forty-five Calculus I still locks its door.
+> Leave the second half to Felipe. Eight forty-five Calculus I still locks its door.
 
-### Tuesday, 17 March
+### Tuesday, 24 February
 
 Daniela sat near the back, two rows from the window, her notebook already open and flat before I wrote the date on the board. Under her question I drew two short lines meeting at an angle and put a small crack across the join.
 
@@ -72,16 +72,16 @@ Before the room shifted towards the clock, I brought out the quotation I had kep
 
 For a single beat Daniela looked straight up at me, completely still, as if checking whether I knew what I had just said. I felt rather pleased with the line, gave a small nod, and turned back to the board to finish the underline. When I looked over again, her eyes were already back on her open notebook.
 
-The Civil rows left at 8:25. At 8:40 I closed the attendance sheet and wrote a small `11` beside the date in my notebook.
+It was five to eight. I left the two words on the board and drew a line down the middle of the space that was left.
 
 ### What was left pending
 
-Before wiping the board, I copied the two halves of Daniela's question onto the corner of my page:
+While they were finding Felipe's page I copied two lines into my notebook.
 
 - *Whether forgiving is the same as excusing* — **well established** (it is not; forgiving requires someone who did wrong).
 - *Whether forgiveness is ever owed* — **open** (Maimonides and conditional traditions hold it can be owed after repentance; the elective view holds it is never obligatory).
 
-Next came Felipe, whose question was about impulses. I had a week to prepare it, and I thought I would need an evening.
+Felipe's question was about impulses. I had meant to start with a piece of metal. Daniela was still looking at the board.
 
 ---
 

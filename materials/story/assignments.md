@@ -4,11 +4,11 @@ Who really wrote what. ◆ Everything here is a proposal. No AI product is ever 
 
 ## The first one
 
-Set on February 10, after Diego's session. Due on February 17. One page:
+Set on February 5, after Diego's session. Due on February 10. One page:
 
 > If something benefited you and nobody would ever find out, would you do it? Why?
 
-Twelve of the twenty pages were not written by the person who signed them. Nobody sees the joke except Gabriel, and he needs a week.
+Of 38 pages, Gabriel reads twenty on Tuesday night and the rest on Wednesday. Twelve of the first twenty were not written by the person who signed them. Nobody sees the joke except Gabriel, and he needs two days.
 
 | How it was done | Who | How it shows |
 | --- | --- | --- |
@@ -34,14 +34,14 @@ Nobody thinks of it as cheating. It is an easy elective, it was due the same wee
 ## What Gabriel does
 
 1. **He gets angry**, at home, for one evening.
-2. **He runs the pages through a detector.** It clears Joaquín and accuses Felipe.
+2. **He runs those first twenty pages through a detector.** It clears Joaquín and accuses Felipe.
 3. **He believes it.** Felipe is the boy who arrives late and says "I don't know", and his page has one beautiful paragraph. Gabriel asks him in the corridor whether he wrote it. Felipe says: "I don't know." Gabriel gives him the lowest pass and thinks he has been kind.
-4. **February 24.** He projects six pages without names and asks which ones a person wrote, mentioning in passing that he ran the batch through a detector (which Ricardo logs). The class gets half of them wrong. So does he. It is the session on whom to believe, and the best thing he does all month.
+4. **February 12.** He projects six pages without names and asks which ones a person wrote, mentioning in passing that he ran the batch through a detector (which Ricardo logs). The class gets half of them wrong. So does he. It is the session on whom to believe, and the best thing he does all month.
 5. **Joaquín raises his hand:** "Professor, did you write the instructions?" He had asked the machine to tidy them up.
 
 He punishes nobody. He says that he had asked a question and received twelve answers from someone who was not in the room.
 
-## The new rules, from March
+## The new rules, from Feb 12
 
 - Short pieces are written in class, by hand, in ten lines.
 - For anything longer they may use the machine, if they attach the whole conversation and mark where they disagree with it.
@@ -52,12 +52,12 @@ He punishes nobody. He says that he had asked a question and received twelve ans
 | When | What | Who |
 | --- | --- | --- |
 | Mar–Jun | The ten-line pieces get worse, then odder, then good | Everyone |
-| Jun | Samuel attaches a forty-page argument with the machine about whether his father owes him a wage. It is the best thing he hands in | Samuel |
-| Sep–Oct | [Maths crunch](../world/course.md#when-maths-wins). Some go back to the machine and do not say so | Nicolás, Lucía, Andrés |
-| Sep 29 | Two essays with the same unusual mistake. Gabriel supposes one copied the other. They had written them at the same table | Andrés and Lucía |
-| Oct 1–13 | The machine stops writing essays and starts being a classmate (for two weeks, during the exam crunch) | [Joaquín](../characters/joaquin.md) |
-| Nov 12 | Ricardo's report (received Oct 8, defended Nov 12) cites the detector Gabriel mentioned on Feb 24: "an instrument with no stated margin of error". He is right, and Gabriel concedes the point; afterwards Esteban tells Gabriel that Felipe wrote his page on the bus | Ricardo, Gabriel, Esteban |
-| Nov 24 | The final sheets, by hand. Gabriel covers the names and gets eighteen out of eighteen | Everyone left |
+| Mar 20 | Samuel attaches a forty-page argument with the machine about whether his father owes him a wage. It is the best thing he hands in | Samuel |
+| Apr–May | [Maths crunch](../world/course.md#when-maths-wins). Some go back to the machine and do not say so | Nicolás, Lucía, Andrés |
+| May 5 | Two essays with the same unusual mistake. Gabriel supposes one copied the other. They had written them at the same table | Andrés and Lucía |
+| Apr 29 – May 12 | The machine stops writing essays and starts being a classmate (for two weeks, during the exam crunch) | [Joaquín](../characters/joaquin.md) |
+| May 27 | Ricardo's report (received May 7, defended May 27) cites the detector Gabriel mentioned on Feb 12: "an instrument with no stated margin of error". He is right, and Gabriel concedes the point; afterwards Esteban tells Gabriel that Felipe wrote his page on the bus | Ricardo, Gabriel, Esteban |
+| Jun 2 | The final sheets, by hand. Gabriel covers the names and recognises all eighteen from the consenting group among the thirty-six returned | Everyone left |
 
 ## Where else it shows
 
@@ -66,9 +66,9 @@ He punishes nobody. He says that he had asked a question and received twelve ans
 ## What it is for
 
 - **Diego's question, live.** They answered "why not, if I'm never caught?" by doing it.
-- **Philosophy.** What makes a thought yours? Is it different from [Mariana's](../characters/mariana.md) question about inherited belief? Feeds II-2, II-6, II-12 and III-7.
+- **Philosophy.** What makes a thought yours? Is it different from [Mariana's](../characters/mariana.md) question about inherited belief? His own instructions return on Apr 23. Feeds II-2, II-4, II-6, II-12 and III-7.
 - **Engineering.** Would you sign a calculation you did not do and cannot explain? They are far stricter about this than he is.
-- **Gabriel's worst mistake of the first semester.** He accused the only real writer in the class, because the page was good.
+- **Gabriel's worst mistake of the course.** He accused a student who wrote his own page, because the page was good.
 
 ## Tone
 

@@ -13,7 +13,7 @@ The course is the history of ancient philosophy, two evenings a week. I sit in t
 
 Nobody answers. She waits longer than I would have.
 
-I am here because of a card. In December of the year I taught the course, I found that I had one quotation from Hannah Arendt where I needed two, and that I had never read it in any book. I left the filing and went to the library. I had my coat on the whole time.
+I am here because of a card. At the end of November of the year I taught the course, I found that I had one quotation from Hannah Arendt where I needed two, and that I had never read it in any book. I left the filing and went to the library. I had my coat on the whole time.
 
 The line on the card was *no one can forgive himself and no one can feel bound by a promise*. I had always added a few words from memory, and after those I didn't know what came. My memory was right about the words. The sentence says that no one can feel bound by a promise *made only to himself*. Then it goes on. It says that forgiving and promising done alone can signify no more than a role played before one's self [1].
 
@@ -163,7 +163,7 @@ The card said as much, in the part I put in from memory. I would have told her t
 
 Mateo and I still have coffee. We go to the place across from the bus stop, where the tables rock. He is drawing a retaining wall for somebody, and the holes that let the water out are giving him trouble. If there are too few, the soil behind gets heavy. He explains this with two sugar packets and the edge of a saucer. The table rocks, a packet bursts, and he sweeps the soil back behind the wall with the side of his hand.
 
-I had a page on Epicurus in my bag. It has been there since the week we did the Hellenistic schools. In class in May I said that Epicurus would have us put mourning aside, which he would not: the wise man grieves [25]. Mateo had not asked about mourning. He had asked whether his brother was anywhere, and then he told us how his brother had died.
+I had a page on Epicurus in my bag. It has been there since the week we did the Hellenistic schools. In class in March I said that Epicurus would have us put mourning aside, which he would not: the wise man grieves [25]. Mateo had not asked about mourning. He had asked whether his brother was anywhere, and then he told us how his brother had died.
 
 Epicurus has very little to say about that. In the sayings that have come down, injustice is not an evil in itself; what is bad in it is the wrongdoer's fear of being found out [26]. That speaks to the man who did it. I can find nothing in it for the man's brother.
 

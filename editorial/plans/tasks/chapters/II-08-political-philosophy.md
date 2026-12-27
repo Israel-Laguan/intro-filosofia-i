@@ -1,14 +1,14 @@
 # II-8: Political Philosophy: What Can We Consider Just?
 
-**File:** `vol-2/ch-08-political-philosophy.md` · **Status:** review · **Kind:** narrative · **Dates:** 20 and 23 October 2026
+**File:** `vol-2/ch-08-political-philosophy.md` · **Status:** review · **Kind:** narrative · **Dates:** 14 and 15 May 2026
 
 ## Disclosure
 
 Row “II-8” of the [plan](../../../../materials/story/disclosure.md).
 
-- **Said outright:** Valentina's criteria; Martín was her friend, and Diego's and Lucía's; Mariana is thinking of joining the sisters, and her parents have said no.
-- **Clues, unexplained:** the second-years sit round Mateo on 20 October; Mateo's warning; Nicolás points to the lab sheet; the parcel.
-- **Kept for later:** Lucía's application (II-9); the canvases (II-9); Mariana's question to Gabriel (II-10); Nicolás's signatures (November).
+- **Said outright:** Valentina's proposed criteria; Martín was her friend, and Diego's and Lucía's; Mariana is thinking of joining the sisters, and her parents have said no.
+- **Clues, unexplained:** Nicolás points to the lab sheet. The parcel.
+- **Kept for later:** canvases (II-9), Mariana's question (II-10), signatures (II-11), anniversary and applications (II-B5).
 
 ## Gabriel's mistakes: leave them in
 
@@ -17,18 +17,20 @@ Row “II-8” of the [plan](../../../../materials/story/disclosure.md).
 | Entering a community is a door that shuts at once | There are stages, and a novice may leave (RU-13-18) | Mariana, in the scene; Notes 7 and 8 |
 | “Doctors” wrote the paper on scarce treatment | They aren't all doctors, and he read only the summary | Note 5 |
 | Bruno is growing up; the lab sheet proves he is there | He misreads both | II-10 and after. No Note may say so |
-| The seating and the date | He records them and says no more | Left to the reader |
+| The person doing the choosing can work alone | Elena presses the question | II-B5 |
 
 ## Invented here, for the author to accept or change
 
 - The points: twelve, five and three, and the point for working more than twelve hours.
-- That she keeps the criteria in the file, where nobody has asked for them. This leaves the list on the door for 3 November.
+- The criteria in the file are a draft. There are no live forms in May.
 - Two cards among four, Martín's table and his Fridays.
-- Nine more places from the foundation. “I used to take them” is in the sheets.
-- Number thirty-eight thanks her in the queue.
+- The conditional nine places are hypothetical here. Andrés declines them in September.
+- Two imaginary workers in the same shop. The real applicant in the queue belongs to II-B5.
 - Diego on the stairs with two coffees.
 
 ## Tasks
+
+**S08 review.** Earlier specialist checks describe the original draft. Apply their guidance to the revised scenes in the [disclosure schedule](../../../../materials/story/disclosure.md), including any passages moved to II-B5. Keep the outstanding human reads open.
 
 ### II-8.T1: draft
 - **Status:** review
@@ -36,7 +38,7 @@ Row “II-8” of the [plan](../../../../materials/story/disclosure.md).
 
 ### II-8.T2: first-hand reads
 - **Status:** ready
-- **Do:** somebody who runs an aid fund reads the class. A practising Catholic woman with experience of religious life reads 23 October and Notes 7 to 9. Somebody bereaved by violence reads the lines about Martín. The clinical psychologist who reads II-10 reads Mateo's warning.
+- **Do:** somebody who runs an aid fund reads the class. A practising Catholic woman with experience of religious life reads 15 May and Notes 7 to 9. Somebody bereaved by violence reads the lines about Martín. The clinical psychologist who reads II-10 reads Mateo's warning in II-7.
 - **SP-01 checked (2026-12-26):** Mateo's warning should show him sure something is wrong, not able to diagnose what; keep Gabriel's delayed reaction as the adult's responsibility, not Mateo as saviour. Signing attendance for absent classmates is a common ordinary favour (Mejía & Ordóñez 2004).
 - **SP-05 checked (2026-12-26):** the second-years' quiet seating around Mateo on 20 October and the brief, unplanned laugh with Valentina over Martín's Friday bread align with documented informal solidarity and fragile, particular bereavement humour (HEXI Adam & Dolores; Wilson, Knox et al. 2022), though SP-05 found no study specifically on shared laughter on a homicide anniversary. Keep it brief, particular, and without catharsis or recovery framing, and still have a human bereaved by homicide or a clinician read the lines about Martín before publication (use Section 7 of `SP-05-raw.md`).
 - **SP-06 checked (2026-12-26):** Nicolás alone in the canteen turning his phone face down when Gabriel asks about Bruno works as long as it remains ordinary and ambiguous (he is also covering for Bruno's lab sheet), not treated as a diagnostic "hidden phone" clue — SP-06 found no evidence for a hidden phone as a documented early sign (GLA/Beyond Equality 2026). Still requires a grievance-forum researcher before publication (use Section 7 of `SP-06-raw.md`).

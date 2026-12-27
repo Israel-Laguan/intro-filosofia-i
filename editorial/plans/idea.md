@@ -6,7 +6,7 @@ A ◆ marks a proposal that the author hasn't approved. When instructions disagr
 
 ## The book in one sentence
 
-A philosophy teacher whose class was bored last year asks his twenty students what they would really like to know, and answers them.
+A philosophy teacher whose class was bored last year asks thirty-eight engineering students what they would really like to know. Twenty give him permission to tell their stories.
 
 ## The reader
 
@@ -34,9 +34,9 @@ What do we know, in each field of philosophy, and what is still open? Gabriel wa
 
 | Volume | When | What it does |
 |---|---|---|
-| I. [Assignment: What Can Philosophy Say About My Life?](../../manuscript/vol-1/README.md) | first semester of 2026 | one question per student |
-| II. [Discussion: What Have We Figured Out as Humanity?](../../manuscript/vol-2/README.md) | second semester of 2026 | the branches of philosophy, with the same students |
-| III. [Final Paper: How Did We Get Here?](../../manuscript/vol-3/README.md) | later | Gabriel does the research: the most academic and historical of the three |
+| I. [Assignment: What Can Philosophy Say About My Life?](../../manuscript/vol-1/README.md) | first half of the first *ciclo* of 2026 (Feb–Mar, Tue/Thu) | one question per student (20 of the 38 enrolled who consented to appear) |
+| II. [Discussion: What Have We Figured Out as Humanity?](../../manuscript/vol-2/README.md) | second half of the first *ciclo* (Apr–Jun), plus Aug–Nov campus consent chase | the branches of philosophy with the same students, followed by Gabriel tracking them down in the second *ciclo* for consent and follow-ups |
+| III. [Final Paper: How Did We Get Here?](../../manuscript/vol-3/README.md) | later (2029) | Gabriel does the research: the most academic and historical of the three |
 
 The story behind the chapters is in [`materials/`](../../materials/README.md).
 

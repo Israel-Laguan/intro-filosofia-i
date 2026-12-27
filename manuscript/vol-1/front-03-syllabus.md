@@ -3,46 +3,59 @@
 
 ---
 
-The original syllabus was four pages long. I handed out twenty copies on 3 February and found eleven of them under the desks. This is the one we used in the end.
+The original syllabus was four pages long. I handed out thirty-eight copies on 3 February and found eleven of them under the desks. What follows is the working plan I gave them on the first morning, shortened to the parts that still matter.
 
-**Course:** Introduction to Philosophy I. **Year:** 2026, two semesters.
+**Course:** Introduction to Philosophy I (Elective, School of Engineering). **Dates:** 3 February to 2 June 2026, with a break for Holy Week (30 March to 5 April).
 
-**Time:** Tuesdays, 7:00 to 8:40. In practice, 7:30 to 8:25.
+**Schedule:** Tuesdays and Thursdays, 7:00 to 8:40. In practice, 7:30 to 8:25.
 
-**Requirements:** none.
+**Prerequisites:** none.
 
-**Assessment:** a hundred points over the year, sixty to pass. The credits are paid in December.
+**Assessment:** 100 points over the term, 60 to pass. Marks accumulate across the course, and credits are awarded in June to anyone still on the register with 60 points or more.
 
 ### Learning objectives
 
-By the end of the first semester we will have tried to answer the following.
+By the end of the term, a student should be able to:
 
-| Date | Question | Chapter |
-| ------------ | -------------------------------------------- | -------- |
-| 10 February | If something benefits me and I am never caught, why not do it? | I-1 |
-| 17 February | How do I know whether I really believe something or was just taught to believe it? | I-2 |
-| 24 February | Why should I believe something that cannot be proven scientifically? | I-3 |
-| | How can I know that the people who inform me are telling the truth? | I-4 |
-| 3 March | Why should I accept that some people get better chances from birth? | I-5 |
-| 10 March | Is it morally acceptable to stay neutral in the face of injustice? | I-6 |
-| | Am I guilty of anything for being born into a rich family? | I-7 |
-| 17 March | Is there any moral reason to forgive? | I-8 |
-| 24 March | How guilty can someone be if they cannot control their impulses? | I-9 |
-| 7 April | Who has the authority to decide who I am? | I-10 |
-| 14 April | Are there truths that would hold even if nobody existed? | I-11 |
-| 21 April | How far do my obligations to my family go? | I-12 |
-| 28 April | How do I know that other people are conscious? | I-13 |
-| | Why should a human life be worth more than another kind of life? | I-14 |
-| 5 May | Does beauty really exist, or did we learn to want certain things? | I-15 |
-| | Why are some works considered art and others not? | I-16 |
-| 12 May | Do I have to keep the promises an earlier version of me made? | I-17 |
-| 19 May | How can I know whether I am wasting my life? | I-18 |
-| 26 May | What does it mean that a person has ceased to exist? | I-19 |
-| 2 June | If we are all going to die, what does it matter what we do? | I-20 |
+- tell an opinion from an argument and state the assumptions a claim relies on;
+- test a position against its strongest objection before accepting or rejecting it;
+- separate questions philosophy can clarify from questions that belong to another discipline;
+- defend a reasoned view in writing, in their own words.
 
-You can read them in any order. They were lived in this one.
+### Course plan
 
-The last two are about death. If things are bad at the moment, there is a page called *Finding Help* just before the list of works at the end of the book, and you can turn to it now.
+The term is divided in two by Holy Week. The first half starts from the questions the students themselves bring on the opening morning; the second surveys the main branches of philosophy through guided discussion.
+
+| Weeks | Dates | Unit and classroom activity |
+| --- | --- | --- |
+| 1 | 3–5 Feb | **Opening and diagnostic.** Ungraded question sheet on the first morning; course rules; first problem in class and first one-page written assignment set. |
+| 2–4 | 10–26 Feb | **Part I — Questions from the room: belief, trust and responsibility.** First written assignment due (10 Feb); short written exercises; seminar sessions on inherited belief, evidence, luck, fairness and forgiveness. |
+| 5–7 | 3–19 Mar | **Part I — Questions from the room: identity and value.** Short written exercises; longer written piece due before the break (20 Mar); sessions on family obligation, other minds, beauty and promises. |
+| 8 | 24–26 Mar | **Closing Part I and review.** Final student questions; mid-term review session (26 Mar) before the break. |
+| — | 30 Mar – 5 Apr | **Holy Week.** No classes. |
+| 9–11 | 7–23 Apr | **Part II — Core branches: foundations.** Guided discussions on logic, epistemology, philosophy of science and language; written mid-term test. |
+| 12–14 | 28 Apr – 14 May | **Part II — Metaphysics, mind, ethics and political philosophy.** Short written exercises; seminar debates on existence, consciousness, moral judgement and justice. |
+| 15–16 | 19–28 May | **Part II — Aesthetics, religion, mathematics and metaphilosophy.** Final written test; closing discussions. |
+| 17 and recovery | 2–16 Jun | **Closing and recovery.** Return of the 3 February question sheets for final written reflection (2 Jun); final marks posted (11 Jun); written recovery test (16 Jun). |
+
+After the second week, the short written exercises were done in class, by hand, in ten lines. For the longer piece, students were allowed to use a machine provided they attached the whole conversation and marked where they disagreed with it.
+
+### Grading and recovery
+
+| Component | Activity | Weight | Timing |
+| --- | --- | --- | --- |
+| First assignment | One-page response to a course question | 10 pts | 10 February |
+| Short exercises | Regular in-class written responses | 20 pts | February–May |
+| Long written piece | Extended argument or documented dialogue | 20 pts | 20 March |
+| Mid-term test | Written test on Part I and foundations | 25 pts | Late April |
+| Final test and closing sheet | Written test on Part II (20 pts) and final answer to the 3 February sheet (5 pts) | 25 pts | Late May – 2 June |
+| **Total** | | **100 pts** | **60 to pass** |
+
+**Recovery test (16 June):** Students who finish the term below 60 points may sit a single comprehensive written recovery test covering Parts I and II. Passing it awards the minimum passing mark (60 points) and secures the course credits. There is no attendance penalty: as long as a student remains on the register in June, 60 points is enough to pass.
+
+### Before you start
+
+The last two chapters of this volume are about death. If things are bad at the moment, there is a page called *Finding Help* just before the list of works at the end of the book, and you can turn to it now.
 
 ### How to read the marks
 

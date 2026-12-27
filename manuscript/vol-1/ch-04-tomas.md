@@ -7,9 +7,9 @@ Tomás's sheet was written in blue ink, in small, slightly uneven capitals, beca
 
 First year, Civil Engineering, from the suburbs, on the same late bus as Esteban. He brought a steady supply of suspicion about newspapers, ministries and university committees, and I prepared to be patient.
 
-On Sunday night, after reading the twenty assignments from 17 February, I had run the whole batch through an online detector. It cleared Joaquín's tidy essay and flagged Felipe's, which had one strikingly good paragraph in the middle. On Monday morning I stopped Felipe in the corridor, spoke as gently as I could, and asked whether he had written it. He looked down at his shoes and said, "I don't know." I gave him the lowest pass and walked away thinking I had handled it kindly.
+On Tuesday night, after reading the first twenty assignments from 10 February, I had run those twenty through an online detector. It cleared Joaquín's tidy essay and flagged Felipe's, which had one strikingly good paragraph in the middle. On Wednesday morning I stopped Felipe in the corridor, spoke as gently as I could, and asked whether he had written it. He looked down at his shoes and said, "I don't know." I gave him the lowest pass and walked away thinking I had handled it kindly.
 
-### Preparation notes — 23 February 2026
+### Preparation notes — 11 February 2026
 
 > Shared session with Esteban, so keep both questions moving. Open with the six unnamed pages from last Tuesday: a live exercise on whom to believe before we touch a single author.
 >
@@ -22,15 +22,15 @@ On Sunday night, after reading the twenty assignments from 17 February, I had ru
 >
 > Also: find out why half the room closes its bags at 8:25.
 
-### Tuesday, 24 February
+### Thursday, 12 February
 
 A plastic water jug and a stack of paper cups sat on the side table that morning. Before we began, a student in the front row reached over to pour a glass and offered one to Tomás. Tomás set his palm flat over the top of his cup and shook his head. I smiled and filed it under one more video he had watched the night before.
 
-Instead of opening with the syllabus, I switched on the projector and put six unnamed paragraphs from the 17 February assignments on the wall.
+Instead of opening with the syllabus, I switched on the projector and put six unnamed paragraphs from the 10 February assignments on the wall.
 
 "Before we talk about testimony," I said, "tell me which of these were written by a person in this room."
 
-The room woke up at once. For ten minutes they voted on each paragraph: the tidy opening, the confident transition, the slight grammatical slip. I mentioned in passing that I had run the batch through a detector over the weekend. In the third row, Ricardo said nothing and wrote a single line in his notebook.
+The room woke up at once. For ten minutes they voted on each paragraph: the tidy opening, the confident transition, the slight grammatical slip. I mentioned in passing that I had run the batch through a detector on Tuesday night. In the third row, Ricardo said nothing and wrote a single line in his notebook.
 
 When I put up the answers, the class had got half of them wrong. So had I.
 
@@ -38,7 +38,7 @@ In the fourth row, Joaquín raised his hand. "Technically, professor, did you wr
 
 I paused. "I drafted them and asked the machine to tidy up the wording."
 
-A ripple of laughter went across the desks. I closed the projector without pretending to be above it. I punished nobody. I told them only that I had asked a question and received twelve answers from someone who was not in the room. From March, I said, short pieces would be written in class by hand, ten lines at a time; for anything longer they could use the machine if they attached the whole conversation and marked where they disagreed with it.
+A ripple of laughter went across the desks. I closed the projector without pretending to be above it. I punished nobody. I told them only that I had asked a question and received twelve answers from someone who was not in the room. From now on, I said, short pieces would be written in class by hand, ten lines at a time; for anything longer they could use the machine if they attached the whole conversation and marked where they disagreed with it.
 
 By the time the notebooks settled, we had lost twenty minutes. Esteban's half came first: what science can prove, and five claims that he crossed out one after another. It was almost eight when I wiped the right side of the board and drew a rectangle on it for Tomás.
 

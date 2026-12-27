@@ -5,11 +5,11 @@
 
 Samuel's sheet was torn unevenly along the left edge, as though he had pulled it from a spiral notebook on a moving bus. Across the top, in fast, slanted printing, he had written: *Who has the authority to decide who I am?*
 
-First year, Industrial Engineering, from the suburbs. He arrived at 7:15 with his phone still in his hand, talked in prices and deadlines, and made quick jokes whenever a subject drifted close to anything personal. In class he sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. In February the machine had written his first assignment on the bus and stopped halfway; so had the page, and I had given it half marks. Since mid-March he and Mariana had been noticeably tense with each other, which I filed under *religion*.
+First year, Industrial Engineering, from the suburbs. He arrived at 7:15 with his phone still in his hand, talked in prices and deadlines, and made quick jokes whenever a subject drifted close to anything personal. In class he sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. In February the machine had written his first assignment on the bus and stopped halfway; so had the page, and I had given it half marks. Since mid-February he and Mariana had been noticeably tense with each other, which I filed under *religion*.
 
-Holy Week had given us a Tuesday off between Felipe's session on 24 March and this one. I spent most of Monday evening on Samuel's sheet. I wanted to be careful, and I was rather proud of how careful I was being.
+On Wednesday evening I spread Samuel's sheet over my notes on Felipe. I wanted to be careful, and I was rather proud of how careful I was being.
 
-### Preparation notes — 6 April 2026
+### Preparation notes — 25 February 2026
 
 > Samuel wants to be seen and affirmed, so tomorrow should be generous without turning into a lecture. Keep the opening warm, give him room to speak from experience if he wants to, and anchor the class on clear definitions.
 >
@@ -21,13 +21,13 @@ Holy Week had given us a Tuesday off between Felipe's session on 24 March and th
 > 4. **Hacking.** "Making up people" and the *looping effect* — how labels change the people they describe.
 > 5. **Searle.** Documents indicate a status; they are not the status itself.
 
-### Tuesday, 7 April
+### Thursday, 26 February
 
 At 7:08, while the room was still mostly empty, Felipe stopped beside my desk on his way to the back row. He waited until I looked up.
 
 "He's alive," Felipe said quietly. "Three years sober."
 
-He said nothing else and walked to his corner. I opened my notebook, turned back two weeks to the margin note I had written after 24 March, and drew a single line through it.
+He said nothing else and walked to his corner. I opened my notebook, turned back two days to the margin note I had written after 24 February, and drew a single line through it.
 
 At 7:15 I stepped into the corridor to check whether the suburban buses were in. Samuel stood near the stairwell, one shoulder against the wall, holding his phone tightly to his ear.
 
@@ -89,7 +89,7 @@ When the room cleared at 8:40, I drew a line beneath Samuel's question and wrote
 
 Beside the date in my notebook, I wrote `11`.
 
-The next sheet on the pile was Ricardo's. He had not spoken a word in two months.
+The next sheet on the pile was Ricardo's. He had not spoken a word in three weeks.
 
 ---
 

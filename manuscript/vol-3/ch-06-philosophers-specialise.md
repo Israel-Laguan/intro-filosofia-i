@@ -3,7 +3,7 @@
 
 ---
 
-The canvas over my desk has hung a finger off level since the wall was drilled. It is one of two that arrived in October 2026 with a note saying that one was hers and one was hers after someone else's. I have this one. I don't know which it is. For a month after they came my class argued about it, with great confidence and two complete theories, and I gave up guessing somewhere in November. I straighten it, stand back, find that it has gone over the other way, straighten it again, and go to find my shoes.
+The canvas over my desk has hung a finger off level since the wall was drilled. It is one of two that arrived in May 2026 with a note saying that one was hers and one was hers after someone else's. I have this one. I don't know which it is. For a month after they came my class argued about it, with great confidence and two complete theories, and I gave up guessing somewhere in June. I straighten it, stand back, find that it has gone over the other way, straighten it again, and go to find my shoes.
 
 The lecturer opens the century with a sentence from Bertrand Russell, written in 1912: that as soon as definite knowledge about any subject becomes possible, the subject stops being called philosophy and becomes a separate science [1].
 
@@ -51,7 +51,7 @@ On the way out he holds the door and asks what I'm reading for next week, and wh
 
 In the eighth week we come to Camus, and I know what I did with him.
 
-On 2 June 2026 the class stayed past time for once, and I was so pleased that I used the last minutes to send them off cheerful. The man pushes the rock up, watches it roll down, walks back. You get on with the push.
+On 24 March 2026 the class stayed past time for once, and I was so pleased that I used the last minutes to send them off cheerful. The man pushes the rock up, watches it roll down, walks back. You get on with the push.
 
 The book opens by asking whether life is worth living, which is to ask about suicide, and it answers before it ever reaches the man with the rock. "Je refuse le suicide," Camus writes, at the end of the section on absurd freedom, as the conclusion of an argument [13]. The pages about the rock are not advice about getting through the week. One scholar reads them as asking us to live on, fully awake, with a question that is not going to be resolved [14].
 
@@ -59,7 +59,7 @@ If that opening question is not only a question in a book for you, or for somebo
 
 I had put in the margin of my own copy, at the time, that I was flattening him. I did it anyway, because a room that has not reached for its coat is a great temptation. The slip about the page was mended long ago. What I had not looked at was the wish: I wanted them to leave happy, and I wanted to be the one who had done it.
 
-I read those four paragraphs of mine over before I send them to Ricardo. They are long on what I wanted and short on the room, and I leave them so, because the room's side of it is not something I know. There were twenty people there that morning. Some of them may have gone out cheerful. Some may have heard a man at a board make a tidy end of the one question they had brought in with them from elsewhere, and said nothing, and caught their bus.
+I read those four paragraphs of mine over before I send them to Ricardo. They are long on what I wanted and short on the room, and I leave them so, because the room's side of it is not something I know. There were thirty-eight people there that morning. Some of them may have gone out cheerful. Some may have heard a man at a board make a tidy end of the one question they had brought in with them from elsewhere, and said nothing, and caught their bus.
 
 Ricardo's margin has one line. *You write "may" four times. Good.*
 
@@ -99,7 +99,7 @@ He's right that I don't. I have been through the notebook twice, from the first 
 
 *Why are some works considered art and others not?*
 
-In May I guessed which of her two sketches was the copy, and gave my reasons, and was wrong, and she told me so quietly afterwards where nobody could hear. The reasons were good ones. They were about hesitation in the line and the confidence of somebody who is seeing a thing for the first time. A very good copyist can hesitate on purpose.
+In March I guessed which of her two sketches was the copy, and gave my reasons, and was wrong, and she told me so quietly afterwards where nobody could hear. The reasons were good ones. They were about hesitation in the line and the confidence of somebody who is seeing a thing for the first time. A very good copyist can hesitate on purpose.
 
 I have since had the theories: that an object is a work because of what surrounds it, that a forgery and its original differ even when no eye can tell, that a copy can be an honest thing with its own name on the back. I find each persuasive on the evening I read it. None of them has told me which canvas I own, and I notice that I want one of them to. Today I would not guess. I would ask her what she was looking at while she made it, and whether the question of art came into her head at all before she had finished.
 
@@ -109,7 +109,7 @@ I had prepared two pages for him on why nobody owed him affection, which he had 
 
 Today I would stay with the hard one. I would give him Galen Strawson's sentence about luck and tell him that if it is right it goes very far, farther than the exam, down to the stubbornness that got him through it at the second attempt. And then I would give him the father, and say that he will go on being grateful and indignant whatever we decide, and that this is not obviously a mistake. I would say that neither of these tells him whether two buses a day is something he should accept. That is a question about what the rest of us do, and it was in his sheet, and I turned it into a question about him.
 
-Nor would I hurry to tell him that he was right about money and "not only money". He knew that. What he did not have from me was anywhere to take it, and it went on by itself for a long time that autumn.
+Nor would I hurry to tell him that he was right about money and "not only money". He knew that. What he did not have from me was anywhere to take it, and it went on by itself for a long time that May.
 
 I write back. I tell him that I don't remember, and that I am glad he has it. I do not ask what it was.
 
@@ -127,7 +127,7 @@ Both lines were mine. I had carried them a long while, the second one into at le
 
 I open the document and make the two changes. Under the second I start to write a sentence about how the line comes to be passed around under the wrong name, which is rather interesting, and which would let me end the list knowing something. I delete it. Nobody asked for it, and I have not checked it.
 
-I thank him. He replies with the date of the next chapter he expects and nothing else. We are very good at this now. I would not call it what it was before the October of that year, and I have stopped waiting for it to be.
+I thank him. He replies with the date of the next chapter he expects and nothing else. We are very good at this now. I would not call it what it was before the report in May that year, and I have stopped waiting for it to be.
 
 "Next," says the lecturer, pulling down the blind against the evening sun, "is us." She has the syllabus in her other hand. She looks at what she has written for the dates. "Or it was, when the syllabus was printed."
 

@@ -3,25 +3,9 @@
 
 ---
 
-The sheets were still on the fund's door on Monday, with their four drawing pins. The string had gone from the corridor and somebody had taken down *WHO DID?* as well as *WON*. There was a pale patch where the flyers had been.
+Bruno had said that he would come on Tuesday. I took the folder out of my bag on Monday night and found I had packed the lecture twice. Two sets of the same notes, one with the corrections, one without.
 
-Valentina was inside, on the bucket, counting the grey cards.
-
-"There's thirty-seven," she said. "I keep thinking there won't be."
-
-Lucía had brought hers back on Friday, after everybody left. It had been in an envelope, with the meals that she'd already had written on the outside, in pencil, and added up. Valentina had told her that nobody wanted the meals back. Then she'd rung number thirty-eight.
-
-"Did they ask why?" I said.
-
-"I said there was one."
-
-A woman from the library was going to be the second reader. She had never met any of them. She had asked for a ruler, a lamp and all hundred and twelve.
-
-"Is it better?" I said. "With somebody else there?"
-
-Valentina thought about it. "It's slower," she said.
-
-### Preparation notes — 9 November 2026
+### Preparation notes — 25 May 2026
 
 > Mathematics. Good. Nobody can be hurt by it.
 >
@@ -32,13 +16,13 @@ Valentina thought about it. "It's slower," she said.
 >
 > Ricardo will be there. Be ordinary.
 >
-> Thursday: it's all in the folder. I haven't opened it since the third.
+> Wednesday: it's all in the folder. I haven't opened it since the twenty-first.
 
-### Tuesday, 10 November
+### Tuesday, 26 May
 
 Bruno was on the stairs when I got there, at ten to seven, by himself.
 
-I'd been wondering for a week what I would say, and I had asked, too, and been told: something small. So I said that he had two pieces of work outstanding, that neither of them was urgent, and that he could have until the last class or longer.
+I'd been wondering for five days what I would say, and I had asked, too, and been told: something small. So I said that he had two pieces of work outstanding, that neither of them was urgent, and that he could have until the last class or longer.
 
 "Thanks, professor," said Bruno.
 
@@ -50,7 +34,7 @@ I'd been wondering for a week what I would say, and I had asked, too, and been t
 
 "It's not—" he said, and left it. Then he said that he'd go in, if that was all right, because it was cold.
 
-He sat in the third row. There were ten of them in the end, which I hadn't expected. Nobody turned round to look at him, and they did it so carefully that you could hear it. Nicolás got up from the back, where he had mostly been since September, and came and sat down in the next chair. Neither of them spoke.
+He sat in the third row. There were ten of them in the end, which I hadn't expected. Nobody turned round to look at him, and they did it so carefully that you could hear it. Nicolás got up from the back, where he had mostly been since April, and came and sat down in the next chair. Neither of them spoke.
 
 It was the quietest that I've ever known that room. They had all come in and put their things down as if somebody were asleep.
 
@@ -68,7 +52,7 @@ I waited. In February there would have been six hands and a joke.
 
 "So there's nothing there, and you can tell me exactly where it is."
 
-"You can *balance* it on it," said Tomás. "If you put a bit of card across. It's real, we did it in Statics." He looked at the board. "I don't know what I mean by real."
+"You can *balance* it on it," said Tomás. "If you put a bit of card across. It's real, we did it in Physics." He looked at the board. "I don't know what I mean by real."
 
 I said that nobody did, and that this was today's subject. At least the middle of a ring was in a place. You could point to it. Where was seven?
 
@@ -86,7 +70,7 @@ I looked round. I had the answer in my notes, or at any rate I had the names of 
 
 They all studied their desks. It went on for a good while. Then Ricardo put up his hand.
 
-It was two days before Thursday. He was in his place by the window. He'd stood up when I came in, and he had said good morning.
+The hearing was tomorrow. He was in his place by the window. He'd stood up when I came in, and he had said good morning.
 
 "We know it by the proof," said Ricardo. "I do not need to go and look at seven. I need to try two, three, four, five and six, and show that none of them divides it."
 
@@ -114,7 +98,7 @@ He inclined his head. I think that we were both pleased, and then, I think, we b
 
 "Which do most of them think?" said Sara.
 
-I'd been waiting for that since August. I had looked it up in October, at a time when I ought to have been doing other things. I turned to the window.
+I'd been waiting for that since April. I had looked it up in May, at a time when I ought to have been doing other things. I turned to the window.
 
 "There's a figure," I said. "Of the philosophers who were asked about it in 2020, thirty-eight per cent think that things like numbers exist, or lean that way. Forty-two per cent think that they don't. The rest said something else."
 
@@ -172,7 +156,7 @@ I stopped there. I could hear what I used to say next.
 
 He said it very quietly. I don't believe that he meant to say it aloud.
 
-"In that system," I said. "Thank you. You can prove it in a bigger one, and then the bigger one has a gap of its own. I told you in August that there were truths that nobody could ever prove. I shouldn't have. He doesn't show that [6]."
+"In that system," I said. "Thank you. You can prove it in a bigger one, and then the bigger one has a gap of its own. I told you in April that there were truths that nobody could ever prove. I shouldn't have. He doesn't show that [6]."
 
 Nobody wrote it down except Ricardo, who had it already.
 
@@ -184,9 +168,9 @@ Nicolás waited until the others had gone. He had seen Bruno down to the bottom 
 
 "The lab sheet," he said. "Sorry. The one that I told you to look at."
 
-I knew then. I'd stood in front of it in October. It was the same neat signature every week.
+I knew then. I'd stood in front of it in May. It was the same neat signature every week.
 
-"It was me," said Nicolás. "From the second week of September. Everyone does it, if someone's ill, you do one, they do yours. I thought it'd be one. He said that he was tired." He was talking very fast. "I've got good at it. That's what I can't— I do the *B* better than he does. I *practised*."
+"It was me," said Nicolás. "From the first week of April. Everyone does it, if someone's ill, you do one, they do yours. I thought it'd be one. He said that he was tired." He was talking very fast. "I've got good at it. That's what I can't— I do the *B* better than he does. I *practised*."
 
 "Did he ask you to?"
 
@@ -206,7 +190,7 @@ I said yes, and that I would go with him, if he liked.
 
 "I'm all right," he said. And then, "Yeah. Okay."
 
-### Wednesday, 11 November
+### Wednesday, 27 May, before the hearing
 
 Mariana had a page to show me. She moved the box files and sat down, and turned it round on her knee so that I could read it.
 
@@ -232,7 +216,7 @@ She folded the page in half, with the corners matched. Then she didn't get up.
 
 "I shouldn't think so," I said. "I don't believe that they've ever spoken."
 
-"No. That's what I thought." She frowned. "It's only that Isabel's been having lunch on the stairs. Her group aren't talking, the ones who measure things. So yesterday I took her by the arm and brought her to our table. She stopped at the door. I thought that she was going to run away. And I said, 'This is Isabel,' and everyone moved up, and Samuel gave her the bread. And Daniela was right across from her, and she just went on eating."
+"No. That's what I thought." She frowned. "It's only that Isabel's been having lunch on the stairs. The ones she measures things with all have different exam times. So yesterday I took her by the arm and brought her to our table. She stopped at the door. I thought that she was going to run away. And I said, 'This is Isabel,' and everyone moved up, and Samuel gave her the bread. And Daniela was right across from her, and she just went on eating."
 
 "Was she rude?"
 
@@ -240,7 +224,7 @@ She folded the page in half, with the corners matched. Then she didn't get up.
 
 I said that Daniela was rather a solitary person. I said it was very good of her to have made room.
 
-### Thursday, 12 November
+### At ten
 
 It was in the room where they keep the models. There's a dam along one wall, under glass, with small green trees.
 
@@ -248,11 +232,11 @@ There were five of them on one side of the table, and a secretary at the end, to
 
 They read out the letter. They asked Ricardo whether the report was his, and whether he wished to add to it, and he said that it was, and no. Then the chair said that I had the floor.
 
-I'd rehearsed it for a month. It was in the folder, and it lasted twenty-one minutes, and it began with a joke about drawings.
+I'd rehearsed it for nearly three weeks. It was in the folder, and it lasted twenty-one minutes, and it began with a joke about drawings.
 
 I left the folder shut.
 
-"The first entry is right," I said. "Twenty-fourth of February. I put twenty pieces of work through a machine that claims to know who wrote them, and I believed it. I didn't ask how often it's wrong. I wrote beside that one, 'fair, but minor'. It isn't minor [7]."
+"The first entry is right," I said. "Twelfth of February. I put twenty pieces of work through a machine that claims to know who wrote them, and I believed it. I didn't ask how often it's wrong. I wrote beside that one, 'fair, but minor'. It isn't minor [7]."
 
 "How many honest pages does it accuse?" said Ricardo. He was asking for information.
 
@@ -280,7 +264,7 @@ I had been going to go on from there. I had two more pages.
 
 They asked me why I thought that the matter hadn't been raised with me in class. I said I'd wondered that myself. So they asked him.
 
-"I asked the professor which format he would prefer," said Ricardo. "In September. He said whatever suited me." He turned towards me, very correct, in his big jacket. "I thought that you knew. It is what you taught us to do."
+"I asked the professor which format he would prefer," said Ricardo. "In April. He said whatever suited me." He turned towards me, very correct, in his big jacket. "I thought that you knew. It is what you taught us to do."
 
 I said that that was quite true.
 
@@ -336,11 +320,11 @@ I said that I wouldn't.
 
 Camila was at the bottom of the stairs with a plastic folder. I had prepared something gentle. She didn't need it.
 
-"Two things," she said. "I've resigned. As representative. I did it this morning, it's in writing. And this is for you." It was five pages, typed, with a margin. "It's the mistakes in the version with my name on it. All of them. I found out in April, and I told him that he could carry on if he put my name, because I thought at least it'd be *cited*. I should have checked what he did with it. So I've checked."
+"Two things," she said. "I told Diego he had to put my name on the notes. And this is for you." It was five pages, typed, with a margin. "It's the mistakes in the version with my name on it. All of them. I found out in March, and I told him that he could carry on if he put my name, because I thought at least it'd be *cited*. I should have checked what he did with it. So I've checked."
 
 "How many are there?"
 
-"A hundred and six. Nine of them are yours. I mean, they're the nine." She had dark rings under her eyes. "He used my corrections, you know. In April I did it in red, to show him how bad it was, and he said thank you, and he *used* them."
+"A hundred and six. Nine of them are yours. I mean, they're the nine." She had dark rings under her eyes. "He used my corrections, you know. In March I did it in red, to show him how bad it was, and he said thank you, and he *used* them."
 
 Ricardo came down past us, with his jacket over his arm. He said good afternoon to me. She turned the pages of the folder until he'd gone by.
 
@@ -350,7 +334,7 @@ I was on the bench by the bus stop. I don't take the bus. It was somewhere to si
 
 "Is it true that you told them the detector was rubbish?" said Esteban.
 
-He'd come from Statistics and he was eating a roll. He looked extremely well.
+He'd come from Chemistry and he was eating a roll. He looked extremely well.
 
 "I told them that I didn't know how often it's wrong."
 
@@ -380,13 +364,13 @@ I have the box with the first pages in it, under my desk at home. It took me no 
 - *How we could know about them, if they do* — **open**.
 - *What the elective is for* — I've been asked to let him know.
 
-> *15 November, Sunday.* No letter yet.
+> *27 May, evening.* No letter yet.
 >
 > I've changed the mark. It's one number in a column, in February, and nobody will notice. I'll have to tell him. I've tried it several ways, and they all begin with me.
 >
 > Folder's in the drawer. Twenty-one minutes. I never used it.
 >
-> Two weeks left. On Tuesday it's philosophy itself, what it's for and whether it gets anywhere. I haven't prepared anything. I sat down to, and I looked at the page.
+> Two classes left. Tomorrow it's philosophy itself, what it's for and whether it gets anywhere. I haven't prepared anything. I sat down to, and I looked at the page.
 
 ---
 

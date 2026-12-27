@@ -29,7 +29,7 @@
 ### Across the three volumes ◆
 
 - **Volume I:** Eager to prove philosophy matters; slightly bruised by last year's evaluations; comic self-deprecation that still expects to be liked.
-- **Volume II:** Authority wears thin. August–September sounds lecturing again; October notes turn long and tunnel-visioned on Ricardo's report while missing Bruno; November–December is drained, short-paragraphed, and stops tidying up endings.
+- **Volume II:** Authority wears thin. April sounds lecturing again; May notes turn long and tunnel-visioned on Ricardo's report while missing Bruno; June and the later visits are drained, short-paragraphed, and stops tidying up endings.
 - **Volume III:** Three years later, framed by a continuous 2029 present-tense spine. Sober, research-checked, student-like. Uses "What I would have answered today" to correct himself cleanly, with no nostalgia and no claim that the class stayed together.
 
 ## The twenty students ◆
@@ -57,7 +57,7 @@ With the names hidden, a reader should still tell them apart. Pay special attent
 | **Tomás** | Short, inquisitive | Answers with questions ("And who paid for that?"); self-deprecating laugh | Fear of being dismissed again like he was at ten | Dogged, pulls up screenshots or printed pages | "Cool certificate. Who tested the water, though, and who paid the lab?" / "Look, I fell for half those videos too. I'm telling you this one uses the exact same trick." |
 | **Elena** | Short to medium, measured | Polite, long gaps; exact words ("put down", never "put to sleep") | How much the shelter wears her down | Unflinching, quieter, refuses soft euphemisms | "If we're talking about putting an animal down, let's just say that. It's clearer." / "You've all told her what she should have done. Nobody asked whether she's sleeping." |
 | **Ricardo** | Medium, formal | Pauses before speaking; quotes you back with date and wording | What he feels about Gabriel; whether reporting it hurt | Even more precise, reads verbatim from his notebook | "On the eleventh of August you said 'most philosophers abandoned it'. How many is most?" / "I used the nonconformity format because it was the clearest way to list the items. I assumed you wanted the errors." |
-| **Bruno** | Fast, rhythmic (Feb–Jun); sharper on arguments (Aug–Sep); sparse (Oct–Nov) | Voices, callbacks, jokes arriving before the end of your sentence; by late September jokes arrive half a second late and he repeats old stories from home | What is happening at home; how empty the rented room feels | Unnervingly polite ("Honestly, professor…") — that is the warning sign; gives up an argument without defending it | "We're four, come on, we've always been four—don't make it weird." / "Honestly, professor, that's for bridges." |
+| **Bruno** | Fast, rhythmic (Feb–Mar); sharper on arguments (April); sparse (May–June) | Voices, callbacks, jokes arriving before the end of your sentence; by early May jokes arrive half a second late and he repeats old stories from home | What is happening at home; how empty the rented room feels | Unnervingly polite ("Honestly, professor…") — that is the warning sign; gives up an argument without defending it | "We're four, come on, we've always been four—don't make it weird." / "Honestly, professor, that's for bridges." |
 
 ## How to put philosophy in a scene ◆
 
@@ -109,7 +109,7 @@ At 7:00 on Tuesday morning there were five people in the room. I wrote the cours
 
 The door opened every two minutes between 7:15 and 7:30. Wet umbrellas, heavy bags, a milk carton that rolled under a desk and stayed there. When I reached the middle of the register and read out *Arango*, two students in the second row looked up at the same time and glanced across at each other. Nobody said a word. I paused, assumed it was a common surname, and kept reading.
 
-By 7:35 all twenty were seated. I handed out a single sheet of paper to each desk and wrote the prompt beneath the course title: *What question would you like someone to be able to answer for you?*
+By 7:35 all thirty-eight were seated. I handed out a single sheet of paper to each desk and wrote the prompt beneath the course title: *What question would you like someone to be able to answer for you?*
 
 "It doesn't have to be clever," I told them. "It doesn't have to be something you'd put in a textbook. Just something you'd actually like answered."
 

@@ -3,7 +3,7 @@
 
 ---
 
-In June I made a list like this one from what was still on the board, and I was rather ashamed of it. This one is Camila's. She read it out to me on the phone in December, from the page where she had been keeping the score, and I took it down. Twenty-three, she said, up to the tenth of November. Then she gave me the other two.
+In March I made a list like this one from what was still on the board, and I was rather ashamed of it. This one is Camila's. She read it out to me on the phone in June, from the page where she had been keeping the score, and I took it down. Twenty-three, she said, up to 26 May. Then she gave me the other two.
 
 **Logic**
 
@@ -66,9 +66,9 @@ In June I made a list like this one from what was still on the board, and I was 
 - Ought philosophy to have got further than this?
 - And mine.
 
-I put the two lists side by side. Diego's question from February is on both of them, and so are Daniela's and Ricardo's and Isabel's, nearly word for word. We had spent an entire semester with the professionals, and they were still there.
+I put the two lists side by side. Diego's question from February is on both of them, and so are Daniela's and Ricardo's and Isabel's, nearly word for word. We had spent eight weeks with the professionals, and they were still there.
 
-They aren't quite as they were. In June, if you had asked me why a question was open, I would have said that philosophers disagree. For most of these I could now tell you what each side would have to give up. It isn't a great deal. I think that I'd rather have it than the eleven slides.
+They aren't quite as they were. In March, if you had asked me why a question was open, I would have said that philosophers disagree. For most of these I could now tell you what each side would have to give up. It isn't a great deal. I think that I'd rather have it than the eleven slides.
 
 "Is it more than last time?" said Camila, on the phone.
 

@@ -38,9 +38,9 @@
 
 **Scenes to build**
 
-- **Lettuce** (Apr 28; Gabriel, and later again in Volume III). A few people laugh. He remembers it as having gone well.
-- **The list** (September; Valentina tells it). Elena sits beside the vet during triage and writes down the intake numbers in a ledger without skipping a line. When Valentina asks how she sleeps, she says: badly, and then you go back on Saturday.
-- **"And what did you do?"** (Oct 20; in class). Everyone tells Valentina what she should have done. Elena asks her how she is sleeping.
+- **Lettuce** (Mar 10; Gabriel, and later again in Volume III). A few people laugh. He remembers it as having gone well.
+- **The list** (April; Valentina tells it). Elena sits beside the vet during triage and writes down the intake numbers in a ledger without skipping a line. When Valentina asks how she sleeps, she says: badly, and then you go back on Saturday.
+- **"And what did you do?"** (May 14; in class). Everyone tells Valentina what she should do. Elena asks her how she is sleeping.
 
 **By December.** She still does not like Gabriel, and her final criticism is the most useful one he receives.
 
@@ -49,13 +49,13 @@
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
 | Feb 3 | The last one in her seat, finishing her sheet | Takes her for an ally |
-| ◆ Feb 17 | Writes her own [first page](../story/assignments.md) and gets a lower mark than several the machine wrote | Does not notice. She does |
-| Apr 28 | Her session, shared with Joaquín. ◆ Half the room is missing because of the Calculus test. He opens with a joke about lettuce. Objects to Joaquín's other-minds question: "You ask that about people. I get asked it about dogs, and nobody means it as a puzzle" (does not hint at the shelter) | Thought it went well |
-| Early May | Asks to change groups. There is no other group, and leaving would cost her the credits | Finds out from the coordinator |
-| May–Jun | Stays. Does the work. Does not laugh | Overcompensates |
-| Sep | Valentina visits the shelter where Elena volunteers. It is over capacity; Elena assists the vet with intake and triage records when animals cannot be kept | Rereads his notes from April |
-| Oct 20 | In the political class, the only one who does not tell Valentina what she should have done | |
-| Nov 24 | Hands in the most useful criticism of the year, signed | Pins up a different one |
+| ◆ Feb 10 | Writes her own [first page](../story/assignments.md) and gets a lower mark than several the machine wrote | Does not notice. She does |
+| Mar 10 | Her session, shared with Joaquín. ◆ Half the room is missing because of the Calculus test. He opens with a joke about lettuce. Objects to Joaquín's other-minds question: "You ask that about people. I get asked it about dogs, and nobody means it as a puzzle" (does not hint at the shelter) | Thought it went well |
+| Mar 11 | Asks to change groups. There is no other group, and leaving would cost her the credits | Finds out from the coordinator |
+| Mar–Jun | Stays. Does the work. Does not laugh | Overcompensates |
+| Apr | Valentina visits the shelter where Elena volunteers. It is over capacity; Elena assists the vet with intake and triage records when animals cannot be kept | Rereads his notes from April |
+| May 14 | In the political class, the only one who does not tell Valentina what she should do | |
+| Jun 2 | Hands in the most useful criticism of the year, signed | Pins up a different one |
 
 ## The surprise
 
@@ -68,9 +68,9 @@
 From [RU-12](../research/topics/RU-12-moral-status-and-triage.md). Proposals, not evidence: no person has checked the passages yet.
 
 - **Lettuce, III-2:** Gabriel reads Porphyry and finds that his joke was the opponents' line, and had an answer (RU-12-08, RU-12-09). A Note in I-14 may say so, and correct any slip on Bentham or Kant (RU-12-01 to -05).
-- **The cage, II-7:** she says the line after the shelter is out in II-5 (not on Apr 28, so it does not hint at the shelter early). Gabriel puts Regan's lifeboat to it (RU-12-16); leave her the case where both lose the same.
+- **The cage, II-7:** she says the line after the shelter is out in II-5 (not on Mar 10, so it does not hint at the shelter early). Gabriel puts Regan's lifeboat to it (RU-12-16); leave her the case where both lose the same.
 - **The list:** she records intake and assists the vet; she does not decide. Published guidance ranks no lives, weighs welfare and resources, and puts the decision on no single person (RU-12-26, RU-12-27; SP-09: ASV 2022, ICAM). Triage is mostly intake (RU-12-28). She speaks from practice. Per SP-09 (checked 2026-12-26): volunteer limits and record inspection vary by local law and shelter policy, so treat her shelter as one place rather than a universal rule; keep her polite preference for "put down" over "put to sleep" as her own directness rather than a shelter-wide norm (staff use mixed language); keep "Badly" on sleep strictly as her personal answer (no empirical study measured insomnia in shelter volunteers); never show an untrained volunteer performing euthanasia or name drugs/doses/steps; allow for varied emotional responses in shelter work (distress, satisfaction, and low-symptom staff all appear in studies: Rohlf & Bennett 2005; Wolf et al. 2024; McNally 2026).
-- **Disability comparison, Vol. III only:** keep the "marginal cases" comparison out of Apr 28. Address it only in Volume III alongside Kittay (2005, 2009), Carlson (2021, 2023), Sunaura Taylor (2017), and Rivera Fallas (2025) (RU-12-21, -22, -31 to -34; SP-09), after the `[specialist]` read. Per SP-09 (checked 2026-12-26): (1) keep shelter euthanasia strictly separate from the disability-ethics material so ending an animal's life never reads as an echo of or comment on a disabled person's life; (2) open with the capacity-based claim under test rather than pairing a named disability with a named animal; (3) use "argument from marginal cases" once in quotation marks (noting Narveson coined it and both critics and some defenders reject it), then use "argument from species overlap", while noting Rivera Fallas's point that renaming alone does not remove ableist framing; (4) give critics full argumentative weight (relational moral standing, conceptual exploitation, epistemic responsibility and modesty, no contest between disabled people and animals) and never reduce them to hurt feelings; (5) two pages can be responsible if tightly scoped to one claim, one strong defence, and two+ substantive replies with further reading by disabled writers/critics (Christoff 2025) — leave out infanticide, human euthanasia, and personhood surveys, and if cutting, cut an example and never the critics.
+- **Disability comparison, Vol. III only:** keep the "marginal cases" comparison out of Mar 10. Address it only in Volume III alongside Kittay (2005, 2009), Carlson (2021, 2023), Sunaura Taylor (2017), and Rivera Fallas (2025) (RU-12-21, -22, -31 to -34; SP-09), after the `[specialist]` read. Per SP-09 (checked 2026-12-26): (1) keep shelter euthanasia strictly separate from the disability-ethics material so ending an animal's life never reads as an echo of or comment on a disabled person's life; (2) open with the capacity-based claim under test rather than pairing a named disability with a named animal; (3) use "argument from marginal cases" once in quotation marks (noting Narveson coined it and both critics and some defenders reject it), then use "argument from species overlap", while noting Rivera Fallas's point that renaming alone does not remove ableist framing; (4) give critics full argumentative weight (relational moral standing, conceptual exploitation, epistemic responsibility and modesty, no contest between disabled people and animals) and never reduce them to hurt feelings; (5) two pages can be responsible if tightly scoped to one claim, one strong defence, and two+ substantive replies with further reading by disabled writers/critics (Christoff 2025) — leave out infanticide, human euthanasia, and personhood surveys, and if cutting, cut an example and never the critics.
 - **Do not say:** that plants are proved to feel nothing; that Singer makes animals and humans equal in every way (RU-12-15); that dogs and cages stand for disabled people or hospital triage (RU-12-32, RU-12-39); that disabled lives are just as happy or worse (RU-12-35 to -40); that strain explains her (RU-12-29, RU-12-30); that insomnia is a proven general effect of shelter volunteering; that a volunteer decides or performs euthanasia; drugs, doses, or procedures; how many animals.
 - **Weak support:** RU-12-06, -07, -18, -29 and -32 are quoted elsewhere; -23 is another author's report, from 2026; -17, -20, -30, -31 and -33 to -38 are abstracts or extracts; -19 is Grau, not Williams. Not opened: Singer's or Regan's book, Williams, Taurek; in SP-09, Jacobs & Reese 2021 was abstract-only and Latin American volunteer practice in the field remains unstudied.
 - **Who must read it:** `[specialist]` a shelter vet or experienced volunteer (II-5, II-7, II-8, what a volunteer may do — use Section 7 of `SP-09-raw.md`); a scholar of disability ethics (Volume III comparison — use Section 7 of `SP-09-raw.md`); a Kant scholar before quoting §17 on experiments.
@@ -79,8 +79,8 @@ From [RU-12](../research/topics/RU-12-moral-status-and-triage.md). Proposals, no
 
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
-| I | A low mark for an honest page; "should be worth", underlined; "put down", never "put to sleep" | May: that she asked to leave his class |
-| II | She has nothing to say when everyone advises Valentina | Sep: the shelter, told by Valentina |
+| I | A low mark for an honest page; "should be worth", underlined; "put down", never "put to sleep" | Mar: that she asked to leave his class |
+| II | She has nothing to say when everyone advises Valentina | Apr: the shelter, told by Valentina |
 | III | — | She took the photograph |
 
 **Never disclosed**

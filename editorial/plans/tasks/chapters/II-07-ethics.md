@@ -1,14 +1,14 @@
 # II-7: Ethics and Metaethics: What Can We Consider Good?
 
-**File:** `vol-2/ch-07-ethics.md` · **Status:** review · **Kind:** narrative · **Dates:** 6, 8 and 13 October 2026
+**File:** `vol-2/ch-07-ethics.md` · **Status:** review · **Kind:** narrative · **Dates:** 7 and 12 May 2026
 
 ## Disclosure
 
 Row “II-7” of the [plan](../../../../materials/story/disclosure.md).
 
-- **Said outright:** Laura (6 October); the report (8 October); the false Joaquín, unmasked by Sara (13 October).
+- **Said outright:** Laura (7 May); Mateo’s warning and the report (7 May); the false Joaquín, unmasked by Sara (12 May).
 - **Clues, unexplained:** Diego at a class he doesn't need; “Joaquín” in great form; Isabel writes down Daniela's reasons; the entries marked *n*; Bruno polite, then missing, then missing from the notes.
-- **Kept for later:** where the *n* entries come from (12 November); who wrote Felipe's page (12 November); Bruno (II-10); who Daniela's friend is (December).
+- **Kept for later:** where the *n* entries come from (27 May); who wrote Felipe's page (27 May); Bruno (II-10); who Daniela's friend is (November).
 
 ## Gabriel's mistakes: leave them in
 
@@ -16,10 +16,10 @@ Row “II-7” of the [plan](../../../../materials/story/disclosure.md).
 |---|---|---|
 | Hobbes settles Samuel's second question | Samuel made no covenant (RU-16-09) | Samuel, in the scene; Note 7 |
 | “A good half”; “they get better more often” | He has no figures | Notes 11 and 12 |
-| The detector point is “fair, but minor” | It is about Felipe | 12 November. No Note may say so |
-| *n: from notes* means Ricardo's own notes | They are Diego's | 12 November. No Note may say so |
+| The detector point is “fair, but minor” | It is about Felipe | 27 May. No Note may say so |
+| *n: from notes* means Ricardo's own notes | They are Diego's | 27 May. No Note may say so |
 | The false Joaquín is “a footnote” | He brushes it off | II-12 |
-| Isabel “so seldom took a note” | He misses why she takes this one | December |
+| Isabel “so seldom took a note” | He misses why she takes this one | November |
 
 ## Invented here, for the author to accept or change
 
@@ -27,10 +27,12 @@ Row “II-7” of the [plan](../../../../materials/story/disclosure.md).
 - Sara's evidence: full stops, starred corrections, answers at ten past four, “technically”.
 - Nicolás's answer to Laura: “Well, I've never had one before.” That he told the false Joaquín about her.
 - The report: forty-one entries, twenty-three pages, and which five Gabriel copies out.
-- Samuel's “And if he's resigned?”, and the firm's new date in November.
+- Samuel's “And if he's resigned?”, and the firm's new date in May.
 - Daniela and Felipe's exchange.
 
 ## Tasks
+
+**S08 review.** Earlier specialist checks describe the original draft. Apply their guidance to the revised scenes in the [disclosure schedule](../../../../materials/story/disclosure.md), including any passages moved to II-B5. Keep the outstanding human reads open.
 
 ### II-7.T1: draft
 - **Status:** review

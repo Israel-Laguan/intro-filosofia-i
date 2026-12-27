@@ -2,7 +2,7 @@
 
 [The cast](#the-cast) · [First poses](characters.md) · [Portraits](portraits.md) · [The places](#the-places) · [Using the prompts](#using-the-prompts) · [Image credits](../../manuscript/assets/ATTRIBUTIONS.md)
 
-Gabriel brings an armful of notes to class. Each of his twenty students gets one sheet of paper.
+Gabriel brings an armful of notes to class. He gives each of the thirty-eight students one sheet of paper. The cast here covers the twenty who let him tell their stories.
 
 These are proposals for *Introduction to Philosophy I*. The [character notes](../characters/README.md) and the [setting](../world/setting.md) supply the people and places. Faces, clothes, colours and room layouts are open to change. The prompts give Gabriel and Mateo the ages in their notes. The other ages are casting suggestions. Each panel stands on its own. The order is for comparison.
 
