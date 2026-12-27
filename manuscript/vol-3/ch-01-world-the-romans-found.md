@@ -61,7 +61,7 @@ I notice that each of the three is a sentence I would have said in a class, stan
 
 In the third week we reach Sulla. A Roman army besieges Athens in 87 and 86 BC, and it needs timber.
 
-I have this one ready. I have had it ready for twenty years: *Sulla closed the schools*. I nearly say it. My hand is halfway up, from habit, when she puts the text on the screen. Plutarch says that Sulla laid hands on the sacred groves and ravaged the Academy, and the Lyceum too [7]. He cut down the trees. In the passage there is nothing about closing anything.
+I have this one ready. I have had it ready for fifteen years: *Sulla closed the schools*. I nearly say it. My hand is halfway up, from habit, when she puts the text on the screen. Plutarch says that Sulla laid hands on the sacred groves and ravaged the Academy, and the Lyceum too [7]. He cut down the trees. In the passage there is nothing about closing anything.
 
 I put my hand back on the desk and look at it.
 

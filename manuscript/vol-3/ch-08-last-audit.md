@@ -70,7 +70,7 @@ Both of those are still being fought, she tells us, and she is not handing anybo
 
 Nuno had been hoping for one.
 
-At the last class I bring the Sulla. I tell them that for twenty years I said that he closed the schools, that I have found no one who says it, and that I still do not know from whom I had it. It takes under a minute. The woman by the window asks whether I told a lot of people. About a thousand. There is a pause in which this is calculated.
+At the last class I bring the Sulla. I tell them that for fifteen years I said that he closed the schools, that I have found no one who says it, and that I still do not know from whom I had it. It takes under a minute. The woman by the window asks whether I told a lot of people. About a thousand. There is a pause in which this is calculated.
 
 Others bring theirs. The woman by the window had thought that nothing before electricity could be of use to her, and is annoyed to report Elisabeth. The man who likes angels had thought they counted them on pins. A quiet engineer, who has sat in front of me since June and whose voice I had not heard, says that he had thought a question with no answer was a badly made question, and that he is now less sure which of the two he is holding. The lecturer does not tell him. She writes it down.
 
