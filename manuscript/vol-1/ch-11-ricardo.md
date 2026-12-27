@@ -5,9 +5,7 @@
 
 Ricardo's sheet was ruled by hand along the margin, with the date in the top right corner and the question centred between two faint pencil lines: *Are there truths that would hold even if nobody existed?* No crossings-out, no flourishes, no exclamation mark.
 
-By mid-April I had him filed as the quietest person in the room. First year, Civil Engineering, from another province. He sat in the third row near the window and had not spoken aloud once in two months. In February he was one of the six who wrote his first assignment alone. Once in March, passing his desk to collect the ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming.
-
-On Monday evening I unfolded his sheet and laid it beside my notebook.
+First year, Civil Engineering, from another province. He sat in the third row near the window and wrote down everything. In February he was one of the six who wrote his first assignment alone. Once in March, passing his desk to collect the ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming.
 
 ### Preparation notes — 13 April 2026
 
@@ -20,8 +18,6 @@ On Monday evening I unfolded his sheet and laid it beside my notebook.
 > 3. **Plato (*Meno* 85d, *Republic* 510c):** the slave-boy episode settles that mathematical truth is recovered, not invented; *Republic* 510c explains why mathematicians treat their starting assumptions as given.
 > 4. **Frege (*Grundlagen*):** numbers as objects without a place, discovered like a geographer's territory, yet not independent of reason.
 > 5. **Pushback:** Quine (talking about primes commits us to numbers), Field's fictionalism (useful need not mean true), and Benacerraf's dilemma (if numbers have no place in space and time, how can we know them?).
->
-> Keep an eye on the clock for 8:45 Calculus.
 
 ### Tuesday, 14 April
 
@@ -29,7 +25,7 @@ At 7:08, before the suburban buses arrived, Mariana came up to my desk and laid 
 
 "Thank you, professor," she said quietly. "I finished it on Sunday."
 
-A neat pencil mark ran beside chapter 58. She did not mention it, and I filed the request under curiosity and put the book in my bag.
+A neat pencil mark ran beside chapter 58. She did not mention it, and I supposed that she had been curious, and put the book in my bag.
 
 By 7:30 all twenty were seated. I wrote the date and Ricardo's question on the board, underlined the last four words, and turned to the third row.
 
@@ -41,9 +37,9 @@ For a few seconds nobody spoke. Ricardo looked down at his ruled margin, paused,
 
 "Good," I said. "And notice there are already two questions packed inside yours. One is whether the statement would hold without us. The other is whether numbers actually exist. You can say yes to the first without committing yourself to the second."
 
-In the front row, Camila sat up straight and tapped her pen against her desk. "Two things, professor. First, who decides what *prime* means? And second, didn't one use to count as a prime?"
+In the front row, Camila sat up straight. "Two things, professor. First, who decides what *prime* means? And second, didn't one use to count as a prime?"
 
-"Not quite the same way everywhere, and no single day when everyone switched," I said. "Euclid defines a prime as what is measured by a unit alone, and for him the unit is not a number [1]. As late as 1921, G. H. Hardy still listed one among the primes in a major textbook [2]. Modern authors treat whether one counts as a prime as a matter of choice, context, and tradition — not proof [3]."
+"Not quite the same way everywhere, and no single day when everyone switched," I said. "Euclid defines a prime as what is measured by a unit alone, and for him the unit is not a number [1]. As late as 1921, G. H. Hardy still listed one among the primes in a major textbook [2]. Modern authors treat whether one counts as a prime as a matter of choice, context and tradition. It isn't the sort of thing you prove [3]."
 
 I drew a short line across the board.
 
@@ -77,7 +73,7 @@ Diego grinned and shrugged. "Fine. Say I grant you seven. If the beam holds, who
 
 "Benacerraf's dilemma, from 1973," I said. "If numbers are real objects outside space and time, with no place and no physical link to us, it becomes unintelligible how we could ever have mathematical knowledge of them [10]."
 
-At 8:25 the first zips began to close along the rows. Ricardo did not reach for his bag yet. He finished copying down the authors and dates, capped his pen, and nodded once to himself.
+At 8:25 the others reached for their bags. Ricardo finished copying down the authors and dates, capped his pen, and nodded once to himself.
 
 ### What was left pending
 

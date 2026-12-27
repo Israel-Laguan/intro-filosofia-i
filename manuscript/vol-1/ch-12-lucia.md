@@ -5,9 +5,7 @@
 
 Lucía's sheet was folded into neat quarters and pressed flat, with her question written near the top in small, upright pencil: *How far do my obligations to my family go?* No exclamation mark, no date, no margin note.
 
-By mid-April I had her filed in the quietest drawer I owned. Second year, Civil Engineering, from the capital; she sat near the aisle in the second row and glanced at her watch whenever the discussion drifted past eight. Every Tuesday she packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 17 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
-
-On Monday evening I unfolded her sheet and laid it beside my notebook.
+Second year, Civil Engineering, from the capital. She sat near the aisle in the second row and glanced at her watch whenever the discussion drifted past eight. Every Tuesday she packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 17 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
 
 ### Preparation notes — 20 April 2026
 
@@ -34,11 +32,11 @@ Bruno grinned sideways at me, waiting to see if I caught it. I smiled and turned
 
 By 7:30 all twenty were seated. I wrote the date and Lucía's question on the board, underlined *my obligations*, and picked up a fresh piece of chalk.
 
-"Start with a bridge," I said. "The ribbon is cut once. Everybody turns up for opening day, takes a photograph, and goes home. Then somebody has to look after that bridge for decades — repainting, checking the joints, clearing the drains. Nobody opens it twice."
+"Start with a bridge," I said. "The ribbon is cut once. Everybody turns up for opening day, takes a photograph, and goes home. Then somebody has to look after that bridge for decades, repainting it, checking the joints, clearing the drains. Nobody opens it twice."
 
 In the second row, Lucía glanced at her watch and looked back at the board. She spoke quietly, without raising her hand very high.
 
-"I look after my mother," she said. "Before class it's tablets at seven, breakfast on the table, lunch in the fridge with a label on the box so she doesn't mix up the day. At eleven I call from the corridor between lectures to make sure she ate."
+"I look after my mother," she said. "Before class it's her tablets for seven, breakfast on the table, lunch in the fridge with a label on the box. At eleven I call from the corridor between lectures, to hear what sort of day it is."
 
 The room stayed quiet for a beat. In the front row, Camila turned round in her chair.
 
@@ -50,7 +48,7 @@ Lucía blinked once, as if the question had come in the wrong order.
 
 I nodded, grateful that she had placed the concrete case on the board for me, and stepped back to the chalk tray.
 
-"The easiest philosophical mistake here is to treat a family like a loan," I said [1]. "In fact, most contemporary philosophers reject the debt model. Jane English argues that calling it a debt uses the wrong word altogether — she compares grown children and parents to friends rather than creditors and debtors. Simon Keller maps out four rival accounts: debt, gratitude, friendship, and what he calls special goods [2]."
+"The easiest philosophical mistake here is to treat a family like a loan," I said [1]. "In fact, most contemporary philosophers reject the debt model. Jane English argues that calling it a debt uses the wrong word altogether. For her, grown children and their parents are more like friends. Simon Keller maps out four rival accounts: debt, gratitude, friendship, and what he calls special goods [2]."
 
 I picked up my copy of Aristotle and opened the marker I had placed at Book VIII.
 
@@ -60,13 +58,13 @@ Across the aisle, Lucía did not write the line down.
 
 "So it doesn't finish," she said quietly.
 
-I took it for a sharp philosophical point and nodded, rather pleased. "That is exactly the problem with a debt you never signed," I said. "Seneca offers the classic Stoic answer in *On Benefits* [4]. He grants that a father gives his son life, yet argues there is something better than life — so a father can be outdone, and the balance does not stay permanently tilted."
+I took it for a sharp philosophical point. "That is exactly the problem with a debt you never signed," I said. "Seneca offers the classic Stoic answer in *On Benefits* [4]. He grants that a father gives his son life, yet argues there is something better than life. So a father can be outdone, and the balance does not stay tilted for ever."
 
 I turned back to the board and wrote *Confucian filial duty* beneath Seneca's name.
 
 "And if you leave the Mediterranean tradition and look at early Chinese ethics," I added, "filial duty shifts the frame away from individual contracts towards strict obedience and respect for parents [5]."
 
-From the middle row, Samuel leaned forward, tapping his pen once against his palm. His voice was fast and clipped, completely matter-of-fact.
+From the middle row, Samuel leaned forward. His voice was fast and matter-of-fact.
 
 "And if they don't meet theirs?" he asked.
 
@@ -78,25 +76,25 @@ I paused with the chalk raised. Nobody in the room moved for a second.
 
 I wrote Samuel's line beside Lucía's on the board, without erasing either one.
 
-"That depends on what kind of bond we are talking about," I said [6]. "Even inside the Confucian tradition, Mencius allows a child to murmur when a parent's fault is great. For a promise, Hobbes argues that a known fault does not cancel a covenant already made — though you never signed a covenant to be born. On a friendship view, the whole word *owe* drops away. I do not have a general answer to put under your line, Samuel, so we are leaving it on the board."
+"That depends on what kind of bond we are talking about," I said [6]. "Even inside the Confucian tradition, Mencius allows a child to murmur when a parent's fault is great. For a promise, Hobbes argues that a known fault does not cancel a covenant already made. But you never signed a covenant to be born. On a friendship view, the whole word *owe* drops away. I do not have a general answer to put under your line, Samuel, so we are leaving it on the board."
 
 Samuel shrugged once and sat back.
 
-In the second row, Valentina tapped her pen against her open notebook and looked round the room.
+In the second row, Valentina looked round the room.
 
 "We're skipping the obvious question," she said. "In most families, why is the one doing the maintenance usually the daughter?" [7]
 
-"That brings us directly to care ethics," I said, turning back to the board [8]. "Virginia Held and Eva Feder Kittay start from the fact that nobody stays independent for their whole life — somebody always has to do the care work, and somebody has to care for the carer. Kittay has argued that all caregiving should be paid, no free caregiving, though she calls that a utopian idea at this point."
+"That brings us directly to care ethics," I said, turning back to the board [8]. "Virginia Held and Eva Feder Kittay start from the fact that nobody stays independent for their whole life. Somebody always has to do the care work, and somebody has to care for the carer. Kittay has argued that all caregiving should be paid, no free caregiving, though she calls that a utopian idea at this point."
 
 Lucía glanced at her watch again. It was 8:21.
 
 "That's fine, professor," she said softly. "Somebody still has to label the box before seven."
 
-Nobody laughed. Outside, a bus shifted gears along the avenue.
+Nobody laughed.
 
 At 8:25 I set the chalk down and said, as I had started saying that week, "We'll stop the main session here. The next fifteen minutes are for anyone who can stay."
 
-Zips began to close along the Calculus rows. Lucía folded her sheet neatly back into quarters, slid it into her bag, and stepped into the corridor, turning the opposite way from the stairs to Calculus I. At 8:40 twelve students were still in their seats. Beside the date in my notebook, I wrote a small `12`, rather pleased with the morning.
+Lucía folded her sheet neatly back into quarters, slid it into her bag, and stepped into the corridor, turning the opposite way from the stairs to Calculus I. At 8:40 twelve students were still in their seats. Beside the date in my notebook, I wrote a small `12`, rather pleased with the morning.
 
 ### What was left pending
 
@@ -106,7 +104,7 @@ Before wiping the board, I copied the three lines left standing:
 - *Where the limit of family obligation falls* — **open**.
 - *What you owe someone who does not meet their part* — **open** (Samuel's line, left on the board).
 
-Next Tuesday, 28 April, belonged to Joaquín and Elena, with the second Calculus I test three days away.
+Joaquín and Elena were next, on 28 April, three days before the second Calculus I test.
 
 ---
 

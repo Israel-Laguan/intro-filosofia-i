@@ -35,3 +35,4 @@
 | [back-02-corrections.md](back-02-corrections.md) | Back Matter I-2 — *Corrections* |
 | [back-03-open-questions.md](back-03-open-questions.md) | Back Matter I-3 — *Open Questions* |
 | [back-04-final-evaluation.md](back-04-final-evaluation.md) | Back Matter I-4 — *Final Evaluation* |
+| [back-05-finding-help.md](back-05-finding-help.md) | Back Matter I-5 — *Finding Help* |

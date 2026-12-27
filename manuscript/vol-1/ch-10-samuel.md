@@ -5,9 +5,9 @@
 
 Samuel's sheet was torn unevenly along the left edge, as though he had pulled it from a spiral notebook on a moving bus. Across the top, in fast, slanted printing, he had written: *Who has the authority to decide who I am?*
 
-By early April I had him filed in a neat folder. First year, Industrial Engineering, from the suburbs. He arrived at 7:15 with his phone still in his hand, talked in prices and deadlines, and made quick jokes whenever a subject drifted close to anything personal. In class he sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. In February the machine had written his first assignment on the bus and stopped halfway; so had the page, and I had given it half marks. Since mid-March he and Mariana had been noticeably tense with each other, which I filed under *religion*.
+First year, Industrial Engineering, from the suburbs. He arrived at 7:15 with his phone still in his hand, talked in prices and deadlines, and made quick jokes whenever a subject drifted close to anything personal. In class he sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. In February the machine had written his first assignment on the bus and stopped halfway; so had the page, and I had given it half marks. Since mid-March he and Mariana had been noticeably tense with each other, which I filed under *religion*.
 
-Holy Week had given us a Tuesday off between Felipe's session on 24 March and this one. On Monday evening I unfolded Samuel's sheet and laid it beside my notebook.
+Holy Week had given us a Tuesday off between Felipe's session on 24 March and this one. I spent most of Monday evening on Samuel's sheet. I wanted to be careful, and I was rather proud of how careful I was being.
 
 ### Preparation notes — 6 April 2026
 
@@ -20,8 +20,6 @@ Holy Week had given us a Tuesday off between Felipe's session on 24 March and th
 > 3. **Appiah (2005).** Collective identities as *scripts* that shape how people live.
 > 4. **Hacking.** "Making up people" and the *looping effect* — how labels change the people they describe.
 > 5. **Searle.** Documents indicate a status; they are not the status itself.
->
-> Keep an eye on the clock. Eight forty-five Calculus still locks its door.
 
 ### Tuesday, 7 April
 
@@ -47,13 +45,13 @@ Before I could add a second sentence, Samuel raised one hand slightly from the m
 
 He said it plainly, in one breath, and went straight back to his pen.
 
-I set my chalk down for a moment. The careful opening I had written the night before — the gentle invitation, the room I had set aside for him to tell his story — felt embarrassing in my hands.
+I set my chalk down for a moment. I thought of the careful opening I had written the night before, with its gentle invitation and the time I had set aside for him to tell his story. It embarrassed me.
 
 "Let's take the signature," I said. "Suppose an engineer signs off a structure. Authority to declare something is not the same as knowing every calculation yourself."
 
 "Except a signature also claims you're competent to check it," Samuel said at once [2]. "If a bridge cracks, somebody else can inspect it. Identity needs no licence."
 
-"That's the hinge," I said. "And it shows where I started on the wrong foot. In Talia Mae Bettcher's account, first-person authority isn't really about who knows best. Framing it as a knowledge claim leaves the speaker with the burden of proving who they say they are [3]. She grounds it in an ethical demand — what others owe you when you say who you are."
+"That's the hinge," I said. "And it shows where I started on the wrong foot. In Talia Mae Bettcher's account, first-person authority isn't really about who knows best. Framing it as a knowledge claim leaves the speaker with the burden of proving who they say they are [3]. She grounds it in an ethical demand: what others owe you when you say who you are."
 
 I paused and made a quick note in my margin to check whether philosophers agree on that. Whether the ethical demand alone is enough is still disputed, even among its defenders [4].
 
@@ -67,7 +65,7 @@ Samuel glanced across at him. "Money's made up too. Try not paying."
 
 A couple of students laughed.
 
-"Even critics of self-identification agree with that much," I said [9]. "Being social doesn't make a fact unreal. The argument is over which categories work that way, and how far self-identification goes — with replies arguing that assigned categories form social kinds of their own [10]."
+"Even critics of self-identification agree with that much," I said [9]. "Being social doesn't make a fact unreal. The argument is over which categories work that way, and how far self-identification goes. Some reply that the category you were assigned at birth is a social kind too, with powers of its own [10]."
 
 In the first row, Mariana waited until the laugh died down. She spoke slowly, in full sentences, looking straight at the board.
 
@@ -79,7 +77,7 @@ Samuel shifted slightly in his chair, visibly easier now that the question was a
 
 Mariana nodded once, unhurried, and kept her point. "Somebody still had to teach the child to speak."
 
-Nobody answered that right away. At 8:25 zips began to close along the rows as the Civil first-years watched the clock for Calculus.
+Nobody answered that right away, and then it was 8:25 and half the room had to run.
 
 ### What was left pending
 
@@ -91,7 +89,7 @@ When the room cleared at 8:40, I drew a line beneath Samuel's question and wrote
 
 Beside the date in my notebook, I wrote `11`.
 
-Next Tuesday belonged to Ricardo, who had not spoken a word in two months. His sheet sat on top of the pile, asking whether there are truths that would hold even if nobody existed.
+The next sheet on the pile was Ricardo's. He had not spoken a word in two months.
 
 ---
 

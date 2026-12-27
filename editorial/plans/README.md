@@ -92,3 +92,4 @@ flowchart LR
 | 2026-12-27 | Drafting goes on to II-11, on the same terms | the author |
 | 2026-12-27 | Drafting goes on to II-12, on the same terms | the author |
 | 2026-12-27 | Drafting goes on to the front and back matter of Volume II, with a new last page, *Finding Help* (II-B6), on the same terms | the author |
+| 2026-12-27 | Volume I gets its own *Finding Help* (I-B5), named in the syllabus and in the Note on Camus in I-20, and a revision of the chapters: repeated openings and gestures, slips of continuity, Gabriel's longest sentences in class. No change to the story | the author |

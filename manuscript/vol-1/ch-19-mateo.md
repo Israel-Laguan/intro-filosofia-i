@@ -3,7 +3,7 @@
 
 ---
 
-Mateo's sheet had been at the bottom of my pile since February 3. Written in small, steady block letters across the top was: *What does it mean that a person has ceased to exist?* Underneath, in smaller writing, sat a single line: *My younger brother died in October.*
+Mateo's sheet had been at the bottom of my pile since 3 February. Written in small, steady block letters across the top was: *What does it mean that a person has ceased to exist?* Underneath, in smaller writing, sat a single line: *My younger brother died in October.*
 
 I had read it halfway through the first stack, slid it towards the bottom, and kept choosing easier questions for nearly four months. First year, Civil Engineering, from the suburbs, twenty-one. He sat near the window with a thick notebook whose first pages were in two different handwritings. He spoke rarely and literally, occasionally slipping into the present tense when he mentioned his brother and catching himself straight away. Once, in March, Diego had dropped a set of study notes on his desk without asking for anything, which was unlike Diego. And earlier in May I had heard there was a disagreement about a banner involving Valentina, though nobody told me what it said.
 
@@ -15,7 +15,7 @@ I unfolded the sheet on Monday evening and laid it beside my notebook.
 >
 > Plan on half a card:
 >
-> 1. **Epicurus** (*Letter to Menoeceus* §125). *"When we are, death is not come, and, when death is come, we are not."* Cleanest argument we have against fearing death. Note briefly that he warns against mourning too.
+> 1. **Epicurus** (*Letter to Menoeceus* §125). *“When we are, death is not come, and, when death is come, we are not.”* Cleanest argument we have against fearing death. Note briefly that he warns against mourning too.
 > 2. **Lucretius** (*De Rerum Natura* III). The mirror: the eternity after death is just like the eternity before birth.
 > 3. **Nagel and Yehezkel.** Give the other side fairly: death as deprivation and loss, and why the symmetry does not persuade everyone.
 > 4. **Cholbi.** Grief is about the lost relationship.
@@ -104,17 +104,17 @@ At 10:12 he was gone, and I picked up my folder for the meeting.
 
 ## Notes
 
-[1] ✓ Epicurus, *Letter to Menoeceus* §125, preserved in Diogenes Laertius, Book X (trans. R. D. Hicks): *"Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not"* [@epicurus_menoeceus].
+[1] ✓ Epicurus, *Letter to Menoeceus* §125, preserved in Diogenes Laertius, Book X (trans. R. D. Hicks): *“Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not”* [@epicurus_menoeceus].
 
-[2] ✗ My preparation note and classroom summary overstated Epicurus on mourning. Diogenes Laertius X.119 reports that *"The wise man will also feel grief"*, and Principal Doctrine 40 rules out lamenting a dead friend as somebody to be pitied rather than grieving itself [@epicurus_menoeceus]. Even Plutarch, a hostile witness, reports letters in which Epicurus defended weeping for dead friends [@plutarch_epicurus].
+[2] ✗ My preparation note and classroom summary overstated Epicurus on mourning. Diogenes Laertius X.119 reports that *“The wise man will also feel grief”*, and Principal Doctrine 40 rules out lamenting a dead friend as somebody to be pitied rather than grieving itself [@epicurus_menoeceus]. Even Plutarch, a hostile witness, reports letters in which Epicurus defended weeping for dead friends [@plutarch_epicurus].
 
 [3] ✓ Lucretius begins the section on death at *De Rerum Natura* III.830 and sets out the mirror argument at III.972–975; verse numbers follow the Perseus Latin text [@lucretius_drn_perseus], and the English sense follows W. E. Leonard's translation [@lucretius_drn_leonard]. Lucretius is also sharper against endless mourning at III.909–911 [@lucretius_drn_leonard].
 
-[4] ? Whether death is bad for the person who dies remains contested. Thomas Nagel sets out the deprivation view — that *"the loss of it is the greatest loss we can sustain"* — in the opening of "Death" (1970) [@nagel1970death]; only the opening paragraphs were opened.
+[4] ? Whether death is bad for the person who dies remains contested. Thomas Nagel sets out the deprivation view — that *“the loss of it is the greatest loss we can sustain”* — in the opening of "Death" (1970) [@nagel1970death]; only the opening paragraphs were opened.
 
 [5] ✓ Gal Yehezkel answers Lucretius's symmetry argument by contending that death, unlike birth, is not viewed as a necessary condition for life [@yehezkel2016symmetry]. Nagel's own reply on symmetry is reported and criticised by Steven Luper [@luper_death, sec. 5.2].
 
-[6] ~ Michael Cholbi argues that *"grief's object is the loss of our relationship with the deceased"* [@cholbi2021grief] (abstract only). Reviews of bereavement by homicide find no single fixed course or length for grief [@vandenderen2015homicide] (abstract only), and qualitative interviews note that brothers, sisters, and friends are often offered less support than parents [@wallacehanlon2026forgotten].
+[6] ~ Michael Cholbi argues that *“grief's object is the loss of our relationship with the deceased”* [@cholbi2021grief] (abstract only). Reviews of bereavement by homicide find no single fixed course or length for grief [@vandenderen2015homicide] (abstract only), and qualitative interviews note that brothers, sisters, and friends are often offered less support than parents [@wallacehanlon2026forgotten].
 
 [7] ✓ Public safety investigation reports such as the NTSB's do not work quite as Mateo expects: they establish a *probable cause* [@ntsb2008i35w, p. 152] and are not conducted to assign blame or legal liability [@cfr_49_831_4], though other official inquiries have attributed failures directly to named engineers [@quebec1908bridge]. When the failure carries away the evidence, a report can conclude that the primary cause will probably never be resolved [@teton1976report, p. ix].
 

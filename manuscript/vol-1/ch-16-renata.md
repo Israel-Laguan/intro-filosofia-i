@@ -5,13 +5,13 @@
 
 Renata's sheet had the cleanest lettering in the stack, every letter upright and evenly spaced between straight margins. Across the top, she had written: *Why are some works considered art and others not?*
 
-First year, Civil Engineering, from another province. She had mentioned in passing during March that she had wanted Fine Arts and her family had wanted a career, so she sat the entrance exam and passed it. On 17 February I had admired the handwriting on her first assignment even while marking it down as copied from Diego's page. She had not argued about the mark. By early May I had her filed quietly as an aspiring artist who wanted her work to count.
+First year, Civil Engineering, from another province. She had mentioned in passing during March that she had wanted Fine Arts and her family had wanted a career, so she sat the entrance exam and passed it. On 17 February I had admired the handwriting on her first assignment even while marking it down as copied from Diego's page. She had not argued about the mark. I took her for an aspiring artist who wanted her work to count.
 
 On Tuesday, 5 May, she shared the morning with Sara, taking the second half of the session after Sara's question on beauty.
 
 ### Preparation notes — 4 May 2026
 
-> Shared session with Sara, and the last week of the maths crunch. Eight forty-five Calculus still locks its door, so keep Renata's half tight.
+> Shared session with Sara, and the last week of the maths crunch. Keep Renata's half tight.
 >
 > Plan on half a card:
 >
@@ -26,13 +26,13 @@ At 8:10, after Sara's question had been set aside, Renata shifted in the middle 
 
 "His shoulders are tilted in mine," she said softly, glancing at the board. "That's why it looks wrong." She held both sheets up so the aisle could see. "I brought two. One is mine, and one is a copy. Which one is the work?"
 
-The two sheets went along the third row and back down the second. Students turned them towards the window light, compared the line of the jaw, and passed them on without saying much. When both reached my desk I laid them side by side, angled my shoulders to catch the overhead tube, and made my choice.
+The two sheets went along the third row and back down the second. Students turned them towards the window light, compared the line of the jaw, and passed them on without saying much. When both reached my desk I laid them side by side, tilted them towards the overhead tube, and made my choice.
 
 "The one on the left," I said. "Look at the shading under the chin. It hesitates less. It reads like a hand moving towards a decision, not following someone else's path."
 
 In the second row, Diego leaned back and looked from one sheet to the other. "Which one is worth more?"
 
-I turned to my preparation notes, relieved to have an answer ready. "In the sixteenth century, Giorgio Vasari wrote about Andrea del Sarto making a copy of a portrait by Raphael [1]. Nobody could tell them apart. When Giulio Romano — who had worked on the original himself — learned it was a copy, he said he valued it no less, and perhaps even more, for the sheer skill it took to imitate another painter so closely."
+I turned to my preparation notes, relieved to have an answer ready. "In the sixteenth century, Giorgio Vasari wrote about Andrea del Sarto making a copy of a portrait by Raphael [1]. Nobody could tell them apart. Giulio Romano had worked on the original himself, and even he was taken in. When he learned it was a copy, he said he valued it no less, and perhaps more, for the skill it took to imitate another painter so closely."
 
 Diego lifted one eyebrow. "So the copyist beat the painter."
 
@@ -52,23 +52,21 @@ Diego folded his arms. "So it's art when someone important pays for it."
 
 Diego shrugged. "Still sounds like a club."
 
-"The definition doesn't settle value, either," I said. "On value, two sides split sharply. Goodman argues that knowing one picture is a copy changes how you ought to look at it [6]. On the other side, Clive Bell insists that if you really had *“an absolutely exact copy, clearly it would be as moving as the original”* [7] — though he doubted anyone could make one. Alfred Lessing goes further on the eye: he denies that being a forgery changes a painting's aesthetic value, while still faulting it for lacking originality — and complains that judgements of art get tangled up with economic standards that have nothing to do with how a thing looks [8]."
+"The definition doesn't settle value, either," I said. "On value, two sides split sharply. Goodman argues that knowing one picture is a copy changes how you ought to look at it [6]. On the other side, Clive Bell insists that if you really had *“an absolutely exact copy, clearly it would be as moving as the original”* [7]. He doubted anyone could make one. Alfred Lessing goes further on the eye: he denies that being a forgery changes a painting's aesthetic value, though he still faults it for lacking originality. And he complains that we let the price get mixed up in how a thing looks [8]."
 
 Renata had her pencil resting across her knuckles, tapping the edge of her folder once. She did not look up when I glanced her way.
 
-"There is an older tradition that complicates the whole fight over copying," I said. "In sixth-century China, Xie He listed copying among the six laws of painting — and still ranked a brilliant copyist low, saying that transmitting without making is not what painting puts first [9]. Three centuries later, Zhang Yanyuan wrote that good tracings ought to be treasured, because they come close to the true work and remain as evidence of it [10]."
+"There is an older tradition that complicates the whole fight over copying," I said. "In sixth-century China, Xie He listed copying among the six laws of painting. He still ranked a brilliant copyist low, saying that transmitting without making is not what painting puts first [9]. Three centuries later, Zhang Yanyuan wrote that good tracings ought to be treasured, because they come close to the true work and remain as evidence of it [10]."
 
-Renata gathered both sketches from the front row, aligned their corners with two quick taps against her knee, and slid them into her folder.
+Renata came up and took both sketches from my desk, aligned their corners with two quick taps against her knee, and slid them into her folder.
 
 "So it's either a shortcut or evidence," she said quietly.
 
-At 8:25, zips began to close along the rows as the Civil first-years watched the clock for Calculus. Books vanished into bags, chairs scraped back, and the doorway filled with hurried footsteps heading across campus.
-
-As the last two students filed past, Renata paused beside my desk with her folder under one arm. She glanced briefly at the empty front row, then down at the corner of my notes where I had scribbled *left*.
+At 8:25 the Civil first-years ran for Calculus. As the last two of them went past, Renata paused beside my desk with her folder under one arm. She glanced briefly at the empty front row, then down at the corner of my notes where I had scribbled *left*.
 
 "It was the other one," she said softly. "The one on the left was the copy."
 
-She nodded once and went out after the others.
+She went out after the others.
 
 ### What was left pending
 
@@ -81,7 +79,7 @@ When the room cleared at 8:40, I stood for a moment looking at the two sketches 
 
 Beside the date in my notebook, I wrote `10` — the same morning as Sara's half.
 
-In the margin underneath, I noted one distinction I had left out of the hour: an honest copy that declares itself is not a forgery. In law as in ethics, the offence is the false name meant to mislead [11]. Next Tuesday belonged to Isabel.
+In the margin underneath, I noted one distinction I had left out of the hour: an honest copy that declares itself is not a forgery. In law as in ethics, the offence is the false name meant to mislead [11].
 
 ---
 

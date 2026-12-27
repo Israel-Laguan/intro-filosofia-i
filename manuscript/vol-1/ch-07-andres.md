@@ -5,13 +5,13 @@
 
 Andrés wrote his question in neat, sloping capitals across the top of a clean page: *Am I guilty of anything for being born into a rich family?* When he dropped it on my desk in February, he was already checking his keys. He drove in from the capital every Tuesday and still managed to arrive late.
 
-On 17 February he had turned in his first assignment with the machine's polite greeting still sitting above the opening paragraph. I had read it aloud to an empty kitchen that evening and laughed longer than I should have. By March I had him sorted into a drawer: second year, Civil Engineering, comfortable, quick with a counter-argument, slightly too pleased with his own manners.
+On 17 February he had turned in his first assignment with the machine's polite greeting still sitting above the opening paragraph. I had read it aloud to an empty kitchen that evening and laughed longer than I should have. Second year, Civil Engineering, comfortable, quick with a counter-argument, slightly too pleased with his own manners: I thought I knew the type.
 
 His half of the 10 March session followed straight after Valentina's. She had left the room restless, and he leaned back in the third row as if he had been waiting for the floor.
 
 ### Preparation notes — 9 March 2026
 
-> We already heard Rawls, Hayek, Nozick and Young on 3 March. No point rehearsing them all over again — keep them as short callbacks if the room needs them.
+> We already heard Rawls, Hayek, Nozick and Young on 3 March. No point rehearsing them all over again.
 >
 > What Andrés actually put on his sheet is narrower and sharper:
 >
@@ -27,9 +27,7 @@ His half of the 10 March session followed straight after Valentina's. She had le
 
 He folded his hands over his notebook and looked across the aisle at Valentina. "Let me put your point the way you actually want to make it. You think my starting line was further forward. Fine. That doesn't change the fact that we answered the same questions on the same morning."
 
-Valentina tapped her pen once against her checklist.
-
-"We're not talking about the morning," she said. "What did the year of preparation cost?"
+"We're not talking about the morning," Valentina said. "What did the year of preparation cost?"
 
 For a second the room went quiet. Andrés could have said he didn't know, or that his parents took care of it. Instead, he named the exact figure without dropping his voice. I wrote in my margin that he gave the number, not what it was.
 
@@ -39,13 +37,13 @@ For a second the room went quiet. Andrés could have said he didn't know, or tha
 
 I glanced around the room before adding the second half.
 
-"Michael Sandel pushes the point one step further — and this part hits all twenty of us, not just Andrés," I said [2]. "Even when a contest is clean, winners start assuming they built their own seat. The more convinced we are that we earned everything alone, the harder it gets to remember who helped us get there."
+"Michael Sandel pushes the point one step further, and this part hits everybody here, me included," I said [2]. "Even when a contest is clean, winners start assuming they built their own seat. The more convinced we are that we earned everything alone, the harder it gets to remember who helped us get there."
 
 In the second row, two notebooks stopped moving. Even Valentina looked down at her desk for a beat.
 
 "Fine," Andrés said smoothly. "Then leave the exam aside and talk about what I actually own, or what my family owns. Did anyone steal it?"
 
-"John Locke starts from the same instinct," I said, writing his name on the board [3]. "In the *Second Treatise*, labour gives you a right to property — *“at least where there is enough, and as good, left in common for others.”* That proviso is already a limit. You don't just ask whether someone worked; you ask what was left behind for everyone else."
+"John Locke starts from the same instinct," I said, writing his name on the board [3]. "In the *Second Treatise*, labour gives you a right to property, *“at least where there is enough, and as good, left in common for others.”* That proviso is already a limit. You don't just ask whether someone worked; you ask what was left behind for everyone else."
 
 I drew a rough span between two vertical lines on the board.
 
@@ -53,7 +51,7 @@ I drew a rough span between two vertical lines on the board.
 
 For the first time that morning, Andrés stopped leaning back.
 
-"Locke gives an answer I didn't expect when I checked it," I went on [4]. "In § 182 — he is writing about conquest in war, not business, so keep that in mind — he refuses to pass guilt from a father to his children. Guilt stays with the person who acted. Yet he leaves open that the father's goods may still have to repair the damage. Bernard Boxill and J. Angelo Corlett make a similar split for groups: you can owe compensation without being guilty [5]."
+"Locke gives an answer I didn't expect when I checked it," I went on [4]. "It's in section 182. He is writing about conquest in war, not business, so keep that in mind. He refuses to pass guilt from a father to his children. Guilt stays with the person who acted. Yet he leaves open that the father's goods may still have to repair the damage."
 
 "That is a very neat analogy, professor," Andrés said. His voice had gone suddenly, stiffly polite. "Though I think in practice, if the new owner maintains the structure and follows every inspection protocol, calling the earlier design his debt stretches the word *inherited* quite far."
 
@@ -63,11 +61,11 @@ Before I could answer, Nicolás raised his hand a couple of inches beside Bruno.
 
 "Sorry, probably stupid, but why is only his kind of luck up for discussion?" he asked, looking down at his sleeve. "Last Tuesday we said nobody picks their starting point. If he didn't pick his parents, nobody else picked their brains or their patience either."
 
-"John Rawls doesn't limit luck to money," I said, nodding back towards last week's notes [6]. "Natural talents and family background are both neither just nor unjust on their own; what matters is what institutions do with them. G. A. Cohen draws the same line between choice and luck across the board [7]."
+"John Rawls doesn't limit luck to money," I said, nodding back towards last week's notes [5]. "Natural talents and family background are both neither just nor unjust on their own; what matters is what institutions do with them."
 
-"And that leaves the question sitting right where we found it," I added. "If we drop inherited guilt, does undeserved advantage still create duties? Iris Marion Young says yes — not because the privileged are to blame, but because they are able to adapt and help change things [8]. Robert Nozick says no: holding onto a fixed pattern of shares means interfering with free choices [9]."
+"And that leaves the question sitting right where we found it," I added. "If we drop inherited guilt, does undeserved advantage still create duties? Iris Marion Young says yes. She doesn't blame the privileged. She says that they are the ones who can afford to change things [6]. Robert Nozick says no: holding on to a fixed pattern of shares means interfering with free choices [7]."
 
-At 8:25 the zips began to close along the Civil rows for Calculus I. Andrés picked up his keys and paused near the doorway to hold it open for Lucía, waiting near the front of the queue at the stairs. At 8:40 ten students were still in their seats. Beside the date in my notebook, I wrote a small `10`.
+At 8:25 the first-years ran for Calculus I. Andrés picked up his keys and paused near the doorway to hold it open for Lucía, waiting near the front of the queue at the stairs. At 8:40 ten students were still in their seats. Beside the date in my notebook, I wrote a small `10`.
 
 ### What was left pending
 
@@ -76,7 +74,7 @@ Under the bridge sketch I copied the two halves of Andrés's question:
 - *Whether guilt is inherited by birth* — **reformulated** (guilt is widely denied; repair is argued about).
 - *Whether undeserved advantage creates duties* — **open** (Young says yes; Nozick says no).
 
-In the stack for next Tuesday, 17 March, sat a short sheet written in tight, neat block capitals about forgiving. I slid it to the top of my folder and locked the room.
+In the stack for next Tuesday, 17 March, there was a short sheet about forgiving. I slid it to the top of my folder and locked the room.
 
 ---
 
@@ -90,12 +88,8 @@ In the stack for next Tuesday, 17 March, sat a short sheet written in tight, nea
 
 [4] ✓ John Locke, *Second Treatise of Government* (1689), ch. XVI, § 182 [@locke1689second]. Locke is writing about conquest in war, not commercial inheritance; he separates guilt from the children while allowing that the father's goods may repair damage.
 
-[5] ✓ Bernard Boxill and J. Angelo Corlett note that *“a group can be responsible for compensating a harm without that group being guilty”* [@boxill_reparations, sec. 5].
+[5] ✓ John Rawls (*A Theory of Justice*, rev. ed. 1999), *“The natural distribution is neither just nor unjust”*, quoted in Henry S. Richardson, “John Rawls” [@richardson_rawls].
 
-[6] ✓ John Rawls (*A Theory of Justice*, rev. ed. 1999), *“The natural distribution is neither just nor unjust”*, quoted in Henry S. Richardson, “John Rawls” [@richardson_rawls].
+[6] ? Iris Marion Young argues that those who benefit from structural injustice carry forward-looking responsibility *“not because they are to blame, but because they are able to adapt”* [@young2003responsibility]. How far such duties extend remains contested.
 
-[7] ✓ G. A. Cohen (*On the Currency of Egalitarian Justice, and Other Essays*, 2011), *“the fundamental distinction for an egalitarian is between choice and luck”*, quoted in Kasper Lippert-Rasmussen, “Justice and Bad Luck” [@lippert_rasmussen_luck, sec. 2].
-
-[8] ? Iris Marion Young argues that those who benefit from structural injustice carry forward-looking responsibility *“not because they are to blame, but because they are able to adapt”* [@young2003responsibility]. How far such duties extend remains contested.
-
-[9] ✓ Robert Nozick (*Anarchy, State, and Utopia*, 1974), *“the right to choose what to do with what one has”*, quoted in Eric Mack, “Robert Nozick's Political Philosophy” [@mack_nozick, sec. 4.2].
+[7] ✓ Robert Nozick (*Anarchy, State, and Utopia*, 1974), *“the right to choose what to do with what one has”*, quoted in Eric Mack, “Robert Nozick's Political Philosophy” [@mack_nozick, sec. 4.2].

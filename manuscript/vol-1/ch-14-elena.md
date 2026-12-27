@@ -5,7 +5,7 @@
 
 Elena's sheet was folded once across the middle, in clean handwriting with generous margins: *Why should a human life be worth more than another kind of life?* The words *should be worth* were underlined with a single straight stroke.
 
-I remembered her from 3 February as the last person still in her seat at 8:31, hunched over her page and finishing a sentence while the rest of the room had already gone down the stairs. I had taken her for an ally. First year, Environmental Engineering, from another province. She sat in the fourth row, wore plain clothes, and did not eat meat. On 17 February she had turned in a brief, unadorned first assignment that received a middling mark—fair enough, I thought, for an honest first draft. By late April I had her filed neatly enough: sensitive to animal suffering, polite, probably hoping for a sympathetic lecture.
+I remembered her from 3 February as the last person still in her seat at 8:31, hunched over her page and finishing a sentence while the rest of the room had already gone down the stairs. I had taken her for an ally. First year, Environmental Engineering, from another province. She sat in the fourth row, wore plain clothes, and did not eat meat. On 17 February she had turned in a brief, unadorned first assignment that received a middling mark, which I thought fair for an honest first draft. By late April I was sure I knew what she had come for. She was polite, she minded about animals, and she was hoping for a sympathetic lecture.
 
 ### Preparation notes — 27 April 2026
 
@@ -13,12 +13,10 @@ I remembered her from 3 February as the last person still in her seat at 8:31, h
 >
 > Plan for Elena's half:
 >
-> 1. **Light opening.** Break the ice with the old joke about lettuce before we get heavy—a thin room needs a laugh.
+> 1. **Light opening.** Break the ice with the old joke about lettuce before we get heavy. A thin room needs a laugh.
 > 2. **Engineering hook.** An environmental impact report, where somebody has to write a monetary figure next to a wetland.
 > 3. **Core positions.** Bentham (*“can they suffer?”*), Singer (equal consideration versus equal treatment), Regan (equal inherent value).
 > 4. **The hard lines.** Kant's indirect duties, then Bernard Williams and Cora Diamond as the strongest opposing views without excusing cruelty.
->
-> Watch the clock for 8:45 Calculus.
 
 ### Tuesday, 28 April
 
@@ -34,9 +32,9 @@ I nodded, a little brisker than I meant to, and drew a rectangle on the board. "
 
 Esteban leaned forward in the back row. "You can measure drainage, water filtration, flood storage. You can't put a number on a view without making one up."
 
-"That's the problem recent valuation work runs into," I said. "Some values are *“incommensurable”*—they share no common unit with money, so writing a single number leaves them out [2]."
+"That's the problem recent valuation work runs into," I said. "Some values are *“incommensurable”*. They share no common unit with money, so writing a single number leaves them out [2]."
 
-"And the animals in the wetland?" Bruno asked, tapping his pencil. "Usually when a project goes through, somebody says they'll be relocated—or, you know, put to sleep."
+"And the animals in the wetland?" Bruno asked, tapping his pencil. "Usually when a project goes through, somebody says they'll be relocated. Or, you know, put to sleep."
 
 Elena looked across at him. "If we're talking about putting an animal down, let's just say that. It's clearer."
 
@@ -50,11 +48,11 @@ Esteban narrowed his eyes. "Source on the pain part? People argue about fish and
 
 "Wait," Esteban said. "If suffering counts the same, does a dog get to vote?"
 
-"No," I said. "Peter Singer drew that line in 1974: *“equal consideration for different beings may lead to different treatment and different rights”* [5]. Giving a dog's pain the same weight as yours does not mean treating you both identically. Tom Regan goes a step further with inherent value: he argues that *“all those who have inherent value have this value equally”*—it doesn't come in degrees [6]."
+"No," I said. "Peter Singer drew that line in 1974: *“equal consideration for different beings may lead to different treatment and different rights”* [5]. Giving a dog's pain the same weight as yours does not mean treating you both identically. Tom Regan goes a step further with inherent value: he argues that *“all those who have inherent value have this value equally”*. It doesn't come in degrees [6]."
 
 "And Kant?" Elena asked, her first question all morning.
 
-"Kant takes the opposite route," I said. "In the *Doctrine of Virtue*, he argues that humans have no duty *to* any being except humans. Cruelty to animals is still wrong—he even praises gratitude to an old horse or dog—but as an indirect duty *regarding* animals, owed to ourselves [7]."
+"Kant takes the opposite route," I said. "In the *Doctrine of Virtue*, he argues that humans have no duty *to* any being except humans. Cruelty to animals is still wrong, and he even praises gratitude to an old horse or dog. But the duty only *regards* the animals. We owe it to ourselves [7]."
 
 "Which leaves the strongest defence of our own side," I added, glancing at the clock. It was 8:16. "Bernard Williams argues that loyalty to humans is *“an ethical concept we already have”*, and Cora Diamond rejects the usual lists of traits entirely, calling them *“fundamental confusions”* about our relations with both people and animals [8] [9]. Neither of them excuses cruelty."
 

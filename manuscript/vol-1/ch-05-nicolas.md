@@ -5,13 +5,13 @@
 
 Across the top of Nicolás's sheet, in small, careful handwriting, was a single sentence: *Why should I accept that some people get better chances from birth?* When he dropped it on my desk back in February, he had hovered for a second and added under his breath, "And I don't mean money. Although that too."
 
-By the start of March I had him placed neatly enough. First year, Civil Engineering, from the suburbs. Two buses every morning, and late whenever it rained. He kept his head down, apologised before saying something sharp, and watched the door with a slight resentment I took for shyness. On 17 February he had turned in one of three identical first pages alongside Diego and Renata. I assumed Diego had written it and the other two had copied, and I left it at that.
+First year, Civil Engineering, from the suburbs: two buses every morning, and late whenever it rained. He kept his head down, apologised before saying something sharp, and watched the door with a slight resentment I took for shyness. On 17 February he had turned in one of three identical first pages alongside Diego and Renata. I assumed Diego had written it and the other two had copied, and I left it at that.
 
 At least I knew why the room emptied at 8:25 now. The previous Tuesday someone had finally told me about the locked door at Calculus I, which made preparing for fifty-five minutes feel less like a personal insult.
 
 ### Preparation notes — 2 March 2026
 
-> I started Sunday by drafting two full pages on why nobody owes anyone else affection. I even copied out Elizabeth Anderson's parody letter against luck egalitarianism — the one that shows how insulting it is to pity people for plain bad luck.
+> I started Sunday by drafting two full pages on why nobody owes anyone else affection. I even copied out Elizabeth Anderson's parody letter against luck egalitarianism, the one that shows how insulting it is to pity people for plain bad luck.
 >
 > Then I reread Nicolás's sheet. He never claimed anybody owed him affection. He asked a cleaner, harder question about luck and fairness, and I was answering a guess I had invented. I deleted both pages and kept the simpler plan:
 >
@@ -37,7 +37,7 @@ For a few seconds nobody answered. Then Nicolás raised his hand half an inch.
 
 He dropped his hand and looked straight back at his notebook.
 
-"That is almost the exact line John Rawls draws," I said [1]. "Rawls grants that the natural distribution of talents and starting points is neither just nor unjust. What is just or unjust is what institutions do with those facts. He also doesn't argue that everybody has to end up with the exact same share — inequalities can be justified when they work to the greatest benefit of the worst off [2]."
+"That is almost the exact line John Rawls draws," I said [1]. "Rawls grants that the natural distribution of talents and starting points is neither just nor unjust. What is just or unjust is what institutions do with those facts. And he doesn't want everybody to end up with the same share. An inequality can be justified, he says, if it does the most it can for whoever is worst off [2]."
 
 In the third row, Andrés leaned forward with his pen uncapped. He spoke slowly, without notes.
 
@@ -51,13 +51,13 @@ The room turned slightly towards him. Andrés did not look defensive.
 
 I paused and glanced across the rows.
 
-"A group of philosophers called luck egalitarians try to rescue the idea by sorting everything into two boxes: choice and luck. G. A. Cohen treats that distinction as the fundamental one for an egalitarian [5]. But critics push back on that too. Elizabeth Anderson points out that if a theory treats people with bad luck as objects of pity — compensating them as if the state had to apologise for nature — it stops treating them as equals [6]."
+"A group of philosophers called luck egalitarians try to rescue the idea by sorting everything into two boxes: choice and luck. G. A. Cohen treats that distinction as the fundamental one for an egalitarian [5]. But critics push back on that too. Elizabeth Anderson asks you to imagine the letter that comes with the money: *we're sorry you were born like this*. Whoever gets that letter isn't being treated as an equal [6]."
 
 Near the aisle, Valentina spoke up briskly, tapping her ruler once against the desk.
 
 "Institutions didn't fall out of the sky," she said. "We didn't wake up one morning and find neutral rules lying on the ground. Somebody wrote the rules for who gets funded and who queues."
 
-"And that is where philosophers separate guilt from repair," I said [7]. "Iris Marion Young argues that people who benefit from structural injustice carry forward-looking responsibility not because they are to blame, but because they are able to adapt and help change it. Even in debates over reparations, Bernard Boxill and J. Angelo Corlett note that a group can be responsible for compensating a harm without being guilty of causing it [8]."
+"And that is where philosophers separate guilt from repair," I said [7]. "Iris Marion Young argues that people who benefit from structural injustice carry forward-looking responsibility not because they are to blame, but because they are able to adapt and help change it. And in the argument about reparations you'll find people who say that a group can owe compensation for a harm without being guilty of it [8]."
 
 We spent the next ten minutes sorting the two pairs on the board: *misfortune* against *injustice*, and *guilt* against *repair*. While the room weighed what nobody did against what someone did, Mateo lifted one hand slightly in the fourth row. His mouth opened as if he were about to say something. Then he stopped, lowered his hand, and looked down at his desk.
 

@@ -5,13 +5,11 @@
 
 Felipe's sheet was folded into quarters, soft at the creases from a coat pocket, and written in small pencil letters that sloped slightly uphill. Across the top, beneath the date, he had asked: *How guilty can someone be if they cannot control their impulses?*
 
-By late March I had him filed neatly in my head. First year, Mechanical Engineering, furthest suburb, three buses before seven. He came in near the back, rested one cheek against his knuckles while I talked, and answered questions with "I don't know." In late February, when the first batch of essays came in, a detector flagged his page. One paragraph in the middle was too clean, too exact, for the half-asleep boy in the last row. I stopped him in the corridor afterwards and asked whether he had written it.
+First year, Mechanical Engineering, furthest suburb, three buses before seven. He came in near the back, rested one cheek against his knuckles while I talked, and answered questions with "I don't know." In late February, when the first batch of essays came in, a detector flagged his page. One paragraph in the middle was too clean, too exact, for the half-asleep boy in the last row. I stopped him in the corridor afterwards and asked whether he had written it.
 
 "I don't know," he said.
 
 I gave him the lowest pass and told myself I had been kind. He had not argued.
-
-I unfolded his sheet on Monday evening and laid it beside my notebook.
 
 ### Preparation notes — 23 March 2026
 
@@ -23,8 +21,6 @@ I unfolded his sheet on Monday evening and laid it beside my notebook.
 > 2. **Aristotle** (*Nicomachean Ethics* III.1 and III.5). Acts under threat are "mixed" — use a lively mugger example (*your money or your life*) to separate external force from internal impulse. Then the drunk man: Aristotle proposes the double penalty for offences committed in drunkenness, because the man was free not to drink at the start. Mention the hard line too: once a man has lost all self-control, he can no longer be otherwise.
 > 3. **Frankfurt and Strawson.** Frankfurt's unwilling addict — wanting one thing and wanting not to want it. Briefly cite Strawson on reactive attitudes and why nobody is ultimately responsible because nobody made themselves.
 > 4. **Pickard.** Responsibility without blame: holding someone accountable without turning resentment into the whole point.
->
-> Keep an eye on the clock. Eight forty-five Calculus still locks its door.
 
 ### Tuesday, 24 March
 
@@ -42,7 +38,7 @@ I chalked it up to early-morning indifference, wrote the date on the board, and 
 
 From the back row, Esteban shook his head. "No. Crack propagation. Once it hits the critical length, the normal load finishes it."
 
-"Exactly [1]," I said. "Now keep the limit in view. Metal does not heal, choose, or apologise. People sometimes do. Still, Felipe's question lives right on that edge: if a person breaks under an impulse, what do we call the last act?"
+"Exactly," I said [1]. "Now keep the limit in view. Metal does not heal, choose, or apologise. People sometimes do. Still, Felipe's question lives right on that edge: if a person breaks under an impulse, what do we call the last act?"
 
 I turned briefly towards the corner of the back row. Felipe sat with his elbows on the desk, eyes steady on the chalk line.
 
@@ -54,7 +50,7 @@ A few students smiled. Near the window, Mateo did not move. His hands stayed fla
 
 I wiped the chalk dust from my palms and drew a straight line down the board.
 
-"Internal impulse is trickier," I said. "Aristotle's textbook example is the drunk man. He says the man acts *in* ignorance, not *because of* ignorance, and he proposes doubling the penalty for offences committed while drunk — because the man could have stopped himself from getting drunk in the first place [3]. Then Aristotle goes even harder [4]: once a man has lost all self-control, he can no longer be otherwise."
+"Internal impulse is trickier," I said. "Aristotle's textbook example is the drunk man. He says the man acts *in* ignorance, not *because of* ignorance, and he proposes doubling the penalty for offences committed while drunk. After all, the man could have stopped himself from getting drunk in the first place [3]. Then Aristotle goes even harder [4]: once a man has lost all self-control, he can no longer be otherwise."
 
 Felipe did not blink. For perhaps five seconds nobody moved. When he spoke, his voice was quiet and flat, as though the sentence had been waiting in his coat pocket beside the folded sheet.
 
@@ -64,7 +60,7 @@ The past tense sat in the room. I lowered the chalk slightly. I assumed the wors
 
 "I'm sorry, Felipe," I said. "When someone says *cannot*, it's hard to tell what sits inside the word."
 
-Two seats along from Felipe, Esteban tapped his pen once against his desk. "Wait," he said. "Couldn't, or didn't? Those aren't the same thing. If you put a choice in front of someone and change the cost, people adjust. Even when it's bad. And before anybody asks, there's a paper. I read this one."
+"Wait," said Esteban, two seats along from Felipe. "Couldn't, or didn't? Those aren't the same thing. If you put a choice in front of someone and change the cost, people adjust. Even when it's bad. And before anybody asks, there's a paper. I read this one."
 
 "I don't know," Felipe said.
 
@@ -78,7 +74,7 @@ This time it did not sound like a shield. It sounded plain, and tired.
 
 I stepped back from the board to tie the loose ends together before 8:25.
 
-"Harry Frankfurt talks about the unwilling addict [6]," I said. "Someone who wants to use, yet also wants *not* to want to use. He acts against his own deeper wish. And Strawson argues that if we take a purely detached view of people — treating them as cases to be managed — we lose resentment and forgiveness, while also pointing out that nobody is ultimately responsible because nobody made themselves [7]."
+"Harry Frankfurt talks about the unwilling addict [6]," I said. "Someone who wants to use, yet also wants *not* to want to use. He acts against his own deeper wish. Then there's Strawson. He says that if we look at people from outside, as cases to be managed, we lose resentment, and we lose forgiveness along with it. He also points out that nobody is ultimately responsible, because nobody made themselves [7]."
 
 I added a third name at the bottom of the board, slightly too low.
 
@@ -87,8 +83,6 @@ I added a third name at the bottom of the board, slightly too low.
 Near the back, Daniela looked up from her open diary. Her session on forgiveness was exactly a week old, and her voice came out clipped and dry.
 
 "Understanding him doesn't oblige you to be fine," she said.
-
-The room stilled for a moment. Outside, a bus shifted gears below the window.
 
 "No," I said. "It doesn't."
 
@@ -101,7 +95,7 @@ On the board, I bracketed the two lines that had survived the hour:
 - *Control comes in degrees, and so does responsibility* — **partly resolved**.
 - *How to measure either* — **open**.
 
-At 8:40 I capped my marker, wrote a small `9` beside the date in the corner of my notebook, and glanced down at the sheet on top of the pile for April: Samuel's, asking who gets to decide who he is.
+At 8:40 I put the chalk down, wrote a small `9` beside the date in the corner of my notebook, and glanced down at the sheet on top of the pile for April: Samuel's, asking who gets to decide who he is.
 
 ---
 
@@ -111,7 +105,7 @@ At 8:40 I capped my marker, wrote a small `9` beside the date in the corner of m
 
 [2] ✓ Aristotle treats actions performed under threat as “mixed” — closer to voluntary than involuntary — in *Nicomachean Ethics* III.1 (Bekker 1110a; Chase's chapter I) [@aristotle_ne_chase].
 
-[3] ✗ My March 24 note overstated Aristotle's role. He does not propose the double penalty himself: in *Nicomachean Ethics* III.5 (Bekker 1113b30–33; Chase's chapter VII), he reports it as an existing practice of lawgivers, and in *Politics* II.12 (Bekker 1274b), he attributes that law to Pittacus, justified by the common benefit [@aristotle_ne_chase; @aristotle_politics_ellis]. In III.1 (Bekker 1110b24–27; Chase's chapter II), he distinguishes acting *in* ignorance from acting *because of* ignorance [@aristotle_ne_chase].
+[3] ✗ I overstated Aristotle's role, in my notes and then in class. He does not propose the double penalty himself: in *Nicomachean Ethics* III.5 (Bekker 1113b30–33; Chase's chapter VII), he reports it as an existing practice of lawgivers, and in *Politics* II.12 (Bekker 1274b), he attributes that law to Pittacus, justified by the common benefit [@aristotle_ne_chase; @aristotle_politics_ellis]. In III.1 (Bekker 1110b24–27; Chase's chapter II), he distinguishes acting *in* ignorance from acting *because of* ignorance [@aristotle_ne_chase].
 
 [4] ✓ Aristotle writes that someone who has lost all self-control can no longer be otherwise (*Nicomachean Ethics* III.5, Bekker 1114a19–21; Chase's chapter VII), though later, in VII.8 (Bekker 1150b), he treats weakness of will (*akrasia*) as accompanied by remorse and curable, unlike settled vice [@aristotle_ne_chase].
 

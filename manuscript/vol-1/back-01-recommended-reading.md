@@ -26,7 +26,7 @@ My reading list used to have forty titles. In fifteen years I have met two peopl
 - **Seneca, *On Benefits*, Book III.** Can a son give his father more than he received? Written for people who owe somebody something [11].
 - ***forall x*, any chapter.** A free textbook of logic with exercises. This one is for those who prefer to be told whether they are right [12].
 
-I have left out some famous titles that you might expect after the last two chapters. If those questions are weighing on you, talk to a person before you try a book.
+I have left out some famous titles that you might expect after the last two chapters. If those questions are weighing on you, talk to a person before you try a book. The last page of this one, *Finding Help*, may be of use.
 
 ---
 

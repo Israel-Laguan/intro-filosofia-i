@@ -42,6 +42,8 @@ By the end of the first semester we will have tried to answer the following.
 
 You can read them in any order. They were lived in this one.
 
+The last two are about death. If things are bad at the moment, there is a page at the end of the book called *Finding Help*, and you can turn to it now.
+
 ### How to read the marks
 
 At the end of most chapters I say where each part of the question stands. I use seven labels, and they are mine: *demonstrated under stated assumptions*, *well established*, *refuted*, *partly resolved*, *reformulated*, *transferred to another discipline* and *open*. Somebody else would draw the lines in other places.

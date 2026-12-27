@@ -7,7 +7,7 @@ Mariana's sheet was folded cleanly in half, with the corners matched. Inside, in
 
 By mid-February I had her placed in a tidy drawer. First year, Civil Engineering, from a small town in another province. On the first day she had mentioned that her parents would only let her move to the capital if she lived in a student residence run by nuns. She walked to class, arrived before seven, and listened without fidgeting. I assumed she was a sheltered religious girl who needed a gentle push toward thinking for herself.
 
-Last Tuesday had been Diego's session, which ended with our first one-page assignment due tomorrow: *If something benefited you and nobody would ever find out, would you do it? Why?* On Monday evening I set Mariana's sheet beside my notebook and drafted my notes.
+Last Tuesday had been Diego's session, which ended with our first one-page assignment due tomorrow: *If something benefited you and nobody would ever find out, would you do it? Why?* On Monday evening I drafted my notes for Mariana.
 
 ### Preparation notes — 16 February 2026
 
@@ -25,7 +25,7 @@ Last Tuesday had been Diego's session, which ended with our first one-page assig
 
 ### Tuesday, 17 February
 
-At 6:58 Mariana was already in the front row with her notebook open. When I set my chalk tray down, she mentioned in passing that Sister Inés at her residence had checked her Physics notes the night before, and that the nuns were good company at supper. She spoke of them the way another student might speak of flatmates. I smiled and filed it under *upbringing*.
+At 6:58 Mariana was already in the front row with her notebook open. While I was unpacking my chalk she mentioned in passing that Sister Inés at her residence had checked her Physics notes the night before, and that the nuns were good company at supper. She spoke of them the way another student might speak of flatmates. I smiled and filed it under *upbringing*.
 
 By 7:15 the suburban buses had arrived and students were dropping their first one-page assignments onto my desk on the way to their seats. Tomás placed a sheet written entirely in blue ink beside the pile. Mariana laid hers neatly on top; across the top margin, in small capitals, she had written: *The machine corrected my spelling.* She was the only one who had written anything like that.
 
@@ -67,7 +67,7 @@ The room went quieter than it had been all morning.
 
 "That is where the argument stays open," I said. "Roger White separates learning about a cause from reassessing your grounds or facing disagreement [6]. Adam Elga argues that it depends on whether the irrelevant cause put you at risk of going wrong [7]. And when equally smart, informed people disagree, philosophers do not agree on whether you should lower your confidence or stand firm [8]."
 
-At 8:25 zips began to close along the rows. I rushed the final distinction onto the board while students stood up around me, dropping nothing else on my desk. Four stayed in their seats until 8:40.
+At 8:25 zips began to close along the rows. I rushed the final distinction onto the board while students stood up around me. Four stayed in their seats until 8:40.
 
 ### That evening
 
@@ -75,7 +75,7 @@ At home I cleared the kitchen table and read the twenty assignments.
 
 Eight of them sounded as though the same committee had written them: balanced openings about human nature, three neat paragraphs, a hopeful last line. Esteban's cited a psychology study I had never heard of. I spent forty minutes searching for it online and found nothing.
 
-Three pages — Diego's, Nicolás's, and Renata's — were nearly identical, with only the adjectives changed. I put a tick beside Diego's name and wrote a note to ask the other two why they had copied him.
+Three pages were nearly identical, with only the adjectives changed: Diego's, Nicolás's and Renata's. I put a tick beside Diego's name and wrote a note to ask the other two why they had copied him.
 
 Mateo had handed in three lines saying he would do it for one day back. I wrote *too brief* in the margin. Isabel wrote a single sentence: *I did, in January, and everyone found out.* I took it for a figure of speech and moved on.
 
@@ -91,7 +91,7 @@ When I closed my folder on Mariana's sheet, I wrote down where her question stoo
 
 Beside the date in my notebook, I wrote `4`.
 
-Next Tuesday belonged to Esteban and Tomás, who wanted to know whom we can trust. I tucked the six unnamed pages inside their folder.
+Esteban and Tomás were next, and they both wanted to know whom we can trust. I tucked the six unnamed pages into their folder.
 
 ---
 

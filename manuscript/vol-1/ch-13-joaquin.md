@@ -5,7 +5,7 @@
 
 Joaquín's sheet arrived folded into a narrow strip, written in quick, looping ink that slanted towards the right margin: *How do I know that other people are conscious?*
 
-First year, Systems Engineering, from the capital. He lived twenty minutes from campus and was still the last person through the door on most Tuesdays. He loved talking about artificial intelligence and treated every class like a game worth testing. On 24 February, when I projected six anonymous first pages written by the machine to show the class how hard it was to tell them apart, Joaquín had raised his hand halfway through and asked whether the machine had also written the instructions. I laughed and told him it had only tidied them up. He smiled, satisfied, and wrote something in the corner of his page.
+First year, Systems Engineering, from the capital. He lived twenty minutes from campus and was still the last person through the door on most Tuesdays. He loved talking about artificial intelligence and treated every class like a game worth testing. On 24 February, when I projected six unnamed paragraphs and asked which of them a person had written, Joaquín had raised his hand and asked who had written the instructions. I had to admit that the machine had tidied them up. He smiled, satisfied, and wrote something in the corner of his page.
 
 On Tuesday, 28 April, he shared the morning with Elena. I flattened his sheet on Monday evening beside a thick stack of notes I already knew I would have to trim.
 
@@ -21,7 +21,7 @@ On Tuesday, 28 April, he shared the morning with Elena. I flattened his sheet on
 > 4. **Searle (1980).** The Chinese Room as proof that machines cannot think.
 > 5. **Wittgenstein, Nagel, Chalmers, and Frankish.** The beetle in the box, the bat, the hard problem, and the strongest opposing view: illusionism.
 >
-> Keep it moving so Elena gets her half. Watch the clock for 8:45 Calculus.
+> Keep it moving so Elena gets her half.
 
 ### Tuesday, 28 April
 
@@ -29,7 +29,7 @@ At 7:15 only half the chairs were occupied. The Calculus I test was three days a
 
 Joaquín slipped in last at 7:29, grinning and holding a thermos under one arm, took his usual seat in the fourth row, and glanced round the room to see who had noticed him. I wrote the date and his question on the left half of the board, leaving space on the right for Elena.
 
-"Let's start with a sensor," I said. "Suppose an engineer builds a device that reports pain-like signals — voltage spikes, temperature changes, damage alerts. At what point does a reading stop being a reading and start being a feeling?"
+"Let's start with a sensor," I said. "Suppose an engineer builds a device that reports pain-like signals: voltage spikes, temperature changes, damage alerts. At what point does a reading stop being a reading and start being a feeling?"
 
 Joaquín tilted his chair back. "Technically, professor, that's the wrong first question," he said. "What was it calibrated against — and where did the word *pain* come from?"
 
@@ -39,13 +39,13 @@ I paused with the chalk still raised. "Go on."
 
 He looked up at the row ahead of him, checking whether the line had landed, and jotted a few words in his margin.
 
-"Good," I said. "That gets us straight to the oldest version of your problem. I have one case of a mind from the inside — my own — and I generalise. In 1865, John Stuart Mill gave the classic argument from analogy: other people have bodies like mine and behave like me when hurt, so I conclude they have feelings like mine too [1]."
+"Good," I said. "That gets us straight to the oldest version of your problem. I know one mind from the inside, my own, and I generalise. In 1865, John Stuart Mill gave the classic argument from analogy: other people have bodies like mine and behave like me when hurt, so I conclude they have feelings like mine too [1]."
 
 "So he just assumed it?" Joaquín asked.
 
 "More or less. He bridges the gap from the outside to the inside by analogy."
 
-Joaquín tapped his pen against his notebook. "So you see the start and the end, and you make up the middle."
+Joaquín thought about it. "So you see the start and the end, and you make up the middle."
 
 A couple of students chuckled. I laughed too, a little surprised at how neatly he had cut through my summary. "That's sharper than my slide," I said. "I'll pull Mill's page off the shelf tonight and check his exact wording." (Dharmakīrti, in the seventh century, had tried a similar inference from observed speech and action long before Mill [2].)
 
@@ -59,7 +59,7 @@ Joaquín sat straighter, clearly enjoying himself, and scribbled another short n
 
 From the back row, Esteban cut across. "Okay, source? Because neuroscience maps brain activity to pain every week. Doesn't that settle whether someone's feeling it?"
 
-"It settles part of the problem," I said. "Which brain activity goes with consciousness has been transferred to neuroscience. That doesn't mean the whole puzzle is closed. Thomas Nagel framed the gap by asking what it is like for a bat to experience its world — something objective scans leave out [7]. David Chalmers calls this the hard problem: why is the performance of all those brain functions accompanied by experience at all [8]?"
+"It settles part of the problem," I said. "Which brain activity goes with consciousness has been transferred to neuroscience. That doesn't mean the whole puzzle is closed. Thomas Nagel framed the gap by asking what it is like for a bat to experience its world. A scan leaves that out [7]. David Chalmers calls this the hard problem: why is the performance of all those brain functions accompanied by experience at all [8]?"
 
 "And what's the strongest opposing view?" Joaquín asked.
 
@@ -71,11 +71,9 @@ A few people laughed, and at 7:50 I stepped across to the right side of the boar
 
 Near 8:20 Joaquín tried to tie both halves of the morning together by asking his own question again, this time about a dog. Elena answered him in two sentences. I copied them down with her sheet, where they belong.
 
-He did not write anything in his margin. I thought briefly of Zhuangzi and his friend by the river, arguing over whether you can know the happiness of fish [10] — a doubt that stays a puzzle only while nothing depends on it.
+Joaquín did not write anything in his margin. I thought briefly of Zhuangzi and his friend by the river, arguing over whether you can know the happiness of fish [10]. It is a pleasant puzzle as long as nothing depends on it.
 
-Before I could draw a line back to Mill, zips began to close along the front rows. It was 8:25.
-
-"Keep reading," I called over the sound of bags. "We'll pick up on Tuesday."
+Before I could draw a line back to Mill it was 8:25, and the bags were closing.
 
 ### What was left pending
 
@@ -86,8 +84,6 @@ When the room cleared at 8:40, I wrote a small `6` beside the date in my noteboo
 - *How we justify the belief in other minds, and why there is experience at all* — **open** (what is open is the justification, not whether your friends feel).
 
 > *28 April.* Half the room skipped for Calculus. I like Joaquín, and I understood about half of what he said about why you can calibrate a sensor but not the word *pain*. I must pull Mill's volume off the shelf tonight and read chapter twelve properly.
-
-Next Tuesday brought Sara and Renata.
 
 ---
 

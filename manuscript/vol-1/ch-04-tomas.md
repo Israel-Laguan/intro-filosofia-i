@@ -5,7 +5,7 @@
 
 Tomás's sheet was written in blue ink, in small, slightly uneven capitals, because he had told me on the first day that he preferred not to type anything someone else might store. *How can I know that the people who inform me are telling the truth?*
 
-By the third week of February I had him placed cleanly enough. First year, Civil Engineering, from the suburbs. He came in late on the same bus as Esteban, which I put down to the route, and he arrived with a steady supply of suspicion about newspapers, ministries, and university committees. I prepared to be patient.
+First year, Civil Engineering, from the suburbs, on the same late bus as Esteban. He brought a steady supply of suspicion about newspapers, ministries and university committees, and I prepared to be patient.
 
 On Sunday night, after reading the twenty assignments from 17 February, I had run the whole batch through an online detector. It cleared Joaquín's tidy essay and flagged Felipe's, which had one strikingly good paragraph in the middle. On Monday morning I stopped Felipe in the corridor, spoke as gently as I could, and asked whether he had written it. He looked down at his shoes and said, "I don't know." I gave him the lowest pass and walked away thinking I had handled it kindly.
 
@@ -17,8 +17,8 @@ On Sunday night, after reading the twenty assignments from 17 February, I had ru
 >
 > 1. **The safety certificate.** Concrete engineering hook: if a lab signs off a certificate, what makes it worth trusting?
 > 2. **Hume and Reid.** Cast Hume as the sceptic who says testimony only counts once experience backs it up, and Reid as the reply: a child cannot wait for evidence before trusting anyone.
-> 3. **Experts and checking.** When a witness has a motive, be cautious—but in the end, check the credentials and look it up yourself.
-> 4. **Echo chambers and chains of transmission.** Mention Nguyen on echo chambers, and—if time allows—sketch medieval Islamic chains of transmission as an early chain of custody.
+> 3. **Experts and checking.** When a witness has a motive, be cautious, but in the end check the credentials and look it up yourself.
+> 4. **Echo chambers and chains of transmission.** Mention Nguyen on echo chambers, and, if time allows, sketch medieval Islamic chains of transmission as an early chain of custody.
 >
 > Also: find out why half the room closes its bags at 8:25.
 
@@ -30,7 +30,7 @@ Instead of opening with the syllabus, I switched on the projector and put six un
 
 "Before we talk about testimony," I said, "tell me which of these were written by a person in this room."
 
-The room woke up at once. For ten minutes they voted on each paragraph—the tidy opening, the confident transition, the slight grammatical slip. I mentioned in passing that I had run the batch through a detector over the weekend. In the third row, Ricardo said nothing and wrote a single line in his notebook.
+The room woke up at once. For ten minutes they voted on each paragraph: the tidy opening, the confident transition, the slight grammatical slip. I mentioned in passing that I had run the batch through a detector over the weekend. In the third row, Ricardo said nothing and wrote a single line in his notebook.
 
 When I put up the answers, the class had got half of them wrong. So had I.
 
@@ -48,13 +48,13 @@ Tomás leaned forward in his chair. "Cool certificate. Who tested it, though, an
 
 Esteban cut in from beside him without looking up from his pen. "And how many times did they test it?" [1]
 
-I wrote both questions on the board, one beneath the other, and made nothing of them. Esteban started to argue that a paid lab still has to publish its method, and halfway through Tomás's answer—about how nobody checks the method once the stamp is on—Esteban finished the sentence for him without pausing.
+I wrote both questions on the board, one beneath the other, and made nothing of them. Esteban started to argue that a paid lab still has to publish its method, and halfway through Tomás's answer, which was that nobody checks the method once the stamp is on, Esteban finished the sentence for him without pausing.
 
 "Anyway," Esteban said, leaning back, "you trust a man in his bedroom because he says not to trust anyone."
 
 Tomás laughed harder than I expected. "Yeah, fair," he said. "Okay, so where do I stop? Because if I can't trust the ministry and I can't trust the bedroom, who's left?"
 
-I turned back to the board to bring in the philosophers I had prepared. "Hume argues that our trust in other people's word rests entirely on experience—on whether reports have matched the facts before [2]," I said. "Thomas Reid answers him with children. Listen to this line." I opened my notes and read: *“It is unlimited in children, until they meet with instances of deceit and falsehood”* [3].
+I turned back to the board to bring in the philosophers I had prepared. "Hume argues that our trust in other people's word rests entirely on experience, on whether reports have matched the facts before [2]," I said. "Thomas Reid answers him with children. Listen to this line." I opened my notes and read: *“It is unlimited in children, until they meet with instances of deceit and falsehood”* [3].
 
 Tomás stopped smiling. "And after that?"
 
@@ -62,9 +62,9 @@ I chuckled, taking it for a joke. "After that, presumably, you grow up and learn
 
 "Right," Tomás said, and went back to looking at the board.
 
-"A motive makes a report weaker, not automatically false," I added. "If a company pays for its own test, you have a reason to check. In the end, a layperson looks at the credentials, checks the track record, and looks the claim up [4]. Where people get stuck is inside what C. Thi Nguyen calls an echo chamber—unlike a simple bubble that leaves things out, an echo chamber actively turns you against outside voices [5]. Even researchers still argue over how common those are."
+"A motive makes a report weaker, not automatically false," I added. "If a company pays for its own test, you have a reason to check. In the end, a layperson looks at the credentials, checks the track record, and looks the claim up [4]. Where people get stuck is inside what C. Thi Nguyen calls an echo chamber. A bubble only leaves things out. An echo chamber turns you against outside voices [5]. Even researchers still argue over how common those are."
 
-I glanced at the clock—8:18—and squeezed in one last remark before the bags began to move. "Medieval Islamic scholars worked on a version of this with chains of transmission, *isnād*. Think of it as an early chain of custody: every link from the original speaker to the person in front of you gets logged and checked [6]. Same instinct as your safety certificate."
+It was 8:18, and I squeezed in one last remark before the bags began to move. "Medieval Islamic scholars worked on a version of this with chains of transmission, *isnād*. Think of it as an early chain of custody: every link from the original speaker to the person in front of you gets logged and checked [6]. Same instinct as your safety certificate."
 
 "Fine," Tomás said, capping his blue pen. "So I check the videos I watch the same way?"
 

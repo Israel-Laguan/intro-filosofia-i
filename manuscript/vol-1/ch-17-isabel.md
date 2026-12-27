@@ -5,9 +5,7 @@
 
 Isabel's sheet had a crossed-out first line and a restart halfway across the margin, written in warm, rounded handwriting that tilted slightly upwards at the end of every sentence: *Do I have to keep the promises an earlier version of me made?*
 
-By May I had her placed in a familiar corner of the register. Second year, Civil Engineering, from the capital; she had started in Industrial and switched after a year, and everybody in her row seemed to have a story about something else she had dropped — the piano, a boyfriend, a weekend course. On 17 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
-
-On Monday evening I smoothed out her sheet and laid it beside my notebook.
+Second year, Civil Engineering, from the capital. She had started in Industrial and switched after a year, and everybody in her row seemed to have a story about something else she had dropped: the piano, a boyfriend, a weekend course. I had her down as somebody who didn't finish things. On 17 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
 
 ### Preparation notes — 11 May 2026
 
@@ -18,7 +16,7 @@ On Monday evening I smoothed out her sheet and laid it beside my notebook.
 > 3. **Locke and King Milinda.** Locke's forensic "person", Butler's circularity objection, Reid's brave officer, and the mango thief from the *Milindapañha*.
 > 4. **Why promises bind.** Hume on convention, Kant's lying promise (with its limit), Scanlon on assurance and release, Nietzsche in passing, Parfit's changed promisee, and Arendt on promising.
 >
-> Keep it moving. Eight forty-five Calculus I still locks its door.
+> Keep it moving.
 
 ### Tuesday, 12 May
 
@@ -66,9 +64,9 @@ I glanced at the clock and moved to the next line.
 
 "Nor does denying a fixed self wipe out a debt. In the *Milindapañha*, King Milinda asks about a man who steals mangoes, and the answer holds him guilty even as things change from moment to moment [6]."
 
-"Then why do promises bind at all?" Isabel asked, tapping her pen gently against the desk.
+"Then why do promises bind at all?" Isabel asked.
 
-"Philosophers give more than one answer," I said. "David Hume treats promises as a useful human invention, resting on social need [7]. Immanuel Kant argues that breaking a promise you never meant to keep destroys the practice of promising itself [8] — though notice Kant's example is a promise that was false from the start, and yours wasn't."
+"Philosophers give more than one answer," I said. "David Hume treats promises as a useful human invention, resting on social need [7]. Immanuel Kant argues that breaking a promise you never meant to keep destroys the practice of promising itself [8]. But notice that Kant's promise was false from the start, and yours wasn't."
 
 I drew a short line between *A* and *B* on the board.
 
@@ -76,13 +74,13 @@ I drew a short line between *A* and *B* on the board.
 
 "Nietzsche even remarks in passing that promising helps forge a steady self that can answer for its future," I added lightly [10], and moved on without noticing that Isabel had gone still.
 
-"Which brings in a second hard objection, from Derek Parfit," I said. "Imagine a young nobleman who promises his wife to give away his future wealth to the poor, and tells her never to let him off if he grows conservative. Years later he changes his mind and tells her she is free of it. Parfit argues that this changed husband *“is, in some sense, not he to whom she is committed”* — so he cannot even release her [11]."
+"Which brings in a second hard objection, from Derek Parfit," I said. "Imagine a young nobleman who promises his wife to give away his future wealth to the poor, and tells her never to let him off if he grows conservative. Years later he changes his mind and tells her she is free of it. Parfit argues that this changed husband *“is, in some sense, not he to whom she is committed”*, so he cannot even release her [11]."
 
 Isabel looked down at her open page. She did not restart her sentence this time.
 
-"And Hannah Arendt puts the same point in a single line," I said, glancing towards the clock. "Promising ties down an uncertain future, and *“no one can forgive himself and no one can feel bound by a promise”* made only to themselves [12]. Without somebody else there, the promise has nothing to hold on to."
+"And Hannah Arendt puts the same point in a single line," I said, glancing towards the clock. "Promising ties down an uncertain future, and *“no one can forgive himself and no one can feel bound by a promise”* made only to himself [12]. Without somebody else there, the promise has nothing to hold on to."
 
-At 8:25 the zips started to close along the rows for 8:45 Calculus I. Isabel gathered her pages neatly and walked out beside her surveying crew. In the doorway Lucía was hunting for her bus card. Andrés, who drives, told her not to hurry: hers left four minutes later now, from the far stop. I made a note of his manners. At 8:40 I checked the attendance sheet and wrote `12` beside the date in my notebook.
+At 8:25 Isabel gathered her pages neatly and walked out beside her surveying crew. In the doorway Lucía was hunting for her bus card. Andrés, who drives, told her not to hurry: hers left four minutes later now, from the far stop. I made a note of his manners. At 8:40 I checked the attendance sheet and wrote `12` beside the date in my notebook.
 
 ### What was left pending
 

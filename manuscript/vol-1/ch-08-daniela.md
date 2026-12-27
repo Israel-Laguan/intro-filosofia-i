@@ -5,9 +5,9 @@
 
 Daniela's sheet was written in tight, neat block capitals, each letter standing clear of its neighbours: *Is there any moral reason to forgive?*
 
-By mid-March I had her sorted into a corner of my register. Second year, Industrial Engineering, from the capital; short, dry sentences, never a wasted word. On 17 February she had turned in her first assignment pasted straight from a website, the blue links still underlined across the middle of the page. After dealing with a dozen identical essays that evening, I had been too tired to be angry about that one.
+Second year, Industrial Engineering, from the capital; short, dry sentences, never a wasted word. On 17 February she had turned in her first assignment pasted straight from a website, the blue links still underlined across the middle of the page. After dealing with a dozen identical essays that evening, I had been too tired to be angry about that one.
 
-I was still mildly out of sorts on Monday evening from something smaller. On Sunday I had spotted Sara by the bread aisle in the supermarket and lifted a hand without calling out. She looked straight at me and walked on. I told myself it was nothing — a student pretending not to see her teacher at the weekend — and moved the folder closer to the lamp.
+I was still mildly out of sorts on Monday evening from something smaller. On Sunday I had spotted Sara by the bread aisle in the supermarket and lifted a hand without calling out. She looked straight at me and walked on. I told myself it was only a student pretending not to see her teacher at the weekend, and moved the folder closer to the lamp.
 
 ### Preparation notes — 16 March 2026
 
@@ -64,7 +64,7 @@ Daniela closed her pen. "I still have to decide whether it's mine to give."
 
 She stopped there, letting the sentence sit in the aisle.
 
-"Contemporary philosophy still has no settled answer to that," I said. "Miranda Fricker splits the field into two families: those who think forgiveness is earned by remorse, and those who treat it as an unowed gift [9]. And one major view today — often called the elective view — holds that forgiving is never obligatory, even when it is always permissible [10]."
+"Contemporary philosophy still has no settled answer to that," I said. "Miranda Fricker splits the field into two families: those who think forgiveness is earned by remorse, and those who treat it as an unowed gift [9]. And there's a view, usually called the elective view, that forgiving is always allowed and never required [10]."
 
 Before the room shifted towards the clock, I brought out the quotation I had kept for the end.
 
@@ -72,7 +72,7 @@ Before the room shifted towards the clock, I brought out the quotation I had kep
 
 For a single beat Daniela looked straight up at me, completely still, as if checking whether I knew what I had just said. I felt rather pleased with the line, gave a small nod, and turned back to the board to finish the underline. When I looked over again, her eyes were already back on her open notebook.
 
-At 8:25 the zips started to close along the Civil rows for 8:45 Calculus I. Bags lifted, chairs scraped back, and people filed towards the stairs. At 8:40 I closed the attendance sheet and wrote a small `11` beside the date in my notebook.
+The Civil rows left at 8:25. At 8:40 I closed the attendance sheet and wrote a small `11` beside the date in my notebook.
 
 ### What was left pending
 
@@ -81,7 +81,7 @@ Before wiping the board, I copied the two halves of Daniela's question onto the 
 - *Whether forgiving is the same as excusing* — **well established** (it is not; forgiving requires someone who did wrong).
 - *Whether forgiveness is ever owed* — **open** (Maimonides and conditional traditions hold it can be owed after repentance; the elective view holds it is never obligatory).
 
-In the stack for next Tuesday, 24 March, sat a sheet folded into quarters, soft at the creases from a coat pocket, written in small pencil letters sloping slightly uphill about impulses. I placed it on top of my folder and locked the room.
+Next came Felipe, whose question was about impulses. I had a week to prepare it, and I thought I would need an evening.
 
 ---
 

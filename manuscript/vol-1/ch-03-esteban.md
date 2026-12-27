@@ -5,7 +5,7 @@
 
 Esteban's sheet had been written with a firm ballpoint and underlined twice beneath the last word. *Why should I believe something that cannot be proven scientifically?*
 
-By the third week of February I had him placed neatly enough. First year, Environmental Engineering, from the suburbs. He came in late on the same bus as Tomás, which I blamed on the route, and he kept a fast, competitive rhythm in discussion—interrupting with "Source?" whenever an argument drifted too far from numbers. On the evening of 17 February I had spent forty minutes searching online for a psychology study he cited in his first assignment, and I had found nothing at all.
+First year, Environmental Engineering, from the suburbs. He came in late on the same bus as Tomás, which I blamed on the route, and whenever an argument drifted too far from numbers he cut across it with "Source?" On the evening of 17 February I had spent forty minutes searching online for a psychology study he cited in his first assignment, and I had found nothing at all.
 
 I set his sheet beside Tomás's on Monday night and drafted my plan.
 
@@ -63,7 +63,7 @@ Esteban frowned. "So Hume wants us to stop trusting experiments?"
 
 I sketched the twentieth-century attempts on the board. A. J. Ayer's verification principle tried to sort meaningful claims from empty ones, ran into trouble, and failed again after he amended it in 1946 [4]. Karl Popper took a different route: falsifiability marks off science from non-science, rather than turning untestable ideas into nonsense [5]. Yet philosophers still agree on most particular cases without agreeing on one single test [6].
 
-"And there is one more snag," I added, tapping the chalk against the board. "Pierre Duhem argued that in physics an experiment never tests a single hypothesis alone. You test a whole group of assumptions together—the law, the instrument, the settings. When the result goes wrong, pure logic doesn't tell you which piece to throw out. Good sense has to settle the argument [7]."
+"And there is one more snag," I added, tapping the chalk against the board. "Pierre Duhem argued that in physics an experiment never tests a single hypothesis alone. You test a whole group of assumptions together: the law, the instrument, the settings. When the result goes wrong, pure logic doesn't tell you which piece to throw out. Good sense has to settle the argument [7]."
 
 "Right," Esteban said, capping his pen. "So it's messy. Doesn't make everything equal."
 

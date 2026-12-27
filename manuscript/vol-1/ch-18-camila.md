@@ -7,8 +7,6 @@ Camila's sheet was ruled with a ruler. Not just the underline beneath the date, 
 
 Since February she had been the easiest person to spot in the front row. She came from another province, had finished first in the entrance exam for Civil Engineering, and in the second week nobody else ran for class representative, so the job went to her. She arrived with the reading done, answered questions in numbered parts, and occasionally answered questions that had been addressed to somebody else. Up until April she used to slide her notebook across the aisle whenever a neighbour missed a diagram. Lately she kept it flat in front of her, closed when she was not writing.
 
-I unfolded the sheet on Monday evening and laid it beside my notebook.
-
 ### Preparation notes — 18 May 2026
 
 > Camila wants a criterion. She is used to being told what the rubric is and beating it, which makes tomorrow's question harder to answer cleanly than it looks. If I hand her a vague talk about "finding your own path", she will rightly tear it apart before seven twenty.
@@ -20,7 +18,7 @@ I unfolded the sheet on Monday evening and laid it beside my notebook.
 > 3. **Aristotle.** Amusement is not flourishing, and one day proves nothing. Mention Priam and late misfortune so the idea of a complete life does not sound neat.
 > 4. **J. S. Mill.** At twenty he asked himself what would happen if every aim he had came true at once. Worth reading aloud; I should say briefly that it made him stop treating happiness as the end of life.
 >
-> Keep it brisk. Eight forty-five Calculus still locks its door.
+> Keep it brisk.
 
 ### Tuesday, 19 May
 
@@ -58,7 +56,7 @@ Across the aisle, Diego stopped leaning back on his chair legs and smiled. "That
 
 For a moment the room went quiet, people deciding whether they had just been handed a loophole.
 
-"All right," I said, lowering my chalk. "The machine doesn't settle the argument as neatly as textbooks claim. It opens it. If you say pleasure is the whole measure, you have to answer Diego [2]. Aristotle tried a different angle [3]. He argued that amusement cannot be the end of life — nobody works and endures hardship all year just to be entertained at the end."
+"All right," I said, lowering my chalk. "The machine doesn't settle the argument as neatly as textbooks claim. It opens it. If you say pleasure is the whole measure, you have to answer Diego [2]. Aristotle tried a different angle [3]. He argued that amusement cannot be the end of life. Nobody works and puts up with hardship all year just to be entertained at the end of it."
 
 Ricardo raised his pen slightly. "So happiness is something else for him?"
 
@@ -78,7 +76,7 @@ I hesitated, then reached into my folder and took out a single printed page.
 
 Camila looked down at her desk. She did not tap her pen. Her hand rested flat on the cover of her notebook, covering the corner where her name was written. Nobody spoke for ten seconds. Outside, a bus hissed to a stop by the gate and pulled away.
 
-I left the silence alone. After a moment I read the lesson Mill took from it — that people who fix their minds on something other than their own happiness sometimes find it along the way [7].
+I left the silence alone. After a moment I read the lesson Mill took from it, that people who fix their minds on something other than their own happiness sometimes find it along the way [7].
 
 Camila sat up straighter, smoothing the edge of her page. When she spoke again, her voice was brisk.
 

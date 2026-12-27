@@ -40,8 +40,8 @@ Rows “Closing” and “December” of the [plan](../../../../materials/story/
 
 ### II-FB.T3: check the links again
 - **Status:** ready
-- **Do:** open the two addresses in *Finding Help* just before each release, and change the date.
+- **Do:** open the two addresses in *Finding Help* (I-B5 and II-B6) just before each release, and change the date in both.
 
 ### II-FB.T4: a help page for Volume I
-- **Status:** ready, needs the author's yes
-- **Do:** the SP-01 decision asks for a pointer to help beside Camus in I-20. Volume I has none yet. Reuse II-B6.
+- **Status:** review (I-B5, the same text as II-B6; change both together)
+- **Do:** the SP-01 decision asks for a pointer to help beside Camus in I-20. It is in Note 4 there, in the syllabus and at the end of the reading list.

@@ -7,21 +7,21 @@ Sara's sheet was written in small, even print, with a straight margin left along
 
 Since February she had sat in the front row, on the aisle side, where anyone entering the room had to pass her desk. She was Civil Engineering, from the suburbs, and between classes she was almost always on her phone scrolling through photographs of faces. She spoke flatly and accurately, waited for other people to speak first, and never said "nice to see you". In March I had waved to her by the bread aisle in the supermarket without saying anything; she looked straight at me and walked on. I had been hurt for two days and filed her quietly under *vain, a bit cold*.
 
-On Tuesday, 5 May, she shared the morning with Renata, whose sheet on art and copies would take the second half of the session. I unfolded Sara's page on Monday evening and laid it beside my notebook.
+On Tuesday, 5 May, she shared the morning with Renata, whose sheet on art and copies would take the second half of the session.
 
 ### Preparation notes — 4 May 2026
 
-> Earlier today the coordinator stopped me in the corridor to say that Elena had asked to transfer out of the class. There is no other group, and dropping the elective would cost her the credits, so she has to stay. I still do not know what went wrong on 28 April — the room was half empty for the Calculus test, and I thought the morning had gone well enough. I told myself I would not let it sour tomorrow.
+> Earlier today the coordinator stopped me in the corridor to say that Elena had asked to transfer out of the class. There is no other group, and dropping the elective would cost her the credits, so she has to stay. I still do not know what went wrong on 28 April. The room was half empty for the Calculus test, and I thought the morning had gone well enough. I told myself I would not let it sour tomorrow.
 >
 > Plan on half a card:
 >
 > 1. **Bridges.** Two bridges carrying the same load for the same cost, and one looks right. Keep it concrete; note that "same cost" usually hides labour, upkeep, and the site.
-> 2. **Hume (1757).** Quote the famous line: *"Beauty is no quality in things themselves: It exists merely in the mind."* Cleanest statement of subjectivism we have.
-> 3. **Kant (1790).** Disinterested pleasure does not mean bored. Contrast *"I like it"* with *"it is beautiful"*. Bring in the average face as *"merely correct"* if Sara reduces beauty to a formula.
+> 2. **Hume (1757).** Quote the famous line: *“Beauty is no quality in things themselves: It exists merely in the mind.”* Cleanest statement of subjectivism we have.
+> 3. **Kant (1790).** Disinterested pleasure does not mean bored. Contrast *“I like it”* with *“it is beautiful”*. Bring in the average face as *“merely correct”* if Sara reduces beauty to a formula.
 > 4. **Face-agreement studies.** I read the cross-cultural paper and the twin study over the weekend. If Sara thinks her phone taught her what to look for, give her the evidence honestly.
 > 5. **Heather Widdows (2018).** Beauty as an ethical ideal — a short paragraph on why Widdows recommends treating beauty as a moral duty. Sara's habit of studying faces on her screen fits the example almost too neatly.
 >
-> Last week of the maths crunch. Eight forty-five Calculus still locks its door.
+> Last week of the maths crunch, so nobody will have read anything.
 
 ### Tuesday, 5 May
 
@@ -55,7 +55,7 @@ Sara wrote *merely correct* in the corner of her page without expression.
 
 I turned to the board and wrote Hume's best-known line across the middle [5].
 
-"Hume puts the other side starkly," I said. *"Beauty is no quality in things themselves: It exists merely in the mind."* "So if we stop there, beauty looks like a matter of private feeling. That is where people usually end the conversation — *it's subjective* — and close the book."
+"Hume puts the other side starkly," I said. "*“Beauty is no quality in things themselves: It exists merely in the mind.”* If we stop there, beauty looks like a matter of private feeling. That is where people usually say *it's subjective* and close the book."
 
 "Isn't it?" Diego asked.
 
@@ -73,17 +73,15 @@ Sara did not turn round fully. "Everyone who?" she said flatly. "Ask two people.
 
 Nicolás lowered his pen slightly, looking vindicated.
 
-"And here is the reply," I said [9]. "Pick two people at random and they share only about half their preferences. Agreement is true of crowds and false of persons. One study of twins found that differences in taste came mostly from people's surroundings, not their genes — though that still doesn't explain what everybody shares."
+"And here is the reply," I said [9]. "Pick two people at random and they share only about half their preferences. Agreement is true of crowds and false of persons. One study of twins found that differences in taste came mostly from people's surroundings, not their genes. That still doesn't explain what everybody shares."
 
 Nicolás looked down at his desk. He kept half his point, and did not push for the other half.
 
-"Wait," I said, checking the clock. It was 8:10, and Renata's sketches were still waiting. "One more name before we switch. Heather Widdows argues that beauty has become a kind of moral duty — something people are expected to work towards, and she practically recommends treating it as an ethical ideal [10]." I glanced towards the front row, where Sara's phone lay silent beside her wrist.
+"Wait," I said, checking the clock. It was 8:10, and Renata's sketches were still waiting. "One more name before we switch. Heather Widdows argues that beauty has become a kind of moral duty, something people are expected to work towards. She practically recommends treating it as an ethical ideal [10]." I glanced towards the front row, where Sara's phone lay silent beside her wrist.
 
 Sara turned her phone over, looked at the time, and turned it back. "Is that it?" she asked. It did not sound rude. She seemed to want to know whether there was more.
 
 "For today," I said, and gave the rest of the morning to Renata.
-
-At 8:25, zips began to close along the rows as the Civil first-years watched the clock for Calculus.
 
 ### What was left pending
 
@@ -95,9 +93,7 @@ When the room cleared at 8:40, I drew a line beneath Sara's question and wrote t
 
 Beside the date in my notebook, I wrote `10`.
 
-My own notes still held half an answer to *did we learn*. The twin study pointed to surroundings over genes for the differences between people, without explaining what crowds hold in common; privately I still wondered whether Sara's phone had taught her most of what she called rules.
-
-Next Tuesday belonged to Isabel.
+My own notes still held half an answer to *did we learn*. The twin study pointed to surroundings over genes for the differences between people, without explaining what crowds hold in common. Privately I still wondered whether Sara's phone had taught her most of what she called rules.
 
 ---
 

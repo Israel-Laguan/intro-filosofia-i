@@ -5,13 +5,11 @@
 
 In the bottom-right margin of Bruno's sheet, beneath his question, there was a pencil drawing of me as a skeleton. He had given me my spectacles, a thin ribcage, and a piece of chalk held slightly too high, as if I were about to correct a tibia. Across the top, in tidy block letters, he had written: *If we are all going to die, what does it matter what we do?*
 
-Since February, Bruno had been the easiest person in the room to recognise before I even turned round from the board. He arrived early, sat near the middle, and ran the group chat that I was not in. Twice a week I heard him on the stairs outside, phoning his family from another province and turning some minor disaster — a burnt pan, a queue at the office — into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in June.
-
-I unfolded the sheet on Monday evening and laid it beside my notebook.
+Since February, Bruno had been the easiest person in the room to recognise before I even turned round from the board. He arrived early, sat near the middle, and ran the group chat that I was not in. Twice a week I heard him on the stairs outside, phoning his family from another province and turning some minor disaster, a burnt pan or a queue at the office, into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in June.
 
 ### Preparation notes — 1 June 2026
 
-> The room has been quiet all week, and I am aware that tomorrow's question sits awkwardly close to last Tuesday's. I managed a hurried quarter of an hour with Mateo on Friday — gave him two titles and the student support office's details, and left it in his hands — and I will not turn tomorrow into a continuation of his session. Bruno asked a different kind of question, in a different spirit, and the class could use a morning where nobody goes home heavy.
+> Last Tuesday sent everybody home quiet, and I am aware that tomorrow's question sits awkwardly close to it. I managed a hurried quarter of an hour with Mateo on Friday, gave him two titles and the student support office's details, and left it in his hands. I will not turn tomorrow into a continuation of his session. Bruno asked a different kind of question, in a different spirit, and the class could use a morning where nobody goes home heavy.
 >
 > I have crossed out two pages of textbook summaries. What I actually need fits on half a card:
 >
@@ -38,7 +36,7 @@ The room laughed as the last suburban bus crowd pushed through the door with wet
 
 "I was being generous, professor," Bruno said, sliding into his seat.
 
-I opened with a bridge. Not a philosophical bridge — an ordinary concrete one designed for a seventy-five-year service life.
+I opened with a bridge, an ordinary concrete one, designed for a seventy-five-year service life.
 
 "You design it to carry traffic for seventy-five years," I said. "That's a planning target, not an expiry date, though eventually it will need major repair or replacement. Nobody in the department stands in front of the blueprints and says, *Well, one day it comes down, so there's no point building it.*"
 
@@ -82,7 +80,7 @@ I wrote a single sentence underneath the bridge.
 
 "Then what are we doing here?" Diego asked, shrugging. "Still sounds like you gave us a neat trick and kept the hard part."
 
-"Let's go slowly," I said. "I can show you two things without solving the universe. First, duration and value aren't the same measurement. A good song lasts three minutes; a bad lecture lasts a hundred. Second, philosophers sometimes separate *the purpose of life* from *purposes in life* — finishing the bridge, passing Calculus, paying rent, making your friends laugh."
+"Let's go slowly," I said. "I can show you two things without solving the universe. First, duration and value aren't the same measurement. A good song lasts three minutes; a bad lecture lasts a hundred. Second, philosophers sometimes separate *the purpose of life* from *purposes in life*. Finishing the bridge, passing Calculus, paying rent, making your friends laugh."
 
 "Don't bring Calculus into this," Bruno said. "Calculus has no purpose in life."
 
@@ -111,7 +109,7 @@ On the board, I drew a bracket round the two lines we had separated:
 - *It ends, therefore it does not matter* — **refuted**, as an inference. The premise behind it, that only what lasts has value, is disputed.
 - *Whether life has a meaning beyond those we give it* — **open**.
 
-I had prepared three pages of warnings for myself about not tidying up the ending, and by 8:42 I was already pleased with how cleanly the morning had landed. In the top corner of my notebook, beside the date, I wrote a small `20`.
+By 8:42 I was already pleased with how cleanly the morning had landed. In the top corner of my notebook, beside the date, I wrote a small `20`.
 
 Diego was the last one out. He paused at the doorway with his bag over one shoulder, looked back at the chalk diagram on the board, and raised an eyebrow.
 
@@ -123,10 +121,10 @@ Diego was the last one out. He paused at the doorway with his bag over one shoul
 
 ## Notes
 
-[1] ✓ Tolstoy states the question directly in *A Confession*, chapter V: *"Is there any meaning in my life that the inevitable death awaiting me does not destroy?"* [@tolstoy1882confession].
+[1] ✓ Tolstoy states the question directly in *A Confession*, chapter V: *“Is there any meaning in my life that the inevitable death awaiting me does not destroy?”* [@tolstoy1882confession].
 
 [2] ✓ In section I of "The Absurd", Nagel argues that nothing that will be the case in a million years matters now, reversing the claim that the distant future cancels the present; he adds that living for ever would not remove the absurdity [@nagel1971absurd].
 
-[3] ? Schopenhauer puts the pessimist's premise in "The Vanity of Existence": *"Were it of any value in itself, anything unconditioned and absolute, it could not thus end in mere nothing."* [@schopenhauer1890vanity]. Philosophers dispute whether value requires permanence.
+[3] ? Schopenhauer puts the pessimist's premise in "The Vanity of Existence": *“Were it of any value in itself, anything unconditioned and absolute, it could not thus end in mere nothing.”* [@schopenhauer1890vanity]. Philosophers dispute whether value requires permanence.
 
-[4] ~ Albert Camus, *Le Mythe de Sisyphe* (1942), the closing pages [@camus1942sisyphe]. The summary is mine.
+[4] ~ Albert Camus, *Le Mythe de Sisyphe* (1942), the closing pages [@camus1942sisyphe]. The summary is mine, and it leaves out what the book is about. Camus begins by asking whether life is worth living, and he gives his answer in so many words: *“je refuse le suicide”*, I refuse suicide. If the question has come closer to you than that, turn to *Finding Help*, the last page of this book.

@@ -5,7 +5,7 @@
 
 Valentina's sheet was folded into sharp quarters, with a bus-timetable margin stamped near the top: *Is it morally acceptable to stay neutral in the face of injustice?* When she left it on my desk back in February, she had already pulled out a pencil to underline the word *neutral* twice.
 
-By the second week of March I had her placed easily enough. Second year, Civil Engineering, from another province, sharing a rented room near the southern gate. She had been organising a student campaign for canteen meals and safe night buses since February, and by the start of March the flyers were taped to every noticeboard in the corridor. I was proud of her — more visibly proud, probably, than a lecturer on loan ought to be. On 17 February the machine had written her first assignment because she had a meeting about the canteen petition. I let it pass for a good cause, and noticed right away that I had.
+She was in her second year of Civil Engineering, came from another province and shared a rented room near the southern gate. Since February she had been organising a student campaign for canteen meals and safe night buses, and by the start of March the flyers were taped to every noticeboard in the corridor. I was proud of her, and probably showed it more than a lecturer on loan ought to. On 17 February the machine had written her first assignment because she had a meeting about the canteen petition. I let it pass for a good cause, and noticed right away that I had.
 
 The week before her session I saw her stop near the end of the register queue in the canteen and tell a first-year which tray line ran out of rice before one o'clock. I put it down to activist thoroughness.
 
@@ -13,7 +13,7 @@ The week before her session I saw her stop near the end of the register queue in
 
 > Valentina and Andrés share tomorrow's class. Her question takes the first half, his the second.
 >
-> I drafted a long opening on moral courage for the engineer case — the engineer who sees a defect in a bridge wall that isn't on his own project. On Sunday I trimmed it down to the texts:
+> I drafted a long opening on moral courage, for the engineer who sees a defect in a bridge wall that isn't on his own project. On Sunday I trimmed it down to the texts:
 >
 > 1. **The bridge wall.** WFEO Model Code of Ethics and NSPE Case 97-13. More than silence, less than heroism.
 > 2. **Singer.** Preventing serious harm without giving up something equally important. About harm, not taking sides.
@@ -25,7 +25,7 @@ The week before her session I saw her stop near the end of the register queue in
 
 ### Tuesday, 10 March
 
-Valentina arrived at 7:09 with a rubber-banded stack of flyers sticking out of her bag and set them neatly against the leg of her desk. She tapped her pen once on the notebook, waiting for the last bus riders to settle.
+Valentina arrived at 7:09 with a rubber-banded stack of flyers sticking out of her bag and set them neatly against the leg of her desk.
 
 I wrote her question on the board and added a quick sketch beside it: a retaining wall, a pavement line, and a small arrow pointing to a patch of concrete.
 
@@ -47,7 +47,7 @@ Valentina looked unconvinced. "And when it's not a wall? When it's a queue? Whoe
 
 I paused, pleased with the line, and wrote two pairs on the board: *acts and omissions*, and below that *neutral* next to *impartial*.
 
-"Philosophers generally accept that omissions can be blameworthy," I said [3]. "Peter Singer puts the point starkly in his essay on famine. His strong principle says that if we can prevent something very bad from happening without sacrificing anything of comparable moral importance, we ought to do it. He also offers a weaker version — without sacrificing anything morally significant. Notice what Singer is doing: he frames it around preventing harm rather than taking sides."
+"Philosophers generally accept that omissions can be blameworthy," I said [3]. "Peter Singer puts the point starkly in his essay on famine. His strong principle says that if we can prevent something very bad from happening without sacrificing anything of comparable moral importance, we ought to do it. He also offers a weaker version, where you may stop as soon as you'd be giving up anything that matters morally at all. Notice what Singer is doing: he frames it around preventing harm rather than taking sides."
 
 I drew a vertical line between *neutral* and *impartial*.
 
@@ -55,7 +55,7 @@ I drew a vertical line between *neutral* and *impartial*.
 
 I glanced at the clock and brought in the last author on my sheet.
 
-"Martin Luther King, Jr. made a sharp version of that complaint in his *Letter from Birmingham Jail*," I said [5]. "He was frustrated with moderates who preferred quiet over justice — people who stay out of a fight, or tell others to wait, because they say they are too busy or the timing is wrong."
+"Martin Luther King, Jr. made a sharp version of that complaint in his *Letter from Birmingham Jail*," I said [5]. "He was frustrated with moderates who preferred quiet over justice. They stay out of a fight, or tell others to wait, because they say they are too busy or the timing is wrong."
 
 The room stayed quiet for a beat. Then, from the seat beside Valentina, Lucía looked down at her watch and spoke in a voice barely loud enough to reach the desk.
 
@@ -67,7 +67,7 @@ She didn't explain why, and I didn't ask. I turned back to the board, searching 
 
 I added Thoreau's name underneath hers.
 
-"Henry David Thoreau tried to draw a middle line in 1849," I said [7]. "He argues that nobody has a duty to devote themselves to wiping out every wrong — you may properly have other concerns. What you must do is wash your hands of it, and make sure you aren't pursuing your own life while sitting on another person's shoulders."
+"Henry David Thoreau tried to draw a middle line in 1849," I said [7]. "He argues that nobody has a duty to devote themselves to wiping out every wrong. You may properly have other concerns. What you must do is wash your hands of it, and make sure you aren't pursuing your own life while sitting on another person's shoulders."
 
 Valentina sat up straighter and tucked her pen behind her ear.
 
@@ -95,9 +95,9 @@ Then Andrés tapped his pen against his notebook, and we moved straight into the
 
 [3] ✓ Peter Singer, “Famine, Affluence, and Morality” (1972) [@singer1972famine]: strong principle (*“without thereby sacrificing anything of comparable moral importance, we ought, morally, to do it”*) and a weaker version (*“anything morally significant”*). Singer frames the duty around preventing harm rather than taking sides.
 
-[4] ~ The distinction between *impartial* and *neutral* as presented in class is Gabriel's own: no source opened settles it.
+[4] ~ The distinction between *impartial* and *neutral* is mine: no source I opened settles it.
 
-[5] ✓ Martin Luther King, Jr., “Letter from Birmingham Jail” (1963), as reported by the Martin Luther King, Jr. Research and Education Institute [@king_institute_birmingham]. King is answering critics who tell the campaign to wait, not people who have no time — correcting Gabriel's broader remark in class. No words from King's letter are quoted here.
+[5] ✓ Martin Luther King, Jr., “Letter from Birmingham Jail” (1963), as reported by the Martin Luther King, Jr. Research and Education Institute [@king_institute_birmingham]. King is answering critics who tell the campaign to wait, not people who have no time. The “too busy” in my remark was mine. No words from King's letter are quoted here.
 
 [6] ? Iris Marion Young, *Political Responsibility and Structural Injustice* (2003) [@young2003responsibility]: responsibility depends on social position rather than blame; where energy and resources are limited, *“they should focus on those where they have more capacity to influence structural processes,”* while those harmed *“often have unique insights into its social sources.”* How far such duties extend remains contested.
 
