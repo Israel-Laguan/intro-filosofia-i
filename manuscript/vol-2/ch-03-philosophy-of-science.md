@@ -192,7 +192,7 @@ It was Renata. In seven months I don't think that I had seen her stay behind onc
 
 "I need a lecturer to sign it," she said.
 
-I took it to be something for the library. It was a single page with a stamp at the top. *Withdrawal from studies.* She had filled it in with that beautiful upright lettering, all but one box. Under *Reasons for withdrawal* she had drawn a neat diagonal line.
+I took it to be something for the library. It was a single page with the registry's stamp at the top. *Withdrawal from studies.* She had filled it in with that beautiful upright lettering, all but the last box. Under *Reasons for withdrawal* she had drawn a neat diagonal line. Underneath that was a line for a lecturer's acknowledgement before the office would take it.
 
 "You're leaving," I said.
 
@@ -208,11 +208,11 @@ She waited for me to finish. She stood with her head slightly on one side. When 
 
 "A job?"
 
-"In a restoration workshop. It's abroad. I'd put a picture of one of my copies up, with a note to say sorry for the hands. They wrote to me about it. They'll train me."
+"In a restoration workshop. It's abroad. I'd put a picture of one of my copies up, with a note to say sorry for the hands. They wrote to ask for the rest of my folder. We spoke twice, and they've offered me a year's trial as a studio assistant."
 
 I said that this was wonderful, and I asked her whether it couldn't wait. She could finish the year, or the degree. She would have something behind her. They must get letters from people who can copy every day of the week.
 
-"It isn't copying," said Renata. "When I mend something there, it has to show. Anyone who looks closely has to be able to see which part is me [12]."
+"It isn't copying," said Renata. "When you mend something there, it has to show. Anyone who looks closely has to be able to see which part is me. They won't let me near real paint for a year, not until I've got the chemistry and applied for the school. I'm starting with the stretchers and the notes [12]."
 
 She said it as she might have told me that a line was a few degrees out. I had nothing to say to it, so I went back to what I had been saying before. I said that I would advise her very strongly to finish first.
 
@@ -222,7 +222,7 @@ She was still holding the pen. I took it and signed. There was a space underneat
 
 "Does it have to be me?" I asked her. "I only have you for this. There must be somebody in your own department."
 
-"It just says a lecturer." She took the form back, looked it over, and blew on the ink. "Yours is the only name I remember."
+"It just asks for a lecturer's signature before the registry takes it." She took the form back, looked it over, and blew on the ink. "Yours is the only name I remember."
 
 Then she looked at the signature again.
 
@@ -258,4 +258,4 @@ I was sure that she was making a mistake. I sat there and thought of several mor
 
 [11] ? Hilary Putnam wrote that realism is *“the only philosophy that doesn’t make the success of science a miracle”* [@chakravartty_realism]. For Bas van Fraassen it is enough to accept that a theory is right about what can be observed [@monton_constructive].
 
-[12] ✓ She was right. The code of the American Institute for Conservation, to take one, asks that whatever is added to make good a loss be documented, *“detectable by common examination methods”* and reversible [@aic_guidelines].
+[12] ✓ That is one school of conservation, not all of it. The Italian tradition keeps additions visible to the naked eye up close, whereas the National Gallery in London notes that retouching is usually meant to be invisible to the naked eye [@nationalgallery_retouching; @brajer2015retouch]. What the codes agree on is documentation and reversibility: the American Institute for Conservation asks that compensation for loss be documented, *“detectable by common examination methods”* and reversible [@aic_guidelines], and European guidelines likewise require written and pictorial records and materials that are as reversible as possible [@ecco2003ethics].

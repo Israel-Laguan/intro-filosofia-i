@@ -243,7 +243,7 @@ I believe that I said, "I see." I had taken the form from her, and I was looking
 
 "It's a very final thing," I said. "At nineteen."
 
-"It isn't, though." She shifted the box files so that she could see me over them. "First you visit. I'm only at that. Then if they think it's sensible you start, and that's a year, at least. You can go home on any day of it. You don't have to give a reason. Then you make promises, and they run out. Three years, or it can be up to six. And *then* somebody asks you if you mean it [7]." She considered. "It takes longer than Civil Engineering. And there you can't get out in the second year without losing the credits."
+"It isn't, though." She shifted the box files so that she could see me over them. "First you visit, and I've been doing that. This is for the application to start as a candidate, with a few other letters, while I finish my degree. Then if they think it's sensible you begin the novitiate, and that's a year, at least. You can go home on any day of it. You don't have to give a reason. Then you make promises, and they run out. Three years, or it can be up to six. And *then* somebody asks you if you mean it [7]." She considered. "It takes longer than Civil Engineering. And there you can't get out in the second year without losing the credits."
 
 "And if they won't let you go?"
 

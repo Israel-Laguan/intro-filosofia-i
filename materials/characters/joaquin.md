@@ -75,7 +75,8 @@ From [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evi
 - **Weak support:** abstracts only for RU-09-10, RU-09-16 and RU-09-19; RU-09-15 is a preprint; RU-09-11 and RU-09-14 are other authors' reports; check Mill against the page image. **Not opened:** Nagel, Dennett, Searle's full text, Wittgenstein in English.
 - **Not covered:** experimenting on friends without asking; whether a close reader can spot an imitation; pages by a machine that a detector clears.
 - **Still open:** how the model worked, since one trained on his messages might copy his typing mistakes too; what the dilemma in III-7 is.
-- **Who must read it:** `[specialist]` an engineer, for the sensor and the model; a philosopher of mind, for the label on the chat test.
+- **SP-08 checked (2026-12-26):** I-13's pain-sensor analogy is the **technically weakest** engineering analogy in the book as currently drafted. Under JCGM 200 (VIM 1.30, 2.1 Note 1, 2.39), *"Measurement does not apply to nominal properties"*: sensors are calibrated against physical quantities (pressure, voltage, temperature), whereas an output label like "pain" (or "OVERLOAD") comes from a separate classification/threshold rule that must be **validated** against a reference (e.g. self-report), not calibrated. IASP (Raja et al. 2020) also states *"Pain cannot be inferred solely from activity in sensory neurons."* In I-13 revision, tighten Joaquín's line so he distinguishes calibrating the physical signal from validating the classification rule ("pain"), or pair it with a load-cell "OVERLOAD" light.
+- **Who must read it:** `[specialist]` a mechanical/instrumentation engineer, for the sensor and the model (use Section 7 of `research/investigations/results/SP-08-raw.md`); a philosopher of mind, for the label on the chat test.
 
 ## Disclosure ◆
 

@@ -91,7 +91,7 @@ Next Tuesday belonged to Mariana.
 
 ## Notes
 
-[1] ✓ U.S. Federal Highway Administration, *Ground Penetrating Radar: Locating Reinforcement* [@fhwa_gpr_reinforcement]: ground-penetrating radar can locate and map structural reinforcement layout in hardened bridge decks, though the same page lists limits such as poor accuracy below the upper bars.
+[1] ✓ U.S. Federal Highway Administration, *Ground Penetrating Radar: Locating Reinforcement* [@fhwa_gpr_reinforcement]: ground-penetrating radar can locate and map structural reinforcement layout in hardened bridge decks, though the same page lists limits such as poor accuracy below the upper bars. Cover meters have a practical maximum range of about 100 mm and are affected by closely spaced or transverse bars [@iaea2002ndt]. In practice, pre-pour inspection is the main safeguard against omitted steel.
 
 [2] ✗ My preparation notes and classroom telling made two errors about Plato's *Republic*. In Book II, 358c, Glaucon introduces the case for injustice as an argument he does not hold (*“since I myself am not of their opinion”*) [@plato_republic_jowett]. In Book II, 359d, the manuscripts give the ring *“to the ancestor of Gyges the Lydian”* [@plato_republic_shorey]; it becomes Gyges's own ring only in Book X, 612b [@plato_republic_jowett].
 

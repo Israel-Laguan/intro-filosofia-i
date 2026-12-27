@@ -318,7 +318,7 @@ I put it in my notebook that night, since it had struck me as odd. *J. shook han
 
 [7] ~ In the 2020 PhilPapers Survey, 33.0 per cent of those who answered the question on consciousness accepted or leaned towards functionalism, and 22.0 per cent dualism [@philpapers2020]. On the wider question, 51.9 per cent accepted or leaned towards the view that the mind is physical. The question went to philosophers in general. I had said “philosophers of mind”.
 
-[8] ✓ Ned Block, “Troubles with Functionalism” (1978), as reported by Janet Levin: a nation is *“recruited to duplicate his functional organization for a period of time”* [@levin_functionalism]. Block thinks that something would be missing. Functionalists disagree with him about that.
+[8] ✓ Ned Block, “Troubles with Functionalism” (1978), as reported by Janet Levin: a nation is *“recruited to duplicate his functional organization for a period of time”* [@levin_functionalism]. In Block's paper each person carries out part of a machine table rather than acting as a neuron, and he offers the example as a *prima facie* doubt rather than a proof. Functionalists disagree with him about that.
 
 [9] ✓ Richard Swinburne defends *“a soul, a substance, whose only essential property is the capacity for thought”* [@swinburne2021response]. He thinks that Descartes's own argument fails, and offers another in its place.
 

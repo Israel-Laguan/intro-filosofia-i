@@ -1,56 +1,65 @@
 # SP-11: Somebody who has run a student hardship fund
 
-**For:** II-2, II-4, II-8 to II-12. **Attach if the tool takes files:** `manuscript/vol-2/ch-08-political-philosophy.md`, `manuscript/vol-2/ch-09-aesthetics.md`. **Save the answer as** `../results/SP-11-raw.md`.
+**For:** II-2, II-4, II-8 to II-12. **Save the answer as** `../results/SP-11-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching the administration, governance, ethics, and failure modes of
+university student hardship and emergency-aid funds (especially small,
+oversubscribed funds—e.g. ~35 to 40 small grants for meals or transport out of
+~100+ applications—run by students or university offices). The context is
+international, with an interest in public universities in Latin America where
+documented (note where rules are country-specific).
 
-I would normally ask somebody who has run a student hardship fund. Do the
-research that would let me draft or correct these scenes responsibly, and tell
-me plainly what only such a person can judge. Don't pretend to be that person,
-and don't invent experiences or testimony.
-
-THE SCENES
-Students won money for canteen meals and night buses. Valentina, 20, runs the
-fund: 37 grants, 112 applications.
-A. Written. She scores each form twice, alone, at night: twelve points for means,
-   five for what the grant would change, three for the odds of passing the year.
-   Number 38 is one point below the line. She wrote the criteria down but nobody
-   asked for them. Thirty-six forms open with the same machine-written sentence. A
-   rich student, Andrés, helps with the envelopes and turns down his family's
-   donation because it required photographs of the people helped.
-B. 29 October, written. It comes out that Andrés is going out with one of the
-   winners, Lucía, that her form said nobody else helps at home when her brother
-   now does, and that Andrés saw the line and turned the page. He never scored
-   anything. Valentina knew nothing.
-C. 3 to 6 November, NOT written. Students protest against Valentina. She pins up
-   the criteria and the scores by number, without names.
-D. November, not written. Andrés steps down and does the filing for his successor.
-   Lucía returns the grant, applies again with every box filled in and comes 39th.
-   Valentina ranks everybody again, publishes everything except names, and stays.
+Do the evidence-based research that would let a writer depict hardship-fund
+administration and disputes realistically, and tell me plainly what only
+somebody who has actually run a student hardship fund can judge. Don't pretend
+to be that person, and don't invent administrative experience or testimony.
 
 QUESTIONS
-1. How do real funds score need, combine it with other criteria, treat ties and
-   one-point differences, and use lotteries? Give published schemes.
-2. What is good practice on conflicts of interest, on a second reader, on
-   declaring that you know an applicant, and on appeals? What did Valentina
-   leave out that a sensible fund would have?
-3. When a mistake or an undeclared tie comes to light after the money has been
-   given, what do funds do? Is ranking everybody again usual, fair or unwise?
-4. Does publishing scores by number protect people in a group of 112 who know
-   each other? What would go wrong?
-5. Is C plausible? What do protests against student-run bodies usually ask for?
-6. What do applicants say about photographs, thank-you letters and proving
-   need?
-7. What would you do about the 36 identical openings?
+1. Scoring rubrics, tie-breaking, and lotteries
+   How do real university hardship or emergency-aid funds score financial need
+   and combine it with other criteria (such as impact of the grant or academic
+   standing/likelihood of passing)? How do published schemes handle ties,
+   marginal one-point cut-offs, or partial lotteries? Cite published rubrics or
+   schemes.
+
+2. Governance, conflicts of interest, and second readers
+   What is standard good practice for small grant committees regarding
+   unpublished vs. published criteria, single vs. double scoring (second
+   readers), conflict-of-interest declarations (e.g. a volunteer handling files
+   who knows or is dating an applicant), and formal appeals? What governance
+   safeguards are most commonly missing in ad-hoc or student-run funds?
+
+3. Handling post-award errors or undeclared conflicts
+   When an undeclared personal tie or an inaccurate/outdated application
+   statement comes to light after grants have already been awarded, what do
+   real funds do? Is re-ranking the entire applicant pool usual, fair, or
+   considered unwise?
+
+4. Privacy and anonymised score publication
+   In a small applicant pool of roughly 100 to 120 university peers who know
+   one another, does publishing criteria and anonymised scores by application
+   number actually protect applicants' privacy, or what re-identification and
+   dignity risks arise?
+
+5. Student protests against student-run bodies
+   When university students protest against a student-run aid committee or
+   student governance body over perceived unfairness or opacity, what demands
+   and escalation patterns are typical?
+
+6. Applicant dignity, donor conditions, and proving need
+   What do students and researchers say about the indignity of proving
+   poverty on hardship forms, and about donor conditions such as requiring
+   photographs or thank-you letters from recipients?
+
+7. AI-generated or templated application statements
+   How do hardship-fund and scholarship administrators handle waves of
+   applications that open with identical AI-generated or templated sentences
+   (e.g. a third of applicants using the same phrasing)? What policies or best
+   practices exist so that needy students who used a template or AI tool are
+   not unfairly penalised?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -66,18 +75,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top governance, ethical, and realism risks across these
+   seven topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about running a
+   student hardship fund, each with its source.
+5. NEVER. What depictions of student hardship funds, poverty documentation, and
+   aid disputes must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to
-   somebody who has run a student hardship fund, worded so that I can send them
-   as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to
+   somebody who has run a student hardship fund, worded so that they can be
+   sent as they are.
 ```

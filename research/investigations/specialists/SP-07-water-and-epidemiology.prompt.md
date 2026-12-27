@@ -1,53 +1,68 @@
 # SP-07: A drinking-water engineer and an epidemiologist
 
-**For:** I-3, I-4, II-2, II-6. **Attach if the tool takes files:** `manuscript/vol-1/ch-04-tomas.md`, `manuscript/vol-2/ch-06-philosophy-of-mind.md`. **Save the answer as** `../results/SP-07-raw.md`.
+**For:** I-3, I-4, II-2, II-6. **Save the answer as** `../results/SP-07-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching municipal drinking-water engineering, waterborne-illness
+epidemiology, citizen water testing, and public-tour practices at water
+treatment plants, to ensure technical accuracy in an educational narrative
+(general international standards, plus Latin American examples where relevant;
+note where rules are country-specific).
 
-I would normally ask a drinking-water engineer and an epidemiologist. Do the
-research that would let me draft or correct these scenes responsibly, and tell
-me plainly what only such a person can judge. Don't pretend to be that person,
-and don't invent experiences or testimony.
-
-THE SCENES
-Esteban and Tomás grew up in one street.
-A. The past. When they were ten the water ran brown for one afternoon and then
-   clear. Children in the street were ill on and off for two years. A teacher took
-   jars to a laboratory many times at her own cost. The company said that her jar
-   was dirty. An official drank a glass of "tap water" in Tomás's kitchen, from a
-   bottle that he had brought. After two years a letter admitted "irregularities".
-   Nobody ever told the families what had caused the illness.
-B. September, written. They visit a treatment plant. The guide, an engineer, gives
-   them a glass to drink and then Tuesday's results. She says that quality can
-   change within hours, that one clean sheet doesn't show that nothing got in, and
-   that nobody can judge the water by drinking it.
-C. In the same class a tank valve worked by a float or by a chip stands for "the
-   same job done by different things".
+Do the evidence-based research that would let a writer depict these technical
+and public-health topics accurately, and tell me plainly what only a
+drinking-water engineer or an epidemiologist can judge. Don't pretend to be
+those specialists, and don't invent technical experience.
 
 QUESTIONS
-1. Is A plausible as a contamination story? What could make water brown for one
-   afternoon and leave intermittent illness for two years? Give several
-   possibilities and don't choose.
-2. Could a private person get samples tested, and what objections about
-   sampling would be fair ones? How should a sample be taken?
-3. What would an epidemiologist need before saying that the water caused the
-   illness?
-4. Is everything that the guide says in B correct? What would a real guide show
-   visitors, and would she have a tray of glasses?
-5. How often are indicator bacteria tested at a plant and in the network, and
-   how long do results take? Would she have results from "Tuesday" on a Friday?
-6. What public cases in several countries resemble A, including how the
-   authorities answered?
-7. Is C technically right?
+1. Transient discolouration followed by intermittent illness
+   What drinking-water distribution or treatment mechanisms could plausibly
+   cause residential tap water to run brown for a single afternoon, then clear
+   visually, while residents (especially children on one street) experience
+   intermittent gastrointestinal or similar illness over a two-year period?
+   Give several distinct engineering/microbiological/chemical possibilities
+   without selecting a single one.
+
+2. Private citizen water sampling and valid laboratory objections
+   Can a private citizen take residential tap-water samples to an independent
+   laboratory for testing? What are the standard aseptic/chain-of-custody
+   sampling protocols, and what objections about sampling (such as container
+   contamination, stagnation, or lack of chain of custody) would a water utility
+   or laboratory legitimately raise?
+
+3. Epidemiological evidence linking illness to tap water
+   What evidence and study steps would an epidemiologist require before
+   concluding that a municipal water supply caused intermittent illness in a
+   neighbourhood?
+
+4. Water treatment plant tours and communicating water-quality limits
+   During an educational tour of a municipal drinking-water treatment plant, is
+   it technically accurate for an engineer to explain that water quality can
+   change within hours, that a single clean lab sheet does not prove nothing
+   entered the network, and that nobody can judge water safety by taste or
+   appearance? What would a real plant engineer typically show visitors, and
+   would offering visitors glasses of treated water be realistic?
+
+5. Indicator bacteria testing frequency and turnaround times
+   How often are microbiological indicator bacteria (e.g. total coliforms, E.
+   coli) typically tested at a treatment plant and across the distribution
+   network under WHO or standard municipal guidelines, and how long do culture
+   or rapid test results take? For example, would Tuesday's lab results
+   realistically be the latest completed sheet available on a Friday?
+
+6. Documented public cases of disputed water contamination
+   What documented public water-contamination cases across several countries
+   resemble a pattern of resident complaints, official denials or staged
+   "drinking the tap water" demonstrations, and delayed institutional admission
+   of "irregularities"?
+
+7. Technical accuracy of a tank-valve control analogy
+   In engineering terms, is it accurate to describe a water-tank level valve
+   operated either by a mechanical float or by an electronic microcontroller/
+   sensor-actuated valve as two different physical implementations performing
+   the same control function? Are there important caveats?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -63,18 +78,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top engineering and epidemiological accuracy risks across
+   these seven topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about municipal water
+   testing, treatment plants, or outbreak investigations, each with its source.
+5. NEVER. What depictions of water contamination, lab testing, and
+   epidemiology must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
-   drinking-water engineer and an epidemiologist, worded so that I can send
-   them as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
+   drinking-water engineer and an epidemiologist, worded so that they can be
+   sent as they are.
 ```

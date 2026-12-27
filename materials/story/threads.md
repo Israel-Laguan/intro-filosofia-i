@@ -59,7 +59,7 @@ On August 18 (the first epistemology session) Gabriel asks how anyone can act wi
 5. Valentina reviews the forms in late August–September and awards the grants in good faith. Lucía gets one.
 6. ◆ October 29: Camila, class representative, means to answer Lucía in private and posts in the group chat.
 7. November 3–6: protest. The target is Valentina, who did not know.
-8. Andrés steps down, Lucía returns the money, Camila resigns, Valentina stays and publishes everything.
+8. Andrés steps down, Lucía returns the money (which goes to #38 on the waiting list), Camila resigns, Valentina stays, brings in an independent second reader for contested/corrected files, and publishes the criteria, cut-off and totals (with individual breakdowns sent privately, not numbered sub-scores).
 
 **The question it forces:** can a fair procedure give an unfair result, and who answers for it?
 

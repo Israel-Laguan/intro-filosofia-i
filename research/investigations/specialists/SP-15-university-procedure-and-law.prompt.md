@@ -1,60 +1,79 @@
 # SP-15: A university administrator and a lawyer
 
-**For:** I-10, II-3, II-7, II-11, II-B5. **Attach if the tool takes files:** `manuscript/vol-2/ch-07-ethics.md`; `materials/world/course.md`. **Save the answer as** `../results/SP-15-raw.md`.
+**For:** I-10, II-3, II-7, II-11, II-B5. **Save the answer as** `../results/SP-15-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching university administrative procedures, commercial/identity law,
+AI-detection policies, and international copyright law. The university context
+is tuition-free public universities in Latin America—specifically features
+shared across several Latin American higher-education systems (name each
+country's rule and flag any detail that is unique to a single country).
 
-I would normally ask a university administrator and a lawyer. Do the research
-that would let me draft or correct these scenes responsibly, and tell me
-plainly what only such a person can judge. Don't pretend to be that person, and
-don't invent experiences or testimony.
-
-THE SCENES
-The country is never named, so I need what is common to several Latin American
-systems and must avoid what gives one away.
-A. A student's formal report on errors in an elective goes to the School of
-   Engineering. The teacher is told by letter on 8 October and heard by an academic
-   committee on 12 November. Some points are upheld and some are not. Another
-   student then says that his abridged notes, which he had sold, caused some of the
-   supposed errors.
-B. The course gives 100 points over the year and 60 to pass. The credits are paid
-   in December. A student may stop coming once he has 60.
-C. A student withdraws with a form that any lecturer can sign.
-D. A 19-year-old and his father sign a contract that makes him a partner with a
-   small share in the family shop. His name on it is not the one that his father
-   uses.
-E. A student leaves on an international scholarship in the middle of the year.
-F. A teacher used an AI detector on homework and lowered one mark because of it.
+Do the evidence-based research that would let a writer handle these
+administrative and legal matters accurately, and tell me plainly what only a
+university administrator or a lawyer can judge. Don't pretend to be those
+specialists, and don't invent legal or administrative experience.
 
 QUESTIONS
-1. For A to F: plausible in several Latin American public universities? Name
-   each country's rule that you find, and say which details would give a
-   country away.
-2. A: what are such committees called, who sits on them, what can they decide,
-   and does the teacher receive the full complaint? What would the hearing look
-   like?
-3. A: what usually happens to a student who sold abridged class notes and says
-   so?
-4. D: what does it take to become a partner in a small shop, what papers are
-   signed, and how do names work where legal recognition exists and where it
-   doesn't? Does a small share make him answerable for the shop's debts? Never
-   require the book to mention a former name.
-5. F: what do universities say today about using detectors as evidence, and
-   what do the studies of error rates show?
-6. Copyright, for a book sold in several countries: how much of Martin Luther
-   King's words may be quoted, and who holds the rights? What makes a copy of a
-   protected painting lawful when it is openly called a copy?
-7. What do students and staff at crowded, tuition-free universities with
-   entrance exams say about class size, long bus journeys and early hours?
+1. Common vs. country-specific rules in Latin American public universities
+   Across several Latin American public universities (name each country), how
+   plausible are the following administrative features, and which details would
+   uniquely identify one country?
+   (a) A formal student complaint about factual errors in an elective course
+       referred to a faculty academic committee, with a written notice to the
+       lecturer and a hearing roughly one month later.
+   (b) A year-long elective graded out of 100 points with 60 required to pass,
+       credits posted at year-end, and students allowed to stop attending once
+       they reach 60 points.
+   (c) A student withdrawing from a course using a form that any lecturer can
+       sign.
+   (d) A student departing mid-year on an international exchange or
+       scholarship.
+
+2. Academic complaint committees and hearings
+   In Latin American public universities, what are the committees that hear
+   academic complaints against a lecturer typically called, who sits on them
+   (faculty, students, administrators), what remedies or rulings can they
+   issue, does the lecturer receive the full complaint beforehand, and what
+   does a hearing look like in practice?
+
+3. Selling unauthorised abridged lecture notes
+   Under university disciplinary codes and intellectual-property rules in Latin
+   America and internationally, what typically happens when a student admits to
+   selling unauthorised abridged notes of a lecturer's classes?
+
+4. Small-business partnership contracts and legal/chosen names for trans adults
+   In Latin American civil/commercial law (cite several countries), what legal
+   steps and documents are required for a 19-year-old and a parent to form a
+   partnership with a small equity share in a family retail shop? Does a
+   minority share expose the young partner to personal liability for the shop's
+   debts (depending on entity type)? How do legal names vs. chosen names work
+   on binding commercial contracts in countries with self-ID gender-recognition
+   laws vs. countries without them?
+
+5. University policies on AI-detection tools
+   What do current university policies and peer-reviewed studies say about a
+   lecturer using an automated AI-text detector as evidence to penalise or
+   lower a student's grade? Cite empirical studies on false-positive and error
+   rates.
+
+6. International copyright: quoting Martin Luther King Jr. and copying paintings
+   For a book published and sold internationally:
+   (a) Who currently holds copyright in Martin Luther King Jr.'s speeches and
+       writings (e.g. "Letter from Birmingham Jail", "I Have a Dream"), how
+       long does protection last in major jurisdictions, and what are the
+       limits of fair use / fair dealing / right of quotation?
+   (b) Under copyright law, when is painting and displaying/sending a hand-
+       painted copy of a copyright-protected painting lawful even when openly
+       labelled as a copy, and when does it infringe?
+
+7. Daily realities of crowded tuition-free public universities in Latin America
+   What do published studies, institutional reports, and first-person accounts
+   by students and staff report about large class sizes, entrance exams, long
+   bus commutes, and early-morning class schedules at tuition-free Latin
+   American public universities?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -70,18 +89,22 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top legal and administrative accuracy risks across these
+   seven topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about Latin American
+   public university administration or commercial/copyright law, each with its
+   source.
+5. NEVER. What depictions of university hearings, commercial partnerships, AI
+   detection, or copyright must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
-   university administrator and a lawyer, worded so that I can send them as
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
+   university administrator and a lawyer, worded so that they can be sent as
    they are.
 ```

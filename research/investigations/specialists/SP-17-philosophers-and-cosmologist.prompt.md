@@ -1,55 +1,82 @@
 # SP-17: Specialists in metaethics, in philosophy of mind, language and science, in philosophy of religion, and a cosmologist
 
-**For:** II-3, II-4, II-6, II-7, II-10. **Attach if the tool takes files:** the Notes of `manuscript/vol-2/ch-03`, `manuscript/vol-2/ch-04`, `manuscript/vol-2/ch-06`, `manuscript/vol-2/ch-07`. **Save the answer as** `../results/SP-17-raw.md`.
+**For:** II-3, II-4, II-6, II-7, II-10. **Save the answer as** `../results/SP-17-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am verifying introductory philosophy and cosmology explanations aimed at
+general readers and undergraduate engineering students. The areas covered are:
+philosophy of religion and physical cosmology; normative ethics and metaethics;
+philosophy of mind; philosophy of science; philosophy of language; and
+selected passages in Kant, Bernard Williams, and T. M. Scanlon.
 
-I would normally ask specialists in metaethics, in philosophy of mind, language
-and science, in philosophy of religion, and a cosmologist. Do the research that
-would let me draft or correct these scenes responsibly, and tell me plainly
-what only such a person can judge. Don't pretend to be that person, and don't
-invent experiences or testimony.
-
-THE SCENES
-A. II-10, 3 November, NOT written. A class on what might lie beyond the world:
-   cosmological and design arguments, Anselm, the problem of evil, belief without
-   argument. A believer in the room must recognise her own position. One student is
-   in distress, so nothing may be treated as a game about whether life has a point.
-B. II-7, written. Diego asks why be moral if you're never caught. Gabriel reads
-   out that Hume and Sidgwick had no proof either: "So that's a no." The class
-   covers consequences, duty, virtue, care, relativism and moral facts.
-C. II-6, written. Descartes and Elisabeth, functionalism, Block's nation, Turing
-   replacing his question.
-D. II-3 and II-4, written. The verification principle, Duhem, Popper, Neurath's
-   ship; Grice, Kripke, Frege, speech acts.
+Do the evidence-based scholarly research to ensure philosophical and scientific
+accuracy, and tell me plainly what only specialists in these fields can judge.
+Don't pretend to be those specialists, and don't invent citations or figures.
 
 QUESTIONS
-1. A: give each argument about God in its best present-day form, in two
-   sentences that its defenders would accept, with the best reply and an open
-   source.
-2. A: what may and may not be said about the Big Bang, a beginning of time,
-   fine-tuning and "something from nothing"? Quote cosmologists.
-3. A: which arguments about evil are thought to be solved, and by whom? What
-   should not be said to somebody who is suffering?
-4. A: who defends holding religious belief without argument, and who objects?
-5. B: what is the best reply to "So that's a no"? What do error theorists and
-   nihilists object to in the way such a class usually goes?
-6. C and D: name the commonest errors in introductory accounts of these, with
-   the text that shows each one.
-7. In I-13 a student asks whether it is wrong to do wrong when nobody finds out
-   and nobody is harmed. Are Bernard Williams and T. M. Scanlon usually used
-   fairly on this, and what do people get wrong about Kant's Critique of
-   Judgement §17 (the average face)?
-8. For every "most philosophers think" in these subjects, is there a figure?
+1. Philosophy of religion: classical arguments in their best contemporary forms
+   For each of the following—cosmological arguments (e.g. Kalam, contingency),
+   design/fine-tuning arguments, Anselm's ontological argument, the problem of
+   evil, and religious belief without argument—give: (a) a two-sentence
+   statement in its strongest contemporary form that its defenders would
+   accept, (b) the strongest reply, and (c) an open-access scholarly source
+   (e.g. SEP).
+
+2. Cosmology: Big Bang, beginning of time, fine-tuning, and "something from nothing"
+   According to practising cosmologists, what may and may not accurately be
+   claimed about: (a) whether the Big Bang implies a temporal beginning of the
+   universe (including Borde–Guth–Vilenkin theorem caveats), (b) cosmological
+   fine-tuning, and (c) quantum vacuum / "something from nothing" claims? Quote
+   cosmologists directly only where you can verify the exact text.
+
+3. The problem of evil: logical vs. evidential, and pastoral sensitivity
+   Which versions of the problem of evil (e.g. Mackie's logical problem via
+   Plantinga's Free Will Defence) are widely—or only partially—regarded as
+   resolved, and by whom? Which remain open (e.g. evidential problem, horrendous
+   evils)? What do philosophers of religion and pastoral writers warn should
+   never be said as a "theodicy" to someone who is actively suffering?
+
+4. Religious belief without argument
+   Who defends holding rational religious belief without inferential argument
+   (e.g. Alvin Plantinga's Reformed epistemology, Wittgensteinian fideism,
+   William James), and what are the main objections from evidentialists and
+   other philosophers?
+
+5. Metaethics: "Why be moral?" and error theory / nihilism
+   In introductory metaethics, when Hume and Sidgwick are cited as showing
+   there is no knockdown rational proof obliging an egoist to be moral, what
+   are the strongest contemporary philosophical replies against concluding
+   "so morality has no rational force"? Separately, what do moral error
+   theorists and moral nihilists say introductory classes usually caricature
+   about their positions?
+
+6. Commonest introductory errors in philosophy of mind, science, and language
+   Identify the most frequent textbook or popular errors—with the primary text
+   that corrects each one—regarding:
+   - Philosophy of mind: Descartes and Princess Elisabeth of Bohemia,
+     functionalism, Ned Block's China brain ("nation") argument, and Alan
+     Turing replacing "Can machines think?" with the imitation game.
+   - Philosophy of science: the verification principle, Duhem's thesis, Karl
+     Popper's falsificationism, and Otto Neurath's boat.
+   - Philosophy of language: H. P. Grice (meaning/implicature), Saul Kripke
+     (naming/necessity), Gottlob Frege (sense/reference), and speech-act theory
+     (Austin/Searle).
+
+7. Unobserved wrongdoing (Williams, Scanlon) and Kant's Critique of Judgement §17
+   (a) On the question "Is it wrong to do wrong when nobody finds out and
+       nobody is harmed?", how are Bernard Williams and T. M. Scanlon typically
+       used, and what do introductory summaries get wrong about their views?
+   (b) What do secondary summaries commonly get wrong about Kant's "normal idea"
+       (the composite/average figure) in Critique of the Power of Judgement §17?
+
+8. Empirical figures for "most philosophers think"
+   For each of the major debates above (theism/atheism, moral realism/anti-
+   realism, physicalism/non-physicalism, scientific realism, etc.), what actual
+   survey figures exist (e.g. the 2020 PhilPapers Survey, with sample size and
+   scope limitations) so that claims like "most philosophers think" are backed
+   by data rather than guesswork?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -65,19 +92,22 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top philosophical and scientific accuracy risks across
+   these eight topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 8, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common textbook mistake or caricature |
+   why | accurate formulation. Give general guidance; do not write fictional
+   scenes or dialogue.
+4. DETAILS. Up to ten small, true, unsensational scholarly details across these
+   fields, each with its source.
+5. NEVER. Common misconceptions or caricatures in philosophy of religion,
+   cosmology, metaethics, mind, science, and language that must be avoided,
+   and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to
-   specialists in metaethics, in philosophy of mind, language and science, in
-   philosophy of religion, and a cosmologist, worded so that I can send them as
-   they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to
+   specialists in metaethics, philosophy of mind/language/science, philosophy
+   of religion, and cosmology, worded so that they can be sent as they are.
 ```

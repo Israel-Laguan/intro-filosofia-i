@@ -1,56 +1,68 @@
 # SP-10: A practising Catholic woman with experience of religious life
 
-**For:** I-2, II-8, II-10, II-11. **Attach if the tool takes files:** `manuscript/vol-1/ch-02-mariana.md`, `manuscript/vol-2/ch-08-political-philosophy.md`. **Save the answer as** `../results/SP-10-raw.md`.
+**For:** I-2, II-8, II-10, II-11. **Save the answer as** `../results/SP-10-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching Catholic women's religious life and vocational discernment—
+specifically active apostolic congregations (such as those running student
+residences), canon-law and practical formation stages, family reactions,
+deciding not to enter after discernment, and philosophical dialogue between
+thoughtful Catholic believers and secular unbelievers. The context is
+international with an interest in Latin America (note where norms or practices
+are region-specific).
 
-I would normally ask a practising Catholic woman with experience of religious
-life. Do the research that would let me draft or correct these scenes
-responsibly, and tell me plainly what only such a person can judge. Don't
-pretend to be that person, and don't invent experiences or testimony.
-
-THE SCENES
-Mariana, 19, lives in a student residence run by nuns. Gabriel is not a believer
-and has been waiting for her to outgrow her faith.
-A. February, written. She asks how to know whether she believes something because
-   it's true or because she was taught it.
-B. 23 October, written. She asks Gabriel for a character reference because she is
-   thinking of joining the sisters. Her parents, who are also Catholic, have said
-   no. He imagines a door that shuts for good. She explains the stages, that a
-   novice may leave, and what Aquinas says about parents in need.
-C. 3 November, NOT written. In the class on religion she turns her question on
-   Gabriel: who taught him that growing up means leaving? He has no good answer.
-   The same class covers arguments for and against God.
-D. Later in November, not written. She visits, does the sums and decides against
-   it for practical reasons. Her faith is untouched and Gabriel is relieved, which
-   is none of his business. There are two columns on her page, years of study and
-   money, and "there is no column for God. That one isn't in doubt."
+Do the evidence-based research that would let a writer depict these topics
+accurately and respectfully, and tell me plainly what only a practising
+Catholic woman with experience of religious life can judge. Don't pretend to be
+that person, and don't invent lived experience or testimony.
 
 QUESTIONS
-1. Is B right about the steps before the novitiate (contact, visits, aspirancy,
-   postulancy), the novitiate and temporary vows? How long is each in practice,
-   and would a congregation ask a lay teacher for a reference? At what point?
-2. Would an active congregation that runs a residence accept a 19-year-old in
-   the middle of a degree? What would it normally advise?
-3. How do women describe their parents' opposition, from religious parents
-   above all?
-4. What do women say about discerning and deciding not to enter? Is "practical
-   reasons" credible, or does it miss something? What words would she use?
-5. In C, what would a thoughtful believer say to a kind, condescending
-   unbeliever? Which arguments about where beliefs come from cut both ways?
-6. What do believers find false in the way novels show vocation, prayer and
-   nuns?
-7. Which of the usual arguments about God would she recognise as hers, and
-   which are beside the point for her?
+1. Stages of formation and character references
+   What are the standard stages before permanent vows in a Catholic women's
+   religious congregation (initial contact, discernment visits, aspirancy,
+   postulancy, novitiate, temporary vows)? How long does each stage typically
+   last in practice under the 1983 Code of Canon Law and contemporary practice?
+   At what point—if any—would a congregation request a character reference from
+   a lay university lecturer?
+
+2. Age, university studies, and active congregations
+   Would an active Catholic women's congregation (for example, one that runs a
+   university student residence) typically accept a 19-year-old who is in the
+   middle of an undergraduate degree, or what would vocation directors usually
+   advise regarding finishing university first?
+
+3. Opposition from Catholic parents
+   How do Catholic women discerning religious life describe opposition from
+   their own practising Catholic parents (including invoking Aquinas or
+   traditional Catholic teaching on filial duty to parents in need)?
+
+4. Discerning and deciding not to enter
+   What do women who seriously discerned religious life—and chose not to
+   enter—say about the decision? Is deciding against entering for practical or
+   family-financial reasons while retaining an intact faith credible and
+   recognisable, or does framing it as "practical reasons" miss something
+   essential about how Catholic discernment is experienced and described?
+
+5. Believers responding to secular assumptions about "outgrowing" faith
+   In philosophical and autobiographical writing, how do thoughtful religious
+   believers respond to a polite, condescending secular assumption that
+   maturing means outgrowing faith? Which philosophical arguments about the
+   social/upbringing origins of belief (e.g. genealogical debunking arguments)
+   cut equally against secular unbelief?
+
+6. Common literary clichés about vocation, prayer, and nuns
+   What do practising Catholics and religious sisters report as false,
+   dated, or caricatured in how fiction portrays religious vocation, prayer,
+   discernment, and daily life in a convent or congregation (such as imagining
+   entering religious life as "a door shutting for good")?
+
+7. Classical arguments for God vs. lived Catholic faith
+   Among the standard philosophy-of-religion arguments for God's existence
+   (cosmological, teleological/design, ontological, moral, religious
+   experience), which do thoughtful practising Catholics typically recognise as
+   resonating with their faith, and which do they regard as beside the point?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -66,18 +78,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top accuracy and representational risks across these
+   seven topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about Catholic
+   vocational discernment or women's religious life, each with its source.
+5. NEVER. What depictions of Catholic faith, vocational discernment, and
+   religious sisters must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
    practising Catholic woman with experience of religious life, worded so that
-   I can send them as they are.
+   they can be sent as they are.
 ```

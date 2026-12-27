@@ -34,7 +34,7 @@
 - **Believes, wrongly:** that copying is the opposite of art.
 - **How she talks:** with her hands, or a pencil. She notices posture, light and proportions, and says them out loud without meaning to. "His shoulders are off."
 
-**The year from her side.** She buys the first page from Diego because she does not think that anything she writes will be hers either, and then cannot bear how ugly it looks and copies it out beautifully. At the canteen table she draws vectors for the others, and Elena tells her that it is the only time she has understood one. She fails Calculus without much surprise. A workshop abroad sees a copy she posted in order to apologise for it, and offers her work. She tells the table before she tells her family. She asks Gabriel to sign the form because he is the only lecturer whose name she remembers.
+**The year from her side.** She buys the first page from Diego because she does not think that anything she writes will be hers either, and then cannot bear how ugly it looks and copies it out beautifully. At the canteen table she draws vectors for the others, and Elena tells her that it is the only time she has understood one. She fails Calculus without much surprise. A restoration workshop abroad sees a copy she posted in order to apologise for it, asks for the rest of her portfolio, speaks with her twice, and offers her a year's trial as a studio assistant (starting with stretchers, preparation, and notes — kept off original paint until she has the chemistry and applies for conservation school). She tells the table before she tells her family. She asks Gabriel to sign the form because he is the only lecturer whose name she remembers.
 
 **Scenes to build**
 
@@ -42,7 +42,7 @@
 - **The form** (Sep 1; Gabriel). He begins a speech about not giving up. She waits for him to finish and holds out the pen. ◆ In one plain sentence she says that where she is going, her repairs have to show to anyone who looks closely (RU-17-30).
 - **The parcel** (Oct 27; in class). Two small canvases, each of a table with an empty chair. One composition is hers and the other is supposed to be somebody else's.
 
-**By December.** She restores other people's work abroad, signs nothing, and paints in the evenings when she has the light.
+**By December.** She works as a studio assistant in the restoration workshop abroad (stretchers, notes, and preparation, studying chemistry toward conservation school), signs no restoration work (names go in the treatment report), and paints in the evenings when she has the light.
 
 ## Arc
 
@@ -51,7 +51,7 @@
 | ◆ Feb 17 | Buys her [first page](../story/assignments.md) from Diego and copies it out by hand, beautifully | Admires the handwriting, though he marks it down as copied from Diego |
 | May 5 | Her session, with Sara. ◆ Passes round two sketches and says one is a copy | Guesses wrong, with an argument ◆ (she tells him quietly afterwards) |
 | Aug | Restless | Worries that she is giving up |
-| ◆ Sep 1 | Gives up the place she fought an exam for, to take an extraordinary job: a restoration workshop abroad that saw one of her copies and will train her as a restorer | Advises her to finish first. She thanks him and leaves |
+| ◆ Sep 1 | Gives up the place she fought an exam for, to take a year's trial as a studio assistant in a restoration workshop abroad (after sending her portfolio and two interviews), aiming for conservation school | Advises her to finish first. She thanks him and leaves |
 | ◆ Oct 27 | Sends the class two small canvases and a note: one is mine, one is mine after someone else's | The whole aesthetics class goes on it |
 
 ## The surprise
@@ -71,7 +71,13 @@ From [RU-17](../research/topics/RU-17-art-copies-forgeries.md). Proposals, not e
 - **Oct 27, the two canvases:** Gabriel puts Goodman's point — knowing that one is a copy changes how you should look (RU-17-05, reported) — against the Bell (RU-17-08) and Lessing (RU-17-06, reported) side. They know one is a copy but not which, so both sides can be argued cleanly.
 - **Do not say:** that museums or money make art in Dickie's theory; that Van Meegeren fooled every expert or was convicted over *Emmaus* (RU-17-15, RU-17-16); that forgery destroys Benjamin's "aura" (RU-17-13); that the brain sees a fake differently (RU-17-18: 14 people); that restorers never sign (no rule found either way); that Warhol showed shop boxes; any words as Lessing's; anything that leans towards which canvas is the copy; or the 2026 label study (RU-17-19) in dialogue or Gabriel's mouth (publication date by May unchecked).
 - **Weak support:** another author's report, RU-17-02, -03, -05, -06, -07; quoted in another work, RU-17-04, -29; abstract or extract only, RU-17-05, -07, -20, -21 (and RU-17-18 quote is from the abstract). Not opened at all: Danto 1964 and 1981, Dickie, Weitz, Goodman, Lessing, Dutton.
-- **Who must read it:** `[specialist]` a painting conservator for the workshop job and the withdrawal scene; a philosopher of art for Lessing and Danto; a sinologist for RU-17-25 and RU-17-26; a lawyer for honest copies of protected works; an engineer for the "exact replica" / as-built drawings point.
+- **SP-14 guardrails (checked & remediated 2026-12-26; 16/16 citations verified; `SP14-01` to `SP14-07`):**
+  - *Workshop entry pathway (II-3, III-6 — remediated):* updated II-3 and this sheet so the workshop asks for her portfolio, interviews her twice, and offers a year's trial as a studio assistant (stretchers and notes, kept off original paint until she does the chemistry and applies for conservation school; AIC, Skills England ST0628, DGERIC Italy). Childhood help with church statues is polychrome sculpture and may need unlearning.
+  - *Discernibility and retouching (II-3 Note 12, III-6 — remediated):* II-3 now frames visible-close-up repairs as her workshop's house practice (*"When they mend something there..."*), and Note 12 distinguishes the Italian visible-close-up tradition (Brandi 1963, *tratteggio*, *Carta del Restauro* 1972) from the National Gallery, London's naked-eye-invisible practice, and from AIC Guideline 23 (*"detectable by common examination methods"*) and E.C.C.O. 2003 (documentation and reversibility).
+  - *Signing and records (III-6):* conservators record their names, dates, materials, and photographs in treatment reports given to the owner (AIC; E.C.C.O. Art. 10), and historically sometimes on a back label (V&A, Costaras); never show a conservator signing the front, and never have a character quote a non-existent code "banning" all signing.
+  - *Packing the two canvases (II-9 — remediated):* updated II-9's opening parcel to a shallow rigid box with edge padding and wooden spacers keeping a stiff board clear of the painted faces (CCI Notes 10/16 & 10/15; CCI Technical Bulletin 34; AXA Art/Tate 2007).
+  - *Philosophy of art (I-16, II-9, III-6 — remediated):* updated I-16 (line 55 & Note 8) and II-9 (line 63 & Notes 1–2) so Goodman is not read as claiming forgeries are aesthetically inferior (Irvin 2007), Lessing's separation of *aesthetic* value from *artistic* originality/integrity is stated cleanly (Irvin 2007; Dutton 1979), and Dutton's *misrepresentation of achievement* is contrasted with an open "after" copy. For III-6, keep Kant (§§46–49) requiring *exemplary* originality (not mere novelty; §42 nightingale is *natural* beauty; formalism disputed between Burnham IEP and Ginsborg SEP) and non-European traditions (Low 2011; Man 2013; Smithsonian *utsushi*; Nara Document 1994) pairing respect for copying with concern about deception and individual originality.
+- **Who must read it:** `[specialist]` a paintings conservator and a philosopher of art for I-16, II-3, II-9, and III-6 (use the six questions in Section 7 of `SP-14-raw.md`); a sinologist for RU-17-25 and RU-17-26 (SP-16); a lawyer for honest copies of protected works; an engineer for the "exact replica" / as-built drawings point.
 
 ## Disclosure ◆
 

@@ -1,52 +1,82 @@
 # SP-16: Readers of Sanskrit, Pali, classical Chinese and Arabic
 
-**For:** I-2, I-4, I-12, I-16, I-17, II-2, II-4, II-7, III-1, III-3. **Attach if the tool takes files:** the Notes of the chapters listed; the units RU-06, RU-07 and RU-19 in `materials/research/topics/`. **Save the answer as** `../results/SP-16-raw.md`.
+**For:** I-2, I-4, I-12, I-16, I-17, II-2, II-4, II-7, III-1, III-3. **Save the answer as** `../results/SP-16-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am verifying primary-source passages, translations, and scholarly
+interpretations across classical Arabic, classical Chinese, Sanskrit, and Pali
+philosophical texts for an introductory philosophy book aimed at general
+readers.
 
-I would normally ask readers of Sanskrit, Pali, classical Chinese and Arabic.
-Do the research that would let me draft or correct these scenes responsibly,
-and tell me plainly what only such a person can judge. Don't pretend to be that
-person, and don't invent experiences or testimony.
+Do the evidence-based philological and philosophical research to check these
+passages against their original texts and peer-reviewed scholarship, and tell
+me plainly what only specialist readers of Sanskrit, Pali, classical Chinese,
+and Arabic can judge. Don't pretend to be those specialists, and don't invent
+translations or readings.
 
-THE SCENES
-The book quotes or paraphrases these. Check each against the original text:
-A. Al-Ghazālī, The Deliverer from Error: children grow up in their parents'
-   religion. Muslim's introduction and Ibn al-Ṣalāḥ on chains of transmission.
-B. Confucius, Analects 2.7 (feeding parents, and dogs and horses), 4.18, 13.18 (the
-   stolen sheep). Mencius 2A6 (the child at the well), 7A26 (Yang Zhu and the hair).
-C. Mozi, ch. 25: being used to a custom doesn't make it right.
-D. Xie He's six laws of painting, his low rank for a brilliant copyist, and Zhang
-   Yanyuan on tracings.
-E. Dharmottara's examples of true belief that isn't knowledge: the fire and the
-   flies, the mirage.
-F. Mīmāṃsā and Dharmakīrti on words and testimony.
-G. The Questions of King Milinda: the chariot, and whether it is the same person.
+PASSAGES TO VERIFY
+A. Classical Arabic: al-Ghazālī's al-Munqidh min al-ḍalāl (The Deliverer from
+   Error) on children growing up in their parents' religion; Imam Muslim's
+   introduction to his Ṣaḥīḥ and Ibn al-Ṣalāḥ's Muqaddima on chains of
+   transmission (isnād).
+B. Classical Chinese (Confucian): Confucius, Analects 2.7 (feeding parents vs.
+   dogs and horses), 4.18 (remonstrating gently with parents), and 13.18 (the
+   father who stole a sheep); Mencius 2A6 (the child about to fall into a well)
+   and 7A26 (Yang Zhu and plucking a single hair).
+C. Classical Chinese (Mohist): Mozi, chapter 25 (Moderation in Funerals /
+   Jiezang), on the argument that being accustomed to a custom does not make it
+   morally right.
+D. Classical Chinese (Aesthetics): Xie He's Six Laws of Painting (Gu huapin
+   lu), his low ranking of a technically brilliant copyist, and Zhang Yanyuan's
+   Lidai minghua ji on tracing and copying.
+E. Sanskrit (Buddhist epistemology): Dharmottara's Nyāyabinduṭīkā examples of
+   true belief that fails to be knowledge (pramāṇa)—specifically the fire and
+   the cloud of flies/gnats, and the mirage/jewel cases.
+F. Sanskrit (Philosophy of language): Mīmāṃsā and Dharmakīrti on words,
+   meaning, and verbal testimony (śabda).
+G. Pali: Milindapañha (The Questions of King Milinda) on the chariot analogy
+   and personal identity over time.
 
 QUESTIONS
-1. For A to G: the passage in the original, the best open edition, two or three
-   published translations side by side, and whether the usual use of it in
-   introductions to philosophy is fair.
-2. B: what are the two readings of Analects 2.7? Is "filial duty means
-   obedience" wrong, and in which texts?
-3. B and C: Yang Zhu and the Mohists are known partly through opponents. What
-   can't be claimed?
-4. D: how do specialists translate the sixth law, and does Xie He call copying
-   lesser?
-5. E: who first compared these with Gettier, and who objects?
-6. Which of A to G are so contested that a general book should leave them out?
-7. For Volume III: what do non-specialists most often get wrong about
-   philosophy in India and China between 200 and 50 BC, and in Arabic between
-   800 and 1200?
+1. Primary text, open edition, translations, and introductory fairness (A–G)
+   For each item A through G, give: (a) the exact passage reference in the
+   original language, (b) the best reliable open-access edition if available,
+   (c) two or three reputable published English translations side by side (only
+   quote words you can actually see), and (d) whether the way it is commonly
+   used in introductory philosophy books is philologically fair.
+
+2. Analects 2.7 and filial duty
+   What are the two main scholarly readings of the dogs-and-horses clause in
+   Analects 2.7? Why do specialists object to reducing Confucian filial piety
+   (xiào) to "blind obedience", and which primary passages (e.g. Analects 4.18,
+   Xiaojing, Xunzi) show this?
+
+3. Indirect sources for Yang Zhu and Mohism
+   Because Yang Zhu (and parts of early Mohist debate) are known largely
+   through opponents such as Mencius, what historical claims about Yang Zhu or
+   the Mohists cannot be responsibly asserted as fact?
+
+4. Xie He's Sixth Law and copying
+   How do art historians and sinologists translate Xie He's sixth law
+   (chuányí moxiě), and does Xie He actually treat copying as inferior in the
+   way modern Western readers often assume?
+
+5. Dharmottara and Gettier cases
+   Who first compared Dharmottara's examples with Edmund Gettier's 1963
+   counterexamples, and which scholars object to that comparison (and on what
+   grounds)?
+
+6. Over-contested passages
+   Which of items A through G are so philologically or interpretively contested
+   that a general introductory book should either omit them or explicitly flag
+   the controversy?
+
+7. Common non-specialist errors by period and tradition
+   What do non-specialist writers most frequently get wrong when summarising:
+   (a) Indian and Chinese philosophy between roughly 200 BCE and 50 BCE, and
+   (b) Arabic-language philosophy between roughly 800 CE and 1200 CE?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -62,18 +92,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top philological and interpretive risks across items A to
+   G, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: item (A–G) | common mistranslation or distortion |
+   why | accurate scholarly framing. Give general guidance; do not write
+   fictional scenes or dialogue.
+4. DETAILS. Up to ten small, true, unsensational philological or historical
+   details across these traditions, each with its source.
+5. NEVER. What introductory philosophy texts must not say or imply about these
+   Arabic, Chinese, Sanskrit, and Pali sources, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to
-   readers of Sanskrit, Pali, classical Chinese and Arabic, worded so that I
-   can send them as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to
+   specialist readers of Sanskrit, Pali, classical Chinese and Arabic, worded
+   so that they can be sent as they are.
 ```

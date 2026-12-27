@@ -1,69 +1,97 @@
 # SP-01: A clinical psychologist who works with university students
 
-**For:** I-18, I-20, II-6 to II-10. **Attach if the tool takes files:** `manuscript/vol-1/ch-20-bruno.md`, `manuscript/vol-1/ch-18-camila.md`, `manuscript/vol-2/ch-06` to `manuscript/vol-2/ch-09`. **Save the answer as** `../results/SP-01-raw.md`.
+**For:** I-18, I-20, II-6 to II-10. **Save the answer as** `../results/SP-01-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching university student mental health, non-clinician faculty crisis
+response, and responsible representation of psychological distress in fiction
+and narrative non-fiction. The setting is a free public university in Latin
+America (no specific country; note where findings or guidelines are
+country-specific or depend on local law). The focus is on first- and
+second-year undergraduate students (aged about 18 to 22, including students
+living far from home) and untrained university lecturers teaching general
+humanities or philosophy electives.
 
-I would normally ask a clinical psychologist who works with university
-students. Do the research that would let me draft or correct these scenes
-responsibly, and tell me plainly what only such a person can judge. Don't
-pretend to be that person, and don't invent experiences or testimony.
-
-THE SCENES
-Bruno is a first-year student, eleven hours by bus from home, alone in a rented
-room. He is the funniest person in the class.
-A. June, written. His question is "If we are all going to die, what does it
-   matter what we do?" The class laughs its way through Nagel, Schopenhauer and
-   Camus's Sisyphus. Gabriel thinks the matter is settled.
-B. August to October, written. Bruno gets good at taking arguments apart. He
-   repeats old stories, drops a comedy night he had organised, jokes a little
-   late, misses classes and turns very polite. Gabriel calls it growing up. One
-   classmate notices his voice, another says "I know what this is". A friend has
-   been signing attendance sheets for him. Gabriel writes to ask if he is all
-   right and accepts "all good, thank you for asking".
-C. 3 November, NOT written. In or after a class on religion, Bruno says that he
-   thinks nothing makes sense. Gabriel first argues, sees that it is useless and
-   stops. They talk about a football match for forty minutes. Then Gabriel walks
-   with him to the student support office and waits outside.
-D. 10 to 24 November, not written. Bruno is back in class and says little. The
-   book gives no diagnosis, no cause and no cure, and says so. Years later he is
-   alive and funny.
-E. Another student, top of her year, sits through Mill's account of his crisis
-   at twenty and Nozick's experience machine, with Bruno in the room.
+Do the evidence-based research that would let a writer depict these situations
+responsibly, and tell me plainly what only a practising clinical psychologist
+who works with university students can judge. Don't pretend to be a clinician,
+and don't invent clinical experience or testimony.
 
 QUESTIONS
-1. Are the signs in B plausible for a student in distress, and is it plausible
-   that a teacher reads them as maturity? What would make them a checklist or a
-   cliché?
-2. In C, what do current guidelines say a teacher without training should and
-   should not do: asking directly about suicide, listening, promising secrecy,
-   leaving him alone, walking him over, what to do if the office is shut or
-   there is a wait, whom to tell?
-3. Should Gabriel ask directly whether he is thinking of killing himself? What
-   does the evidence say about asking? If the book leaves it out, does that
-   teach readers something harmful?
-4. Is forty minutes about football a good choice, a neutral one or a dangerous
-   delay? What would make it right?
-5. What do safe-messaging guidelines (WHO and others) say about fiction and
-   narrative non-fiction, about a philosophy book that discusses Camus on
-   suicide, and about a note with sources of help when the country is unnamed
-   and readers are anywhere?
-6. What is a realistic return to class one to three weeks later? What must the
-   book not suggest about recovery?
-7. Is there evidence on giving a distressed student Camus, Frankl or
-   Schopenhauer to read? What should Gabriel do about a reading list?
-8. How should the friend who signed for him, and the classmate who warned
-   Gabriel, be handled so that neither is blamed or made a saviour?
-9. Does anything in A or E need to change now that readers know what follows?
+1. Subtle warning signs and faculty misinterpretation
+   What are the documented subtle or atypical signs of depression or
+   psychological distress in first-year university students living away from
+   home—especially socially outgoing or humorous students (e.g. repeating old
+   anecdotes, dropping extracurricular activities they organised, mistimed
+   humour, increased absences, sudden excessive politeness)? How commonly do
+   untrained university teachers misread withdrawal or flattened affect as
+   "maturing" or "settling in", and what distinguishes realistic signs from a
+   checklist or cliché?
+
+2. Faculty response to a student expressing hopelessness
+   When an undergraduate tells an untrained lecturer in private that "nothing
+   makes sense" (or expresses existential despair), what do current clinical
+   and university mental-health guidelines (e.g. WHO, MHFA, QPR, JED
+   Foundation, or Latin American university protocols) say the lecturer should
+   and should not do? Cover: listening vs. arguing/debating, promising secrecy
+   or confidentiality, leaving the student alone, walking the student to campus
+   student support ("warm handoff"), what to do if the office is closed or has
+   a waitlist, and whom (if anyone) to notify.
+
+3. Asking directly about suicide
+   What does the empirical evidence say about a non-clinician (such as a
+   university teacher) asking a distressed student directly whether they are
+   thinking of suicide? In a narrative depicting a teacher responding to a
+   student in crisis, does omitting a direct question risk modelling something
+   harmful to readers, or are there situations where an indirect approach is
+   appropriate?
+
+4. Ordinary conversation as de-escalation before referral
+   If a distressed student (who has not stated an immediate plan) is sitting
+   with a trusted lecturer, is spending 30 to 45 minutes talking about an
+   ordinary, neutral topic (such as a football match) before walking together
+   to campus support considered helpful de-escalation/rapport-building,
+   neutral, or a dangerous delay? What clinical conditions determine whether
+   that is appropriate or unsafe?
+
+5. Safe-messaging guidelines for fiction, philosophy, and global readers
+   What do safe-messaging guidelines (WHO, Samaritans, Action Alliance, and
+   similar) recommend for depicting student mental-health crises in fiction and
+   narrative non-fiction? Specifically address:
+   (a) a book that discusses philosophical texts on suicide and meaning (such
+       as Camus's The Myth of Sisyphus, Schopenhauer, or J. S. Mill's mental
+       crisis) alongside a student's distress; and
+   (b) how to provide a note with sources of help when no single country is
+       named and readers may be anywhere in the world.
+
+6. Realistic return to class and recovery
+   What does a realistic return to university classes look like one to three
+   weeks after an acute crisis and initial contact with student support? What
+   must a narrative avoid implying about diagnosis, causes, or recovery?
+
+7. Existential philosophy and bibliotherapy
+   Is there clinical evidence on giving or recommending existential or
+   philosophical readings (such as Camus, Viktor Frankl, or Schopenhauer) to a
+   distressed student? What should a philosophy lecturer do—or avoid doing—with
+   a reading list when a student is in crisis?
+
+8. Peer dynamics: covering absences and alerting faculty
+   How do university peers commonly respond when a classmate is struggling—for
+   example, covering for them by signing attendance sheets, noticing changes in
+   voice or behaviour, or alerting a lecturer? What do campus mental-health
+   guidelines say about peer boundaries and roles, so that a portrayal neither
+   blames a friend who covered for them nor casts a classmate who spoke up as a
+   saviour?
+
+9. Classroom discussions of mortality, meaning, and depressive crises
+   When an introductory philosophy class covers mortality and meaninglessness
+   (e.g. Thomas Nagel, Schopenhauer, Camus), J. S. Mill's account of his
+   depressive crisis at age twenty, or Nozick's experience machine, what do
+   pedagogical or university mental-health guidelines say about classroom tone
+   (including humour around mortality) and supporting students in the room who
+   may be experiencing depression or burnout?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -79,18 +107,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top clinical and safe-messaging risks across these nine
+   topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 9, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about university
+   student distress, campus support, or faculty response, each with its source.
+5. NEVER. What depictions of student distress, teacher intervention, and
+   recovery must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
-   clinical psychologist who works with university students, worded so that I
-   can send them as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
+   practising clinical psychologist who works with university students, worded
+   so they can be sent as they are.
 ```

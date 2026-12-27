@@ -1,53 +1,65 @@
 # SP-02: An adult child of a parent with an addiction, and an addiction clinician
 
-**For:** I-8, I-9, II-7. **Attach if the tool takes files:** `manuscript/vol-1/ch-08-daniela.md`, `manuscript/vol-1/ch-09-felipe.md`, `manuscript/vol-1/ch-10-samuel.md` (its first page), `manuscript/vol-2/ch-07-ethics.md`. **Save the answer as** `../results/SP-02-raw.md`.
+**For:** I-8, I-9, II-7. **Save the answer as** `../results/SP-02-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching the lived experience of adult children (aged about 18 to 22)
+of parents with substance use disorder or behavioural addiction, alongside
+current clinical and philosophical scholarship on addiction, moral
+responsibility, and forgiveness. The context is general/international, with an
+interest in Latin American family contexts where relevant (note where findings
+are country-specific).
 
-I would normally ask an adult child of a parent with an addiction, and an
-addiction clinician. Do the research that would let me draft or correct these
-scenes responsibly, and tell me plainly what only such a person can judge.
-Don't pretend to be that person, and don't invent experiences or testimony.
-
-THE SCENES
-Felipe is quiet, tired and works through three buses to get to class. The book
-never says what his father was addicted to.
-A. March, written. He asks how guilty someone can be if they cannot control
-   their impulses. He says: "He was like that. He said he couldn't stop."
-   Gabriel assumes that the father is dead. Aristotle, Frankfurt, the
-   brain-disease model and the choice model are discussed.
-B. April, written. Felipe corrects him: "He's alive. Three years sober."
-C. October, written. In a discussion of responsibility without blame he says:
-   "It's harder when he's sober. He says sorry. Then you've got to say
-   something." A classmate says, "You don't have to." He says, "I know."
-D. His father comes back briefly in Volume III, not written.
+Do the evidence-based research that would let a writer depict these dynamics
+responsibly, and tell me plainly what only an adult child of a parent with an
+addiction or an addiction clinician can judge. Don't pretend to be that person,
+and don't invent clinical experience or testimony.
 
 QUESTIONS
-1. Do adult children describe sobriety as harder, or hard in a different way?
-   In what words, and for which reasons? Is C recognisable or false?
-2. Is an apology from a parent in recovery a known pressure on children? What
-   do twelve-step "amends" ask of the person apologising, and of the one who
-   hears it?
-3. Is "three years sober" how a son would say it? What else might he say?
-4. What is the fair summary today of the dispute between brain disease and
-   choice, and of how far control is impaired? Who holds what?
-5. Does "responsibility without blame" (Hanna Pickard) carry over from clinics
-   to families? Who objects?
-6. Which clichés about such children (the hero, the lost child, the inevitable
-   repeat) are unsupported?
-7. What do clinicians say about urging anybody to forgive? In April another
-   student, Daniela, asks whether there are things that shouldn't be forgiven,
-   and tells Felipe that understanding someone doesn't oblige him to be fine.
-   What is the evidence for and against forgiveness as advice?
+1. Experiencing a parent's sobriety as harder in a different way
+   Do adult children of parents with an addiction describe a parent's sobriety
+   or recovery as harder—or hard in a different way—than active addiction
+   (e.g. feeling pressured when the parent is now present, remorseful, or
+   apologising)? In what terms, and for what documented reasons?
+
+2. Apologies and "amends" from a parent in recovery
+   Is an apology from a parent in recovery a recognised source of pressure or
+   distress for their adult children (e.g. feeling obliged to respond or
+   reassure the parent)? What do twelve-step "amends" guidelines actually ask
+   of the person making amends, and what do they say about the obligations (or
+   lack thereof) of the person hearing them?
+
+3. Everyday language around recovery duration
+   How do adult children of parents in recovery typically refer to a parent's
+   sobriety (e.g. "three years sober" vs. other phrasing)? What phrasing is
+   natural, and what sounds clinical or scripted?
+
+4. Brain-disease model vs. choice model of addiction
+   What is a fair, current summary of the scientific and philosophical debate
+   between the brain-disease model of addiction and choice/learning models, and
+   how far voluntary control is understood to be impaired? Name the main
+   positions and leading scholars on each side (including connections to
+   Aristotle's akrasia or Harry Frankfurt's account of freedom of the will, if
+   discussed in the literature).
+
+5. "Responsibility without blame" in family contexts
+   Does Hanna Pickard's framework of "responsibility without blame" carry over
+   from clinical settings to family relationships? Who argues for or against
+   applying it to family members harmed by a relative's addiction?
+
+6. Unsupported clichés about adult children of parents with addiction
+   Which popular stereotypes or typologies about adult children of addicted
+   parents (such as rigid "hero" / "lost child" roles, or the claim that they
+   inevitably repeat the addiction) lack empirical support?
+
+7. Forgiveness as advice
+   What do clinicians and psychologists say about urging someone to forgive a
+   parent who harmed them during addiction? What is the empirical evidence for
+   and against promoting forgiveness, and how do clinicians distinguish
+   understanding someone's impairment from feeling obliged to reconcile or "be
+   fine"?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -63,18 +75,22 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top clinical and representational risks across these
+   seven topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about adult children
+   of parents in recovery or family dynamics around addiction, each with its
+   source.
+5. NEVER. What depictions of addiction, parental recovery, and adult children
+   must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to an
-   adult child of a parent with an addiction, and an addiction clinician,
-   worded so that I can send them as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to
+   an adult child of a parent with an addiction, and an addiction clinician,
+   worded so that they can be sent as they are.
 ```

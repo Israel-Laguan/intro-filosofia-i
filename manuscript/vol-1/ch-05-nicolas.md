@@ -15,7 +15,7 @@ At least I knew why the room emptied at 8:25 now. The previous Tuesday someone h
 >
 > Then I reread Nicolás's sheet. He never claimed anybody owed him affection. He asked a cleaner, harder question about luck and fairness, and I was answering a guess I had invented. I deleted both pages and kept the simpler plan:
 >
-> 1. **Two identical beams on different soil.** One cracks. Whose fault is the soil?
+> 1. **Two identical continuous beams on different soil.** One settles unevenly and cracks. Whose fault is the soil?
 > 2. **Rawls.** Separate the natural fact (neither just nor unjust) from what institutions do with it.
 > 3. **Hayek and Nozick.** No distributive justice where nobody distributes; patterned shares clash with free choices.
 > 4. **Luck egalitarianism and Anderson.** Choice versus luck (Cohen), and why pitying brute bad luck degrades citizens — strictly in the abstract.
@@ -29,7 +29,7 @@ Rain tapped against the high windows all morning. At 7:16 Nicolás hurried in fr
 
 I wrote his question on the board and left the chalk on the ledge.
 
-"Before we touch a book," I said, "take two identical beams. Same concrete, same steel, same calculation. You put one on firm ground and the other on soft soil. A year later the second one cracks. Whose fault is the soil?"
+"Before we touch a book," I said, "take two identical continuous beams. Same concrete, same steel, same calculation. You set one on uniform firm ground, and the other on uneven soil where one support settles more than the rest. A year later the second one cracks. Whose fault is the soil?"
 
 For a few seconds nobody answered. Then Nicolás raised his hand half an inch.
 

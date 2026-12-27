@@ -11,7 +11,7 @@ I unfolded the sheet on Monday evening and laid it beside my notebook.
 
 ### Preparation notes — 1 June 2026
 
-> The room has been quiet all week, and I am aware that tomorrow's question sits awkwardly close to last Tuesday's. I will not turn it into a continuation of Mateo's session. Bruno asked a different kind of question, in a different spirit, and the class could use a morning where nobody goes home heavy.
+> The room has been quiet all week, and I am aware that tomorrow's question sits awkwardly close to last Tuesday's. I managed a hurried quarter of an hour with Mateo on Friday — gave him two titles and the student support office's details, and left it in his hands — and I will not turn tomorrow into a continuation of his session. Bruno asked a different kind of question, in a different spirit, and the class could use a morning where nobody goes home heavy.
 >
 > I have crossed out two pages of textbook summaries. What I actually need fits on half a card:
 >
@@ -38,11 +38,11 @@ The room laughed as the last suburban bus crowd pushed through the door with wet
 
 "I was being generous, professor," Bruno said, sliding into his seat.
 
-I opened with a bridge. Not a philosophical bridge — an ordinary concrete one built for a fifty-year service life.
+I opened with a bridge. Not a philosophical bridge — an ordinary concrete one designed for a seventy-five-year service life.
 
-"You design it to carry traffic for fifty years," I said. "After that, it needs major repair or replacement. Nobody in the department stands in front of the blueprints and says, *Well, in fifty years it comes down, so there's no point building it.*"
+"You design it to carry traffic for seventy-five years," I said. "That's a planning target, not an expiry date, though eventually it will need major repair or replacement. Nobody in the department stands in front of the blueprints and says, *Well, one day it comes down, so there's no point building it.*"
 
-"Hold on," Camila said. "Two things: a bridge isn't a person, and people actually cross it for fifty years. You're comparing a schedule to a life."
+"Hold on," Camila said. "Two things: a bridge isn't a person, and people actually cross it for seventy-five years. You're comparing a schedule to a life."
 
 "Fair," I said. "We'll keep the bridge on the board anyway. Bruno, what did you mean when you wrote it down in February?"
 

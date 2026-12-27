@@ -72,7 +72,33 @@ Students packed slowly and walked out in twos and threes without talking. In the
 
 "They're managing," Mateo said.
 
-Nobody asked how Mateo was. I wrote that exchange down in my notebook after the room emptied, and moved on to Tuesday next week.
+Nobody asked how Mateo was. I wrote that exchange down in my notebook after the room emptied, then realised I had not asked him either. By the time I stepped into the corridor, he was already halfway down the stairs towards Calculus.
+
+That afternoon I sent him a short email offering Thursday at eleven in my office, or another hour if that clashed with a lab.
+
+### Thursday and Friday, 28–29 May
+
+On Thursday at 11:04 Mateo appeared in my doorway with his bag on one shoulder while I was still sorting out a missing mark with a third-year student. I held up a finger and began to clear a chair.
+
+"Sorry, professor," Mateo said from the threshold. "I've got lab at half past."
+
+Before I could ask whether five minutes was enough, he was already turning back towards the stairs. I sent a second note that evening offering Friday at ten, before my departmental meeting.
+
+He came at 9:58 and sat on the edge of the plastic chair opposite my desk, notebook on his knees. Neither of us pretended we had an hour; the corridor outside was loud with the ten o'clock changeover, and my folder for the meeting was already open beside my elbow.
+
+I told him I had handled Tuesday poorly — that I had built the class for the wrong question and stopped early without checking in afterwards — and asked if he needed extra time on the final assignment.
+
+"No," he said. "I'll hand it in."
+
+I did not press him to talk about October. Instead I tore a half-sheet from my pad and wrote two things on it. At the top, two titles from Tuesday's card in case he wanted to read something that took the loss seriously rather than arguing it away: Thomas Nagel's essay "Death" and Michael Cholbi's work on grief. Underneath, I wrote the room number of the student support office on the second floor of the administration block, its drop-in hours, and the name of the psychologist who took walk-in appointments.
+
+"I'm a philosophy teacher, Mateo, not a clinician," I said, sliding the paper across. "You don't have to read those, you don't have to go to that office, and you don't have to tell me either way. I just didn't want Tuesday to end in the doorway."
+
+He looked at the half-sheet for a few seconds, folded it once, and slipped it inside the cover of his notebook.
+
+"Thanks, professor," he said, checking the clock above the door. "I've got to catch the ten-twenty."
+
+At 10:12 he was gone, and I picked up my folder for the meeting.
 
 ---
 
@@ -90,6 +116,6 @@ Nobody asked how Mateo was. I wrote that exchange down in my notebook after the 
 
 [6] ~ Michael Cholbi argues that *"grief's object is the loss of our relationship with the deceased"* [@cholbi2021grief] (abstract only). Reviews of bereavement by homicide find no single fixed course or length for grief [@vandenderen2015homicide] (abstract only), and qualitative interviews note that brothers, sisters, and friends are often offered less support than parents [@wallacehanlon2026forgotten].
 
-[7] ✓ Engineering failure reports do not work quite as Mateo expects: they establish a *probable cause* [@ntsb2008i35w, p. 152] and are not conducted to assign blame or legal liability [@cfr_49_831_4]. When the failure carries away the evidence, a report can conclude that the primary cause will probably never be resolved [@teton1976report, p. ix].
+[7] ✓ Public safety investigation reports such as the NTSB's do not work quite as Mateo expects: they establish a *probable cause* [@ntsb2008i35w, p. 152] and are not conducted to assign blame or legal liability [@cfr_49_831_4], though other official inquiries have attributed failures directly to named engineers [@quebec1908bridge]. When the failure carries away the evidence, a report can conclude that the primary cause will probably never be resolved [@teton1976report, p. ix].
 
 [8] ✓ Epicurus's ethics leaves little to say about the wrong done to someone who is killed: Principal Doctrine 34 treats injustice not as an evil in itself, but only through the wrongdoer's fear of detection [@epicurus_menoeceus].

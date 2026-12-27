@@ -1,58 +1,92 @@
 # SP-08: A structural engineer, a mechanical engineer and a quality engineer
 
-**For:** I-1, I-3, I-5, I-9, I-11, I-13, I-15 to I-20, II-2, II-3, II-7, II-11. **Attach if the tool takes files:** the chapters listed; `materials/characters/*.md` has each “Engineering hook”. **Save the answer as** `../results/SP-08-raw.md`.
+**For:** I-1, I-3, I-5, I-9, I-11, I-13, I-15 to I-20, II-2, II-3, II-7, II-11. **Save the answer as** `../results/SP-08-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am verifying a set of engineering concepts and examples used as analogies in
+an introductory philosophy text aimed at undergraduate engineering students.
+The examples span structural/civil engineering, mechanical engineering, and
+quality engineering (international standards such as ISO, ASTM, ACI, Eurocode,
+FAA/EASA, etc.; note where terminology or standards differ by region).
 
-I would normally ask a structural engineer, a mechanical engineer and a quality
-engineer. Do the research that would let me draft or correct these scenes
-responsibly, and tell me plainly what only such a person can judge. Don't
-pretend to be that person, and don't invent experiences or testimony.
+Do the evidence-based research to check the technical accuracy of these
+concepts, and tell me plainly what only a practising structural, mechanical, or
+quality engineer can judge. Don't pretend to be those engineers, and don't
+invent professional experience.
 
-THE SCENES
-Each philosophical question starts from something engineers know. Check these:
-A. Steel left out of a poured concrete column. Nobody will look, though a cover
-   meter or radar can find it within limits.
-B. The safety factor: nobody knows the real load, so you allow for it and build.
-   A student says that aircraft use 1.5, and that a margin does not rescue a bad
-   design.
-C. Concrete samples are crushed to judge a column. One was mislabelled.
-D. Fatigue: a part breaks under a load that it had carried a thousand times.
-E. A structural failure report gives a probable cause. It isn't made to blame
-   anyone, and sometimes the cause can't be found.
-F. Two identical beams on different soil; one cracks.
-G. A bridge designed for a fifty-year life. An exact replica of a building, and
-   why no replica is exact. Bridges of the same load and cost, one of them ugly.
-H. Optimisation: no best answer until somebody says what to maximise.
-I. Building codes that you follow before you understand them, revised after
-   failures. Every textbook model is false in some detail and the bridges stand.
-J. A nonconformity report: requirement, what was found, evidence, place, date. A
-   student files one about the philosophy course, with 41 numbered entries. It
-   can't show that the standard itself is right.
-K. A sensor that reports "pain". What was it calibrated against?
+ENGINEERING CONCEPTS TO VERIFY
+A. Omitted reinforcement in a poured concrete column: once poured, missing
+   rebar is not visible on the surface, though non-destructive testing (cover
+   meter, ground-penetrating radar) can detect rebar within depth and spacing
+   limits.
+B. Safety factors: because real loads and material strengths are uncertain,
+   engineers apply safety margins—e.g. an aircraft ultimate factor of safety of
+   1.5—and a safety factor does not rescue a fundamentally flawed design.
+C. Concrete cylinder/cube testing: test specimens are crushed in compression to
+   verify the strength of a poured structural element; mislabelling a specimen
+   invalidates traceability to the pour.
+D. Metal fatigue: a mechanical component can fracture under cyclic loading at a
+   stress level it previously carried many times without failing.
+E. Structural failure investigation reports: forensic engineering reports
+   identify a probable cause rather than assigning legal blame, and in some
+   investigations a single definitive cause cannot be established.
+F. Soil–structure interaction: two identically designed and constructed beams
+   or foundations on different soil conditions can behave differently, with one
+   cracking due to differential settlement.
+G. Design service life, replicas, and aesthetics: bridges designed for a
+   nominal 50-year (or similar) service life; why no physical replica of an
+   existing building is strictly identical at the material/microstructural
+   level; two bridges meeting identical load and cost criteria where one is
+   judged aesthetically inferior.
+H. Engineering optimisation: there is no unique "optimal" solution until an
+   objective function (what to maximise or minimise) and constraints are
+   defined.
+I. Building codes and engineering models: codes are often applied before
+   junior engineers grasp their full derivation and are revised after major
+   failures; every textbook structural model rests on simplifying idealisations
+   that are strictly false in detail, yet structures built with them stand.
+J. Quality-management nonconformity reports (NCRs): a formal record stating
+   the requirement, observed finding, objective evidence, location, and date; an
+   NCR can show deviation from a standard, but cannot prove that the standard
+   itself is good.
+K. Sensor calibration: a sensor outputting a label such as "pain" can only be
+   as meaningful as the physical measurand and reference standard it was
+   calibrated against.
 
 QUESTIONS
-1. For A to K: correct, simplified but fair, or wrong? What would an engineer
-   in that field object to? Cite a code, a standard, a textbook or an official
-   report for each.
-2. B: what is the usual word and figure in structures, in aircraft and in
-   lifting gear? What does the margin cover, and what not?
-3. C: how are samples taken, cured, labelled and tested, and what happens when
-   one fails or is mixed up?
-4. J: what fields does a real report have, who raises it, who answers, and what
-   are the possible outcomes? What would look amateur to a quality engineer?
-5. E: which public reports show each of the three possibilities (a clear cause,
-   a probable one, none)?
-6. Which single example is the weakest, and what would you put in its place?
+1. Technical audit of A through K
+   For each item (A to K): is the statement technically correct, simplified but
+   fair, or inaccurate? What would a practising engineer in that discipline
+   object to? Cite a code, standard, textbook, or official report for each.
+
+2. Safety factors across disciplines (item B)
+   What are the standard terms and typical numerical values in structural
+   engineering (e.g. load/resistance factors vs. allowable-stress factors),
+   aircraft structures, and lifting gear? What uncertainties do safety factors
+   cover, and what do they not cover?
+
+3. Concrete specimen testing and mislabelling (item C)
+   Under standard codes (e.g. ASTM C31/C39 or EN 12390), how are concrete test
+   specimens sampled, cured, labelled, and tested? What formal procedures
+   follow when a specimen fails strength requirements or is mislabelled?
+
+4. Nonconformity reports in quality engineering (item J)
+   Under ISO 9001 and standard quality-management practice, what fields does a
+   real nonconformity report (NCR) contain, who raises it, who responds, and
+   what are the possible dispositions/outcomes? What details would look amateur
+   to a quality engineer?
+
+5. Public structural failure reports (item E)
+   Cite real, publicly available structural or engineering failure
+   investigation reports illustrating each of three outcomes: (a) a clear root
+   cause, (b) a probable cause, and (c) an inconclusive/undetermined cause.
+
+6. Weakest analogy
+   Which single item among A through K is technically weakest or most prone to
+   misleading an engineering reader, and what more accurate engineering example
+   could replace it?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -68,18 +102,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top technical-accuracy risks across items A to K, in
+   brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 6, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: item (A–K) | technical error or oversimplification
+   | why | accurate formulation. Give general technical guidance; do not write
+   fictional scenes or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details from structural,
+   mechanical, or quality engineering practice, each with its source.
+5. NEVER. Common pop-science or layperson myths about engineering codes,
+   safety factors, testing, or failure reports that must be avoided, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
    structural engineer, a mechanical engineer and a quality engineer, worded so
-   that I can send them as they are.
+   that they can be sent as they are.
 ```

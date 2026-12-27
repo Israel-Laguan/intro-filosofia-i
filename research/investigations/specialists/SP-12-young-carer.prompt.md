@@ -1,47 +1,55 @@
 # SP-12: Somebody who has cared for a parent since their teens
 
-**For:** I-12, II-6, II-9, II-12. **Attach if the tool takes files:** `manuscript/vol-1/ch-12-lucia.md`, `manuscript/vol-2/ch-09-aesthetics.md`. **Save the answer as** `../results/SP-12-raw.md`.
+**For:** I-12, II-6, II-9, II-12. **Save the answer as** `../results/SP-12-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching the lived experience of young adult carers (aged about 18 to
+22) who have cared for a chronically ill parent since their mid-teens while
+attending university—focusing on daily routines, identity tied to caregiving,
+ambivalent feelings when another relative begins sharing the care, navigating
+institutional forms, and gendered care patterns (international evidence plus
+Latin American data where available).
 
-I would normally ask somebody who has cared for a parent since their teens. Do
-the research that would let me draft or correct these scenes responsibly, and
-tell me plainly what only such a person can judge. Don't pretend to be that
-person, and don't invent experiences or testimony.
-
-THE SCENES
-Lucía, about 20, has looked after her mother since she was sixteen. The illness is
-never named.
-A. April, written. She describes the day by the hour: tablets at seven, a labelled
-   lunch, a call at eleven. Asked what she does herself, she says, "I just said."
-B. August to October. She begins to set limits. Her brother comes on Wednesdays
-   and is good at it, and her mother manages well. She looks worse, not better.
-C. October, written. On a form that asks whether anybody else can help at home she
-   has written "Nobody else can", as she has for years.
-D. November, not written. Gabriel learns that one Wednesday she came home early,
-   heard laughter in the kitchen and waited outside so as not to interrupt. She
-   found that being needed was also hers.
+Do the evidence-based research that would let a writer depict young adult
+carers accurately and respectfully, and tell me plainly what only someone who
+has cared for a parent since their teens can judge. Don't pretend to be that
+person, and don't invent lived experience or testimony.
 
 QUESTIONS
-1. Do young adult carers describe losing the role, or sharing it, as a loss?
-   Use studies and first-person accounts.
-2. Is A accurate and undramatic? What does an ordinary day leave out?
-3. What do carers say about forms, and about sentences like "nobody else can"?
-   How would a fair reader understand C?
-4. How can D be told without suggesting that she cared for selfish reasons, or
-   that she had been holding on to her mother's illness?
-5. What do carers wish that teachers knew or did?
-6. What is known about daughters, sons and who does the caring, in Latin
-   America among other places?
+1. Experiencing the sharing or loss of a caregiving role as disorienting
+   Do young adult carers report feeling worse, disoriented, or experiencing a
+   sense of loss when they begin setting boundaries or when a sibling starts
+   sharing the care and the parent manages well without them? Cite empirical
+   studies and published first-person accounts.
+
+2. Everyday routines of young adult carers
+   How do young adult carers describe an ordinary day organised around a
+   parent's care (e.g. timed medication, labelled meals, scheduled check-in
+   calls, little distinction between personal life and care tasks)? What
+   unseen mental or emotional labour do routine descriptions commonly leave out?
+
+3. Institutional forms and the phrase "nobody else can help"
+   What do carers say about filling in financial-aid, social-service, or
+   university forms that ask whether anyone else in the household can share
+   care? How do carers experience habitual answers like "nobody else can" when
+   family circumstances quietly shift?
+
+4. Depicting identity tied to being needed without pathologising care
+   How do researchers and carers describe the realisation that "being needed"
+   had become part of one's identity—without sliding into a cynical or
+   pathologising claim that the carer acted out of selfishness or wanted to
+   keep their parent ill?
+
+5. What young adult carers wish university teachers knew
+   What do young adult carers in higher education say they wish lecturers and
+   university staff understood or did (and avoided doing) to support them?
+
+6. Gender and sibling distribution of family caregiving
+   What does demographic and sociological research show about daughters vs.
+   sons taking on parental caregiving—particularly in Latin America alongside
+   other regions?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -57,18 +65,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top accuracy and representational risks across these six
+   topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 6, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about young adult
+   carers at university, each with its source.
+5. NEVER. What depictions of young adult carers and family caregiving must not
+   say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to
-   somebody who has cared for a parent since their teens, worded so that I can
-   send them as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to
+   somebody who has cared for a parent since their teens, worded so that they
+   can be sent as they are.
 ```

@@ -1,52 +1,59 @@
 # SP-04: A trans man, ideally one who works in a family business
 
-**For:** I-10, I-12, II-4, II-7, II-11 or II-12, III. **Attach if the tool takes files:** `manuscript/vol-1/ch-10-samuel.md`, `manuscript/vol-2/ch-04-philosophy-of-language.md`, `manuscript/vol-2/ch-07-ethics.md`. **Save the answer as** `../results/SP-04-raw.md`.
+**For:** I-10, I-12, II-4, II-7, II-11 or II-12, III. **Save the answer as** `../results/SP-04-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching the lived experiences of young adult trans men (aged about 18
+to 22) in Latin America—specifically navigating university classrooms,
+employment, family businesses, parental non-recognition or partial acceptance,
+and relevant contemporary philosophy of gender and identity. The setting is an
+unnamed Latin American country (use multiple Latin American countries and name
+each source's country).
 
-I would normally ask a trans man, ideally one who works in a family business.
-Do the research that would let me draft or correct these scenes responsibly,
-and tell me plainly what only such a person can judge. Don't pretend to be that
-person, and don't invent experiences or testimony.
-
-THE SCENES
-Samuel, 19, studies Industrial Engineering and secretly runs the paperwork of
-his father's hardware shop. His old name is never given and the book says so.
-A. April, written. Gabriel has prepared a gentle class about him. Samuel gets in
-   first: "I'm not here to be a case study. I'm trans. Everybody who needs to know
-   already knows. Who gets to sign the line, and what happens if somebody
-   refuses?"
-B. September, written. A firm offers him a contract in his own name.
-C. October, written. He asks whether you still have obligations to somebody who
-   deliberately won't meet one that costs nothing. He never says that it is his
-   father, who avoids his name. Told that nature gives you a father and not a
-   good one, he asks: "And if he's resigned?"
-D. November, not written. He turns the job down. He and his father become
-   partners by contract. His father reads it standing at the counter, sees the
-   name, asks for a pen and signs without comment. Gabriel draws no conclusion.
+Do the evidence-based research that would let a writer depict these situations
+responsibly, and tell me plainly what only a trans man (ideally one who works
+in a family business) can judge. Don't pretend to be that person, and don't
+invent lived experience or testimony.
 
 QUESTIONS
-1. Does A avoid making him a lesson for others, or does it still do so? What do
-   trans readers and critics say about such scenes?
-2. Is being needed but not named by a parent something that trans men report?
-   In what forms?
-3. Does D risk saying that usefulness earns recognition, or that a signature
-   settles it? How have people described partial or practical acceptance?
-4. What should the narrator never mention or speculate about?
-5. How do trans men in Latin America describe coming out at work, at university
-   and to customers? Use several countries and name each source's country.
-6. In philosophy, is Talia Mae Bettcher's first-person authority presented
-   fairly as an ethical claim and not a claim to know best? Who disputes it,
-   from within trans philosophy too?
+1. Avoiding turning a trans student into a classroom "lesson"
+   What do trans readers, educators, and critics say about classroom scenes in
+   which a cisgender teacher prepares a well-meaning lesson around a trans
+   student's identity, or in which the student pushes back against being
+   treated as a "case study"? What makes such a depiction respectful vs.
+   unintentionally didactic or tokenising?
+
+2. Being relied upon practically while remaining unnamed by a parent
+   Do trans men report family dynamics in which a parent depends on them
+   practically or economically (for instance, running paperwork or operations
+   in a family business) while avoiding or refusing to use their chosen name?
+   In what forms is this documented?
+
+3. Practical or partial parental acceptance vs. "earning" recognition
+   How do trans people and researchers describe partial, tacit, or practical
+   forms of parental acceptance (for example, a parent signing a formal or
+   business document bearing their son's chosen name without verbal comment)?
+   What representational pitfalls risk implying that usefulness earns
+   recognition, or that a single gesture resolves estrangement?
+
+4. Privacy and narrative boundaries
+   What details about a trans man's body, medical history, transition timeline,
+   or former name do trans writers and media guidelines advise narrators—
+   especially cisgender narrators—never to mention, assume, or speculate about?
+
+5. Coming out and navigating work, university, and customers in Latin America
+   How do trans men in Latin America describe navigating disclosure, names, and
+   daily interactions at university, in formal employment, and in
+   customer-facing or family-run businesses? Draw from several Latin American
+   countries and name each source's country.
+
+6. Talia Mae Bettcher's "first-person authority"
+   In philosophy, is Talia Mae Bettcher's account of first-person authority
+   (FPA) accurately framed as an ethical/normative claim rather than an
+   epistemic claim to infallible self-knowledge? Who engages with or disputes
+   this account, including critics from within trans philosophy?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -62,18 +69,22 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top representational and philosophical risks across these
+   six topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 6, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about trans men's
+   experiences in university, work, or family businesses in Latin America, each
+   with its source.
+5. NEVER. What depictions of a trans student, family non-recognition, and
+   partial acceptance must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
-   trans man, ideally one who works in a family business, worded so that I can
-   send them as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
+   trans man, ideally one who works in a family business, worded so that they
+   can be sent as they are.
 ```

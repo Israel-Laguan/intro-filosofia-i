@@ -251,7 +251,7 @@ He laughed before I could. Then his phone rang, and he looked at the number, and
 
 [4] ? Matthew Mandelkern and Tal Linzen ask whether a history of use might be enough for a machine's words to refer, and claim no decisive argument [@mandelkern2024refer]. Harvey Lederman and Kyle Mahowald compare the machine to a library or a photocopier, which passes on a meaning that comes from people, and then raise a difficulty for their own view: a machine can bring in a new name for a new thing [@lederman2024libraries].
 
-[5] ✓ Saul Kripke, *Naming and Necessity*. I had only a lecturer's handout to go by, in which the story starts when *“his parents call him by a certain name”* [@speaks_kripke], and an encyclopedia article on the theory [@laporte_rigid]. The bridge is mine. Kripke's story says how a name reaches somebody. It doesn't say that the first name a person is given is the true one.
+[5] ✓ Saul Kripke, *Naming and Necessity*. I had only a lecturer's handout to go by, in which the story starts when *“his parents call him by a certain name”* [@speaks_kripke], and an encyclopedia article on rigid designation [@laporte_rigid]. The bridge is mine. Kripke's story says how a name reaches somebody. It doesn't say that the first name a person is given is the true one.
 
 [6] ✓ H. P. Grice, “Meaning” (1957), as explained by Richard Grandy and Richard Warner. Herod shows Salome the head of John the Baptist, and he wants her to see that he wants her to believe that John is dead. Even so, for Grice, he hasn't *meant* it in the full sense: she believes it because she can see the head [@grandy_grice].
 

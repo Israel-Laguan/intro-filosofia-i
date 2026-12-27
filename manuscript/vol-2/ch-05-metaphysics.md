@@ -225,10 +225,10 @@ The doughnut was still on the desk the next morning. Somebody had eaten most of 
 
 [1] ✓ John R. Searle, “Social Ontology” (2006), on wedding rings, marriage certificates and passports as *“status indicators”*: they display a status that rests on people's accepting it [@searle2006ontology]. The passport is mine to misuse, and so is Valentina's fund.
 
-[2] ✓ Published standards ask for the same. The Association of Shelter Veterinarians rests such decisions on the welfare of the individual animal, the resources and the community, and wants *“a transparent process that lessens the decision-making burden on any one individual”* [@asv2022guidelines]. Valentina is telling what she saw in one shelter on one morning.
+[2] ✓ Published standards ask for a shared, documented process: the Association of Shelter Veterinarians rests such decisions on the welfare of the individual animal, the resources and the community, and wants *“a transparent process that lessens the decision-making burden on any one individual”* [@asv2022guidelines]. Who outside the shelter may inspect individual records depends on local law rather than those guidelines; Valentina is telling what she saw in one shelter on one morning.
 
 [3] ✓ W. V. Quine, “On What There Is” (1948): *“A singular term need not name to be significant”* [@quine1948what]. Pegasus is his own example.
 
 [4] ? David Ingram and Jonathan Tallant set out the difficulty for the view that only the present exists: we seem to *“refer successfully to entities that have existed and exist no longer”* [@ingram_presentism]. How we do it is disputed. That we do it is hardly denied.
 
-[5] ✓ *The Questions of King Milinda* II.1.1, trans. T. W. Rhys Davids. *Nāgasena* is *“the designation in common use”* [@milindapanha_rhys_davids]. The same book doesn't let anybody off. In II.2.6 the man who stole the mangoes is still guilty.
+[5] ✓ *The Questions of King Milinda* II.1.1, trans. T. W. Rhys Davids. *Nāgasena* is *“the designation in common use”* [@milindapanha_rhys_davids]. The Pali text qualifies the denial as *“in the absolute sense”* (*paramatthato*), a clause omitted in Rhys Davids's 1890 version (which also adds *“(no soul)”*; see John Kelly's translation [@milindapanha_kelly]). The discussion of identity over time (*“neither the same nor another”*) is a separate passage in the same work, which doesn't let anybody off: in II.2.6 the man who stole the mangoes is still guilty.

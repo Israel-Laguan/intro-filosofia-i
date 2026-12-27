@@ -115,19 +115,19 @@ Nine stayed. I found the ticket in my pocket that evening when I was looking for
 >
 > **Saturday, later.** What is a test "that works"? If he means one that never fails, there aren't any, and nobody knows anything. If he means one that hardly ever fails, then it fails sometimes. There's the door. Now I need somebody to walk through it.
 >
-> **Sunday, 1:40 a.m.** Concrete. They crush a sample to find out whether the column will hold. Asked Andrés about it on Thursday. It is a perfectly good test.
+> **Sunday, 1:40 a.m.** Concrete. They crush a standard-cured sample cylinder from the batch to check whether the concrete supplied meets its specified strength. Asked Andrés about it on Thursday. (He reminded me that a cylinder tests the batch, not the finished column, and that a lab normally averages two or three; close enough for my puzzle.)
 >
-> A good laboratory. They have never mixed up a label. Today they do. The sample they crush is from another building. It holds. The certificate says that your column is sound.
+> A good laboratory. They have never mixed up a label. Today they do. The cylinder they crush is from another building's pour. It passes. The lab report clears the concrete for your column.
 >
-> And your column *is* sound.
+> And the concrete in your column *is* sound.
 >
-> True. From a test that works. And nobody has tested your column.
+> True. From a test that works. And nobody has tested your pour.
 >
 > **Sunday, breakfast.** It is only the old recipe: one stroke of bad luck, and then one of good luck to cancel it. I could have found it in an article. It took me the whole weekend because I kept wanting him to be right.
 
 ### Tuesday, 25 August
 
-I did it with two pieces of chalk standing on end, for the columns. I told them about the laboratory, and the labels, and the certificate. I admit that I did it slowly. When I got to *and your column is sound* I looked at Esteban.
+I did it with two pieces of chalk standing on end, for the columns. I told them about the laboratory, and the labels, and the test report. I admit that I did it slowly. When I got to *and the concrete in your column is sound* I looked at Esteban.
 
 He had his mouth a little open. He shut it.
 
@@ -286,13 +286,13 @@ I asked him what for.
 
 [3] ✓ Edmund Gettier, “Is Justified True Belief Knowledge?”, *Analysis* 23 (1963). His conclusion is that the definition *“does not state a sufficient condition”*, quoted in Sander Verhaegh's history of the question [@verhaegh2025jtb]. The *Stanford Encyclopedia* calls it nearly universally accepted among specialists that there are counterexamples [@ichikawa_knowledge]. There is dissent. Stephen Hetherington argues that somebody in a case like this may know after all, though only just [@hetherington_gettier].
 
-[4] ? The mirage is given under Dharmottara's name, about AD 770, by the *Stanford Encyclopedia*, which takes it from Georges Dreyfus [@ichikawa_knowledge]. Jonathan Stoltz, who works on these texts, contends that the Indian and Tibetan cases aren't *“genuine analogues of the Gettier problem”* [@stoltz2007gettier]. I presented the likeness as if it were settled.
+[4] ? The mirage with water under a rock is given under Dharmottara's name, about AD 770, by the *Stanford Encyclopedia*, which takes it from Georges Dreyfus [@ichikawa_knowledge]. In the *Nyāyabinduṭīkā*, however, the mirage is a plain error rather than a lucky true belief, and Dharmottara's better-known example of mistaking insects for smoke appears in his *Laghuprāmāṇyaparīkṣā* (where Helmut Krasser reports he classes the resulting cognition as doubt) and in a later subcommentary [@krasser1995dharmottara]. Jonathan Stoltz, who works on these texts, contends that the Indian and Tibetan cases aren't *“genuine analogues of the Gettier problem”* because *pramāṇa* entails truth rather than being independent of it [@stoltz2007gettier]. I presented the likeness as if it were settled.
 
 [5] ✓ The recipe is Linda Zagzebski's (1994): take a belief that is well founded and false by bad luck, then make it true by good luck. I know it through Ian Church, who quotes her case of a woman who believes that her husband is in the room when she has seen somebody else, while he is sitting out of her sight [@church2015gettier]. The two columns are mine.
 
 [6] ✓ Timothy Williamson is the best-known defender of the view that knowledge can't be broken down into belief plus something else [@williamson2022where].
 
-[7] ✓ A factor of safety of 1.5 is the usual figure for aircraft structures, and Ricardo's warning is in the same NASA presentation: it *“cannot be expected to compensate for a bad design”* [@modlin2014safety]. Other structures use other figures. Sven Ove Hansson adds that the margin also covers the possibility that the theory behind the calculation is itself wrong [@hansson2006safe].
+[7] ✓ Under US aviation rules, a factor of safety of 1.5 is applied to external limit loads on large aircraft structures [@cfr_14_25_303], and Ricardo's warning is in a NASA study of that factor: it *“cannot be expected to compensate for a bad design”* [@modlin2014safety] and does not cover statistical material variation or analysis errors, which aerospace handles separately [@zipay2015fos]. Civil structural codes use different methods — often separate partial factors for loads and materials — and numbers are not comparable across fields. From a philosophy-of-engineering standpoint, Sven Ove Hansson argues more broadly that safety factors also stand in for the possibility that the underlying model or theory is wrong [@hansson2006safe].
 
 [8] ✓ David Hume, *An Enquiry concerning Human Understanding* (1748), sec. X, part I: *“there is no species of reasoning more common, more useful, and even necessary to human life, than that which is derived from the testimony of men”* [@hume1748enquiry].
 

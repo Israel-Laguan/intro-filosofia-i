@@ -1,53 +1,63 @@
 # SP-06: A researcher who studies online grievance and misogynist forums and how people leave them
 
-**For:** II-7 to II-12. **Attach if the tool takes files:** `manuscript/vol-1/ch-05-nicolas.md`, `manuscript/vol-2/ch-07` to `manuscript/vol-2/ch-09`. **Save the answer as** `../results/SP-06-raw.md`.
+**For:** II-7 to II-12. **Save the answer as** `../results/SP-06-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching online male-grievance and misogynist communities (e.g.
+manosphere/incel-adjacent ecosystems), how young men (aged about 18 to 22) get
+drawn into them after romantic rejection or self-blame, and how people
+disengage from them. The focus includes international evidence as well as
+Spanish- and Portuguese-language online ecosystems in Latin America.
 
-I would normally ask a researcher who studies online grievance and misogynist
-forums and how people leave them. Do the research that would let me draft or
-correct these scenes responsibly, and tell me plainly what only such a person
-can judge. Don't pretend to be that person, and don't invent experiences or
-testimony.
-
-THE SCENES
-Nicolás, about 19, is shy. In March he argues, quite well, that looks and luck in
-love are an unfair lottery that nobody will discuss.
-A. October, written. He has hidden his girlfriend from old friends because one
-   mocked her looks. She leaves him. He says that it was his fault.
-B. Late October, written. He says that beauty is a ranking and everybody knows
-   where they stand, more smoothly than he usually speaks. He hides his phone.
-C. November, not written. He has been reading forums that say it was never his
-   fault. Tomás, a friend who once believed in conspiracy theories, recognises the
-   method: flattery first, then an enemy. He turns up with a printed page of his
-   own old messages. It is clumsy, starts something and cures nothing. Leaving is
-   gradual.
-The book describes the technique. It names no forum and quotes none.
+Do the evidence-based research that would let a writer depict these dynamics
+responsibly—describing the recruitment mechanisms without naming or amplifying
+specific forums—and tell me plainly what only a specialist researcher in this
+field can judge. Don't pretend to be that researcher, and don't invent
+findings or testimony.
 
 QUESTIONS
-1. How do such forums draw in somebody who already blames himself? What are the
-   usual steps, and is "flattery first, then an enemy" accurate?
-2. Is it plausible within three or four weeks after a break-up? What would the
-   outside signs be, and which signs are clichés?
-3. What do former members say made them leave, or start to? What do friends do
-   that helps or makes it worse?
-4. Does a former conspiracy believer's own story work as an approach? Is there
-   any evidence?
-5. How can the book keep his fair question about luck apart from the grievance,
-   without mocking him or excusing contempt for women?
-6. Which details, words or slogans should be left out because they advertise
-   the forums?
-7. What is known about Spanish- and Portuguese-language forums? Say what isn't
-   known.
+1. Recruitment pathways from self-blame to external grievance
+   How do online grievance and misogynist forums draw in a young man who
+   initially blames himself (e.g. after a break-up or social humiliation)? What
+   are the documented stages or rhetorical mechanisms, and how accurate is the
+   pattern "validation/flattery first, then redirecting blame onto an external
+   enemy"?
+
+2. Timeline and observable early signs
+   Is noticeable adoption of grievance-forum language (e.g. speaking smoothly
+   about attractiveness as a rigid ranking, hiding phone use) plausible within
+   three to four weeks after a break-up? What outward behavioural signs are
+   documented in early-stage engagement, and which are media clichés?
+
+3. Disengagement and peer influence
+   What do former members and disengagement studies say actually prompts people
+   to start leaving these communities? What actions by friends or peers tend to
+   help vs. backfire and deepen entrenchment?
+
+4. Peer intervention by a former conspiracy believer
+   Is there empirical or qualitative evidence on whether a peer sharing their
+   own past experience of falling into and leaving a different online epistemic
+   trap (such as conspiracy theories, e.g. showing their own old posts to
+   illustrate the shared pattern) can initiate reflection or disengagement?
+
+5. Separating legitimate questions about luck/attractiveness from misogyny
+   How do researchers and educators recommend addressing a young person's
+   genuine, non-hostile questions about unfairness and luck in physical
+   attractiveness or romance without mocking them, while firmly refusing to
+   validate resentment or contempt toward women?
+
+6. Avoiding amplification and recruitment-funnel leaks
+   What specific jargon, slogans, forum names, or framing choices do
+   extremism/online-harm researchers advise writers to leave out so that a
+   depiction does not inadvertently advertise or serve as an on-ramp to these
+   communities?
+
+7. Spanish- and Portuguese-language grievance ecosystems
+   What does published research show about Spanish- and Portuguese-language
+   manosphere or online grievance forums (especially in Latin America), and
+   where are the main gaps in current research?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -63,18 +73,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top empirical and harm-reduction risks across these seven
+   topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about recruitment into
+   or disengagement from online grievance communities, each with its source.
+5. NEVER. What depictions of online grievance communities, recruitment, and
+   disengagement must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
    researcher who studies online grievance and misogynist forums and how people
-   leave them, worded so that I can send them as they are.
+   leave them, worded so that they can be sent as they are.
 ```

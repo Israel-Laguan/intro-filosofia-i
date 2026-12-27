@@ -1,50 +1,67 @@
 # SP-14: A paintings conservator and a philosopher of art
 
-**For:** I-16, II-3, II-9, III-6. **Attach if the tool takes files:** `manuscript/vol-1/ch-16-renata.md`, `manuscript/vol-2/ch-03-philosophy-of-science.md` (last scene), `manuscript/vol-2/ch-09-aesthetics.md`. **Save the answer as** `../results/SP-14-raw.md`.
+**For:** I-16, II-3, II-9, III-6. **Save the answer as** `../results/SP-14-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching paintings conservation ethics and training pathways, physical
+handling/shipping of small canvases, and aesthetics / philosophy of art on
+copies, originals, and forgery (Nelson Goodman, Clive Bell, Alfred Lessing,
+Immanuel Kant, and non-European aesthetic traditions).
 
-I would normally ask a paintings conservator and a philosopher of art. Do the
-research that would let me draft or correct these scenes responsibly, and tell
-me plainly what only such a person can judge. Don't pretend to be that person,
-and don't invent experiences or testimony.
-
-THE SCENES
-Renata, 19, copies pictures superbly and is ashamed of it. Her grandfather
-restored saints for village churches and she mixed his colours as a child.
-A. September, written. A restoration workshop abroad has seen a copy that she
-   posted and will train her. She says: "It isn't copying. When I mend something
-   there, it has to show. Anyone who looks closely has to be able to see which
-   part is me."
-B. October, written. She posts the class two small paintings, each of a table and
-   an empty chair, and a note: one is mine, one is mine after someone else's. The
-   class votes. Nobody is ever told which is which, and the book must not lean.
-C. The discussion uses Goodman, Bell, Lessing and Kant. A copy that says so is not
-   a forgery.
+Do the evidence-based research that would let a writer handle both conservation
+practice and philosophy of art accurately, and tell me plainly what only a
+paintings conservator or a philosopher of art can judge. Don't pretend to be
+those specialists, and don't invent professional experience.
 
 QUESTIONS
-1. Would a workshop take on and train somebody because of one good copy and
-   what she learned from her grandfather? What is the usual way in, and what
-   would make A credible?
-2. Is her sentence right? How do codes of ethics word it, and how do
-   conservators disagree about visible and invisible retouching?
-3. Is there any practice about restorers signing or documenting their work?
-4. How are small canvases packed and posted? Would two unframed paintings
-   arrive safely wrapped in paper and card?
-5. What could a careful viewer or a conservator tell from the front and the
-   back in B? Is it credible that a class can't tell?
-6. Are Goodman, Bell, Alfred Lessing and Kant represented fairly? What is
-   missing from outside Europe?
-7. What does "after" mean in a title or a catalogue?
+1. Training pathways into paintings conservation
+   How do people realistically enter paintings conservation today (university
+   degree programmes, pre-programme internships, private restoration workshops,
+   traditional apprenticeships)? Would an established conservation workshop
+   abroad realistically accept a 19-year-old trainee on the strength of a
+   single skilled copy posted online and childhood experience helping a
+   relative restore church statues, or what would make an entry pathway
+   credible?
+
+2. Discernibility and retouching in conservation ethics
+   How do major conservation codes of ethics (e.g. AIC, E.C.C.O., ICOM-CC,
+   Cesare Brandi's theory of restoration / tratteggio) formulate the principle
+   that conservation interventions should be discernible on close inspection?
+   How do practising conservators disagree about visible vs. mimetic
+   ("invisible") inpainting/retouching?
+
+3. Documenting or signing conservation work
+   What are standard professional practices for conservators documenting their
+   interventions (condition/treatment reports, photographic records, reversible
+   materials), and is signing a restored painting ever done or strictly
+   avoided?
+
+4. Packing and shipping small unframed canvases
+   How are small oil or acrylic canvases properly packed for international or
+   domestic post? Would two small unframed canvases realistically arrive
+   undamaged if wrapped only in paper and cardboard?
+
+5. Telling an original composition from a copy ("after" another work)
+   If two small paintings of the same simple subject (one an original
+   composition, one openly painted "after" another artist's work) are shown to
+   non-specialist viewers, is it plausible that the viewers cannot reliably
+   tell which is which? What physical or technical clues (front and back) might
+   a careful viewer or conservator notice?
+
+6. Philosophy of art on copies, forgeries, and aesthetic value
+   What are the core positions—and common introductory misrepresentations—of
+   Nelson Goodman (autographic vs. allographic art, aesthetic differences
+   between original and forgery), Clive Bell (significant form), Alfred Lessing
+   ("What Is Wrong with a Forgery?"), and Immanuel Kant on originality and
+   aesthetic judgement? What key perspectives on copies and authenticity from
+   outside Europe (e.g. East Asian or other traditions) are commonly omitted?
+
+7. The meaning of "after" in art titles and catalogues
+   In museum catalogues and art-historical convention, what exactly does
+   "after [Artist]" denote, and how is an acknowledged copy distinguished from
+   a forgery, a studio version, or a pastiche?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -60,18 +77,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top technical and philosophical accuracy risks across
+   these seven topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 7, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details from paintings
+   conservation or aesthetics, each with its source.
+5. NEVER. What depictions of paintings conservation, art restoration, and
+   philosophical aesthetics must not say, show or imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
-   paintings conservator and a philosopher of art, worded so that I can send
-   them as they are.
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
+   paintings conservator and a philosopher of art, worded so that they can be
+   sent as they are.
 ```

@@ -31,11 +31,11 @@ Joaquín slipped in last at 7:29, grinning and holding a thermos under one arm, 
 
 "Let's start with a sensor," I said. "Suppose an engineer builds a device that reports pain-like signals — voltage spikes, temperature changes, damage alerts. At what point does a reading stop being a reading and start being a feeling?"
 
-Joaquín tilted his chair back. "Technically, professor, that's the wrong first question," he said. "What was it calibrated against?"
+Joaquín tilted his chair back. "Technically, professor, that's the wrong first question," he said. "What was it calibrated against — and where did the word *pain* come from?"
 
 I paused with the chalk still raised. "Go on."
 
-"For temperature you have a mercury column or a freezing point," he said brightly. "For pain, what do you have? Only what people say. You're calibrating the signal against a report."
+"You calibrate a sensor against a physical quantity — voltage, pressure, temperature," he said brightly. "Turning that reading into a label like *pain* isn't calibration, it's a classification rule. And to validate that rule, what do you have? Only what people say."
 
 He looked up at the row ahead of him, checking whether the line had landed, and jotted a few words in his margin.
 
@@ -85,7 +85,7 @@ When the room cleared at 8:40, I wrote a small `6` beside the date in my noteboo
 - *Whether passing for a person in chat shows a mind* — **reformulated** (as a test of humanlikeness rather than proof of a mind).
 - *How we justify the belief in other minds, and why there is experience at all* — **open** (what is open is the justification, not whether your friends feel).
 
-> *28 April.* Half the room skipped for Calculus. I like Joaquín, and I understood about half of what he said about calibrating a pain sensor. I must pull Mill's volume off the shelf tonight and read chapter twelve properly.
+> *28 April.* Half the room skipped for Calculus. I like Joaquín, and I understood about half of what he said about why you can calibrate a sensor but not the word *pain*. I must pull Mill's volume off the shelf tonight and read chapter twelve properly.
 
 Next Tuesday brought Sara and Renata.
 

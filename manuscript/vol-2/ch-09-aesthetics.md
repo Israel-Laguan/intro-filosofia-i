@@ -5,7 +5,7 @@
 
 The porter had cut the string for me, to be helpful, and then he had tied it up again.
 
-Inside there was a layer of brown paper, and then a layer of the soft kind, and then two pieces of card with something flat held between them. I undid it on the desk in the porter's lodge, since I couldn't wait. There were two small canvases, each of them about the size of an exercise book. There was a sheet of paper too, folded once, with five lines on it. I didn't need to look for the name. I would have known that lettering on the side of a ship.
+Inside the brown paper there was a shallow rigid box, padded round the edges, and inside that two slim wooden spacers keeping a stiff board clear of the painted faces. I undid it on the desk in the porter's lodge, since I couldn't wait. There were two small canvases, each of them about the size of an exercise book, neither of them touching a scrap of paper. There was a sheet of paper too, folded once inside the lid, with five lines on it. I didn't need to look for the name. I would have known that lettering on the side of a ship.
 
 "Is it valuable?" said the porter.
 
@@ -65,7 +65,7 @@ I was so pleased that I forgot to look at my notes. "That's Nelson Goodman's arg
 
 "But it was beautiful ten minutes ago," said Tomás. "I voted for it. It can't have stopped."
 
-"Clive Bell would agree with you. If the copy were perfect, he said, it would move you just as much as the original. He didn't believe that anyone could make one [2]. And another man, Alfred Lessing, thought that when we find out and feel cheated we're muddling the picture up with something else. With what it would fetch."
+"Clive Bell would agree with you. If the copy were perfect, he said, it would move you just as much as the original. He didn't believe that anyone could make one [2]. And another man, Alfred Lessing, argued that finding out a painting is a forgery doesn't change its beauty at all — the fault is that it isn't original, and we muddle that up with how it looks, and with what it would fetch."
 
 "Well, it *would* fetch less," said Samuel. "Which one do you hang up?"
 
@@ -216,9 +216,9 @@ I offered to walk out with her, but she had things to do. In the corridor by the
 
 ## Notes
 
-[1] ~ Nelson Goodman, as reported by Sherri Irvin: *“the knowledge that one of them is forged makes for an aesthetic difference”* [@irvin2007forgery]. I have read the opening of her article, and not his book. Ricardo's distinction matters here. A copy that says what it is isn't a forgery.
+[1] ~ Nelson Goodman, as reported by Sherri Irvin: *“the knowledge that one of them is forged makes for an aesthetic difference”*, though Irvin notes that Goodman explicitly denied arguing that forgeries are aesthetically inferior [@irvin2007forgery]. I haven't opened Goodman's book. Ricardo's distinction matters here: as Denis Dutton argues, forgery misrepresents an artistic achievement [@dutton1979crimes], whereas a copy that says what it is misrepresents nothing.
 
-[2] ✓ Clive Bell: *“an absolutely exact copy, clearly it would be as moving as the original”* [@bell1914art, part I, ch. III]. Lessing's view is reported by Vedika Khandelwal [@khandelwal2015forgeries]. I haven't opened his article.
+[2] ✓ Clive Bell: *“an absolutely exact copy, clearly it would be as moving as the original”* [@bell1914art, part I, ch. III]. Alfred Lessing's distinction — that forgery leaves aesthetic value untouched while still failing in originality and artistic integrity — is reported by Sherri Irvin [@irvin2007forgery] and Denis Dutton [@dutton1979crimes]; Vedika Khandelwal also notes his complaint about artistic and economic standards getting tangled [@khandelwal2015forgeries]. I haven't opened Lessing's 1965 article.
 
 [3] ✓ Immanuel Kant, *Critique of Judgement* (1790): whoever calls a thing beautiful *“judges not merely for himself, but for every one”* [@kant1790judgement]. He doesn't say that everyone will in fact agree.
 

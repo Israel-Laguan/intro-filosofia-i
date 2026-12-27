@@ -1,52 +1,58 @@
 # SP-03: A person with lifelong prosopagnosia
 
-**For:** I-15, II-6, II-7, II-9. **Attach if the tool takes files:** `manuscript/vol-1/ch-15-sara.md`, `manuscript/vol-2/ch-06-philosophy-of-mind.md`, `manuscript/vol-2/ch-07-ethics.md`, `manuscript/vol-2/ch-09-aesthetics.md`. **Save the answer as** `../results/SP-03-raw.md`.
+**For:** I-15, II-6, II-7, II-9. **Save the answer as** `../results/SP-03-raw.md`.
 
-Paste everything in the box.
+Self-contained prompt for online research tools (no local files or manuscript attachments needed). Paste everything in the box.
 
 ```text
-I am writing a book that introduces philosophy to ordinary readers through a
-story. The narrator, Gabriel, is a philosophy teacher of 42. In 2026 he gives
-an elective to twenty first- and second-year engineering students, aged about
-18 to 22, at a free public university in a Latin American country that the book
-never names. Don't guess or name the country. The people are invented. The
-philosophy and the facts are not. Gabriel often misreads his students, and the
-reader is meant to notice before he does.
+I am researching developmental (lifelong) prosopagnosia—its lived experience,
+everyday compensatory strategies, social misunderstandings, and aesthetic
+perception—to ensure an accurate, non-stereotypical depiction of a young adult
+university student (aged about 18 to 22) with the condition.
 
-I would normally ask a person with lifelong prosopagnosia. Do the research that
-would let me draft or correct these scenes responsibly, and tell me plainly
-what only such a person can judge. Don't pretend to be that person, and don't
-invent experiences or testimony.
-
-THE SCENES
-Sara does not recognise faces and has never said so. Others think she is vain.
-A. February to May, written. She takes a classmate with a new haircut and a
-   similar coat for another. She fails to greet Gabriel in a supermarket. She is
-   often on her phone, studying which faces other people call beautiful. She asks
-   whether beauty exists or whether there are only rules.
-B. September, written. She says it once, flatly: "I don't recognise faces. It's
-   got a name." She uses hair, coat, walk, voice and where people sit. Asked what
-   she sees in the mirror, she answers with a question: is it really all at once
-   for everyone else?
-C. September and October, written. She notices that a friend's voice has become
-   "lower at the ends", and that messages in a chat are not by the person they
-   claim to be, from punctuation and timing.
-D. October, written. Gabriel apologises for deciding what she could and couldn't
-   see. She says: "You could've asked." She likes one painting more and thinks
-   the other more beautiful.
+Do the evidence-based research that would let a writer depict this responsibly,
+and tell me plainly what only a person with lifelong prosopagnosia can judge.
+Don't pretend to be that person, and don't invent lived experience or
+testimony.
 
 QUESTIONS
-1. Which of the strategies and mix-ups in A and B are reported by people with
-   the lifelong condition? Which are not?
-2. How do people say it to a group, if they do? What reactions do they report,
-   and which do they dislike?
-3. What do they report about mirrors and photographs of themselves?
-4. What is known about how they judge attractiveness? Give the studies, their
-   sizes and their disagreements.
-5. Does C read as an ordinary skill or as the "gifted by disability" cliché?
-   What would keep it ordinary?
-6. Which words do people with it prefer, and which common claims (how many have
-   it, that it is poor memory or bad manners) are wrong?
+1. Everyday mix-ups and compensatory strategies
+   Which everyday mix-ups (e.g. mistaking one classmate for another after a
+   haircut or in a similar coat, failing to greet an acquaintance encountered
+   out of context such as in a supermarket, being misread as aloof or vain) and
+   compensatory cues (hair, clothing, gait, voice, fixed seating positions) are
+   commonly reported by people with developmental prosopagnosia? Which are not,
+   or are exaggerated?
+
+2. Disclosing the condition to a group
+   How do people with developmental prosopagnosia typically disclose it to
+   peers or a class, if they choose to? What reactions from others do they
+   commonly report, and which reactions or assumptions do they find frustrating
+   or patronising?
+
+3. Mirrors and self-recognition in photographs
+   What do people with lifelong prosopagnosia report about seeing themselves in
+   mirrors and in photographs, and about realising that face recognition feels
+   immediate and holistic ("all at once") for most other people?
+
+4. Judging facial attractiveness and aesthetics
+   What does empirical research show about how people with developmental
+   prosopagnosia judge facial attractiveness or beauty (including whether they
+   rely on learned rules or cues, or show typical vs. atypical attractiveness
+   judgements)? Cite the studies, their sample sizes, and any disagreements.
+
+5. Voice and text-style sensitivity vs. the "compensatory superpower" cliché
+   Is noticing subtle vocal changes (e.g. a friend's voice dropping at the ends
+   of sentences) or identifying a sender from texting punctuation and timing
+   consistent with ordinary learned attention in prosopagnosia, or does it risk
+   the "gifted by disability" cliché? What distinguishes realistic
+   compensatory habits from trope-like heightened senses?
+
+6. Preferred terminology and common misconceptions
+   Which terms do people with developmental prosopagnosia prefer ("face
+   blindness", "prosopagnosia", etc.)? Which common claims—such as prevalence
+   estimates, or conflating it with poor memory, inattention, or bad manners—are
+   inaccurate or disputed?
 
 RULES
 - Open every source you cite. Give the link first and the claim second. If you
@@ -62,18 +68,21 @@ RULES
 - Write plainly, in British English.
 
 RETURN, in this order
-1. VERDICT. For each scene: go ahead, go ahead with changes, or stop until a
-   person has read it. One sentence of reason each.
-2. ANSWERS. The questions above, numbered, each with a verdict (confirmed,
-   corrected, disputed, not found), sources and confidence (high, medium, low).
-3. CHANGES. A table: scene | what is wrong or risky | why | what to do instead.
-   Suggest what should happen. Don't write the scene or its dialogue for me.
-4. DETAILS. Up to ten small, true, unsensational details I could use, each with
-   its source.
-5. NEVER. What these scenes must not say, show or imply, and why.
+1. RISK OVERVIEW. The top accuracy and representational risks across these six
+   topics, in brief bullet points (one sentence each).
+2. ANSWERS. The questions above, numbered 1 to 6, each with a verdict
+   (confirmed, corrected, disputed, not found), sources and confidence (high,
+   medium, low).
+3. DOS AND DON'TS. A table: topic | common mistake or risk | why |
+   evidence-based practice. Give general guidance; do not write fictional scenes
+   or dialogue.
+4. DETAILS. Up to ten small, true, unsensational details about living with
+   developmental prosopagnosia, each with its source.
+5. NEVER. What depictions of developmental prosopagnosia must not say, show or
+   imply, and why.
 6. SOURCES. Every work: author, title, year, publisher or journal, DOI or stable
    link, and what you opened.
-7. ONLY A PERSON. The three to six questions that I still have to put to a
-   person with lifelong prosopagnosia, worded so that I can send them as they
+7. ONLY A PERSON. Three to six general questions that still have to be put to a
+   person with lifelong prosopagnosia, worded so that they can be sent as they
    are.
 ```

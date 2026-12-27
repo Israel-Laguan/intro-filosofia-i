@@ -78,6 +78,7 @@ From [RU-15](../research/topics/RU-15-promises-forgiveness-persistence.md) and, 
 - **Weak support:** quoted in other works, RU-15-20, -21; publishers' extracts, RU-15-28, -29; an encyclopedia's summary, RU-15-31. The health claim rests on an abstract.
 - **Settled ◆:** Gabriel gives her both halves of Arendt on Mar 17 (RU-15-20) and returns to Arendt on promising for Isabel on May 12 without connecting them; Isabel explained herself in a café and never formally apologised or asked to be forgiven (see [Isabel](isabel.md)); the coat comes first (II-10, Nov 3–6 rain/protest), before Isabel joins the canteen table (II-11, Nov 10–12); Strawson does not appear on Mar 17 (saved for Mar 24 and II-7 / III-6); Daniela may say "the thirteenth" (or "Tuesday the thirteenth") without naming the month.
 - **Who must read it:** `[specialist]` somebody with Arendt's book, for pp. 237–241; a clinician, for any scene where somebody is urged to forgive.
+- **SP-02 checked (2026-12-26):** [SP-02](../../research/investigations/specialists/SP-02-family-addiction.prompt.md) confirms that while chosen forgiveness work can help, pressure to forgive is linked to harm (Kanter & Wortham 2026), forgiving without amends can erode self-respect (Luchies et al. 2010), and clinicians separate understanding, forgiving, reconciling, and "being fine" — supporting Gabriel's refusal to advise forgiveness in I-8 and Daniela's lines in I-9 and II-7.
 
 ## Disclosure ◆
 
