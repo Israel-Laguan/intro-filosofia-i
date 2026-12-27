@@ -1,18 +1,22 @@
 # Chapter I-20
-## If We Are All Going to Die, What Does It Matter What We Do?
+## Bruno
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Bruno (Civil Engineering, first year) |
+| **Programme** | Civil Engineering, first year |
 | **From** | Another province |
 | **Session** | Tuesday, 24 March 2026 |
-| **Note on file** | Arrives early; middle row; runs the group chat; drew a skeleton in the margin |
+| **Note on file** | Early; middle row; runs the group chat |
 
-In the bottom-right margin of Bruno's sheet, beneath his question, there was a pencil drawing of me as a skeleton. He had given me my spectacles, a thin ribcage, and a piece of chalk held slightly too high, as if I were about to correct a tibia. Across the top, in tidy block letters, he had written: *If we are all going to die, what does it matter what we do?*
+> Ok so maybe this sounds dramatic for 7:30 in the morning but if we are all going to die anyway and in a hundred years nobody remembers our names or our Calculus marks, what does it actually matter what we do? Asking for a friend (also sorry for the drawing).
 
-Since February, Bruno had been the easiest person in the room to recognise before I even turned round from the board. He arrived early, sat near the middle, and ran the group chat that I was not in. Twice a week I heard him on the stairs outside, phoning his family and turning some minor disaster, a burnt pan or a queue at the office, into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in March.
+In the bottom-right margin of Bruno's sheet, beneath his question, there was a pencil drawing of me as a skeleton — spectacles, a thin ribcage, and a piece of chalk held slightly too high, as if I were about to correct a tibia.
+
+Since February he had been the easiest person in the room to recognise before I even turned round from the board. Twice a week I heard him on the stairs outside, phoning his family and turning some minor disaster — a burnt pan, a queue at the office — into a story loud enough to make strangers laugh. In class, if a sentence dragged on too long, he caught the rhythm before I reached the full stop and turned it into a small joke. Any teacher likes having a student like that in March.
+
+Still, teaching Tolstoy, Nagel, and Camus on the Tuesday right after Mateo's session left me uneasy. It is one thing to answer nihilism on a blackboard when nobody in the room is hurting. It is another to do it without flattening the question into a morning pep talk.
 
 ### Preparation notes — 23 March 2026
 

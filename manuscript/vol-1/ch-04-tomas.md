@@ -1,20 +1,18 @@
 # Chapter I-4
-## How Can I Know That the People Who Inform Me Are Telling the Truth?
+## Tomás
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Tomás (Civil Engineering, first year) |
+| **Programme** | Civil Engineering, first year |
 | **From** | The suburbs (same late bus as Esteban) |
 | **Session** | Thursday, 12 February 2026 (shared with Esteban) |
-| **Note on file** | Writes in blue ink; prefers not to type; steady suspicion of institutions |
+| **Note on file** | Blue ink; refuses to type; suspicious of institutions |
 
-Tomás's sheet was written in blue ink, in small, slightly uneven capitals, because he had told me on the first day that he preferred not to type anything someone else might store. *How can I know that the people who inform me are telling the truth?*
+> How do I know the people who give us the news or the official reports are actually telling the truth and not just what whoever pays them wants?
 
-He brought a steady supply of suspicion about newspapers, ministries and university committees, and I prepared to be patient.
-
-On Tuesday night, after reading the first twenty assignments from 10 February, I had run those twenty through an online detector. It cleared Joaquín's tidy essay and flagged Felipe's, which had one strikingly good paragraph in the middle. On Wednesday morning I stopped Felipe in the corridor, spoke as gently as I could, and asked whether he had written it. He looked down at his shoes and said, "I don't know." I gave him the lowest pass and walked away thinking I had handled it kindly.
+Half a session with Tomás, straight after Esteban. How do you teach testimony and reliable sources to someone who will not type anything a server might store? Worse, Tuesday night's detector run had cleared Joaquín and flagged Felipe's essay — one strikingly good paragraph in the middle. In the corridor on Wednesday morning Felipe only looked down and said, "I don't know." I gave him the lowest pass and moved on.
 
 ### Preparation notes — 11 February 2026
 

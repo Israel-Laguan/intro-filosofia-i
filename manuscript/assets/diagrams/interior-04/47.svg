@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3.12in" height=".81in" viewBox="0 0 624 162">
+  <title>The sun tomorrow</title>
+  <path fill="#152232" d="M0 1H458V161H0Z"/>
+  <path id="open-panel" d="M468 2H622V160H468Z" stroke="#152232" stroke-width="3" fill="#fffdf6"/>
+  <g id="past" fill="#ffc735">
+    <circle cx="73" cy="86" r="46"/>
+    <circle cx="229" cy="86" r="46"/>
+    <circle cx="385" cy="86" r="46"/>
+  </g>
+  <path fill="#1949ae" d="M0 89H458V161H0Z"/>
+  <path fill="#fffdf6" d="M0 86H458V90H0Z"/>
+  <path fill="none" stroke="#ffc735" stroke-width="4" d="M44 100h56m-47 11h38m-28 11h18M200 100h56m-47 11h38m-28 11h18M356 100h56m-47 11h38m-28 11h18"/>
+  <path fill="none" stroke="#152232" stroke-width="3.5" d="M468 88H622"/>
+  <path fill="none" stroke="#fff" stroke-width="10" d="M151 0V162M307 0V162"/>
+</svg>

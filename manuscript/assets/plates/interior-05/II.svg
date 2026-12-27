@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 1100" width="3.5in" height="4.277778in">
+  <title>Three interruptions</title>
+  <desc>Ricardo's raised hand, a knock on a door and Esteban's finger on a bus ticket.</desc>
+  <defs>
+    <clipPath id="hand"><path d="M45 150L758 51 811 429 109 605Z"/></clipPath>
+    <clipPath id="knock"><circle cx="689" cy="577" r="175"/></clipPath>
+    <clipPath id="ticket"><path d="M96 688L553 548 778 902 156 951Z"/></clipPath>
+  </defs>
+  <path fill="#152232" d="M101 286L825 203 772 893 158 975Z"/>
+  <path fill="#b5311d" d="M95 219L307 47 649 799 333 1010Z"/>
+  <g clip-path="url(#hand)">
+    <image xlink:href="../interior/24.png" x="-90" y="38" width="1104" height="621"/>
+  </g>
+  <path fill="none" stroke="#ffc735" stroke-width="8" d="M111 623L790 451"/>
+  <g clip-path="url(#ticket)">
+    <image xlink:href="../interior/15.png" x="-360" y="205" width="1500" height="750"/>
+  </g>
+  <circle cx="689" cy="577" r="188" fill="#fffdf6"/>
+  <g clip-path="url(#knock)">
+    <image xlink:href="../interior/25.png" x="-196" y="93" width="1220" height="754"/>
+  </g>
+  <path fill="none" stroke="#ffc735" stroke-width="3" d="M532 486A184 184 0 0 1 829 453"/>
+  <path fill="#b5311d" d="M681 372H697V435H681Z"/>
+</svg>

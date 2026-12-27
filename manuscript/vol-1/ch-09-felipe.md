@@ -1,22 +1,20 @@
 # Chapter I-9
-## How Guilty Can Someone Be If They Cannot Control Their Impulses?
+## Felipe
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Felipe (Mechanical Engineering, first year) |
+| **Programme** | Mechanical Engineering, first year |
 | **From** | Furthest suburb (three buses before seven) |
 | **Session** | Tuesday, 24 February 2026 (shared with Daniela) |
-| **Note on file** | Sits in the last row; answers "I don't know"; flagged by detector on 10 Feb |
+| **Note on file** | Last row; rests cheek on knuckles; barely speaks |
 
-Felipe's sheet was folded into quarters, soft at the creases from a coat pocket, and written in small pencil letters that sloped slightly uphill. Across the top, beneath the date, he had asked: *How guilty can someone be if they cannot control their impulses?*
+*How much guilty is someone if they really cant control their impulses, like even when they try?*
 
-He came in near the back, rested one cheek against his knuckles while I talked, and answered questions with "I don't know." On 10 February, when the first batch of essays came in, a detector flagged his page. One paragraph in the middle was too clean, too exact, for the half-asleep boy in the last row. I stopped him in the corridor afterwards and asked whether he had written it.
+I had no clear plan for reaching Felipe. He sat in the back, offered almost nothing aloud, and when the detector flagged one clean paragraph in his 10 February essay, his only answer in the corridor was "I don't know."
 
-"I don't know," he said.
-
-I gave him the lowest pass and told myself I had been kind. He had not argued.
+Giving him the lowest pass felt like kindness at the time. Reaching him on moral responsibility meant taking his question seriously without turning the half-hour into a lecture about willpower — or assuming the silence meant he had nothing to say.
 
 ### Preparation notes — 23 February 2026
 

@@ -1,20 +1,20 @@
 # Chapter I-6
-## Is It Morally Acceptable to Stay Neutral in the Face of Injustice?
+## Valentina
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Valentina (Civil Engineering, second year) |
+| **Programme** | Civil Engineering, second year |
 | **From** | Another province (rented room near the southern gate) |
 | **Session** | Thursday, 19 February 2026 (shared with Andrés) |
-| **Note on file** | Organising canteen and night-bus campaign; underlined *neutral* twice |
+| **Note on file** | Canteen and night-bus campaign; sharp, directive |
 
-Valentina's sheet was folded into sharp quarters, with a bus-timetable margin stamped near the top: *Is it morally acceptable to stay neutral in the face of injustice?* When she left it on my desk back in February, she had already pulled out a pencil to underline the word *neutral* twice.
+*When something is clearly unfair and you stay neutral because "its not my problem", arent you basically helping the side thats winning?*
 
-Since the start of February she had been organising a student campaign for canteen meals and safe night buses, and by the middle of the month the flyers were taped to every noticeboard in the corridor. I was proud of her, and probably showed it more than a lecturer on loan ought to. On 10 February the machine had written her first assignment because she had a meeting about the canteen petition. I let it pass for a good cause, and noticed right away that I had.
+Valentina had underlined *neutral* twice before leaving the sheet. By mid-February her canteen and night-bus flyers covered every corridor noticeboard, and she already knew which tray line ran out of rice before one o'clock.
 
-The week before her session I saw her stop near the end of the register queue in the canteen and tell a first-year which tray line ran out of rice before one o'clock. I put it down to activist thoroughness.
+Teaching her meant challenging an activist's premise without sounding cynical about the work she was doing. On 10 February the machine wrote her first assignment because of a petition meeting; I let it pass for a good cause, and noticed straight away that I had.
 
 ### Preparation notes — 18 February 2026
 

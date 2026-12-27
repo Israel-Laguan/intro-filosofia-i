@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="2.1in" viewBox="0 0 900 420">
+  <title>Nine pages</title>
+  <desc>Five ivory sheets fan out under a strip of gold paper folded into three steps.</desc>
+  <path fill="#152232" d="M0 0H900V420H0Z"/>
+  <path fill="#1949ae" d="M0 0H417L120 420H0Z"/>
+  <path fill="#ffc735" d="M0 0H227L0 333Z"/>
+  <path fill="#0c1726" d="M32 420L326 337 796 126 535 420Z"/>
+  <g id="five-sheets" stroke="#152232" stroke-width="3" stroke-linejoin="round">
+    <path fill="#fffdf6" d="M31 168L220 50 405 245 214 365Z"/>
+    <path fill="#fffdf6" d="M55 213L269 71 427 271 207 393Z"/>
+    <path fill="#fffdf6" d="M76 255L310 99 443 293 200 396Z"/>
+    <path fill="#fffdf6" d="M99 303L350 134 467 313 190 398Z"/>
+    <path fill="#fffdf6" d="M127 345L393 176 480 332 180 400Z"/>
+  </g>
+  <path fill="#e7c692" d="M180 400L347 294 441 298 480 332Z"/>
+  <g id="three-folds">
+    <path fill="#ffc735" d="M180 400L347 294 465 291 383 355Z"/>
+    <path fill="#bf4623" d="M383 355L465 291 443 210 367 268Z"/>
+    <path fill="#ffc735" d="M367 268L443 210 629 200 548 259Z"/>
+    <path fill="#bf4623" d="M548 259L629 200 607 120 530 174Z"/>
+    <path fill="#ffc735" d="M530 174L607 120 781 113 711 164Z"/>
+    <path fill="#bf4623" d="M711 164L781 113 769 42 696 90Z"/>
+    <path fill="#fff1bf" d="M696 90L769 42 866 39Z"/>
+    <path fill="#ffc735" d="M696 90L866 39 838 84Z"/>
+    <path fill="none" stroke="#fff4cd" stroke-width="3" d="M180 400L383 355 367 268 548 259 530 174 711 164 696 90 838 84"/>
+  </g>
+</svg>

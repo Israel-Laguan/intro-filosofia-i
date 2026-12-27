@@ -14,8 +14,22 @@ OUTPUT = Path('output/pdf/interior-01')
 ASSETS = Path('manuscript/assets')
 
 
+QUESTION = '#question'
+
+def question_line(lines):
+    """The student's 3 February question sits directly beneath the case record table."""
+    for i, line in enumerate(lines):
+        if line.startswith('| **Note on file** |'):
+            for j in range(i + 1, len(lines)):
+                if lines[j]:
+                    return j + 1
+    raise ValueError('No question line beneath the case record table')
+
+
 def locate(lines, link, paragraph):
     """Follow an unchanged passage across insertions. Never guess at revised text."""
+    if link.endswith(QUESTION):
+        return question_line(lines)
     old = int(link.split('#L')[1])
     if lines[old-1:old] == [paragraph]:
         return old
@@ -25,16 +39,18 @@ def locate(lines, link, paragraph):
     return hits[0]
 
 
-def placements():
+def placements(sources=None):
     with REGISTER.open(encoding='utf8') as stream:
         source = list(csv.reader(stream))[1:]
     rows = [r for r in source if r[4] not in ('Quiet', 'Keep')]
     ledger = json.loads((PROOF / 'series.json').read_text())
     for i, r in enumerate(rows, 1):
-        path = r[2].split('#L')[0]
+        path = r[2].split('#')[0]
+        if sources is not None and path not in sources:
+            continue
         lines = Path(path).read_text().splitlines()
         entry = ledger[i-1]
-        assert entry['source'] == r[2] and entry['after'].split('#L')[0] == path
+        assert entry['source'] == r[2] and entry['after'].split('#')[0] == path
         anchor = locate(lines, r[2], r[3])
         after = locate(lines, entry['after'], entry['paragraph'])
         assert anchor <= after
@@ -98,15 +114,19 @@ def arguments(*cmd):
     return subprocess.check_output(cmd, text=True).splitlines()
 
 
-def build(volume, *, revision=None, output=OUTPUT, finish_tex=None):
-    out = Path('build/illustrated') / (output.name if revision else '') / volume
+def build(volume, *, revision=None, output=OUTPUT, finish_tex=None, plates=None):
+    out = Path('build/illustrated') / (output.name if revision or plates is not None else '') / volume
     out.mkdir(parents=True, exist_ok=True)
     output.mkdir(parents=True, exist_ok=True)
     args = arguments('python3', 'tools/edition.py', 'arguments', volume)
-    entries = [item for item in placements() if item[1] in args]
-    assert len(entries) == {'vol1': 10, 'vol2': 17, 'vol3': 18}[volume]
-    if revision:
-        entries = [revision(item) for item in entries]
+    if plates is None:
+        entries = list(placements(args))
+        assert len(entries) == {'vol1': 10, 'vol2': 17, 'vol3': 18}[volume]
+        if revision:
+            entries = [revision(item) for item in entries]
+    else:
+        assert revision is None and all(item[1] in args for item in plates)
+        entries = plates
     for idx, path in enumerate(args):
         matches = [p for p in entries if p[1] == path]
         if not matches:

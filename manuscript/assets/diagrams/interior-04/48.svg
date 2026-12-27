@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2.4in" height=".9583in" viewBox="0 0 576 230">
+  <title>Seeing and seeming</title>
+  <defs>
+    <g id="lemon" transform="rotate(-22 144 120)" stroke="#152232" stroke-linejoin="round" stroke-width="3">
+      <path fill="#1949ae" d="M108 70Q96 12 46 9Q45 58 108 70"/>
+      <path fill="none" d="M109 73Q95 43 66 25" stroke="#fffdf6"/>
+      <path fill="#ffc735" d="M49 108Q57 106 67 91C102 39 191 46 219 100Q222 108 238 114Q254 126 233 137Q225 138 216 149C181 199 98 198 65 148Q61 138 48 135Q32 121 49 108Z"/>
+      <path fill="#e89220" stroke="none" d="M77 159Q163 199 226 110L237 116Q251 126 231 135L214 148Q160 216 77 159Z"/>
+      <path fill="none" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" d="M87 103Q104 77 139 76"/>
+      <path fill="none" stroke-linecap="round" d="M173 147l2 -2m11 -11l2 -2m-2 15l2 -2"/>
+    </g>
+  </defs>
+  <path fill="#152232" d="M0 0H288V230H0Z"/>
+  <path fill="#f8f3e7" d="M288 0H576V230H288Z"/>
+  <use xlink:href="#lemon"/>
+  <use xlink:href="#lemon" x="288"/>
+</svg>

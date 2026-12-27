@@ -1,20 +1,18 @@
 # Chapter I-2
-## How Do I Know Whether I Really Believe Something or Was Just Taught to Believe It?
+## Mariana
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Mariana (Civil Engineering, first year) |
+| **Programme** | Civil Engineering, first year |
 | **From** | A small town in another province (student residence run by nuns) |
 | **Session** | Tuesday, 10 February 2026 |
-| **Note on file** | Walks to class; arrives before seven; listens without fidgeting |
+| **Note on file** | Walks to class; before seven; front row |
 
-Mariana's sheet was folded cleanly in half, with the corners matched. Inside, in neat, unhurried handwriting, she had written: *How do I know whether I really believe something or was just taught to believe it?*
+*How do I know if I really believe something, or if I only believe it because that is how I was raised?*
 
-By the tenth of February I had her placed in a tidy drawer. On the first day she had mentioned that her parents would only let her move to the capital if she lived in a residence run by nuns. I assumed she was a sheltered religious girl who needed a gentle push toward thinking for herself.
-
-Last Thursday had been Diego's session, which ended with our first one-page assignment, due on Tuesday: *If something benefited you and nobody would ever find out, would you do it? Why?* On Monday evening I drafted my notes for Mariana.
+Second week, and I still had thirty-eight names to sort out. Mariana lived in a residence run by nuns — her parents' condition for letting her come to the capital — so I figured I knew what she needed: a polite way to separate upbringing from reason without putting her on the defensive. Fifty-five minutes, plus the first one-page assignments coming in at 7:15.
 
 ### Preparation notes — 9 February 2026
 

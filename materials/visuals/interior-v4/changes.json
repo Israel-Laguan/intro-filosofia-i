@@ -1,0 +1,35 @@
+[
+  {
+    "id": "37",
+    "status": "◆ Proof 04",
+    "section": "III-5",
+    "source": "manuscript/vol-3/ch-05-philosophical-explosion.md#L8",
+    "after": "manuscript/vol-3/ch-05-philosophical-explosion.md#L10",
+    "paragraph": "I do not get to them. The lecturer has drawn a staircase.",
+    "frame": "2029",
+    "caption": "Nine pages",
+    "alt": "Five ivory sheets open into a strip of gold paper folded into three steps.",
+    "master": "manuscript/assets/diagrams/interior-04/37.svg",
+    "print_file": "manuscript/assets/diagrams/interior-04/37.pdf",
+    "width_in": 4.5,
+    "credit": "OpenAI Codex. No reuse licence specified.",
+    "previous": "manuscript/assets/plates/interior-03/37.pdf"
+  },
+  {
+    "id": "43",
+    "status": "◆ Proof 04",
+    "section": "III-8",
+    "source": "manuscript/vol-3/ch-08-last-audit.md#L6",
+    "after": "manuscript/vol-3/ch-08-last-audit.md#L6",
+    "paragraph": "Camila's list is three sheets taped end to end, and the tape has gone brown. I unroll it on the kitchen table and put a mug on one corner and the salt on the other. It is in two colours of ink. Down the right-hand side, beside each sentence, she has written where it stood at twenty-five past eight on whichever morning it was.",
+    "frame": "2029",
+    "caption": "End to end",
+    "alt": "A mug and a salt shaker weigh down three sheets joined by two strips of tape.",
+    "master": "manuscript/assets/diagrams/interior/43.svg",
+    "print_file": "manuscript/assets/diagrams/interior/43.pdf",
+    "width_in": 4.5,
+    "credit": "OpenAI Codex. No reuse licence specified.",
+    "previous": "manuscript/assets/plates/interior-03/43.pdf",
+    "restored_from": "Proof 02"
+  }
+]

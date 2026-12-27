@@ -25,15 +25,17 @@ def locate_page(volume, tag, book, folder):
     return next(i for i, page in enumerate(book) if page.get_label() == numbers[f'{tag:02}'])
 
 
-def build():
+def build(*, cases=CASES, previous=first.OUTPUT, current=PRINT, studies=STUDIES,
+          changes=CHANGES, revision=revise, proof=2, write_register=True, trial=False):
+    count = len(cases)
     fonts = BytesIO()
     instantiateVariableFont(TTFont(FONTS / 'Sans.ttf'), {'wght': 600, 'wdth': 100}).save(fonts)
     doc = pdf.open()
     books = {(v, folder): pdf.open(folder / f'vol{v}.pdf')
-             for v in (1, 2, 3) for folder in (first.OUTPUT, PRINT)}
+             for v in dict.fromkeys(c[0] for c in cases) for folder in (previous, current)}
     toc = []
-    for k, (vol, tag, section, title, note) in enumerate(CASES * 2):
-        facing = k >= 4
+    for k, (vol, tag, section, title, note) in enumerate(cases * 2):
+        facing = k >= count
         page = doc.new_page(width=960, height=768)
         page.draw_rect(page.rect, color=None, fill=IVORY)
         page.insert_font(fontname='Plex', fontbuffer=fonts.getvalue())
@@ -45,16 +47,25 @@ def build():
 
         label(40, 40, section, 13)
         label(114, 42, title, 25, 'Charter', NAVY)
-        label(715, 38, 'PRIVATE REVIEW     /     02      +      ' + str(k % 4 + 1) + ' OF 4')
+        if tag is not None:
+            label(618, 38, f'PLATE  {tag:02}')
+        label(715, 38, f'PRIVATE REVIEW     /     {proof:02}      +      {k % count + 1} OF {count}')
         toc.append([1, ('In context' if facing else 'Compare') + '   /   ' + title, k+1])
         for side in range(2):
-            folder = PRINT if side or facing else first.OUTPUT
+            folder = current if side or facing else previous
             source = books[vol, folder]
-            index = locate_page(vol, tag, source, folder)
+            if trial and folder == previous:
+                # A new plate has no earlier ID. Compare the same printed folio.
+                revised = books[vol, current]
+                folio = revised[locate_page(vol, tag, revised, current)].get_label()
+                index = next(i for i, p in enumerate(source) if p.get_label() == folio)
+            else:
+                index = locate_page(vol, tag, source, folder)
             if facing:
                 index = index - (index+1) % 2 + side
             x = 48+432*side if facing else 40+448*side
-            label(x, 72, ('IN CONTEXT' if facing else 'PROOF ' + str(side+1).zfill(2))
+            heading = ('18 PLATES', '21 PLATES')[side] if trial else f'PROOF {proof - 1 + side:02}'
+            label(x, 72, ('IN CONTEXT' if facing else heading)
                   + '     /     p. ' + source[index].get_label())
             rect = pdf.Rect(x, 80, x+432, 728)
             page.draw_rect(rect, color=TAN, width=.5, fill=(1,1,1))
@@ -62,19 +73,22 @@ def build():
         label(48, 752, note, 13, 'Slant', NAVY)
         label(780, 751, 'COMPARE     +' if facing else 'SEE IN CONTEXT     +')
     for i, page in enumerate(doc):
-        page.insert_link({'kind': pdf.LINK_GOTO, 'from': pdf.Rect(765, 729, 930, 767), 'page': (i+4) % 8})
+        page.insert_link({'kind': pdf.LINK_GOTO, 'from': pdf.Rect(765, 729, 930, 767), 'page': (i + count) % len(doc)})
     doc.set_toc(toc)
-    doc.set_metadata({'title': 'Illustrated interiors · Second proofs', 'author': 'Israel Antonio Rosales Laguan'})
-    doc.save(PRINT / 'compare.pdf', deflate=True, garbage=4)
-    with (STUDIES / 'placements.csv').open('w', newline='') as f:
+    title = 'Volume III · Additional artwork' if trial else f'Illustrated interiors · Proof {proof:02}'
+    doc.set_metadata({'title': title, 'author': 'Israel Antonio Rosales Laguan'})
+    doc.save(current / 'compare.pdf', deflate=True, garbage=4)
+    if not write_register:
+        return
+    with (studies / 'placements.csv').open('w', newline='') as f:
         writer = csv.writer(f)
-        writer.writerow(['ID', 'Section', 'Proof 02', 'After', 'Folio', 'Width (in)', 'EPUB width', 'Print file'])
+        writer.writerow(['ID', 'Section', f'Proof {proof:02}', 'After', 'Folio', 'Width (in)', 'EPUB width', 'Print file'])
         for entry in first.placements():
-            n, path, line, width, asset, row = revise(entry)
+            n, path, line, width, asset, row = revision(entry)
             v = int(path.split('/')[1][-1])
-            doc = books[v, PRINT]
-            index = locate_page(v, n, doc, PRINT)
-            writer.writerow([f'{n:02}', row[0], 'Revised' if n in CHANGES else 'Retain', f'{path}#L{line}',
+            doc = books[v, current]
+            index = locate_page(v, n, doc, current)
+            writer.writerow([f'{n:02}', row[0], 'Revised' if n in changes else 'Retain', f'{path}#L{line}',
                              doc[index].get_label(), width, f'{min(100, max(42, round(width * 28)))}%', asset])
 
 

@@ -1,14 +1,14 @@
 # Chapter I-19
-## What Does It Mean That a Person Has Ceased to Exist?
+## Mateo
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Mateo (Civil Engineering, first year, twenty-one) |
+| **Programme** | Civil Engineering, first year, twenty-one |
 | **From** | The suburbs |
 | **Session** | Thursday, 19 March 2026 |
-| **Note on file** | Sits by the window; speaks rarely and literally; younger brother died in October |
+| **Note on file** | Window seat; quiet; brief one-line context note |
 
 Mateo's sheet had been at the bottom of my pile since 3 February. Written in small, steady block letters across the top was: *What does it mean that a person has ceased to exist?* Underneath, in smaller writing, sat a single line: *My younger brother died in October.*
 

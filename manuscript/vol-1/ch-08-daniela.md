@@ -1,20 +1,20 @@
 # Chapter I-8
-## Is There Any Moral Reason to Forgive?
+## Daniela
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Daniela (Industrial Engineering, second year) |
+| **Programme** | Industrial Engineering, second year |
 | **From** | The capital |
 | **Session** | Tuesday, 24 February 2026 (shared with Felipe) |
-| **Note on file** | Short, dry sentences; never a wasted word; sits two rows from the window |
+| **Note on file** | Two rows from window; dry, exact dates; zero filler |
 
-Daniela's sheet was written in tight, neat block capitals, each letter standing clear of its neighbours: *Is there any moral reason to forgive?*
+*Is there actually any moral reason to forgive someone, or people just say that so everyone stops talking about it?*
 
-On 10 February she had turned in her first assignment pasted straight from a website, the blue links still underlined across the middle of the page. After dealing with so many essays with the same opening that evening, I had been too tired to be angry about that one.
+Daniela had pasted her 10 February assignment straight from a website, blue links still underlined across the middle. I was too tired that night to be angry about it, and now I had twenty-five minutes to teach forgiveness without sounding like a priest or a therapist.
 
-I was still mildly out of sorts on Monday evening from something smaller. On Sunday I had spotted Sara by the bread aisle in the supermarket and lifted a hand without calling out. She looked straight at me and walked on. I told myself it was only a student pretending not to see her teacher at the weekend, and moved the folder closer to the lamp.
+One smaller thing sat at the back of my mind on Monday evening. On Sunday I spotted Sara by the bread aisle in the supermarket and lifted a hand; she looked straight at me and walked on. I put it down to a student avoiding her teacher at the weekend.
 
 ### Preparation notes — 23 February 2026
 

@@ -1,18 +1,20 @@
 # Chapter I-17
-## Do I Have to Keep the Promises an Earlier Version of Me Made?
+## Isabel
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Isabel (Civil Engineering, second year; switched from Industrial) |
+| **Programme** | Civil Engineering, second year; switched from Industrial |
 | **From** | The capital |
 | **Session** | Tuesday, 17 March 2026 (shared with Camila) |
-| **Note on file** | Warm, restarting; filed as somebody who does not finish things |
+| **Note on file** | Second year; warm, restarts mid-sentence; switched degree |
 
-Isabel's sheet had a crossed-out first line and a restart halfway across the margin, written in warm, rounded handwriting that tilted slightly upwards at the end of every sentence: *Do I have to keep the promises an earlier version of me made?*
+> Do I have to keep a promise I made when I was basically a different person? No wait, what I mean is if you meant it 100% when you said yes, and then later you realise you cant do it anymore, does that automatically make you a bad person or are you allowed to change your mind?
 
-She had started in Industrial and switched after a year, and everybody in her row seemed to have a story about something else she had dropped: the piano, a boyfriend, a weekend course. I had her down as somebody who didn't finish things. On 10 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
+By mid-March the quick drawers I had built in February no longer held much. Everybody in Isabel's row seemed to have a story about something she had dropped: Industrial Engineering after a year, the piano, a boyfriend, a weekend course. I had her down as somebody who did not finish things. Yet on 10 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
+
+That line made 17 March harder to prepare for. Teaching personal identity and promises as an abstract puzzle felt slightly cheap once I stopped assuming she was looking for an excuse to quit. She was asking whether change releases us from what we owe — and if I answered too smoothly, I would be letting her off without hearing the question.
 
 ### Preparation notes — 16 March 2026
 
