@@ -41,7 +41,7 @@ The order is the one I taught them in. The chapters lean on one another more tha
 
 ### Before you start
 
-Chapter II-10 has a conversation in it about suicide. It isn't described in any detail. If that is close to you at the moment, you may want to choose when to read it, or who is in the house. The last thing in this book is called *Finding Help*, and you can turn to it now.
+Chapter II-10 has a conversation in it about suicide. It isn't described in any detail. If that is close to you at the moment, you may want to choose when to read it, or who is in the house. There is a page called *Finding Help* just before the list of works at the end of the book, and you can turn to it now.
 
 ### What to bring
 

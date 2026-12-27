@@ -42,7 +42,7 @@ By the end of the first semester we will have tried to answer the following.
 
 You can read them in any order. They were lived in this one.
 
-The last two are about death. If things are bad at the moment, there is a page at the end of the book called *Finding Help*, and you can turn to it now.
+The last two are about death. If things are bad at the moment, there is a page called *Finding Help* just before the list of works at the end of the book, and you can turn to it now.
 
 ### How to read the marks
 

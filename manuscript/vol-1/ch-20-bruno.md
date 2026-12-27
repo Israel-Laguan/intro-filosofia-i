@@ -127,4 +127,4 @@ Diego was the last one out. He paused at the doorway with his bag over one shoul
 
 [3] ? Schopenhauer puts the pessimist's premise in "The Vanity of Existence": *“Were it of any value in itself, anything unconditioned and absolute, it could not thus end in mere nothing.”* [@schopenhauer1890vanity]. Philosophers dispute whether value requires permanence.
 
-[4] ~ Albert Camus, *Le Mythe de Sisyphe* (1942), the closing pages [@camus1942sisyphe]. The summary is mine, and it leaves out what the book is about. Camus begins by asking whether life is worth living, and he gives his answer in so many words: *“je refuse le suicide”*, I refuse suicide. If the question has come closer to you than that, turn to *Finding Help*, the last page of this book.
+[4] ~ Albert Camus, *Le Mythe de Sisyphe* (1942), the closing pages [@camus1942sisyphe]. The summary is mine, and it leaves out what the book is about. Camus begins by asking whether life is worth living, and he gives his answer in so many words: *“je refuse le suicide”*, I refuse suicide. If the question has come closer to you than that, turn to *Finding Help*, just before the list of works at the end of this book.
