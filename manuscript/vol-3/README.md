@@ -2,7 +2,7 @@
 
 **Series:** *Introduction to Philosophy I*. Notes from the 2026 course — Gabriel Salcedo
 
-**Status:** III-1 to III-5 drafted, awaiting the human read for voice. The rest holds headings only.
+**Status:** III-1 to III-6 drafted, awaiting the human read for voice. The rest holds headings only.
 
 **Before drafting a chapter:** follow the [disclosure plan](../../materials/story/disclosure.md) for everyone who appears in it.
 
@@ -22,3 +22,4 @@
 | [back-02-corrections.md](back-02-corrections.md) | Back Matter III-2 — *Corrections* |
 | [back-03-open-questions.md](back-03-open-questions.md) | Back Matter III-3 — *Open Questions* |
 | [back-04-final-evaluation.md](back-04-final-evaluation.md) | Back Matter III-4 — *Final Evaluation* |
+| [back-05-finding-help.md](back-05-finding-help.md) | Back Matter III-5 — *Finding Help* |

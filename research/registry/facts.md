@@ -143,3 +143,4 @@ The checked facts the book relies on. A chapter that needs a date, a number or a
 | III04-01 | Descartes’s provisional rule keeps the faith he was brought up in | ✓ | *Discourse* III, Veitch (Gutenberg 59) | III-4 |
 | III04-02 | Sor Juana: forbidden to study for about three months, she studied things; watched a top trace lines in flour | ✓ | *Respuesta* (Spanish Wikisource) | III-4 |
 | III05-01 | Frege claims to have made it probable, not proved, that arithmetic is analytic | ✓ | *Grundlagen* § 87 (RU-08-11) | III-5 |
+| III06-01 | Frankl was in Auschwitz for days; the “why” line is Nietzsche’s, with “almost” | ✓ | Viktor Frankl Institut; Pytell; *Götzen-Dämmerung* (RU-01-15 to -17) | III-6 |
