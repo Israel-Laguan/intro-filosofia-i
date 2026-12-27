@@ -29,13 +29,13 @@
 - **Believes, wrongly:** that he checks. He mostly forwards.
 - **How he talks:** he interrupts with "Source?" He enjoys being right and is a fairly good sport about being wrong, after an hour.
 
-**The year from his side.** He has a good time. He came to defend science from a philosopher and finds that the philosopher wants to defend it too, only more carefully, which is annoying. He and Tomás have been having the same argument since they were eleven and barely notice that they have an audience. The retraction embarrasses him for a week. Tomás could have used it for a year and never brings it up again, and Esteban notices that. In November he has his points, an exam in Statistics, and nothing on his mind.
+**The year from his side.** He has a good time. He came to defend science from a philosopher and finds that the philosopher wants to defend it too, only more carefully, which is annoying. He and Tomás have been having the same argument since they were eleven and barely notice that they have an audience. The retraction embarrasses him for a week. Tomás could have used it for a year and never brings it up again, and Esteban notices that. In May he has his points, an exam in Chemistry, and nothing on his mind.
 
 **Scenes to build**
 
-- **The missing study** (Feb 17; Gabriel looks for it). The defender of evidence has cited something that does not exist. He is told on February 24 and goes red to the ears.
-- **"I was wrong, and here's how"** (Sep 1; in class). Four sentences, and a slide.
-- **The plant** (late September; Esteban, Tomás and Elena visit the plant, and the two friends tell the class afterwards). The guide offers them a glass and explains that water changes fast, one clean test does not prove it safe, and nobody can judge it by drinking (RU-10-29 to RU-10-32) — correcting Esteban too, who had asked for the latest sheet of figures and drunk.
+- **The missing study** (Feb 10; Gabriel looks for it). The defender of evidence has cited something that does not exist. He is told on February 12 and goes red to the ears.
+- **"I was wrong, and here's how"** (Apr 21; in class). Four sentences, and a slide.
+- **The plant** (early May; Esteban, Tomás and Elena visit the plant, and the two friends tell the class afterwards). The guide offers them a glass and explains that water changes fast, one clean test does not prove it safe, and nobody can judge it by drinking (RU-10-29 to RU-10-32) — correcting Esteban too, who had asked for the latest sheet of figures and drunk.
 
 **By December.** He still asks for sources, though he checks more of them before quoting them.
 
@@ -43,14 +43,14 @@
 
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
-| ◆ Feb 17 | [His first page](../story/assignments.md) cites a study that does not exist. In Mariana's session, asks what would count as a failure (for the building-code hook); she asks it back | Looks for it |
-| Feb 24 | Shares the session with Tomás. They fight like strangers | Good chemistry |
+| ◆ Feb 10 | [His first page](../story/assignments.md) cites a study that does not exist. In Mariana's session, asks what would count as a failure (for the building-code hook); she asks it back | Looks for it |
+| Feb 12 | Shares the session with Tomás. They fight like strangers | Good chemistry |
 | Mar–Jun | Corrects everybody | Useful, tiring |
-| Aug 18 | Brings a definition of knowledge better than Gabriel's | It takes him a weekend to find the hole |
-| ◆ Aug 25 | Tomás checks a study Esteban has been quoting since March. It was retracted | Stays out of it |
-| Sep 1 | Says so himself at the start of the science class | Best moment of the block |
-| ◆ Late Sep | We learn they grew up on the same street and shaped opposite habits from the same water contamination and series of tests | |
-| ◆ Late Oct–Nov | Has his sixty points and a Statistics exam. Comes when it suits him | Looks for a reason. There is none |
+| Apr 14 | Brings a definition of knowledge better than Gabriel's | It takes him a night to find the hole |
+| ◆ Apr 16 | Tomás checks a study Esteban has been quoting since February. It was retracted | Stays out of it |
+| Apr 21 | Says so himself at the start of the science class | Best moment of the block |
+| ◆ Early May | We learn they grew up on the same street and shaped opposite habits from the same water contamination and series of tests | |
+| ◆ Mid-May | Has his sixty points and a Chemistry exam. Comes when it suits him | Looks for a reason. There is none |
 
 ## The surprise
 
@@ -62,16 +62,16 @@
 
 From [RU-11](../research/topics/RU-11-science-and-its-limits.md) and [RU-10](../research/topics/RU-10-knowledge-and-testimony.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **Feb 24:** somebody asks which experiment proved his claim. Gabriel thinks that ends it. Esteban: "Fine, not proven. Best record, though." (RU-11-20) The reply is good, and the book should say so by II-3 or in Vol. I's *Corrections*.
-- **Aug 18–25:** one option for his definition is "true, and from a test that works". The hole is a good test that comes out right by luck (RU-10-15, quoted elsewhere). If the test must never fail, almost nothing counts (our reasoning). Gabriel wrote his thesis on this.
-- **Aug 25 and Sep 1:** the study was retracted in May, so his mistake was never looking again. A retraction is not a verdict of fraud (RU-11-25), and it can easily go unnoticed (RU-11-29, one field). Tomás finds the notice; Esteban explains it.
-- **Sep 1, a failed test:** on Feb 17 he said that if a beam fails they rewrite the code, and Mariana asked how you tell whether the rule failed or you did. He or she brings that back. Duhem has the same worry about physics (RU-11-05). It is not "anything goes" (RU-11-06).
-- **Sep 1, the positivists:** he can give them their best paragraph. They asked "what do you mean?", not "that is false" (RU-11-07; don't print its link). Neurath's ship, rebuilt at sea, fits here (RU-11-10, quoted elsewhere). Nobody points out the parallel with him.
-- **His wrong beliefs:** science proves things (Hume, Feb 24); he checks (the list, then Tomás); published means settled (he says so himself, Sep 1); the untestable is worthless (II-3); one sheet settled the water (the guide, late September). That science has the best record is defensible: leave it alone.
+- **Feb 12:** somebody asks which experiment proved his claim. Gabriel thinks that ends it. Esteban: "Fine, not proven. Best record, though." (RU-11-20) The reply is good, and the book should say so by II-3 or in Vol. I's *Corrections*.
+- **Apr 14–16:** one option for his definition is "true, and from a test that works". The hole is a good test that comes out right by luck (RU-10-15, quoted elsewhere). If the test must never fail, almost nothing counts (our reasoning). Gabriel wrote his thesis on this.
+- **Apr 16 and Apr 21:** the study was retracted in March, so his mistake was never looking again. A retraction is not a verdict of fraud (RU-11-25), and it can easily go unnoticed (RU-11-29, one field). Tomás finds the notice; Esteban explains it.
+- **Apr 21, a failed test:** on Feb 10 he said that if a beam fails they rewrite the code, and Mariana asked how you tell whether the rule failed or you did. He or she brings that back. Duhem has the same worry about physics (RU-11-05). It is not "anything goes" (RU-11-06).
+- **Apr 21, the positivists:** he can give them their best paragraph. They asked "what do you mean?", not "that is false" (RU-11-07; don't print its link). Neurath's ship, rebuilt at sea, fits here (RU-11-10, quoted elsewhere). Nobody points out the parallel with him.
+- **His wrong beliefs:** science proves things (Hume, Feb 12); he checks (the list, then Tomás); published means settled (he says so himself, Apr 21); the untestable is worthless (II-3); one sheet settled the water (the guide, early May). That science has the best record is defensible: leave it alone.
 - **Gabriel's mistakes:** that self-refutation ends the argument. Only if he says them: that Popper gave a test of meaning (RU-11-12), and that "justified true belief" is Plato's definition (RU-10-02, RU-10-03; a Note in II-2).
 - **Do not say:** that Hume distrusted science; that the positivists were fools or called religion false; "only a theory" (RU-11-31); that failed replications show science does not work (disputed: RU-11-23, RU-11-24); that a retraction means fraud, or peer review guarantees truth; "all models are wrong" with a name. On the water, follow [Tomás's sheet](tomas.md#from-the-research-). No study explains Esteban.
 - **Weak support:** reported or quoted by others, as marked above; abstract only, RU-11-22 and RU-11-23. RU-11-25 is 2019 guidance, replaced in 2025 by a text nobody has opened. Not opened: Popper, Ayer.
-- **Still open:** when and where he hears that the February study does not exist; "like strangers" on Feb 24; whether his definition is better or he only thinks so; whether the safety factor comes up before August (and an engineer's check on what it covers); the topic of the retracted study, which must not resemble a real paper.
+- **Still open:** when and where he hears that the February study does not exist; "like strangers" on Feb 12; whether his definition is better or he only thinks so; whether the safety factor comes up before April (and an engineer's check on what it covers); the topic of the retracted study, which must not resemble a real paper.
 - **SP-07 checked (2026-12-26):** Esteban's arc across I-3, II-2, and II-6 aligns with SP-07 (15/15 citations verified). In II-6: Tuesday's sheet on Friday works for a small/medium plant's bacteria schedule (not a large daily-sampling plant, which also has fresher chlorine/turbidity logs); the company's objection to the teacher's unsterilised jar is technically valid for microbiology, making the follow-up tests essential; brown water for one afternoon does not by itself explain two years of illness; the float vs. electronic tank-valve analogy holds functionally with the caveat that a chip is only the controller and the two fail differently.
 - **SP-08 checked (2026-12-26):** I-3's textbook bridge-model hook and II-3's Duhem reply (*"You don't rip up the code the first time something falls down"*) align with SP-08 (codes revise on routine cycles as well as after failures; models are judged by whether idealisation errors are safely bounded for the purpose). In II-2, Gabriel's concrete-cylinder Gettier case misstates standard-cured cylinders as proving column strength rather than batch potential strength (ASTM C31; ACI 318-19 26.12.3.1), and mislabelling breaks traceability rather than condemning a pour (MnDOT 1407).
 - **Who must read it:** `[specialist]` a structural engineer, for the hook (use Section 7 of `research/investigations/results/SP-08-raw.md`); a water engineer and an epidemiologist, for the water (use Section 7 of `research/investigations/results/SP-07-raw.md`); a philosopher of science, for II-3.
@@ -81,7 +81,7 @@ From [RU-11](../research/topics/RU-11-science-and-its-limits.md) and [RU-10](../
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
 | I | Finishes one of Tomás's sentences; the two always arrive late together | His question and his certainty |
-| II | He speaks a little less | Aug 25 and Sep 1: the retracted study. Late Sep: the water, and the story behind his friendship with Tomás |
+| II | He speaks a little less | Apr 16 and Apr 21: the retracted study. Early May: the water, and the story behind his friendship with Tomás |
 | III | — | In the photograph |
 
 **Never disclosed**

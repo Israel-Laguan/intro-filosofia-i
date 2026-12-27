@@ -9,7 +9,6 @@
 | File | Piece |
 | --- | --- |
 | [front-01-note-on-the-dead.md](front-01-note-on-the-dead.md) | Front Matter III-1 — *A Note on the Dead* |
-| [front-02-syllabus.md](front-02-syllabus.md) | Front Matter III-2 — *Syllabus and Learning Objectives* |
 | [ch-01-world-the-romans-found.md](ch-01-world-the-romans-found.md) | Chapter III-1 — *The World the Romans Found (c. 200–50 BC)* |
 | [ch-02-ancient-world-transformed.md](ch-02-ancient-world-transformed.md) | Chapter III-2 — *The Transformation of the Ancient World (to c. 600)* |
 | [ch-03-thousand-years-of-argument.md](ch-03-thousand-years-of-argument.md) | Chapter III-3 — *A Thousand Years of Argument (c. 600–1500)* |

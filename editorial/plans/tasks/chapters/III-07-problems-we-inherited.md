@@ -20,7 +20,7 @@ RU-09-01, -02, -08, -10, -16, -17, -19, -20; RU-10-23 to -25, -28, -34; RU-18-01
 
 - **Most philosophers:** he had no figure.
 - **Credentials and “look it up”** (I-4): stated and taken back.
-- **The detector** (Feb 2026): conceded in November; here, that he asked a boy in a corridor.
+- **The detector** (Feb 2026): conceded in May; here, that he asked a boy in a corridor.
 - **Mill** (I-13): made simpler than he was.
 - **Turing and Searle** were corrected in Vol. II and are only restated.
 

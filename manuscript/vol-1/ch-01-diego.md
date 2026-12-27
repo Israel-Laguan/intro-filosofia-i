@@ -7,7 +7,7 @@ Diego's sheet had no crossings-out, no margin notes, and a signature printed cle
 
 I put it on top of the pile because it was the question everybody in the room would have an opinion on. Second year, Industrial Engineering, from the capital. He had arrived early enough on 3 February to tell two classmates which corridor had the good coffee and which lecturer never checked attendance. I took his question for a lively hypothetical, the kind a pragmatic student picks when he wants a good argument and an easy credit.
 
-### Preparation notes — 9 February 2026
+### Preparation notes — 4 February 2026
 
 > Give them something concrete in the first five minutes, then show that philosophy has been answering this question for two thousand years.
 >
@@ -17,11 +17,11 @@ I put it on top of the pile because it was the question everybody in the room wo
 > 2. **Plato's Ring of Gyges.** Plato's famous thought experiment: Gyges finds a ring that makes him invisible, and anyone with it takes what he likes.
 > 3. **Hobbes's Fool.** *Leviathan*, ch. XV. Hobbes's reply ought to settle the prudence side cleanly.
 > 4. **Kant's false promise.** Separate prudence from morality; introduce free riding and universalising.
-> 5. **First one-page assignment**, due Tuesday 17 February: *If something benefited you and nobody would ever find out, would you do it? Why?*
+> 5. **First one-page assignment**, due Tuesday 10 February: *If something benefited you and nobody would ever find out, would you do it? Why?*
 >
-> Watch the clock. Last Tuesday nineteen of them packed up at 8:25, and I still do not know what I did wrong at 8:20.
+> Watch the clock. On Tuesday thirty-seven of them packed up at 8:25, and I still do not know what I did wrong at 8:20.
 
-### Tuesday, 10 February
+### Thursday, 5 February
 
 At 7:00 there were five students in the room. Between 7:15 and 7:30 the suburban buses delivered the rest, the door swinging open every two minutes until Joaquín slipped into the last chair near the aisle.
 
@@ -37,7 +37,7 @@ I paused with the chalk raised.
 
 From the same row, Diego leaned back with his arms folded. "Define 'caught'," he said.
 
-Half the room laughed before I could finish smiling. It was the first laugh I had got all year, and it was not mine.
+Half the room laughed before I could finish smiling. It was the first laugh I had got from them, and it was not mine.
 
 "Fine," Diego said. "Nobody *can* see it is wrong. Nobody *will* look. That's a different maths problem. Also, does it count if the other person isn't worse off?"
 

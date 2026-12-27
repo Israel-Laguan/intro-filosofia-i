@@ -3,7 +3,7 @@
 
 ---
 
-It is a hardback notebook with squared pages, and by December it had two hundred and six entries. Ricardo began it in May, for himself. In August some of the others started to borrow it, and they wrote in it, which he allowed on condition that they signed.
+It is a hardback notebook with squared pages, and by June it had two hundred and six entries. Ricardo began it in March, for himself. In April some of the others started to borrow it, and they wrote in it, which he allowed on condition that they signed.
 
 I asked him whether I could print some of it. He wanted to know which entries, for whom, and who would answer for the mistakes. I said that I would. He then lent me the notebook for two days and gave me a receipt to sign.
 
@@ -45,7 +45,7 @@ These are his words, and theirs. I have added the Notes. Where there is no name,
 
 **Echo chamber.** Not a place where other voices are not heard. That is a bubble. In an echo chamber they are heard, and one has been taught beforehand not to trust them [3].
 
-**Egoism.** Three different things. *Psychological:* that everybody in fact pursues only his or her own good. *Ethical:* that one morally ought to. *Rational:* that one has reason to do nothing else. The first is about what people do. The other two are about what they should do, and one can believe any of them without the rest. Diego's question of 10 February belongs to the third [4].
+**Egoism.** Three different things. *Psychological:* that everybody in fact pursues only his or her own good. *Ethical:* that one morally ought to. *Rational:* that one has reason to do nothing else. The first is about what people do. The other two are about what they should do, and one can believe any of them without the rest. Diego's question of 5 February belongs to the third [4].
 
 **Evidence.** What makes it more likely that something is true. *What you ask other people for. — Tomás.* *I've started asking me. — Esteban.*
 
@@ -69,7 +69,7 @@ These are his words, and theirs. I have added the Notes. Where there is no name,
 
 **Jargon.** The word of a trade, as heard by somebody outside it.
 
-**Know.** To believe something that is true, for a good reason. *Struck out, 18 August.* Entry incomplete.
+**Know.** To believe something that is true, for a good reason. *Struck out, 14 April.* Entry incomplete.
 
 **Luck.** What one did not control and is affected by. *Money's the least of it. — Nicolás.* *It is not the least of it. — Lucía.*
 
@@ -81,7 +81,7 @@ These are his words, and theirs. I have added the Notes. Where there is no name,
 
 **Obvious.** Not argued for.
 
-**Open.** Of a question: work not completed. *Amended, 13 November:* of a question on which people who have understood it still disagree, for reasons that can be stated. This is a result, provided that one states them.
+**Open.** Of a question: work not completed. *Amended, 28 May:* of a question on which people who have understood it still disagree, for reasons that can be stated. This is a result, provided that one states them.
 
 **Paradox.** An argument in which every step seems right and the conclusion seems impossible. One of the two impressions is mistaken. It is a kind of report.
 
@@ -127,7 +127,7 @@ These are his words, and theirs. I have added the Notes. Where there is no name,
 
 **Virtue.** A good disposition that one has got by practising. *So nobody's born nice. — Nicolás.* Aristotle says that we are born able to become so.
 
-**Worth it.** Requested by Diego, 17 November. No entry yet.
+**Worth it.** Requested by Diego, 28 May. No entry yet.
 
 ---
 
@@ -139,7 +139,7 @@ These are his words, and theirs. I have added the Notes. Where there is no name,
 
 [3] ✓ C. Thi Nguyen: *“in echo chambers, other voices are actively undermined”* [@nguyen2020echo].
 
-[4] ✓ Robert Shaver separates the three [@shaver_egoism]. Ricardo's entry had two until September. The word *nothing* in his third definition matters. That one has some reason to look after oneself is hardly disputed.
+[4] ✓ Robert Shaver separates the three [@shaver_egoism]. Ricardo's entry had two until April. The word *nothing* in his third definition matters. That one has some reason to look after oneself is hardly disputed.
 
 [5] ✓ This is Henry Sidgwick's condition: that the causes *“are of a kind that tend to produce invalid beliefs”* [@sidgwick1907methods].
 

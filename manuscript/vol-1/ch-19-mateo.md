@@ -5,11 +5,11 @@
 
 Mateo's sheet had been at the bottom of my pile since 3 February. Written in small, steady block letters across the top was: *What does it mean that a person has ceased to exist?* Underneath, in smaller writing, sat a single line: *My younger brother died in October.*
 
-I had read it halfway through the first stack, slid it towards the bottom, and kept choosing easier questions for nearly four months. First year, Civil Engineering, from the suburbs, twenty-one. He sat near the window with a thick notebook whose first pages were in two different handwritings. He spoke rarely and literally, occasionally slipping into the present tense when he mentioned his brother and catching himself straight away. Once, in March, Diego had dropped a set of study notes on his desk without asking for anything, which was unlike Diego. And earlier in May I had heard there was a disagreement about a banner involving Valentina, though nobody told me what it said.
+I had read it halfway through the first stack, slid it towards the bottom, and kept choosing easier questions for six weeks. First year, Civil Engineering, from the suburbs, twenty-one. He sat near the window with a thick notebook whose first pages were in two different handwritings. He spoke rarely and literally, occasionally slipping into the present tense when he mentioned his brother and catching himself straight away. Once, in February, Diego had dropped a set of study notes on his desk without asking for anything, which was unlike Diego. And earlier in March I had heard there was a disagreement about a banner involving Valentina, though nobody told me what it said.
 
-I unfolded the sheet on Monday evening and laid it beside my notebook.
+I unfolded the sheet on Wednesday evening and laid it beside my notebook.
 
-### Preparation notes — 25 May 2026
+### Preparation notes — 18 March 2026
 
 > Mateo's brother died in October. That is all the sheet tells me, and I do not intend to pry. The best I can offer tomorrow is clear, gentle philosophy — enough to separate the grief from the confusion without turning the hour into a sermon.
 >
@@ -22,7 +22,7 @@ I unfolded the sheet on Monday evening and laid it beside my notebook.
 >
 > Keep it quiet. Do not press him to speak.
 
-### Tuesday, 26 May
+### Thursday, 19 March
 
 At 7:09 Mateo was already in his seat by the window, notebook closed, both thumbs lined up along the cover. Across the aisle, Valentina sat straight over her folder. Diego and Lucía were already in their rows, looking down at their desks as the room filled.
 
@@ -50,7 +50,7 @@ For the next four minutes, Mateo tried to ask one question. He started twice, st
 
 I set the chalk down on the rail.
 
-"That is not a foolish question," I said. "I want to separate two things: the absence of experience, and the experience of absence. Epicurus can only talk about the first one. As for whether your brother is *anywhere* — I cannot answer that today. It stays open, and I will carry it into the second semester without promising an answer."
+"That is not a foolish question," I said. "I want to separate two things: the absence of experience, and the experience of absence. Epicurus can only talk about the first one. As for whether your brother is *anywhere* — I cannot answer that today. It stays open, and I will carry it past the break without promising an answer."
 
 Mateo nodded once, slowly. Then he looked straight at me.
 
@@ -62,7 +62,7 @@ I glanced towards the second-years, waiting for the shock to register. None of t
 
 All at once I saw the looks at roll call in February, the free notes, the notebook in two different hands. Martín had been their classmate.
 
-I closed my book and rested my palms on it. In March, in this same room, I had hunched my shoulders twice and done a comic voice for a mugger — *your money or your life* — while Mateo sat silent by the window. Last Tuesday I had quoted Aristotle on Priam dying in wretchedness. In early March Mateo had started to speak during the session on misfortune and injustice, and I had moved on because time was short. Everything on my half-card had been built for a different question — for a person fearing his own death, not a brother who had been wronged [8].
+I closed my book and rested my palms on it. In February, in this same room, I had hunched my shoulders twice and done a comic voice for a mugger — *your money or your life* — while Mateo sat silent by the window. Last Tuesday I had quoted Aristotle on Priam dying in wretchedness. In February Mateo had started to speak during the session on misfortune and injustice, and I had moved on because time was short. Everything on my half-card had been built for a different question — for a person fearing his own death, not a brother who had been wronged [8].
 
 I did not try to finish the lesson. Nobody opened a backpack, and nobody ran for the stairs when I stopped speaking. At 8:20 I simply said, "We'll stop here for today."
 
@@ -74,25 +74,25 @@ Students packed slowly and walked out in twos and threes without talking. In the
 
 Nobody asked how Mateo was. I wrote that exchange down in my notebook after the room emptied, then realised I had not asked him either. By the time I stepped into the corridor, he was already halfway down the stairs towards Calculus.
 
-That afternoon I sent him a short email offering Thursday at eleven in my office, or another hour if that clashed with a lab.
+That afternoon I sent him a short email offering Friday at eleven in my office, or another hour if that clashed with a lab.
 
-### Thursday and Friday, 28–29 May
+### Friday, 20 March and Monday, 23 March
 
-On Thursday at 11:04 Mateo appeared in my doorway with his bag on one shoulder while I was still sorting out a missing mark with a third-year student. I held up a finger and began to clear a chair.
+On Friday at 11:04 Mateo appeared in my doorway with his bag on one shoulder while I was still sorting out a missing mark with a third-year student. I held up a finger and began to clear a chair.
 
 "Sorry, professor," Mateo said from the threshold. "I've got lab at half past."
 
-Before I could ask whether five minutes was enough, he was already turning back towards the stairs. I sent a second note that evening offering Friday at ten, before my departmental meeting.
+Before I could ask whether five minutes was enough, he was already turning back towards the stairs. I sent a second note that evening offering Monday at ten, before my departmental meeting.
 
 He came at 9:58 and sat on the edge of the plastic chair opposite my desk, notebook on his knees. Neither of us pretended we had an hour; the corridor outside was loud with the ten o'clock changeover, and my folder for the meeting was already open beside my elbow.
 
-I told him I had handled Tuesday poorly — that I had built the class for the wrong question and stopped early without checking in afterwards — and asked if he needed extra time on the final assignment.
+I told him I had handled Thursday poorly — that I had built the class for the wrong question and stopped early without checking in afterwards — and asked if he needed extra time on the final assignment.
 
 "No," he said. "I'll hand it in."
 
-I did not press him to talk about October. Instead I tore a half-sheet from my pad and wrote two things on it. At the top, two titles from Tuesday's card in case he wanted to read something that took the loss seriously rather than arguing it away: Thomas Nagel's essay "Death" and Michael Cholbi's work on grief. Underneath, I wrote the room number of the student support office on the second floor of the administration block, its drop-in hours, and the name of the psychologist who took walk-in appointments.
+I did not press him to talk about October. Instead I tore a half-sheet from my pad and wrote two things on it. At the top, two titles from Thursday's card in case he wanted to read something that took the loss seriously rather than arguing it away: Thomas Nagel's essay "Death" and Michael Cholbi's work on grief. Underneath, I wrote the room number of the student support office on the second floor of the administration block, its drop-in hours, and the name of the psychologist who took walk-in appointments.
 
-"I'm a philosophy teacher, Mateo, not a clinician," I said, sliding the paper across. "You don't have to read those, you don't have to go to that office, and you don't have to tell me either way. I just didn't want Tuesday to end in the doorway."
+"I'm a philosophy teacher, Mateo, not a clinician," I said, sliding the paper across. "You don't have to read those, you don't have to go to that office, and you don't have to tell me either way. I just didn't want Thursday to end in the doorway."
 
 He looked at the half-sheet for a few seconds, folded it once, and slipped it inside the cover of his notebook.
 

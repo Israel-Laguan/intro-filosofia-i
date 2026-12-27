@@ -23,8 +23,8 @@ The result is a classroom that hardly exists anywhere else in the country: the o
 All of them study Civil Engineering or a neighbouring degree in the same school. Philosophy is not what they came for. They signed up because the elective is said to be easy and it gives credits.
 
 - ◆ Gabriel belongs to the humanities department, which "lends" him to Engineering. His classroom is whichever one is left over.
-- ◆ The course runs all year and pays its credits only at the end of the second semester, although [the points can be safe earlier](course.md#the-points). That is why people who are bored, or not speaking to each other, stay.
-- Their real life is Calculus, Physics and Statics. ◆ About half of the first year fails Calculus I, so in October everybody looks exhausted and nobody looks unusual.
+- ◆ The elective meets on Tuesdays and Thursdays from 3 February to 2 June 2026, with Holy Week off. Its 33 meetings fall in one *ciclo*. Credits come in June, although [the points can be safe earlier](course.md#the-points). That is why people who are bored, or not speaking to each other, stay.
+- Their real life is Calculus, Physics and Statics. ◆ About half of the first year fails Calculus I, so as the May exams approach everybody looks exhausted and nobody looks unusual.
 
 ## How work gets done here
 
@@ -41,7 +41,7 @@ All of them study Civil Engineering or a neighbouring degree in the same school.
 | | Capital | Suburbs | Other provinces |
 | --- | --- | --- | --- |
 | **How they live** | With family | With family, one to two hours away by bus | Rented rooms, relatives, student residences |
-| **What Tuesday costs** | Little | Getting up before five | Homesickness; no family nearby if something goes wrong |
+| **What a seven o’clock class costs** | Little | Getting up before five | Homesickness; no family nearby if something goes wrong |
 
 Who comes from where is in [the cast](../characters/README.md#background).
 
@@ -49,7 +49,7 @@ Who comes from where is in [the cast](../characters/README.md#background).
 
 | Place | What happens there |
 | --- | --- |
-| The classroom | Tuesdays at seven. Who changes seat is always information. |
+| The classroom | Tuesdays and Thursdays at seven. Who changes seat is always information. |
 | The bus | Two hours of other people's lives before class. Friendships and debts start here. |
 | The Calculus room | Eight forty-five, at the far end of campus. The lecturer locks the door. |
 | Gabriel's office | In another building, shared, one good chair. Ends the year with one evaluation pinned up. |
@@ -61,7 +61,7 @@ Who comes from where is in [the cast](../characters/README.md#background).
 
 ## What Gabriel can see
 
-A few hours a week, their written work, what they choose to tell him, and gossip that arrives late. No scene takes place where he was absent unless somebody tells him about it, and then it carries that person's slant.
+Thirty-eight enrol, twenty agree to appear, and about five miss the pass mark. From August through November he seeks permissions through lecturers and former students. The classroom story is limited to a few hours a week, their written work, what they choose to tell him, and gossip that arrives late. No scene takes place where he was absent unless somebody tells him about it, and then it carries that person's slant.
 
 ## Tone
 

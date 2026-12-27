@@ -5,25 +5,25 @@
 
 Sara's sheet was written in small, even print, with a straight margin left along the side where nothing had been crossed out. Across the top, she had asked: *Does beauty really exist, or did we learn to want certain things?*
 
-Since February she had sat in the front row, on the aisle side, where anyone entering the room had to pass her desk. She was Civil Engineering, from the suburbs, and between classes she was almost always on her phone scrolling through photographs of faces. She spoke flatly and accurately, waited for other people to speak first, and never said "nice to see you". In March I had waved to her by the bread aisle in the supermarket without saying anything; she looked straight at me and walked on. I had been hurt for two days and filed her quietly under *vain, a bit cold*.
+Since February she had sat in the front row, on the aisle side, where anyone entering the room had to pass her desk. She was Civil Engineering, from the suburbs, and between classes she was almost always on her phone scrolling through photographs of faces. She spoke flatly and accurately, waited for other people to speak first, and never said "nice to see you". In February I had waved to her by the bread aisle in the supermarket without saying anything; she looked straight at me and walked on. I had been hurt for two days and filed her quietly under *vain, a bit cold*.
 
-On Tuesday, 5 May, she shared the morning with Renata, whose sheet on art and copies would take the second half of the session.
+On Thursday, 12 March, she shared the morning with Renata, whose sheet on art and copies would take the second half of the session.
 
-### Preparation notes — 4 May 2026
+### Preparation notes — 11 March 2026
 
-> Earlier today the coordinator stopped me in the corridor to say that Elena had asked to transfer out of the class. There is no other group, and dropping the elective would cost her the credits, so she has to stay. I still do not know what went wrong on 28 April. The room was half empty for the Calculus test, and I thought the morning had gone well enough. I told myself I would not let it sour tomorrow.
+> Earlier today the coordinator stopped me in the corridor to say that Elena had asked to transfer out of the class. There is no other group, and dropping the elective would cost her the credits, so she has to stay. I still do not know what went wrong on 10 March. The room was half empty for the Calculus test, and I thought the morning had gone well enough. I told myself I would not let it sour tomorrow.
 >
 > Plan on half a card:
 >
 > 1. **Bridges.** Two bridges carrying the same load for the same cost, and one looks right. Keep it concrete; note that "same cost" usually hides labour, upkeep, and the site.
 > 2. **Hume (1757).** Quote the famous line: *“Beauty is no quality in things themselves: It exists merely in the mind.”* Cleanest statement of subjectivism we have.
 > 3. **Kant (1790).** Disinterested pleasure does not mean bored. Contrast *“I like it”* with *“it is beautiful”*. Bring in the average face as *“merely correct”* if Sara reduces beauty to a formula.
-> 4. **Face-agreement studies.** I read the cross-cultural paper and the twin study over the weekend. If Sara thinks her phone taught her what to look for, give her the evidence honestly.
+> 4. **Face-agreement studies.** I read the cross-cultural paper and the twin study on Tuesday night. If Sara thinks her phone taught her what to look for, give her the evidence honestly.
 > 5. **Heather Widdows (2018).** Beauty as an ethical ideal — a short paragraph on why Widdows recommends treating beauty as a moral duty. Sara's habit of studying faces on her screen fits the example almost too neatly.
 >
-> Last week of the maths crunch, so nobody will have read anything.
+> Last few days of the maths crunch, so nobody will have read anything.
 
-### Tuesday, 5 May
+### Thursday, 12 March
 
 At 7:10 Sara was already seated in the front row, phone face down beside her notebook. Three rows back, Elena sat straight and polite, her textbook open to the exact page without a pencil mark in the margin. She nodded once when our eyes met and did not smile.
 
@@ -65,7 +65,7 @@ In the third row, Nicolás raised his pen halfway, hesitated, and spoke faster t
 
 "Sorry, this is probably stupid," he said, "but everyone agrees who is beautiful. They only disagree about whether it's polite to say so."
 
-The heat in his voice caught me off guard. Nicolás had been cheerful since late April, when he had started seeing someone outside the class. I did not know why the question had set him off.
+The heat in his voice caught me off guard. Nicolás had been cheerful since early March, when he had started seeing someone outside the class. I did not know why the question had set him off.
 
 Sara did not turn round fully. "Everyone who?" she said flatly. "Ask two people."
 

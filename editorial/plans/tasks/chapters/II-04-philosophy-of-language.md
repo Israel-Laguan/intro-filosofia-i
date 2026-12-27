@@ -1,32 +1,34 @@
 # II-4: Philosophy of Language: What Can We Express?
 
-**File:** `vol-2/ch-04-philosophy-of-language.md` · **Status:** review · **Kind:** narrative · **Dates:** 8 September 2026
+**File:** `vol-2/ch-04-philosophy-of-language.md` · **Status:** review · **Kind:** narrative · **Dates:** 23 April 2026
 
 ## Disclosure
 
 Row “II-4” of the [plan](../../../../materials/story/disclosure.md).
 
-- **Said outright:** a third of the applications open with the same machine-written sentence; Samuel's job offer.
-- **Clues, unexplained:** Valentina stops enjoying his cases; Bruno gives up an argument and Diego looks worried; Daniela sits at the canteen table; Ricardo is quiet.
-- **Kept for later:** that Lucía is an applicant (II-9), Elena's shelter (II-5), anything about Joaquín leaving (II-6 and II-7).
+- **Said outright:** the machine polished Gabriel's instructions. Samuel has a job offer.
+- **Clues, unexplained:** Valentina keeps her answer off the board; Bruno gives up an argument and Diego looks worried; Daniela sits at the canteen table; Ricardo is quiet.
+- **Kept for later:** that Lucía is an applicant (II-B5), Elena's shelter (II-5), anything about Joaquín leaving (II-6 and II-7).
 
 ## Gabriel's mistakes: leave them in
 
 | In class | What is wrong | Put right in |
 |---|---|---|
 | “The meaning of a word is its use” | Wittgenstein limits it in the same sentence (RU-19-21) | Note 10 |
-| “We had solved her problem” | He takes her work for a seminar case | II-8 |
+| A signature settles who meant every word | It commits the signer without settling intention | Samuel and Valentina, in class |
 | Congratulates Diego and misses his look at Bruno | He sees a good argument | II-10 |
 
 ## Invented here, for the author to accept or change
 
-- The sentence itself, and the number: 36 of 112.
+- The wording added to the February question by the machine.
 - The switch from the baby to the bridge, and the bridge with a general on its plaque.
 - Samuel's book of letters.
-- “There's a second sentence.”
+- Valentina folds back the page.
 - 8 students still seated at 8:40.
 
 ## Tasks
+
+**S08 review.** Earlier specialist checks describe the original draft. Apply their guidance to the revised scenes in the [disclosure schedule](../../../../materials/story/disclosure.md), including any passages moved to II-B5. Keep the outstanding human reads open.
 
 ### II-4.T1: draft
 - **Status:** review

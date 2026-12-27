@@ -3,41 +3,11 @@
 
 ---
 
-You can't pin cardboard to a wet wall. They had tried it with tape, and by ten to seven most of what they had to say was lying face down along the corridor.
+The lamp over my desk was held up by a hook with a crack in the plaster round it. I fetched a chair and stood on it. The hook was quite firm.
 
-The rest of it they were holding up. There were about fifty of them, from the fund's door to the foot of the stairs and out under the porch, and the ones in the porch had the rain coming in on them. *WHO COUNTED?* said one. *37 OF WHOM?* said another. A tall boy that I didn't know was reading out demands from his phone. They wanted the criteria. They wanted the list, and an audit by somebody from outside, and they wanted her to resign by Friday.
+I had been going to draw them a lamp on the board. I put the chair back.
 
-I had my folder under my coat. It was the third of November, my class was on the floor above, and there wasn't any other way up.
-
-I heard several things as I went through. She'd given it to her friends. It had been fixed since June. Somebody's cousin had seen a car. Nobody I heard say any of this had seen it for themselves. I knew some of the faces from the spring. They had been on the other side of the same megaphone then, handing out her flyers.
-
-The door opened and Valentina came out. She had on the green jumper that she wears for exams.
-
-It went quieter than I'd expected. The tall boy finished his sentence. Then he held the megaphone out to her. I don't think that he meant it unkindly. He wanted to hear what she would say.
-
-She took it and turned it over.
-
-"This is ours," she said. "The button sticks. You've got to hold it further away from your mouth, or no one gets the words." She gave it back to him.
-
-She had some sheets of paper with her, in a plastic sleeve, and four drawing pins between her lips. She pinned the sheets to the door, which was dry. She did the corners one at a time.
-
-"That's what we asked for, and how much each thing counted," she said, when she had her mouth free. She didn't raise her voice, and the people at the back began to shush each other. "That's where the line came. That's how many above, and how many under. There's no names, and there aren't going to be. If you applied, you come in, on your own, and I'll show you yours. Only yours. And somebody's going to read all of it again, and it won't be me, and it won't be a friend of mine."
-
-"Who?" said somebody.
-
-"I don't know yet."
-
-"So what were you doing in August?"
-
-"It by myself," said Valentina.
-
-They all began again at once. She stood with her back against the door, so as to keep the paper flat. She'd have been in the front row of this. She would have brought the tape, and it would have been the right tape.
-
-I had stopped on the second stair. I had taught that girl for nine months, and I tried to think of one thing I could tell her.
-
-"You'll be late, professor," said Valentina.
-
-### Preparation notes — 2 November 2026
+### Preparation notes — 20 May 2026
 
 > Religion. It's all in the blue folder and I've given it eleven times. Causes, design, the idea of God, Pascal. Do them properly and in their best clothes. Nobody gets to say "so who made God?" and sit down.
 >
@@ -46,13 +16,13 @@ I had stopped on the second stair. I had taught that girl for nine months, and I
 > 3. **Evil: go round it.** Mateo.
 > 4. Mariana will be there. Be nice.
 >
-> The defence is on the twelfth. Twenty-one minutes. Tonight, cut the paragraph on margins of error.
+> The defence is on the twenty-seventh. Twenty-one minutes. Tonight, cut the paragraph on margins of error.
 
-### Tuesday, 3 November
+### Thursday, 21 May
 
-There were seven of them, and you could hear the megaphone through the floor.
+There were seven of them when I began. I pointed up at the ceiling.
 
-I drew my lamp. I said that people always hear this argument wrong. They think it's about a row of dominoes, and somebody at the far end with a finger out. Thomas Aquinas doesn't care about the far end. He says that nobody can prove that the world ever began [1]. He is asking about the lamp. It's up there because of the hook, and the hook's up there because of the beam, and you may make that chain as long as you like, but if every link is only borrowing, then nothing is holding anything.
+I said that people always hear this argument wrong. They think it's about a row of dominoes, and somebody at the far end with a finger out. Thomas Aquinas doesn't care about the far end. He says that nobody can prove that the world ever began [1]. He is asking about the lamp. It's up there because of the hook, and the hook's up there because of the beam, and you may make that chain as long as you like, but if every link is only borrowing, then nothing is holding anything.
 
 "There has to be a wall," said Tomás.
 
@@ -80,7 +50,7 @@ I gave them the reply. David Hume has somebody say that if you show him the caus
 
 "It's been two hundred and fifty years," I said.
 
-I was enjoying myself. I may as well put that down. It was raining and somebody was shouting numbers downstairs, and I had seven people and a lamp. At a quarter past seven the door opened, and it was Bruno. He said sorry. He sat down in the third row with his bag on his knees. His hair was wet through, and he hadn't got a coat.
+I was enjoying myself. I may as well put that down. It was raining hard enough to drown out the buses, and I had seven people and a lamp. At a quarter past seven the door opened, and it was Bruno. He said sorry. He sat down in the third row with his bag on his knees. His hair was wet through, and he hadn't got a coat.
 
 I thought, *good, there he is.* I'd been meaning to find him.
 
@@ -112,13 +82,13 @@ Nobody said anything.
 
 "That's what I mean," I said to Elena. "They're not for that [6]."
 
-Then there was some noise from below, and clapping, and we all waited for it to stop. When it did, Mariana had her hand up. She doesn't, as a rule.
+A gust of rain rattled the windows and we waited for it to pass. When it did, Mariana had her hand up. She doesn't, as a rule.
 
 "May I ask you one that isn't on the board?" she said.
 
 I said of course.
 
-"You were an altar boy. You told us in September. You said that you were the only one in the parish who asked for footnotes, and everybody laughed. I laughed." She'd opened the notebook at the back, where the writing goes the other way up. "I wrote it down, because of how you said it. You said it as people say that they used to bite their nails."
+"You were an altar boy. You told us in April. You said that you were the only one in the parish who asked for footnotes, and everybody laughed. I laughed." She'd opened the notebook at the back, where the writing goes the other way up. "I wrote it down, because of how you said it. You said it as people say that they used to bite their nails."
 
 "Did I?"
 
@@ -126,7 +96,7 @@ I said of course.
 
 The rain was coming down hard by then. Daniela, by the door, had stopped drawing on her hand.
 
-I knew what to do with that. I'd been keeping it for her since the winter. I said that it was a good question and there was a good test for it. Henry Sidgwick says that it's never enough to show that a belief has causes, since they all have. You have to show that they're the kind of causes that tend to get things wrong [7]. So you ask yourself: would I have been given this belief whether it was true or not?
+I knew what to do with that. I'd been keeping it for her since February. I said that it was a good question and there was a good test for it. Henry Sidgwick says that it's never enough to show that a belief has causes, since they all have. You have to show that they're the kind of causes that tend to get things wrong [7]. So you ask yourself: would I have been given this belief whether it was true or not?
 
 "Yes," said Mariana. "Some of it, I would. We had a saint, for the rain. I believed in him until I was twelve, and then I looked him up, and I don't think there was one." She nodded, to herself. "So that's fair. They'd have taught me him anyway. I've got to go through the rest and see. I do go through it." She looked up. "And yours?"
 
@@ -168,13 +138,13 @@ I waited for Mariana to pick that up. It was lying there in front of her.
 
 "I hadn't," I said.
 
-It was twenty past eight. I told them that that was all I had. They went quietly, and they went downstairs to look. Mariana stopped by my desk on her way out, and I thought that she'd say something, and so did she. She patted the folder twice, as you would a horse.
+It was twenty past eight. I told them that that was all I had. They went quietly. Mariana stopped by my desk on her way out, and I thought that she'd say something, and so did she. She patted the folder twice, as you would a horse.
 
 ---
 
 Bruno was still in the third row.
 
-I was wiping off the lamp. I was full of it, I was composing it already for Sunday's page. I said over my shoulder that it was good to have him back, and what had he made of all that?
+I was wiping the board. I was full of it, I was composing it already for Sunday's page. I said over my shoulder that it was good to have him back, and what had he made of all that?
 
 "Honestly, professor," said Bruno, "I think nothing makes sense."
 
@@ -188,7 +158,7 @@ I had a reply to that. I had the first few words of it in my mouth. Then I saw h
 
 I'm not going to describe it. There was nothing to see that I could have pointed out to anyone. He'd been looking like that for weeks, and I had written down that he was maturing.
 
-I left the cloth on the desk and went and sat down. I took the chair at the end of his row, and I left one between us. Downstairs somebody was reading out the weights, column by column.
+I left the cloth on the desk and went and sat down. I took the chair at the end of his row, and I left one between us.
 
 I don't know how long I sat there. He was looking at the zip of his bag.
 
@@ -206,7 +176,7 @@ He thought about it.
 
 "Okay," he said.
 
-I still had the number of the room in my head. I had written it on half a sheet of paper for Mateo in May. I rang, and it rang for a long time, and a voice said that they opened at half past nine, that somebody would be there, and that if it couldn't wait I was to say so now. I looked at Bruno and asked him if it could wait. I asked him, not her. He nodded. I said that we'd be there when they opened, both of us, and gave her my name.
+I still had the number of the room in my head. I had written it on half a sheet of paper for Mateo in March. I rang, and it rang for a long time, and a voice said that they opened at half past nine, that somebody would be there, and that if it couldn't wait I was to say so now. I looked at Bruno and asked him if it could wait. I asked him, not her. He nodded. I said that we'd be there when they opened, both of us, and gave her my name.
 
 It was ten to nine.
 
@@ -226,13 +196,7 @@ He told me. It took forty minutes. He began with the goalkeeper, who oughtn't to
 
 I can't say that it did him any good. It was what there was until half past nine.
 
-At twenty past I put my coat on, and then I saw that he hadn't one and I took it off again. We went down together. There were fewer people at the fund's door, and they were reading.
-
-"Is that for Vale?" said Bruno.
-
-"Yes."
-
-He looked at the backs of their heads. "She got the *meals*," he said.
+At twenty past I put my coat on, and then I saw that he hadn't one and I took it off again. We went down together.
 
 It's four minutes across to the administration block. We both got soaked.
 
@@ -270,13 +234,13 @@ He nodded, and went on holding the sandwich. We've shared that room for years, a
 
 "I am," I said.
 
-### Wednesday, 4 November
+### Friday, 22 May
 
 Student support rang at ten. They said that he was being looked after, and that he had said that they could tell me so, and that they couldn't tell me any more. I thanked them. I asked if there was something I should do. They said to carry on being his teacher.
 
-At home on Tuesday I had written out a list. Seven titles, with the chapters. I read it through on Wednesday and put it in the drawer.
+At home on Thursday I had written out a list. Seven titles, with the chapters. I read it through on Friday and put it in the drawer.
 
-The first one on it was the Camus. I'd had it out on the kitchen table. He asks whether life is worth living, and to suicide he says no, in so many words [11]. In June I gave them the stone and the hill, and *imagine him happy*. I left out the no. Everybody laughed, and I wrote a 20.
+The first one on it was the Camus. I'd had it out on the kitchen table. He asks whether life is worth living, and to suicide he says no, in so many words [11]. In March I gave them the stone and the hill, and *imagine him happy*. I left out the no. Everybody laughed, and I wrote a 38.
 
 Mateo was on the bottom stair when I came down. He got up.
 
@@ -294,43 +258,13 @@ He worked it out. I could see him do it.
 
 "That was two weeks," said Mateo.
 
-He wasn't accusing me. He never is. He'd told me on the twentieth of October, and it was the fourth of November.
+He wasn't accusing me. He never is. He'd told me on 7 May. I had gone with Bruno on the twenty-first.
 
 "Yes," I said.
 
 He nodded, and picked up his bag. "Okay," he said. "Good that you went."
 
-There were thirty or so at the fund's door that day, and it was still raining. Andrés had told Valentina at nine o'clock that he was resigning. At six he was in there with a hole punch, putting the letters in order.
-
-### Thursday, 5 November
-
-They had put up a sheet of their own next to hers. *WHY 12 HOURS AND NOT 10?* It was a perfectly good question.
-
-Two people stopped me on the stairs, one in the morning and one after lunch. One wanted to ask about the final piece of work, and the other had found my umbrella. Each of them mentioned, in passing, having applied in August and not got it. Neither was holding a placard. I'm not going to say who they were. I had marked both of them down in October for handing in late.
-
-I didn't tell Valentina. I expect that she knew.
-
-### Friday, 6 November
-
-The deadline was at noon. Nobody had said what would happen when it came, and I think that they'd all been wondering. About a dozen turned up. They stood in the porch, since the corridor was being mopped.
-
-It had come on to rain again, much harder, and blowing. I was in the doorway waiting for it to ease off. Some of the class were there, on their way over from Statics. Tomás was reading the sheet through his phone, enlarged. Isabel had come out without anything on her arms and was standing at the edge, where it was splashing up. Daniela was next to the pillar, talking to someone from Industrial about a timetable. She had her coat over her arm. She held it out sideways, without looking, as you'd pass somebody the salt. Isabel took it. Daniela went on about the timetable.
-
-It was the wettest week since I bought that umbrella.
-
-At noon the tall boy looked at his phone. Then he went and knocked, and she opened the door, and he said something. She let him in. He was one of the hundred and twelve, I suppose. When he came out he had a piece of paper folded very small. He didn't say anything to the others, and after a while they took down the string.
-
-Valentina was sitting on the upturned bucket. She had one of the grey cards in her hand.
-
-"I'd have been out there," she said.
-
-"I know."
-
-"I'd have been *better* at it."
-
-I said that I didn't have any advice for her. I'd been trying all week to think of some.
-
-"That's all right," said Valentina. "Could you hold the door? I've got to get this box out."
+It had come on to rain again, much harder, and blowing. I was in the doorway waiting for it to ease off. Some of the class were there, on their way over from Physics. Isabel had come out without anything on her arms and was standing at the edge, where it was splashing up. Daniela was next to the pillar, talking to someone from Industrial about a timetable. She had her coat over her arm. She held it out sideways, without looking, as you'd pass somebody the salt. Isabel took it. Daniela went on about the timetable.
 
 ### What was left pending
 
@@ -343,15 +277,15 @@ I said that I didn't have any advice for her. I'd been trying all week to think 
 
 I didn't put a number by the date. I've looked, and there's only the date.
 
-> *8 November, Sunday.* I had this page all planned. It was going to be about Mariana.
+> *24 May, Sunday.* I had this page all planned. It was going to be about Mariana.
 >
 > I don't know what he had been carrying, or since when. I don't know if anything I taught him made it heavier. There is nobody I can ask.
 >
-> Mateo told me on the twentieth.
+> Mateo told me on the seventh.
 >
 > I still don't really understand offside.
 >
-> The defence is on Thursday. I haven't timed it.
+> The defence is on Wednesday. I haven't timed it.
 
 ---
 

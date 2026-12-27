@@ -29,15 +29,15 @@
 - **Believes, wrongly:** that everybody wants to know.
 - **How he talks:** formally and exactly, after a pause. He quotes you to yourself, with the date. "On the eleventh you said 'most'."
 
-**The year from his side.** For two months he says nothing. Then the professor asks whether seven was prime before there was anyone to count, and it is the first time someone has asked him the thing he thinks about. He reads what Gabriel recommends and then what those books cite. That is where it begins: the quotation is slightly different. It is not a small thing to him. He starts a list, as he did for the machine. He supposes that Gabriel knows about it, since Gabriel taught them to do it, and he even asked him once which format he would prefer. Gabriel thought he meant the essay. He hands it in where the rules say it should be handed in.
+**The year from his side.** For a month he says nothing. Then the professor asks whether seven was prime before there was anyone to count, and it is the first time someone has asked him the thing he thinks about. He reads what Gabriel recommends and then what those books cite. That is where it begins: the quotation is slightly different. It is not a small thing to him. He starts a list, as he did for the machine. He supposes that Gabriel knows about it, since Gabriel taught them to do it, and he even asked him once which format he would prefer. Gabriel thought he meant the essay. He hands it in where the rules say it should be handed in.
 
 *Whether he hesitated, and what he thinks of Gabriel, stays open for the writer too.*
 
 **Scenes to build**
 
-- **"How many?"** (Aug 11; in class). "Abandoned by most philosophers." "How many?" Gabriel laughs. Ricardo is waiting with his pen.
-- **The format** (September; Gabriel remembers it in October). "Would you want it numbered, professor?" "Whatever suits you, Ricardo."
-- **Face down** (November; Camila tells it). Three weeks without a word, and every morning the solutions on the library table, turned over.
+- **"How many?"** (Apr 9; in class). "Abandoned by most philosophers." "How many?" Gabriel laughs. Ricardo is waiting with his pen.
+- **The format** (April; Gabriel remembers it in May). "Would you want it numbered, professor?" "Whatever suits you, Ricardo."
+- **Face down** (May; Camila tells it). Three weeks without a word, and every morning the solutions on the library table, turned over.
 
 **By December.** He has asked for the committee's minutes, in order to correct them.
 
@@ -45,32 +45,32 @@
 
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
-| ◆ Feb–Jul | Keeps a dated list of mistakes made by the machine | Charming |
-| Apr 14 | His session. Gabriel's diary: one of the most pleasant students he has worked with; should recommend him for the assistantship | Sincere |
-| May–Aug | Starts the shared dictionary; reads the original texts | Proud |
-| Aug 11–18 | "Abandoned by whom?" "By most philosophers." "How many?" | Suspects that teaching him epistemology was an administrative error |
-| Sep | Speaks less and less | Has lost interest, or is in love |
-| ◆ Oct 1 | Submits to the School of Engineering, in the format of a nonconformity report, a record of errors, ambiguities and unsupported claims in the course | |
-| ◆ Oct 8 | Gabriel is notified | Reads it four times |
-| ◆ Nov 10 | Mathematics class. Ricardo attends and is the only one who can answer | |
-| ◆ Nov 12 | Gabriel defends his work before his colleagues. One point he loses at once: [the detector](../story/assignments.md). Ricardo is right on several points, wrong on others, and blind to why teachers simplify | |
+| ◆ Feb–Mar | Keeps a dated list of mistakes made by the machine | Charming |
+| Mar 3 | His session. Gabriel's diary: one of the most pleasant students he has worked with; should recommend him for the assistantship | Sincere |
+| Mar–Apr | Starts the shared dictionary; reads the original texts | Proud |
+| Apr 9–14 | "Abandoned by whom?" "By most philosophers." "How many?" | Suspects that teaching him epistemology was an administrative error |
+| Apr | Speaks less and less | Has lost interest, or is in love |
+| ◆ May 5 | Submits to the School of Engineering, in the format of a nonconformity report, a record of errors, ambiguities and unsupported claims in the course | |
+| ◆ May 7 | Gabriel is notified | Reads it four times |
+| ◆ May 26 | Mathematics class. Ricardo attends and is the only one who can answer | |
+| ◆ May 27 | Gabriel defends his work before his colleagues. One point he loses at once: [the detector](../story/assignments.md). Ricardo is right on several points, wrong on others, and blind to why teachers simplify | |
 
 ## The surprise
 
 For him it is not a betrayal. It is the homework.
-- **Clue ◆:** from August he writes down the time as well as the sentence.
+- **Clue ◆:** from April he writes down the time as well as the sentence.
 - **How Gabriel learns:** a formal letter.
 
 ## From the research ◆
 
 From [RU-08](../research/topics/RU-08-proof-goedel-and-numbers.md), [RU-18](../research/topics/RU-18-modern-history-and-progress.md), [RU-01](../research/topics/RU-01-meaning-and-despair.md) and [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **One mistake, two lists:** the machine tells him that some truths can never be proved, and he logs it. On Aug 11 Gabriel says nearly the same. What is missing is "in that system" (RU-08-19). Gabriel knows the first list; he meets the second entry in the report on Oct 8. On Nov 10 Ricardo can supply the words.
-- **The page after the quotation:** on Apr 14 Gabriel reads the *Meno* as if it settled the matter (RU-08-01). Between May and August Ricardo reads on to the caution (RU-08-02). Gabriel learns it from a question or from the report.
-- **"How many?":** 7,685 philosophers were asked and 1,785 answered (RU-18-01, reported). Gabriel has no figure in August; he can look it up in October or find it in the report. "Most philosophers" is his mistake to make; the Notes say "accept or lean towards".
-- **Nov 12:** entries built on Diego's notes can be well reasoned and still rest on a false premise (RU-08-28). Ricardo may say: "The reasoning holds. The premise was not his."
-- **November, Joaquín's apology:** somebody wants to run it through three detectors. Ricardo refuses: asking several makes a false accusation likelier (RU-09-24), and a flag is not proof about one page (RU-09-21, RU-09-22).
-- **His wrong beliefs:** that a count shows who is right (it shows agreement, not who is right; philosophers also guess each other's views badly: RU-18-04, abstract), and that an open question is a defect. Whether progress needs agreement is disputed (RU-18-05; RU-18-08, abstract of a talk). Gabriel can answer both on Nov 12 or 17, briefly.
+- **One mistake, two lists:** the machine tells him that some truths can never be proved, and he logs it. On Apr 9 Gabriel says nearly the same. What is missing is "in that system" (RU-08-19). Gabriel knows the first list; he meets the second entry in the report on May 7. On May 26 Ricardo can supply the words.
+- **The page after the quotation:** on Mar 3 Gabriel reads the *Meno* as if it settled the matter (RU-08-01). Between March and April Ricardo reads on to the caution (RU-08-02). Gabriel learns it from a question or from the report.
+- **"How many?":** 7,685 philosophers were asked and 1,785 answered (RU-18-01, reported). Gabriel has no figure in April; he can look it up in May or find it in the report. "Most philosophers" is his mistake to make; the Notes say "accept or lean towards".
+- **May 27:** entries built on Diego's notes can be well reasoned and still rest on a false premise (RU-08-28). Ricardo may say: "The reasoning holds. The premise was not his."
+- **May, Joaquín's apology:** somebody wants to run it through three detectors. Ricardo refuses: asking several makes a false accusation likelier (RU-09-24), and a flag is not proof about one page (RU-09-21, RU-09-22).
+- **His wrong beliefs:** that a count shows who is right (it shows agreement, not who is right; philosophers also guess each other's views badly: RU-18-04, abstract), and that an open question is a defect. Whether progress needs agreement is disputed (RU-18-05; RU-18-08, abstract of a talk). Gabriel can answer both on May 27 or 17, briefly.
 - **Gabriel's mistakes:** "every consistent system", dated 1931 (RU-08-15, RU-08-16), stays in II-1 and is corrected in Vol. II's *Corrections* or III-6. That Frege proved his thesis (RU-08-11) waits for III-5.
 - **Volume III bibliography:** Frankl was in Auschwitz for days, not years (RU-01-16, RU-01-17), and the "why and how" line is Nietzsche's, with "almost" (RU-01-15). Ricardo corrects both in his exact, dated register, without a speech.
 - **Do not say:** that Gödel made truth relative, broke mathematics or ruled out thinking machines; that every system is incomplete (RU-08-18); that 1 "used to be prime" (RU-08-26); that a majority proves anything; that detectors never work (RU-09-25). Give no survey counts by country: they could hint at Gabriel's. No study explains Ricardo.
@@ -82,17 +82,17 @@ From [RU-08](../research/topics/RU-08-proof-goedel-and-numbers.md), [RU-18](../r
   - *Philosophy of mathematics in I-11 and II-11:* do not present platonism, nominalism, fictionalism, and structuralism as four mutually exclusive boxes (fictionalism is a form of nominalism; structuralism has both realist and nominalist forms). Keep Benacerraf's 1965 (identification) and 1973 (epistemic access) papers separate, and note Field's reliability version of the 1973 dilemma. Never say "most mathematicians are Platonists" (no large representative survey exists; Müller-Hill 2009 and Kant 2025 are small studies showing objectivity/heterogeneity, and PhilPapers 2020 figures belong strictly to philosophers: abstract objects 38.4% Platonism vs. 41.9% nominalism).
   - *Analogies for axioms:* keep the nonconformity report strictly to the one point it gets right ("checking against a standard does not validate the standard"); do not extend it to derivability or say "a system cannot prove its own axioms" (every axiom is trivially provable in its own system — the point is no *independent* support, and Hilbert treats axioms as reinterpretable schemas). For derivability, use design calculations under a code (as Ricardo already does in I-11).
   - *Meno, Frege, and primes:* *Meno* is about inquiry/recollection (with leading questions and Socrates's 86b caveat), not mind-independence; Frege's anti-psychologism is influential but contested, and his attack on formalism is a straw man; Euclid (*Elements* IX.20) did not write "infinitely many", his overall proof is constructive rather than by contradiction, and multiplying primes + 1 yields a new prime *factor*, not necessarily a prime (30,031 = 59 × 509).
-- **Who must read it:** `[specialist]` a logician, for the Gödel paragraph word for word, II-1, II-11, and II-B3; a philosopher of mathematics, for I-11, II-11, and Frege (use Section 7 of `research/investigations/results/SP-13-raw.md`); a quality engineer and a structural engineer, for the hook and the report in II-7/II-11 (use Section 7 of `research/investigations/results/SP-08-raw.md`); a university administrator and lawyer, for the 12 November hearing and AI-detector point (use Section 7 of `research/investigations/results/SP-15-raw.md`).
+- **Who must read it:** `[specialist]` a logician, for the Gödel paragraph word for word, II-1, II-11, and II-B3; a philosopher of mathematics, for I-11, II-11, and Frege (use Section 7 of `research/investigations/results/SP-13-raw.md`); a quality engineer and a structural engineer, for the hook and the report in II-7/II-11 (use Section 7 of `research/investigations/results/SP-08-raw.md`); a university administrator and lawyer, for the 27 May hearing and AI-detector point (use Section 7 of `research/investigations/results/SP-15-raw.md`).
 - **SP-15 guardrails for II-11 (checked 2026-12-26; 14/14 citations verified; `SP15-02`, `SP15-05`):**
-  - *The 12 November hearing:* keep it an academic committee review (written notice + full copy already received 8 October, matching UCR/Ecuador/UNAM rules), run via statements, evidence, and signed minutes, with a written decision days later — never a courtroom judge, surprise charge, or instant verdict. Avoid country-identifying names (*juicio académico*, *Defensoría Estudiantil*, *Guardasellos*, or UMSA 2-and-2 parity).
+  - *The 27 May hearing:* keep it an academic committee review (written notice + full copy already received 7 May, matching UCR/Ecuador/UNAM rules), run via statements, evidence, and signed minutes, with a written decision days later — never a courtroom judge, surprise charge, or instant verdict. Avoid country-identifying names (*juicio académico*, *Defensoría Estudiantil*, *Guardasellos*, or UMSA 2-and-2 parity).
   - *The AI-detector point & Joaquín's apology:* Gabriel conceding the detector point aligns with empirical error rates (Liang et al. 2023; Weber-Wulff et al. 2023; Queralt et al. 2025 Spanish/hybrid texts) and university policies (UNAM 2025; OIAHE 2025; Vanderbilt 2023). Keep Ricardo's refusal to run Joaquín's apology through three detectors grounded in false-positive risk without implying that non-native writers are likelier to cheat (bias across languages is disputed: Al Ali et al. 2026).
 
 ## Disclosure ◆
 
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
-| I | His list of the machine's mistakes | His question, and Gabriel's glowing note of April 14 |
-| II | He writes down the time as well as the sentence; he goes quiet | Oct 8: the report. Nov 12: what holds and what does not |
+| I | His list of the machine's mistakes | His question, and Gabriel's glowing note of March 3 |
+| II | He writes down the time as well as the sentence; he goes quiet | May 7: the report. May 27: what holds and what does not |
 | III | — | He corrects a chapter, then the bibliography. The trust never fully returned, and they work well without it |
 
 **Never disclosed**

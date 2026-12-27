@@ -5,9 +5,9 @@
 
 Isabel's sheet had a crossed-out first line and a restart halfway across the margin, written in warm, rounded handwriting that tilted slightly upwards at the end of every sentence: *Do I have to keep the promises an earlier version of me made?*
 
-Second year, Civil Engineering, from the capital. She had started in Industrial and switched after a year, and everybody in her row seemed to have a story about something else she had dropped: the piano, a boyfriend, a weekend course. I had her down as somebody who didn't finish things. On 17 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
+Second year, Civil Engineering, from the capital. She had started in Industrial and switched after a year, and everybody in her row seemed to have a story about something else she had dropped: the piano, a boyfriend, a weekend course. I had her down as somebody who didn't finish things. On 10 February her first assignment had opened with a line I still remembered: *“I did, in January, and everyone found out.”* I had taken it for a figure of speech and written *nice image* in the margin.
 
-### Preparation notes — 11 May 2026
+### Preparation notes — 16 March 2026
 
 > Isabel's question sounds like a lively paradox, and the class will enjoy arguing it. Give her the classic puzzles first, then show where the real difficulty sits.
 >
@@ -18,13 +18,13 @@ Second year, Civil Engineering, from the capital. She had started in Industrial 
 >
 > Keep it moving.
 
-### Tuesday, 12 May
+### Tuesday, 17 March
 
 At 7:09, while only four students were in the room, Mariana stopped beside my desk. She was holding her notebook flat against her chest, her voice unhurried and unusually tight.
 
-"I thought I should tell you I wasn't ignoring Samuel last month," she said. "We've been tense about money, not religion. He borrowed a month of lunches from me in mid-March to cover a supplier invoice his father forgot at the hardware shop."
+"I thought I should tell you I wasn't ignoring Samuel in February," she said. "We've been tense about money, not religion. He borrowed a month of lunches from me in mid-February to cover a supplier invoice his father forgot at the hardware shop."
 
-I set my chalk down. I had spent nearly two months filing their silence under theology.
+I set my chalk down. I had spent a month filing their silence under theology.
 
 "He paid me back this morning at the canteen table," Mariana went on. "In small change from the till. He counted every coin out loud so neither of us could be generous about it."
 
@@ -78,19 +78,19 @@ I drew a short line between *A* and *B* on the board.
 
 Isabel looked down at her open page. She did not restart her sentence this time.
 
-"And Hannah Arendt puts the same point in a single line," I said, glancing towards the clock. "Promising ties down an uncertain future, and *“no one can forgive himself and no one can feel bound by a promise”* made only to himself [12]. Without somebody else there, the promise has nothing to hold on to."
+"And Hannah Arendt puts the same point in a single line," I said, glancing towards the clock. "Promising ties down an uncertain future, and *“no one can forgive himself and no one can feel bound by a promise”* [12]. Without somebody else there, the promise has nothing to hold on to."
 
-At 8:25 Isabel gathered her pages neatly and walked out beside her surveying crew. In the doorway Lucía was hunting for her bus card. Andrés, who drives, told her not to hurry: hers left four minutes later now, from the far stop. I made a note of his manners. At 8:40 I checked the attendance sheet and wrote `12` beside the date in my notebook.
+At five to eight Isabel put her pages in order. Camila was already leaning across the aisle with a question about the reading.
 
 ### What was left pending
 
-Before wiping the board, I copied the three parts of Isabel's question into the corner of my page:
+I copied three things into the corner of my page.
 
 - *Whether changing cancels a promise by itself* — **partly resolved** (changing does not by itself cancel it, though a changed promisee complicates release).
 - *Who can release you from a promise* — **partly resolved** (normally only the person to whom it was made).
 - *What makes someone the same person over time* — **open**.
 
-Next Tuesday belonged to Camila.
+I turned the card over and found I had written Camila's opening on the back.
 
 ---
 

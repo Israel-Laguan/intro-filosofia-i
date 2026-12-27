@@ -16,7 +16,7 @@
 - **Engineering hook ◆:** A sensor reports pain-like signals. At what point does the reading stop being a reading? A better question: what was it calibrated against? For pain, only what people say (RU-09, raw answer; no passage). `[specialist]` engineer.
 - **Hardest objection:** Elena's. "You ask that about people. I get asked it about dogs, and nobody means it as a puzzle." ◆ It does not prove that dogs feel. It shows that the doubt is a puzzle only while nothing depends on it. Zhuangzi's friend asks the same about fish (RU-09-03).
 - **Where it stands:** *open*. The study of brain activity linked to consciousness has been *transferred*; why there is experience at all has not. ◆ What is open is how we justify the belief, not whether your friends feel. *Transferred* does not mean settled. Whether passing for a person in chat shows a mind is *reformulated* (RU-09, status labels; no passage).
-- **Goes on to:** II-6, III-7. ◆ Also II-7 (Oct 1–13: the false Joaquín unmasked) and II-12 (what makes words yours?).
+- **Goes on to:** II-6, III-7. ◆ Also II-7 (Apr 29 – May 12: the false Joaquín unmasked) and II-12 (what makes words yours?).
 
 ## Story
 
@@ -33,24 +33,24 @@
 
 **Scenes to build**
 
-- **The handshakes** (Sep 29; Gabriel notes them as an oddity). He holds on to Ricardo's a little too long.
-- **Two better weeks** (Oct 1–13; the chat, read aloud afterwards). He is wittier, kinder and quicker. Several people admit that they had begun to like him more.
+- **The handshakes** (Apr 28; Gabriel notes them as an oddity). He holds on to Ricardo's a little too long.
+- **Two better weeks** (Apr 29 – May 12; the chat, read aloud afterwards). He is wittier, kinder and quicker. Several people admit that they had begun to like him more.
 - **The telephone** (Volume III). He has written with his dilemma. Gabriel wants to hear him breathe before he answers.
 
-**By December.** On the other side of an ocean, with twenty people unsure what to do with his apology.
+**By December.** On the other side of an ocean, with his classmates unsure what to do with his apology.
 
 ## Arc
 
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
-| ◆ Feb 24 | The machine wrote [his page](../story/assignments.md). Asks whether it also wrote the instructions | It had tidied them up |
-| Apr 28 | Shares the session with Elena | Likes him; understands half |
-| Sep 22 | Brilliant in the first mind class | |
-| ◆ Sep 29 | Last class. Tells nobody he is leaving | Notes that he shook hands |
-| Early Oct | Gone: an international scholarship | Finds out from the registrar |
-| ◆ Oct 1–13 | Keeps answering in the group chat, wittier than usual (for two weeks, during the exam crunch) | Hears he is "in great form" |
-| ◆ Oct 13 | [Sara](sara.md) says that is not Joaquín; the others open the chat and check. It was a model trained on his own messages | The class is furious, then unsure at what; Gabriel hears it and brushes it off as a mind-block footnote while drafting his defence |
-| ◆ Nov | Writes to apologise. The class argues over whether he wrote it | |
+| ◆ Feb 12 | The machine wrote [his page](../story/assignments.md). Asks whether it also wrote the instructions | It had tidied them up |
+| Mar 10 | Shares the session with Elena | Likes him; understands half |
+| Apr 28 | Brilliant in the exchange about Turing after metaphysics | |
+| ◆ Apr 28 | Last class. Tells nobody he is leaving | Notes that he shook hands |
+| Apr 29 | Gone: an international scholarship | Confirms it with the registrar on May 12 |
+| ◆ Apr 29 – May 12 | Keeps answering in the group chat, wittier than usual (for two weeks, during the exam crunch) | Hears he is "in great form" |
+| ◆ May 12 | [Sara](sara.md) says that is not Joaquín; the others open the chat and check. It was a model trained on his own messages | The class is furious, then unsure at what; Gabriel hears it and brushes it off as a mind-block footnote while drafting his defence |
+| ◆ May | Writes to apologise. The class argues over whether he wrote it | |
 
 ## The surprise
 
@@ -62,12 +62,12 @@
 
 From [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **Apr 28, Mill's gap:** Gabriel prepares Mill as someone who simply assumed. Joaquín finds the gap: "So you see the start and the end, and you make up the middle." Mill says nearly that (RU-09-02). Gabriel reads the page afterwards, and a Note in I-13 corrects him. Elena's line then lands harder.
-- **Sep 22, why he is brilliant:** in April Gabriel says that Turing's test detects a mind. Joaquín: "Technically, he didn't answer the question. He swapped it" (RU-09-08). Gabriel checks. Joaquín says nothing about the chat or about being replaced.
-- **Sep 22 or 29, his wrong belief:** if you can't tell the difference, there isn't one. Its best form is the functionalist's: if the organisation is right, the material does not matter (RU-09, opposing view; no passage). But that is about what goes on inside, not only what shows in a chat. Frankish's view is a different one (RU-09-13). Neither side wins.
-- **Oct 13, seen later:** "nobody could tell" is what he believes. In Turing's game the judge knows there is something to find; here nobody was judging. Ricardo noticed the algebra and explained it away. Sara looked, and saw. This is our reading, not a finding. Sara or Camila says it on Nov 17, or Gabriel in III-7; never Gabriel on Oct 13.
-- **Nov 17, the class:** "It fooled us, so we can't be sure of anybody" needs a short answer. Text is thin evidence; that does not make friends empty.
-- **November, the apology:** somebody wants to run it through three detectors. Ricardo refuses: asking several makes a false accusation likelier (RU-09-24), and a flag is not proof about one page (RU-09-21, RU-09-22). Nobody finds out who wrote it.
+- **Mar 10, Mill's gap:** Gabriel prepares Mill as someone who simply assumed. Joaquín finds the gap: "So you see the start and the end, and you make up the middle." Mill says nearly that (RU-09-02). Gabriel reads the page afterwards, and a Note in I-13 corrects him. Elena's line then lands harder.
+- **Apr 28, why he is brilliant:** in April Gabriel says that Turing's test detects a mind. Joaquín: "Technically, he didn't answer the question. He swapped it" (RU-09-08). Gabriel checks. Joaquín says nothing about the chat or about being replaced.
+- **Apr 28 or 29, his wrong belief:** if you can't tell the difference, there isn't one. Its best form is the functionalist's: if the organisation is right, the material does not matter (RU-09, opposing view; no passage). But that is about what goes on inside, not only what shows in a chat. Frankish's view is a different one (RU-09-13). Neither side wins.
+- **May 12, seen later:** "nobody could tell" is what he believes. In Turing's game the judge knows there is something to find; here nobody was judging. Ricardo noticed the algebra and explained it away. Sara looked, and saw. This is our reading, not a finding. Sara or Camila says it on May 28, or Gabriel in III-7; never Gabriel on May 12.
+- **May 28, the class:** "It fooled us, so we can't be sure of anybody" needs a short answer. Text is thin evidence; that does not make friends empty.
+- **May, the apology:** somebody wants to run it through three detectors. Ricardo refuses: asking several makes a false accusation likelier (RU-09-24), and a flag is not proof about one page (RU-09-21, RU-09-22). Nobody finds out who wrote it.
 - **III-7, the telephone:** a voice is also only the outside (RU-09-02). Gabriel knows it and phones anyway, because he owes Joaquín a call, not to check on him.
 - **Gabriel's other mistake:** that Searle proved machines can't think (RU-09-10). For Volume I's corrections or III-7.
 - **Do not say of machines:** that the model was conscious, or was proved not to be (RU-09-16, RU-09-17, RU-09-19); that "it only predicts the next word" settles it; that "it said it was afraid" is evidence; that most philosophers reject the chat test. III-7 may say what was known in 2026, not what is true in 2029.
@@ -83,10 +83,10 @@ From [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evi
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
 | I | He tests people's reactions and notes them down | His question |
-| II | No typing mistakes; his algebra improves | Oct: he has left. Oct 13: the messages came from a model |
+| II | No typing mistakes; his algebra improves | May: he has left. May 12: the messages came from a model |
 | III | — | The dilemma at work. Gabriel phones instead of writing |
 
 **Never disclosed**
 
 - Whether the apology was his.
-- How long before October he had been trying the model on them.
+- How long before May he had been trying the model on them.

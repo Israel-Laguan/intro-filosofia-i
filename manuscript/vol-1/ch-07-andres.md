@@ -3,15 +3,15 @@
 
 ---
 
-Andrés wrote his question in neat, sloping capitals across the top of a clean page: *Am I guilty of anything for being born into a rich family?* When he dropped it on my desk in February, he was already checking his keys. He drove in from the capital every Tuesday and still managed to arrive late.
+Andrés wrote his question in neat, sloping capitals across the top of a clean page: *Am I guilty of anything for being born into a rich family?* When he dropped it on my desk in February, he was already checking his keys. He drove in from the capital twice a week and still managed to arrive late.
 
-On 17 February he had turned in his first assignment with the machine's polite greeting still sitting above the opening paragraph. I had read it aloud to an empty kitchen that evening and laughed longer than I should have. Second year, Civil Engineering, comfortable, quick with a counter-argument, slightly too pleased with his own manners: I thought I knew the type.
+On 10 February he had turned in his first assignment with the machine's polite greeting still sitting above the opening paragraph. I had read it aloud to an empty kitchen that evening and laughed longer than I should have. Second year, Civil Engineering, comfortable, quick with a counter-argument, slightly too pleased with his own manners: I thought I knew the type.
 
-His half of the 10 March session followed straight after Valentina's. She had left the room restless, and he leaned back in the third row as if he had been waiting for the floor.
+His half of the 19 February session followed straight after Valentina's. She had left the room restless, and he leaned back in the third row as if he had been waiting for the floor.
 
-### Preparation notes — 9 March 2026
+### Preparation notes — 18 February 2026
 
-> We already heard Rawls, Hayek, Nozick and Young on 3 March. No point rehearsing them all over again.
+> We already heard Rawls, Hayek, Nozick and Young on 17 February. No point rehearsing them all over again.
 >
 > What Andrés actually put on his sheet is narrower and sharper:
 >
@@ -21,7 +21,7 @@ His half of the 10 March session followed straight after Valentina's. She had le
 >
 > Don't let him turn the session into a debate about tax rates.
 
-### Tuesday, 10 March
+### Thursday, 19 February
 
 "I sat the same exam as you," Andrés said before I had finished writing his question on the board. "Nobody handed me a spare mark."
 
@@ -61,7 +61,7 @@ Before I could answer, Nicolás raised his hand a couple of inches beside Bruno.
 
 "Sorry, probably stupid, but why is only his kind of luck up for discussion?" he asked, looking down at his sleeve. "Last Tuesday we said nobody picks their starting point. If he didn't pick his parents, nobody else picked their brains or their patience either."
 
-"John Rawls doesn't limit luck to money," I said, nodding back towards last week's notes [5]. "Natural talents and family background are both neither just nor unjust on their own; what matters is what institutions do with them."
+"John Rawls doesn't limit luck to money," I said, nodding back towards Tuesday's notes [5]. "Natural talents and family background are both neither just nor unjust on their own; what matters is what institutions do with them."
 
 "And that leaves the question sitting right where we found it," I added. "If we drop inherited guilt, does undeserved advantage still create duties? Iris Marion Young says yes. She doesn't blame the privileged. She says that they are the ones who can afford to change things [6]. Robert Nozick says no: holding on to a fixed pattern of shares means interfering with free choices [7]."
 
@@ -74,7 +74,7 @@ Under the bridge sketch I copied the two halves of Andrés's question:
 - *Whether guilt is inherited by birth* — **reformulated** (guilt is widely denied; repair is argued about).
 - *Whether undeserved advantage creates duties* — **open** (Young says yes; Nozick says no).
 
-In the stack for next Tuesday, 17 March, there was a short sheet about forgiving. I slid it to the top of my folder and locked the room.
+In the stack for next Tuesday, 24 February, there was a short sheet about forgiving. I slid it to the top of my folder and locked the room.
 
 ---
 

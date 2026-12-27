@@ -5,9 +5,9 @@
 
 Lucía's sheet was folded into neat quarters and pressed flat, with her question written near the top in small, upright pencil: *How far do my obligations to my family go?* No exclamation mark, no date, no margin note.
 
-Second year, Civil Engineering, from the capital. She sat near the aisle in the second row and glanced at her watch whenever the discussion drifted past eight. Every Tuesday she packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 17 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
+Second year, Civil Engineering, from the capital. She sat near the aisle in the second row and glanced at her watch whenever the discussion drifted past eight. Every morning we met she packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 10 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
 
-### Preparation notes — 20 April 2026
+### Preparation notes — 4 March 2026
 
 > The second Calculus I test crunch starts this week, so expect folded integral sheets under the notebooks and a thin room after 8:25. I have started ending the main discussion there and keeping the last fifteen minutes for anyone who can stay.
 >
@@ -20,7 +20,7 @@ Second year, Civil Engineering, from the capital. She sat near the aisle in the 
 >
 > Watch the clock so Lucía does not have to run mid-sentence.
 
-### Tuesday, 21 April
+### Thursday, 5 March
 
 At 7:11, while the room was still half empty, Nicolás and Bruno came in together. Bruno was already mid-sentence, tapping Nicolás on the elbow to get him to sit closer to the front.
 
@@ -28,9 +28,9 @@ At 7:11, while the room was still half empty, Nicolás and Bruno came in togethe
 
 Nicolás looked down at his notebook and flushed slightly. "Sorry, it's probably nothing, but I went for coffee with someone," he said. "Not from the class."
 
-Bruno grinned sideways at me, waiting to see if I caught it. I smiled and turned back to my notes, pleased for him. Whatever had been weighing on Nicolás back in March seemed to be sorting itself out.
+Bruno grinned sideways at me, waiting to see if I caught it. I smiled and turned back to my notes, pleased for him. Whatever had been weighing on Nicolás back in February seemed to be sorting itself out.
 
-By 7:30 all twenty were seated. I wrote the date and Lucía's question on the board, underlined *my obligations*, and picked up a fresh piece of chalk.
+At 7:30 I wrote the date and Lucía's question on the board, underlined *my obligations*, and picked up a fresh piece of chalk.
 
 "Start with a bridge," I said. "The ribbon is cut once. Everybody turns up for opening day, takes a photograph, and goes home. Then somebody has to look after that bridge for decades, repainting it, checking the joints, clearing the drains. Nobody opens it twice."
 
@@ -104,7 +104,7 @@ Before wiping the board, I copied the three lines left standing:
 - *Where the limit of family obligation falls* — **open**.
 - *What you owe someone who does not meet their part* — **open** (Samuel's line, left on the board).
 
-Joaquín and Elena were next, on 28 April, three days before the second Calculus I test.
+Joaquín and Elena were next, on 10 March, three days before the second Calculus I test.
 
 ---
 

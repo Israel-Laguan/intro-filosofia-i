@@ -9,7 +9,7 @@ I bought a doughnut in the canteen at ten to seven and carried it up two flights
 
 I told her that the hole was what I was paying for.
 
-### Tuesday, 15 September
+### Tuesday, 28 April
 
 "What have I got here?" I said, at half past seven, holding it up.
 
@@ -33,17 +33,17 @@ She started to answer and stopped. I put the doughnut on my desk where everybody
 
 "I'm going to do it for fifty-five minutes. This is metaphysics. It asks what there is."
 
-I had headed the board *What there is* and now I started a list. I asked them to call things out, and I wrote down whatever I was given. We had the doughnut, the hole, the bus, Tuesday, the North Bridge, the number thirty-seven, Samuel's shop, gravity, the timetable, a headache, and Pegasus, which was Joaquín's.
+I had headed the board *What there is* and now I started a list. I asked them to call things out, and I wrote down whatever I was given. We had the doughnut, the hole, the bus, Tuesday, the North Bridge, the number forty, Samuel's shop, gravity, the timetable, a headache, and Pegasus, which was Joaquín's.
 
 "Some of these you can trip over," I said. "The doughnut and the bus. Nobody loses any sleep over those. But look at Tuesday. If every person in the world went to sleep and forgot about it, the sun would still come up. Would it still come up on a Tuesday?"
 
 "No," said Camila. "It'd just come up."
 
-"So Tuesday exists because we all go along with it. So do marriages, and passports, and the university. John Searle has spent a good part of his life on things like that. There's nothing in the paper of a passport that lets you across a border. It works because enough people accept that it works [1]." I was fond of this part, and I looked for a friendly example. "Valentina's fund. It's thirty-seven grants, a set of rules and a cardboard box. We made it up. If we all stopped believing in it tomorrow, there wouldn't be anything left but the box."
+"So Tuesday exists because we all go along with it. So do marriages, and passports, and the university. John Searle has spent a good part of his life on things like that. There's nothing in the paper of a passport that lets you across a border. It works because enough people accept that it works [1]." I was fond of this part, and I looked for a friendly example. "Take the tickets on Felipe's bus. If we all stopped believing in them tomorrow there'd be nothing left but little bits of paper."
 
-"There'd be a hundred and twelve people," said Valentina.
+"There'd be a queue," said Valentina.
 
-"Yes, of course. But the fund itself—"
+"Yes, of course. But the tickets themselves—"
 
 "And there'd be no room." She hadn't raised her voice. She was looking at the list. "Put that up. *Room*."
 
@@ -69,7 +69,7 @@ Nobody was doing anything with a pencil.
 
 "Put down," said Elena.
 
-She said it to me quite politely. It was the first thing that she had said in class since the end of August.
+She said it to me quite politely. It was the first thing that she had said in class since the middle of April.
 
 "Put down," said Valentina. "And I thought, who decides? Because I looked for the person who decides, and there isn't one. It's never just one of them. They all have to be there, and it gets written down, and anyone can read it [2]." She seemed to be going over it again to see whether she had missed something. "I do mine by myself. At night."
 
@@ -123,7 +123,7 @@ I wiped my hands. There were twenty minutes left, and I moved on to what had bee
 
 "There's no one *extra* there. He still answers when he's called."
 
-I had thought about how to go on from that over the weekend. In May we had spent an hour on whether you have to keep a promise that an earlier version of you made. I hadn't been altogether happy with that hour. It seemed to me that I had shut a door too quickly, and that here was a way of opening it.
+I had thought about how to go on from that over the weekend. In March we had spent half an hour on whether you have to keep a promise that an earlier version of you made. I hadn't been altogether happy with that hour. It seemed to me that I had shut a door too quickly, and that here was a way of opening it.
 
 "Isabel," I said. "This might be of use to you. Suppose that the monk's right, and there's no fixed person underneath. Then in January there was one arrangement of the pieces, let us say, and now there's another. The earlier one made the promise. You aren't obviously the one who—"
 
@@ -139,11 +139,11 @@ I was very taken with that. She had seen the weakness in my way out, and she had
 
 She didn't seem as pleased as I had expected. She looked at the underlining for a second or two and started putting away her things, though there were still ten minutes to go.
 
-To let the room breathe, I walked up the aisle to the back while they copied. That was how I came to see what Nicolás was doing. It wasn't notes. He had a sheet of Calculus II problems under his folder, and he had been at it, I think, since the hour began.
+To let the room breathe, I walked up the aisle to the back while they copied. That was how I came to see what Nicolás was doing. It wasn't notes. He had a sheet of Calculus I problems under his folder, and he had been at it, I think, since the hour began.
 
 "Nicolás," I said. "Put it away, please. You can do that afterwards."
 
-"Sorry," he said. "Sorry, professor. It's just that it's Thursday. There's three tests in three weeks, and I'm sort of—sorry."
+"Sorry," he said. "Sorry, professor. It's just that the test is on Thursday. There's three tests in three weeks, and I'm sort of—sorry."
 
 I held out my hand and he gave it to me. I meant only to put it on the desk behind him. I looked at it on the way. It was a single problem, four lines long. I read the first line, and I read it again. At school I was thought to be good at mathematics. I turned the page round, in case that was it.
 
@@ -183,13 +183,13 @@ Diego had his bag on his shoulder and a sheet of squared paper in his hand, with
 
 "Congratulations. There are forty more, you know."
 
-"Not that I need." He showed me the rule. He had copied it out from the course outline in my own words. Marks add up over the year, and at sixty the credits are safe, provided that you're still on the list in December. "It doesn't say I have to come. I did check."
+"Not that I need." He showed me the rule. He had copied it out from the course outline in my own words. Marks add up over the course, and at sixty the credits are safe, provided that you're still on the list in June. "It doesn't say I have to come. I did check."
 
 I had written that rule myself, in January, in about ten minutes, and I had never once wondered what it would let somebody do.
 
 "So this is goodbye," I said.
 
-"It's a good course." He seemed to mean it. "You should change that, though. If I'd known, I could've done it by August."
+"It's a good course." He seemed to mean it. "You should change that, though. If I'd known, I could've done it by Easter."
 
 He went along the front row and said something to each of them, and shook his head at Camila, who was trying to make him sit down. Then he came back, because he had remembered something.
 
@@ -197,9 +197,9 @@ He went along the front row and said something to each of them, and shook his he
 
 "What do you mean?"
 
-"On when she'll drop out. I'm holding the bets. I gave four to one for August, and everybody took it. I've never lost so much on anyone." He lowered his voice, out of professional discretion. "There's only one person who's got her down for the whole year, and that's her. She's going to clean me out."
+"On when she'll drop out. I'm holding the bets. I gave four to one for April, and everybody took it. I've never lost so much on anyone." He lowered his voice, out of professional discretion. "There's only one person who's got her down for the whole course, and that's her. She's going to clean me out."
 
-I said that I thought it was in rather poor taste. I didn't tell him that in February I had written *October* beside her name, in pencil.
+I said that I thought it was in rather poor taste. I didn't tell him that in February I had written *May* beside her name, in pencil.
 
 "What's in the first column?" said Diego. He was looking over my shoulder at the board.
 
@@ -213,7 +213,7 @@ I said that I thought it was in rather poor taste. I didn't tell him that in Feb
 
 He gave me a nod and went out. I was sorry. I had thought that he liked it.
 
-When I got home I took out my notes for the twenty-eighth of April. I had remembered them as good notes. *Break the ice with the old joke about lettuce before we get heavy.* And underneath, from that same evening, that the joke had *warmed the room*, that she had *stayed polite and took careful notes*, and that I would *keep an eye on her*.
+When I got home I took out my notes for the tenth of March. I had remembered them as good notes. *Break the ice with the old joke about lettuce before we get heavy.* And underneath, from that same evening, that the joke had *warmed the room*, that she had *stayed polite and took careful notes*, and that I would *keep an eye on her*.
 
 I read them through twice. Then I looked for the number for that day. I had forgotten to write one down for this one. I'd gone out with the last of them at twenty to nine, and there had been fourteen, and not one of them had been waiting for me to finish.
 

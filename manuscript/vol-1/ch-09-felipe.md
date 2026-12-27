@@ -5,15 +5,15 @@
 
 Felipe's sheet was folded into quarters, soft at the creases from a coat pocket, and written in small pencil letters that sloped slightly uphill. Across the top, beneath the date, he had asked: *How guilty can someone be if they cannot control their impulses?*
 
-First year, Mechanical Engineering, furthest suburb, three buses before seven. He came in near the back, rested one cheek against his knuckles while I talked, and answered questions with "I don't know." In late February, when the first batch of essays came in, a detector flagged his page. One paragraph in the middle was too clean, too exact, for the half-asleep boy in the last row. I stopped him in the corridor afterwards and asked whether he had written it.
+First year, Mechanical Engineering, furthest suburb, three buses before seven. He came in near the back, rested one cheek against his knuckles while I talked, and answered questions with "I don't know." On 10 February, when the first batch of essays came in, a detector flagged his page. One paragraph in the middle was too clean, too exact, for the half-asleep boy in the last row. I stopped him in the corridor afterwards and asked whether he had written it.
 
 "I don't know," he said.
 
 I gave him the lowest pass and told myself I had been kind. He had not argued.
 
-### Preparation notes — 23 March 2026
+### Preparation notes — 23 February 2026
 
-> Felipe is quiet and tired, so tomorrow should not feel like an interrogation. Give him clear tools, keep the room moving, and do not turn it into a sermon.
+> After Daniela, half an hour at most. Felipe is quiet and tired, so tomorrow should not feel like an interrogation. Give him clear tools, keep the room moving, and do not turn it into a sermon.
 >
 > Half a card:
 >
@@ -22,9 +22,9 @@ I gave him the lowest pass and told myself I had been kind. He had not argued.
 > 3. **Frankfurt and Strawson.** Frankfurt's unwilling addict — wanting one thing and wanting not to want it. Briefly cite Strawson on reactive attitudes and why nobody is ultimately responsible because nobody made themselves.
 > 4. **Pickard.** Responsibility without blame: holding someone accountable without turning resentment into the whole point.
 
-### Tuesday, 24 March
+### Tuesday, 24 February
 
-At 7:12 Nicolás came in with a fresh haircut, damp at the neck from the rain. As he reached past Sara in the front row for a spare chair, she glanced up without smiling.
+Earlier that morning, at 7:12, Nicolás came in with a fresh haircut, damp at the neck from the rain. As he reached past Sara in the front row for a spare chair, she glanced up without smiling.
 
 "Diego, you dropped your bus card," she said flatly.
 
@@ -32,7 +32,7 @@ Nicolás blinked, patted his coat, and held up the card from the floor. "Sorry �
 
 "Oh," Sara said, and turned back to her notebook.
 
-I chalked it up to early-morning indifference, wrote the date on the board, and copied Felipe's question underneath.
+I put it down to early-morning indifference. At five to eight, in the space beside Daniela's two words, I wrote Felipe's question.
 
 "Before we touch a single philosopher," I said, "I want a word from Mechanical Engineering. Fatigue. A bracket or a shaft carries the same load a thousand times. On the thousand-and-first cycle, it snaps. Was the last load bigger than the others?"
 
@@ -80,7 +80,7 @@ I added a third name at the bottom of the board, slightly too low.
 
 "Hanna Pickard suggests a way through [8]: responsibility without blame. You can hold someone accountable for what they did without pouring anger onto them."
 
-Near the back, Daniela looked up from her open diary. Her session on forgiveness was exactly a week old, and her voice came out clipped and dry.
+Near the back, Daniela looked up from her open diary. We had left her question on the board, and her voice came out clipped and dry.
 
 "Understanding him doesn't oblige you to be fine," she said.
 
@@ -90,12 +90,12 @@ I looked at the clock. Eight twenty-seven. Zips began to close along the aisle, 
 
 ### What was left pending
 
-On the board, I bracketed the two lines that had survived the hour:
+On the board, I bracketed the two lines that had survived our half-hour:
 
 - *Control comes in degrees, and so does responsibility* — **partly resolved**.
 - *How to measure either* — **open**.
 
-At 8:40 I put the chalk down, wrote a small `9` beside the date in the corner of my notebook, and glanced down at the sheet on top of the pile for April: Samuel's, asking who gets to decide who he is.
+At 8:40 I put the chalk down, wrote a small `9` beside the date in the corner of my notebook, and glanced down at the sheet on top of the pile for Thursday: Samuel's, asking who gets to decide who he is.
 
 ---
 

@@ -1,6 +1,6 @@
 # II-3: Philosophy of Science: What Can We Verify?
 
-**File:** `vol-2/ch-03-philosophy-of-science.md` · **Status:** review · **Kind:** narrative · **Dates:** 1 September 2026
+**File:** `vol-2/ch-03-philosophy-of-science.md` · **Status:** review · **Kind:** narrative · **Dates:** 21 April 2026
 
 ## Disclosure
 

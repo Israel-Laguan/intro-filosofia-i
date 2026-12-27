@@ -11,19 +11,19 @@ Inside the brown paper there was a shallow rigid box, padded round the edges, an
 
 I said that I couldn't tell him.
 
-### Preparation notes — 26 October 2026
+### Preparation notes — 18 May 2026
 
-> **For the twelfth of November.** Seventeen days. The opening is written, all but the first sentence. Entries 1 to 29 answered. Read the whole thing aloud last night in the kitchen: thirty-four minutes. They're giving me twenty.
+> **For the twenty-seventh of May.** Nine days. The opening is written, all but the first sentence. Entries 1 to 29 answered. Read the whole thing aloud last night in the kitchen: thirty-four minutes. They're giving me twenty.
 >
 > What comes out? Not *Who drew the drawing*. Perhaps the part about the Physics people.
 >
-> **Bruno.** I looked at the lab sheet, as Nicolás said. He's signed it every week since August, the same neat signature every time. So he's coming in for that. I wrote to him as well, and he answered inside the hour. "Honestly, professor, all good. Thank you for asking." I'll tell Mateo.
+> **Bruno.** I looked at the lab sheet, as Nicolás said. He's signed it every week since February, the same neat signature every time. So he's coming in for that. I wrote to him as well, and he answered inside the hour. "Honestly, professor, all good. Thank you for asking." I'll tell Mateo.
 >
 > **For tomorrow.** Aesthetics. Tear up what I had. Put them on the ledge under the board and *say nothing*. Let them look first. Then the letter.
 >
-> Don't guess. You guessed in May, with an argument.
+> Don't guess. You guessed in March, with an argument.
 
-### Tuesday, 27 October
+### Tuesday, 19 May
 
 There were thirteen of them. Esteban had his sixty points as of the Friday, and he had gone about it more simply than Diego had. He'd just not come. I missed him before I had got my coat off.
 
@@ -81,13 +81,13 @@ I had looked on the back. There was her name on both of them, in pencil.
 
 "Which one do *you* think, professor?" said Camila.
 
-They all turned round. In May I'd stood in that same spot and laid two drawings side by side, and I had told them about a hand moving towards a decision. It had been the other one. She'd had to come to my desk and tell me.
+They all turned round. In March I'd stood in that same spot and laid two drawings side by side, and I had told them about a hand moving towards a decision. It had been the other one. She'd had to come to my desk and tell me.
 
 "I don't know," I said. "I had a go at that once."
 
-I think that they were disappointed. I was enjoying it. I went on to say that they might notice something about their votes. Nobody had written down *I like it better*, and I hadn't asked them to. If I say that I like the left one, you can like the right one, and we'll go and have our lunch. But if I say that it's *beautiful*, I'm not only speaking for me. I'm rather expecting you to see it too, and I'm put out when you don't. That's Kant, and I had told them so in May, when there had been nothing on the ledge to try it on [3].
+I think that they were disappointed. I was enjoying it. I went on to say that they might notice something about their votes. Nobody had written down *I like it better*, and I hadn't asked them to. If I say that I like the left one, you can like the right one, and we'll go and have our lunch. But if I say that it's *beautiful*, I'm not only speaking for me. I'm rather expecting you to see it too, and I'm put out when you don't. That's Kant, and I had told them so in March, when there had been nothing on the ledge to try it on [3].
 
-"In May I said everyone agrees," said Nicolás, from the back. "Who's good-looking and who isn't. I said they were only being polite about it."
+"In March I said everyone agrees," said Nicolás, from the back. "Who's good-looking and who isn't. I said they were only being polite about it."
 
 "You did. Faces are where we agree the most, and even there it's only about half [4]."
 
@@ -95,11 +95,11 @@ I think that they were disappointed. I was enjoying it. I went on to say that th
 
 He didn't say anything else that morning. I looked along the front row for somebody to go on with, and I found Sara, who had come back from the ledge and was sitting with her pen in her hand. She hadn't pushed.
 
-"You've been waiting to ask me something," she said. "You've been looking at me for a month and then not."
+"You've been waiting to ask me something," she said. "You've been looking at me for nearly three weeks and then not."
 
 It was perfectly true.
 
-"In September," I said, "when you told us about faces, I went home and I decided what you could see and what you couldn't. I wrote it down. I'd got it into my head that beauty was a thing that you had to take on trust from the rest of us. I read some studies, and they don't agree, and they weren't about you anyway. It wasn't my business to decide. I'm sorry."
+"In April," I said, "when you told us about faces, I went home and I decided what you could see and what you couldn't. I wrote it down. I'd got it into my head that beauty was a thing that you had to take on trust from the rest of us. I read some studies, and they don't agree, and they weren't about you anyway. It wasn't my business to decide. I'm sorry."
 
 Sara gave this some thought.
 
@@ -119,79 +119,15 @@ At twenty-five past I gave them the room. Eight of them stayed, and hardly anybo
 
 I took them up to my office under my arm. There was one nail. I hung up one of them, and I stood the other on the box files, facing the wall for the sake of the light. The next morning I changed them round.
 
-### Thursday, 29 October
+### Wednesday, 20 May
 
-I've had to put this together from three people, and I had the wrong one first.
+I tried to mark a pair of essays before lunch. I had put a question mark beside the same mistake in each, and had written *See me* on only one. I covered the names with a strip of card and changed the two papers round.
 
-I was on the stairs at about two o'clock, going up. There was a noise in the building, the sort that you hear through a wall when something has happened in a match. Samuel was coming down. He told me as he passed, and he hardly slowed.
+There ought to have been some way of knowing, from the pages alone, which of the two I had suspected. There wasn't.
 
-"The fund's fixed," he said. "He gave one to his girlfriend."
+I thought of Renata's canvases. She had told us there was a copy. If she'd kept quiet about that, would she have lied to us? And if I marked the two exactly alike, as in fairness I should have to do, and one of the writers had done all the work, what sort of result was that?
 
-"Who did?"
-
-"Andrés. It's Lucía. They've been going out since *April*. It's all over the place." He had stopped now, three steps below me. He didn't look as though he was enjoying it. "I don't know if that's right. That's what they're saying. I thought you'd know."
-
-I had been in the same room as the two of them every Tuesday for nine months. I told him that I didn't.
-
-Camila knocked at ten to three. I was sitting at my desk. She came in, shut the door behind her, and stood with her back against it.
-
-"Two things," she said. "It was me. And it isn't what they're saying."
-
-She held out her phone to me at the end of her arm. Lucía had written to her at lunchtime. I wasn't to read that part, and she had her thumb over it. But she'd written back, and this was what she had written.
-
-> *Just tell Valentina. It's two sentences. You're with Andrés, and your brother's been doing Wednesdays since the summer. She'd have liked to know before, but she'd sooner hear it from you than from someone else.*
-
-"That seems very sensible," I said.
-
-"It is sensible. I sent it to the whole of Civil."
-
-She took the phone back. She was speaking even faster than usual, and there was no colour in her face.
-
-"There's a group for the representatives, and there's the big one, for all the years, and there's Lucía. They're on top of each other. I was answering about the Statics date. I saw the first tick, and I saw the second one, and I thought, that's quick, she must have been holding it. And then there were three people who'd seen it. Then there were forty." She swallowed. "I took it down. It was up for four minutes. You can't take down a photograph of it."
-
-I told her that it could have happened to anybody.
-
-"It doesn't, though," said Camila. "Not to me. I check things."
-
-She stayed where she was, against the door. I asked her what the brother had to do with it. She said that the form asked whether there was anybody else who helped at home. She didn't know what Lucía had put. She could guess.
-
-"There's more," she said, "but it's hers. I'm not going to say any more of hers."
-
-I went to look for Valentina. I had been going to do entry thirty.
-
-The fund has a room on the ground floor that used to be for brooms. She was in there on her own with the light on. The grey cards were on the shelf in their elastic band, and the box was open in front of her. There was one form on the table, and she had her hands on either side of it, flat, as if it might blow away.
-
-"I did hers on the second night," she said, without looking up. "I knew it was hers. You can't not. I thought, I've got to be really careful here, because she's my friend. So I covered up the name. With a piece of card." She showed me the piece of card. "I did it as if I'd never met her. And I did it again the next week, and it came out the same. I was so *pleased*."
-
-She turned the form round for me. It was Lucía's small, upright pencil gone over in ink. *Is there anybody else at home who can provide this care?* And after it, in the space, *Nobody else can*.
-
-"That's points," said Valentina. "That's quite a lot of points. It ought to be."
-
-"Did she lie to you?"
-
-"I don't know. I've seen her write that. I've seen her put it on a thing for the library." She took the form back and squared it with the edge of the table. "I'd have said it for her. If you'd asked me in August I'd have told you the same, there's nobody. We've all been saying it so long."
-
-"And Andrés?"
-
-"He never did the scores. I did them all by myself, everyone knows that. He did the envelopes." She drew a breath. "He came at one o'clock, before I'd even seen it. He'd *run*. And he told me it was true. And then he said, 'There's something else.' It was in September. I'd gone to get a coffee, and it was on the desk, here, and he saw what she'd put. And he turned the page over. He said that. 'I turned the page over.' I'd never have known. Nobody was here."
-
-I thought about the end of the tape.
-
-"Saturdays," I said.
-
-"Every Saturday. Since *March*. I hold the level, and they hold the tape, one at each end, and I shout at them." She laughed, and it went wrong halfway. "Everybody thinks he fancies me. *I* thought he did. I'd been working out how to be nice about it."
-
-I sat down on an upturned bucket. I wanted very much to have something to say to her. I had a sentence of Locke's, about how nobody should be the judge in a friend's case, and it was true, and she had just spent five minutes explaining it to me with a piece of card. She had known what the danger was. She'd been looking for it in herself.
-
-"You did nothing wrong," I said.
-
-"No," said Valentina. "That's not what they'll ask, though, is it?" She put the form in the box, in its place, in order. "There was somebody one point under. I know who it is. We say hello."
-
-She looked round for the lid.
-
-"And I've got them on Saturday," she said. "We owe a plan of a car park."
-
-I offered to walk out with her, but she had things to do. In the corridor by the canteen there was a knot of people round the wall where her flyers were, the ones from the spring. Somebody had written *WON* across them in June, in thick marker, and they'd never been taken down. Under it now, in another hand, was *WHO DID?* They made way for me very politely.
+It occurred to me that I was very poorly placed to be the judge of my own marking. I put both pages in the folder and went to lunch.
 
 ### What was left pending
 
@@ -202,15 +138,13 @@ I offered to walk out with her, but she had things to do. In the corridor by the
 - *Whether keeping quiet is a kind of lying* — **partly resolved**. As a matter of the word, most would say that it isn't. Whether it's any better is another question [5].
 - *Whether somebody who has been fair can have given an unfair result* — **open**.
 
-> *1 November, Sunday.* I've got out the September essays. Queen Elizabeth of England, twice. I had put it down that one of them copied from the other, and that it must have been Andrés. They were at the same *table*. That's all it was. They were sitting side by side with one book between them, and they both got it wrong together.
->
-> In May I wrote down that he drives to class and knows which bus she takes, and I made a note of his manners.
+> *20 May, evening.* It was Queen Elizabeth of England, twice. I have one wrong answer on two pages. I don't even know whether they worked together. I have rubbed out *See me*.
 >
 > Mariana has her letter. I put that she finishes what she starts, and that I've known her since February and have been wrong about her several times. She read it standing in the doorway. She asked whether they would mind the last part. I said that I thought they'd be used to it.
 >
 > The defence is at twenty-two minutes.
 >
-> Eight, on Tuesday. The day after tomorrow it's religion. There's a sheet of paper going round for something at the fund's door, at the same hour, and it looks like rain.
+> Eight, on Tuesday. Tomorrow it's religion. I shall use the lamp.
 
 ---
 

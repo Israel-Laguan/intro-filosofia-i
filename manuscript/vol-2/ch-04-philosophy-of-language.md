@@ -3,27 +3,21 @@
 
 ---
 
-*Education has always been far more than a path to me: it is the bridge between who I am and who I dream of becoming.*
+*Consider the following question carefully: if something benefited you and nobody would ever find out, would you do it? Why?*
 
-"Thirty-six of them," said Valentina. "Same words. Same colon."
+I had put my name at the bottom of that page in February. In looking for an example of a sentence with nobody behind it I came across the copy I had kept.
 
-She had come up to my office on the Thursday to ask for more elastic bands. The thirty-six envelopes were in a separate bundle under her arm. In a hundred and twelve applications, thirty-six people had begun by telling her the same thing.
+My draft began with *If*. The machine, which I had asked to tidy it up, had put in the first five words. I had been quite pleased with them.
 
-"A machine wrote it," she said.
+There was a difficulty about using it. Joaquín knew where I had got it.
 
-"The same machine?"
+On reflection that was an advantage.
 
-"I suppose it's what it says if you ask it how to start."
+I put the page in my bag.
 
-I had her read it to me again. I am not proud of how happy I was. For fifteen years I had been trying to explain to people that there is a difference between what a sentence means and what somebody means by it, and I had been doing it with a letter of recommendation, a severed head and a poem written by the sea. Now there was a sentence that meant something to everybody who read it, and thirty-six people had signed it, and as far as anyone could tell nobody had ever *said* it.
+For fifteen years I had been explaining the difference between what a sentence means and what somebody means by it, with the help of a poem written by the sea. This time I could begin with my signature.
 
-"May I use it on Tuesday?" I asked. "Only the sentence. No names."
-
-She looked at the bundle.
-
-"No names," she said.
-
-### Preparation notes — 7 September 2026
+### Preparation notes — 22 April 2026
 
 > Not an accusation. Nobody is in trouble. I want the temperature low.
 >
@@ -35,7 +29,7 @@ She looked at the bundle.
 >
 > There is an empty chair in the third row. Nobody has put a bag on it. Passing the canteen today I saw that the table where Renata used to draw has filled up again: Daniela was there, with Elena and Samuel, eating an orange. I was glad. I had thought of her as someone with no company.
 
-### Tuesday, 8 September
+### Thursday, 23 April
 
 I wrote the sentence across the top of the board before anybody arrived. It took up two lines.
 
@@ -53,7 +47,7 @@ Diego didn't look up straight away. He finished a row.
 
 "You've got 'it ends', and you've got 'it doesn't matter'. There's one missing in the middle. 'Only things that last matter.'" He put his pencil down. "You'd have to show me that one. I don't see why I'd give it to you. My lunch ends."
 
-I was delighted. It was the step that I had spent an entire morning on in June, and Diego had found it by himself before half past seven, with a calculator in his hand. I waited to hear what Bruno would do with it. In June he would have been on the desk by now, defending the honour of the sun.
+I was delighted. It was the step that I had spent an entire morning on in March, and Diego had found it by himself before half past seven, with a calculator in his hand. I waited to hear what Bruno would do with it. In March he would have been on the desk by now, defending the honour of the sun.
 
 "Yeah," said Bruno. "Okay. Fair enough."
 
@@ -61,21 +55,21 @@ He got down and went to his seat.
 
 Diego watched him go. He went on looking in that direction for some time after there was anything to see, and he hadn't picked up his pencil. I made a note to congratulate him.
 
-By half past seven they were all in. I asked them to read what was on the board, and to tell me whether they understood it.
+By half past seven they were nearly all in. I asked them to read what was on the board, and to tell me whether they understood it.
 
 "Everybody understands it," said Joaquín. "That's the whole point of it. It's a really well-made sentence, technically. It's got a rhythm. It goes *da*-da-da, colon, *da*-da-da."
 
 "What does it mean?"
 
-"That he likes studying."
+"That we should think hard about it."
 
-"Who does?"
+"Who wants you to?"
 
 "Whoever—" He stopped, and grinned, and sat up. "Oh, okay. Is this one of ours? Did a machine write it?"
 
-"It comes from an application to Valentina's fund," I said. "From thirty-six of them."
+"The first five words. I sent you the whole thing in February. You asked me about it."
 
-It took a second or two to go round. Somebody laughed, and somebody else didn't. I saw a few people become interested in their desks, and I said quickly what I had planned to say. I wasn't asking who had written it. There was nothing the matter with getting help with a letter, and most of the letters in the world have been copied out of other letters. What interested me was the sentence.
+"I remember," he said. "You said it tidied up." He read the five words again. "Did it want us to be careful?"
 
 "Suppose you are walking along a beach," I said. "The tide goes out, and there in the sand are four lines of a poem. You read them. They're good. Then another wave comes in, and when it goes out there are four more lines underneath. Nobody is there. It's only the water. Does the poem mean anything?" [1]
 
@@ -139,29 +133,29 @@ There was a silence.
 
 I said that this was a very good objection. It is one, too. Nobody had meant anything by it but bridges, as far as I could see, and Samuel had already gone on to something else.
 
-"Can I ask about those, though?" He nodded towards the top of the board. "Are they signed?"
+"Can I ask about that, though?" He nodded towards the top of the board. "Did you sign it?"
 
-"Every one," said Valentina. She hadn't spoken until then. "At the bottom of the last page. Name, number and signature."
+"He did," said Valentina. "I've got it here. At the bottom of the page."
 
 "Then what's the problem?"
 
-"I didn't say that there was a problem."
+"I thought that was what he was asking," she said.
 
-"No, *he* did." He meant me. "He says nobody's said it. If they signed it, they said it. I was fifteen when I started writing to suppliers. I didn't know how you wrote to a supplier. I got it all out of a book of letters, *we remain at your disposal* and all that. I'd never remained at anyone's disposal in my life. But I put 'the manager' at the bottom, and do you know what? We still had to pay." He shrugged. "It doesn't matter where you got the words. You sign it, it's yours. That's what it's for."
+"Well, he's asking who said it. If you signed it, you said it. I was fifteen when I started writing to suppliers. I didn't know how you wrote to a supplier. I got it all out of a book of letters, *we remain at your disposal* and all that. I'd never remained at anyone's disposal in my life. But I put 'the manager' at the bottom, and do you know what? We still had to pay." He shrugged. "It doesn't matter where you got the words. You sign it, it's yours. That's what it's for."
 
-I had two pages of notes on Paul Grice. He held that to mean something, in the full sense, is to want somebody to believe it and to want them to do so by seeing that you want it [6]. I had been wondering all weekend how to get from there to an application form, and Samuel had simply walked across. Nobody had meant that sentence when it was made. Thirty-six people had read it, and thought that yes, that would do, and put their names under it. They had made it theirs in the same way as you make a contract yours [7].
+I had two pages of notes on Paul Grice. He held that to mean something, in the full sense, is to want somebody to believe it and to want them to do so by seeing that you want it [6]. I had spent the evening trying to get from there to the page in my bag. Samuel had simply walked across. Whatever the machine had meant by those words, I had read them, decided they would do and put my name under them. I had made them mine in the way you make a contract yours [7].
 
-"So they did mean it," I said.
+"So I did mean it," I said.
 
-"They meant 'please,'" said Samuel. "Same as everybody."
+"You meant, hand it in by Tuesday," said Samuel.
 
-I laughed. I thought it was marvellous. I turned to Valentina and told her that we had solved her problem.
+I laughed. I thought it was marvellous. I turned to Valentina and asked if she still had the page.
 
-"There's a second sentence," she said.
+"There's something else on it," she said.
 
 "I'm sorry?"
 
-"After that one. You've only got the first one up there." She was sitting very upright, with her hands flat on the desk. "They've all got the same first sentence, and then they've all got a second one, and that's different. That's where they start. Thirty-six of them. I've read them twice."
+"What I wrote. Under your question." She had folded the paper back on itself. "In pencil. I did it first in pencil."
 
 "That's extremely interesting," I said. "Could you give us an example? It needn't have a name."
 
@@ -169,7 +163,7 @@ I laughed. I thought it was marvellous. I turned to Valentina and told her that 
 
 She didn't say it angrily. She might have been telling me that a door was locked.
 
-"Those aren't for the board," said Valentina.
+"That bit isn't for the board," said Valentina.
 
 I said of course, of course not. I went back to what I had planned, which was the letter of recommendation. A professor is asked about a former student who has applied for a post in philosophy. He replies that Mr X's command of English is excellent and that his attendance at tutorials has been regular. That is the entire letter, and it finishes Mr X. It doesn't say one word against him [8].
 
@@ -189,7 +183,7 @@ He turned the pages for a while. It had got quite thick.
 
 "It depends," said Ricardo, "on what one is looking for."
 
-I waited, in case there was more. In August there would have been more. He had lowered his eyes to the page again, and I thanked him and wound up. I told them that if they took one thing away with them, it should be what Wittgenstein said: the meaning of a word is its use [10]. It is a good line to end on. People can carry it to the bus.
+I waited, in case there was more. In early April there would have been more. He had lowered his eyes to the page again, and I thanked him and wound up. I told them that if they took one thing away with them, it should be what Wittgenstein said: the meaning of a word is its use [10]. It is a good line to end on. People can carry it to the bus.
 
 At 8:25 it was carried to the bus. I stood under the sentence and wrote my list, on the bit of board that was left.
 
@@ -203,11 +197,11 @@ At 8:25 it was carried to the bus. I stood under the sentence and wrote my list,
 
 "You can rub that out now," said Valentina.
 
-I had thought that she had gone. She was standing in the aisle with the box in her arms, and it took me a moment to see that she meant the sentence. I reached up and cleaned it off. There was so much chalk on the board by then that it left a grey smear, and you could still make out the colon.
+I had thought that she had gone. She was standing in the aisle with the folded sheet in her hand, and it took me a moment to see that she meant the sentence. I reached up and cleaned it off. There was so much chalk on the board by then that it left a grey smear, and you could still make out the colon.
 
 "It was a very good session," I told her. "Thanks to you."
 
-"Yes," she said. "I'm glad it was useful." She settled the box on her hip. "I've got Andrés at nine."
+"You can have your question back," she said. She tore carefully along the fold.
 
 She went. I counted: eight. Then I saw that Samuel hadn't left. He was at the back, looking at the noticeboard, on which there was nothing but a fire notice and the timetable from the year before.
 
@@ -225,11 +219,11 @@ He sounded like somebody who has been told how much the repair is going to cost.
 
 "The shop'd last about three months. That's not me being big-headed, I've done it on paper. My dad doesn't open the post. There's my mum, and there's two people who work for us, and one of them's got kids." He turned round at last. "So it's a very nice letter."
 
-I wanted to tell him to go. I had the words ready. I'd have said that the shop wasn't his to carry, that parents manage, that no one would thank him for it, and that a contract with his name on it was not a thing to put in a drawer. I was perfectly sure of all of it. A week earlier, at the same desk, I had been just as sure in the other direction, with somebody else.
+I wanted to tell him to go. I had the words ready. I'd have said that the shop wasn't his to carry, that parents manage, that no one would thank him for it, and that a contract with his name on it was not a thing to put in a drawer. I was perfectly sure of all of it. Two days earlier, at the same desk, I had been just as sure in the other direction, with somebody else.
 
 "When do they need to know?" I said.
 
-"End of the month. They were nice about it. They said take your time."
+"Middle of May. They were nice about it. They said take your time."
 
 "Then take it."
 

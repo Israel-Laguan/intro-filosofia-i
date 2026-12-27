@@ -83,11 +83,11 @@ He is also the man who noticed that the morning star and the evening star are on
 
 Eighteen years later Bertrand Russell, who admired him, sent a short letter with a question in it. Can a certain predicate be truly said of itself? Whichever answer you give, the opposite follows. There was no harmless one [19].
 
-I told this story to my class in August of 2026, the collapse, with some relish. In April I had told a boy with a ruled margin that Frege argued numbers were there to be found, like islands, and I gave him the geographer and the number four that needs no address. I did not tell him how modestly the man had put his own claim. A student who wanted exactness was given a surer Frege than Frege.
+I told this story to my class in April of 2026, the collapse, with some relish. In March I had told a boy with a ruled margin that Frege argued numbers were there to be found, like islands, and I gave him the geographer and the number four that needs no address. I did not tell him how modestly the man had put his own claim. A student who wanted exactness was given a surer Frege than Frege.
 
 I send the page to Ricardo. His margin comes back the same night, which it never does.
 
-*1. You cite four sections of this book for that April. None of them is the one where he says probable.*
+*1. You cite four sections of this book for that March. None of them is the one where he says probable.*
 
 I look. Twenty-six, fifty-seven, sixty-one, ninety-six. It is the eighty-seventh.
 
@@ -127,7 +127,7 @@ I leave it. A diary is where I had it wrong.
 
 I told the class that one could be impartial without being neutral, and I said it in the voice one uses for things that are in the books. It was my own distinction. Mill asks something near it of anybody who would do right, to be as strictly impartial between his own happiness and other people's as a kind onlooker with nothing at stake [20]. That is about whose good counts. It doesn't tell a person whether to sign a petition.
 
-And I put it to her as if her choice were between taking a side and keeping out of one. By the autumn she had thirty-seven grants and a hundred and twelve people, and there was no keeping out of it: whatever rule she wrote left seventy-five of them outside, and writing no rule would have left out all of them. I had prepared her for a corridor where one could stand still.
+And I put it to her as if her choice were between taking a side and keeping out of one. By September she had thirty-seven grants and a hundred and twelve people, and there was no keeping out of it: whatever rule she wrote left seventy-five of them outside, and writing no rule would have left out all of them. I had prepared her for a corridor where one could stand still.
 
 Today I would say that I made the distinction up, that I still think it is a fair one, and that she should try to break it.
 

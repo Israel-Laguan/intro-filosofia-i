@@ -3,11 +3,11 @@
 
 ---
 
-In July 2026 I bought a pad of squared paper and wrote at the top of the first page: *Things that philosophy has finished.* I was doing it for Diego. The first semester was over, the marks were in, and I had promised to get back to him.
+On Monday, 30 March 2026 I bought a pad of squared paper and wrote at the top of the first page: *Things that philosophy has finished.* I was doing it for Diego. We had broken up for Holy Week, and I had promised to get back to him.
 
 By lunch on the first day I had six lines. By Thursday I had crossed out four of them, and I wasn't happy with the other two.
 
-It wasn't that I had run out of philosophy. The trouble was in the verb. Each time I wrote *we know that*, I heard one of the twenty asking me something about it. How many of us? Since when? And what would you say if it turned out to be wrong? I had once written a thesis on what it takes to know something, so I went and got it down from the shelf. It was no help. It was about whether a man knows what time it is.
+It wasn't that I had run out of philosophy. The trouble was in the verb. Each time I wrote *we know that*, I heard somebody in the class asking me something about it. How many of us? Since when? And what would you say if it turned out to be wrong? I had once written a thesis on what it takes to know something, so I went and got it down from the shelf. It was no help. It was about whether a man knows what time it is.
 
 I share an office with two people who teach drainage. One of them was in that week, with a drawing spread over both our desks, and I asked him how big the pipe was. He told me.
 
@@ -54,10 +54,26 @@ The last word isn't an apology. I used to say it as if it were. There is a diffe
 
 ### What you won't find
 
-You won't find a list of what everybody ought to believe by now. I looked for it all that July.
+You won't find a list of what everybody ought to believe by now. I looked for it all that week.
 
 You will find some figures, because I was asked for them. When I say that so many philosophers in a hundred think something, I'm telling you about philosophers.
 
 And you will find mistakes. Those of fact are put right in the Notes, as before, under the sign ✗. Some others needed more room than that. They are at the back, under *Corrections*, with the dates.
 
-By the end of that month there were two lines left on the squared paper. I crossed one of them out on the first Tuesday in August, on my way to class.
+By the end of the break there were two lines left on the squared paper. I crossed one of them out on the seventh of April, on my way to class.
+
+### Before you start
+
+Chapter II-10 has a conversation in it about suicide. It isn't described in any detail. If that is close to you at the moment, you may want to choose when to read it, or who is in the house. There is a page called *Finding Help* just before the list of works at the end of the book, and you can turn to it now.
+
+You don't need to have read the first volume, though the people here will make more sense if you have. The signs in the Notes are the same as before:
+
+| Sign | Meaning |
+| --- | --- |
+| ✓ | Corroborated |
+| ~ | Plausible |
+| ✗ | I got this wrong, and the Note puts it right |
+| ◇ | Legend or hearsay |
+| ? | Contested among scholars |
+
+There is a dictionary at the back. It isn't mine either.

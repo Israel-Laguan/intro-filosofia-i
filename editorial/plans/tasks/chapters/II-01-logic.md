@@ -1,23 +1,23 @@
 # II-1: Logic: What Can We Prove?
 
-**File:** `vol-2/ch-01-logic.md` · **Status:** review · **Kind:** narrative · **Dates:** 4 and 11 August 2026
+**File:** `vol-2/ch-01-logic.md` · **Status:** review · **Kind:** narrative · **Dates:** 7 and 9 April 2026
 
 The pilot for Volume II. The next chapter waits for the author's read.
 
 ## Disclosure
 
-Row “Opening, II-1” of the [plan](../../../../materials/story/disclosure.md).
+Row “II-1” of the [plan](../../../../materials/story/disclosure.md).
 
-- **Said outright:** Mateo's parents asked him not to come; 112 applications for 37 grants.
+- **Said outright:** Mateo's parents asked him not to come. Felipe's crowded bus gives the class a proof under stated assumptions.
 - **Clues, unexplained:** Ricardo writes down the time (once, at the end) and finds something at the back of his notebook; Bruno comes back late and takes arguments apart; Lucía stays until 8:30; Renata draws.
-- **Kept for later:** the identical opening lines (II-4), Andrés's offer (II-2), Lucía's application (II-9).
+- **Kept for later:** Andrés's offer (II-2), real applications and repeated openings (II-B5).
 
 ## Gabriel's mistakes: leave them in
 
 | In class | What is wrong | Put right in |
 |---|---|---|
 | “every consistent system contains truths that it cannot prove” | The theorem has conditions (RU-08-15, -16, -18) | II-B3. Note 8 points there |
-| “truths that can never be proved, by anybody” | Missing “in that system” (RU-08-19) | Ricardo's report, 8 October (II-7); II-B3 |
+| “truths that can never be proved, by anybody” | Missing “in that system” (RU-08-19) | Ricardo's report, 7 May (II-7); II-B3 |
 | “abandoned by most philosophers” | He has no figure | Note 7 gives it (RU-18-43) |
 
 ## Invented here, for the author to accept or change
@@ -35,7 +35,7 @@ Row “Opening, II-1” of the [plan](../../../../materials/story/disclosure.md)
 
 ### II-1.T2: the logician's read
 - **Status:** ready
-- **Do:** a logician reads the class of 11 August and Notes 1, 7, 8 and 10.
+- **Do:** a logician reads the class of 9 April and Notes 1, 7, 8 and 10.
 - **SP-13 checked (2026-12-26):** 16/16 checked citations verified (`SP13-01` to `SP13-03`, `SP13-06`). Gabriel's two intentional class mistakes (*"every consistent system contains truths that it cannot prove"* and *"truths that can never be proved, by anybody"*) fail in different ways that II-B3 should distinguish: the first is **false** (counterexamples: Presburger arithmetic, Skolem arithmetic, real closed fields, and Tarski's *first-order* Euclidean geometry), whereas the second is **not shown by Gödel's theorems** (incompleteness is relative to a given formal system; absolute undecidability is an open question). **One caution in the current draft:** in *What was left pending*, `- *One consistent system can prove every truth of arithmetic* — **refuted**.` drops effective axiomatisability (True Arithmetic is consistent and complete, though not mechanically recognisable) and multiplication (Presburger arithmetic is complete); keep it as Gabriel's loose board summary only if II-B3 explicitly restores the missing conditions, or tighten it on revision. Still requires a human logician to read 11 August, Notes 1, 7, 8, 10, and the II-B3 Gödel paragraph word for word before publication (use Section 7 of `SP-13-raw.md`).
 
 ### II-1.T3: the promise in Note 8

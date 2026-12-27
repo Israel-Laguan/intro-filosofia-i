@@ -31,6 +31,22 @@ If something has been found out since, you are better placed than I am. Some of 
 
 In that case the rules are yours. You will find the pages listed at the back. Read to the end of them.
 
+### Before you start
+
+Chapter III-6 mentions suicide, briefly, where it corrects what I once said about Camus. If that is close to you at the moment, there is a page called *Finding Help* towards the end of this volume, before the list of works cited. You can turn to it now.
+
+It helps to have read the other two volumes, and it isn't required. You should know that I taught a course, that it did not all go as I describe a good course, and that the people in it have since gone where people go.
+
+The signs in the Notes have not changed.
+
+| Sign | Meaning |
+| --- | --- |
+| ✓ | Corroborated |
+| ~ | Plausible |
+| ✗ | I got this wrong, and the Note puts it right |
+| ◇ | Legend or hearsay |
+| ? | Contested among scholars |
+
 ---
 
 ## Notes

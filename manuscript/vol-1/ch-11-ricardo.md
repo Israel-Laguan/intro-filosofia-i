@@ -5,9 +5,9 @@
 
 Ricardo's sheet was ruled by hand along the margin, with the date in the top right corner and the question centred between two faint pencil lines: *Are there truths that would hold even if nobody existed?* No crossings-out, no flourishes, no exclamation mark.
 
-First year, Civil Engineering, from another province. He sat in the third row near the window and wrote down everything. In February he was one of the six who wrote his first assignment alone. Once in March, passing his desk to collect the ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming.
+First year, Civil Engineering, from another province. He sat in the third row near the window and wrote down everything. In February he was one of the six who wrote his first assignment alone. Once in February, passing his desk to collect the ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming.
 
-### Preparation notes — 13 April 2026
+### Preparation notes — 2 March 2026
 
 > After last week's session with Samuel, a calm morning on mathematics and proof sounds welcome. Ricardo wants exactness; I should give him clean distinctions and stop before the lecture runs long.
 >
@@ -19,15 +19,15 @@ First year, Civil Engineering, from another province. He sat in the third row ne
 > 4. **Frege (*Grundlagen*):** numbers as objects without a place, discovered like a geographer's territory, yet not independent of reason.
 > 5. **Pushback:** Quine (talking about primes commits us to numbers), Field's fictionalism (useful need not mean true), and Benacerraf's dilemma (if numbers have no place in space and time, how can we know them?).
 
-### Tuesday, 14 April
+### Tuesday, 3 March
 
-At 7:08, before the suburban buses arrived, Mariana came up to my desk and laid down the copy of Benedict's *Rule* she had borrowed in March.
+At 7:08, before the suburban buses arrived, Mariana came up to my desk and laid down the copy of Benedict's *Rule* she had borrowed in February.
 
 "Thank you, professor," she said quietly. "I finished it on Sunday."
 
 A neat pencil mark ran beside chapter 58. She did not mention it, and I supposed that she had been curious, and put the book in my bag.
 
-By 7:30 all twenty were seated. I wrote the date and Ricardo's question on the board, underlined the last four words, and turned to the third row.
+By 7:30 all thirty-eight were seated. I wrote the date and Ricardo's question on the board, underlined the last four words, and turned to the third row.
 
 "Before we talk about truths in general," I said, "let's take one small example. Was seven prime before anyone counted?"
 
@@ -85,7 +85,7 @@ When the room cleared at 8:40, I stood at the board for a moment and bracketed t
 
 Beside the date in my notebook, I wrote `11`.
 
-> *14 April.* Ricardo finally spoke today, and it was worth the two-month wait. One of the most pleasant students I have worked with all year — careful, exact, genuinely interested in the argument. I should recommend him for the assistantship.
+> *3 March.* Ricardo finally spoke today, and it was worth the month's wait. One of the most pleasant students I have worked with all year — careful, exact, genuinely interested in the argument. I should recommend him for the assistantship.
 
 ---
 

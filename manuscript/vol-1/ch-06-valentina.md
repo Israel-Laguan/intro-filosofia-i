@@ -5,11 +5,11 @@
 
 Valentina's sheet was folded into sharp quarters, with a bus-timetable margin stamped near the top: *Is it morally acceptable to stay neutral in the face of injustice?* When she left it on my desk back in February, she had already pulled out a pencil to underline the word *neutral* twice.
 
-She was in her second year of Civil Engineering, came from another province and shared a rented room near the southern gate. Since February she had been organising a student campaign for canteen meals and safe night buses, and by the start of March the flyers were taped to every noticeboard in the corridor. I was proud of her, and probably showed it more than a lecturer on loan ought to. On 17 February the machine had written her first assignment because she had a meeting about the canteen petition. I let it pass for a good cause, and noticed right away that I had.
+She was in her second year of Civil Engineering, came from another province and shared a rented room near the southern gate. Since the start of February she had been organising a student campaign for canteen meals and safe night buses, and by the middle of the month the flyers were taped to every noticeboard in the corridor. I was proud of her, and probably showed it more than a lecturer on loan ought to. On 10 February the machine had written her first assignment because she had a meeting about the canteen petition. I let it pass for a good cause, and noticed right away that I had.
 
 The week before her session I saw her stop near the end of the register queue in the canteen and tell a first-year which tray line ran out of rice before one o'clock. I put it down to activist thoroughness.
 
-### Preparation notes — 9 March 2026
+### Preparation notes — 18 February 2026
 
 > Valentina and Andrés share tomorrow's class. Her question takes the first half, his the second.
 >
@@ -19,11 +19,11 @@ The week before her session I saw her stop near the end of the register queue in
 > 2. **Singer.** Preventing serious harm without giving up something equally important. About harm, not taking sides.
 > 3. **King.** The *Letter from Birmingham Jail* on the white moderate — paraphrase only, no long quotations.
 > 4. **Impartial versus neutral.** Put the two words on the board and separate them cleanly.
-> 5. **Young and Thoreau.** Keep Young short as a callback from 3 March. Offer Thoreau as the middle way: you needn't fight every wrong, only stop supporting it.
+> 5. **Young and Thoreau.** Keep Young short as a callback from 17 February. Offer Thoreau as the middle way: you needn't fight every wrong, only stop supporting it.
 >
 > Leave enough room at the end for Andrés.
 
-### Tuesday, 10 March
+### Thursday, 19 February
 
 Valentina arrived at 7:09 with a rubber-banded stack of flyers sticking out of her bag and set them neatly against the leg of her desk.
 

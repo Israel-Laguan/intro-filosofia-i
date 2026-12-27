@@ -15,7 +15,7 @@ I had been teaching philosophy for fifteen years by then, the last few of them o
 
 So I spent the holidays trying to remember why I had studied philosophy at all. As a boy I wanted to know whether God existed, whether I could have done otherwise, and whether a person could be good without anybody noticing. I spent whole afternoons on this with friends who had never opened a book of philosophy and would have crossed the street to avoid a lecture on metaphysics. They were some of the best conversations of my life. At some point I had turned them into a subject with slides.
 
-I decided to try something. The next course would have twenty students. I would ask each of them for a question, a real one, and I would spend the first semester finding out what philosophy could say about it.
+I decided to try something. There were thirty-eight names on the list for my next course. I would ask each of them for a question, a real one, and spend the mornings between then and Holy Week finding out what philosophy could say about it.
 
 These three books come from the notes I took. The first has their questions. The second exists because one of them asked me a question about all the others. The third exists because I began to have doubts about my own answers.
 
@@ -27,11 +27,11 @@ At 7:00 there were five people in the room. I wrote the course title on the boar
 
 It opened every two minutes between 7:15 and 7:30. Wet umbrellas, heavy bags, a milk carton that rolled under a desk and stayed there. Halfway through the register I read out *Arango*, and two students in the second row looked up at the same time and then at each other. Nobody said a word. I took it for a common surname and kept reading.
 
-By 7:35 all twenty were seated. I put a blank sheet on each desk and wrote on the board:
+By 7:35 all thirty-eight were seated. I put a blank sheet on each desk and wrote on the board:
 
 *What question would you like someone to be able to answer for you?*
 
-"There are conditions," I said, and read them out. It had to be a question they really cared about. They could write several, if the questions were related. They could ask about their own lives, and they could invent an example if they preferred to keep those private. I promised to look into every one. They had the right to find my answer unsatisfactory.
+"There are conditions," I said, and read them out. It had to be a question they really cared about. They could write several, if the questions were related. They could ask about their own lives, and they could invent an example if they preferred to keep those private. I promised to look into every one. Where several people had got at the same difficulty from different ends, we would take them together. They had the right to find my answer unsatisfactory.
 
 "It doesn't have to be clever," I added. "It doesn't have to be something you'd put in a textbook."
 

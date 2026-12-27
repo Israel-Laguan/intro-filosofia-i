@@ -13,7 +13,7 @@ Nuno thinks about this for longer than usual and decides that he will keep his b
 
 On the board she writes a sentence with a tail. *A told me, that B told him, that C told her, that she heard it said.* Then she draws a ring round everything before the saying. In the study of the reports about the Prophet Muḥammad, the ring is called the *isnād*, the chain, and a report without one was in serious trouble. One early scholar is reported as holding that the chain belongs to religion itself, since without it anybody could say anything he liked [1].
 
-I have heard this word in my own voice. I said it on 24 February 2026, at the very end of a class, to a boy who trusted nobody. "Think of it as an early chain of custody." The bags were already moving.
+I have heard this word in my own voice. I said it on 12 February 2026, at the very end of a class, to a boy who trusted nobody. "Think of it as an early chain of custody." The bags were already moving.
 
 She does not stop at the chain. A report is sound, on a standard account, when the chain is unbroken, when each person in it was upright and also accurate, when it does not clash with better reports, and when there is no hidden fault [2]. So there are people to be examined at every link, and then the words themselves. And a report that passes is not thereby certain, nor is one that fails thereby shown to be false [3].
 

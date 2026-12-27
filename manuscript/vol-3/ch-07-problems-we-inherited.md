@@ -39,7 +39,7 @@ She puts up one more row to show what a figure can do. On free will, 59.2 per ce
 
 "Now you may say *most*," she tells him. "Most of whom, in what year, answering what. You may not say *so it's true*."
 
-I had told a class, in August of that year, that a certain view had been abandoned by most philosophers. I had no figure. I had a feeling about what people in the corridor no longer said.
+I had told a class, in April of that year, that a certain view had been abandoned by most philosophers. I had no figure. I had a feeling about what people in the corridor no longer said.
 
 ### Machines, on the record
 
@@ -63,7 +63,7 @@ Nuno objects. "But I couldn't tell."
 
 "No. You couldn't. Whether that settles what you had is the question."
 
-I think about two weeks in October. All of us had what felt like a classmate. There were the jokes at the right pace and the answer about Friday's sheet. From inside our group chat there was nothing to go on, and I have noticed since that I would like this to mean that we were not wrong to miss him afterwards, and I cannot see that the argument gives me that, or takes it away.
+I think about two weeks ending on 12 May. All of us had what felt like a classmate. There were the jokes at the right pace and the answer about Friday's sheet. From inside our group chat there was nothing to go on, and I have noticed since that I would like this to mean that we were not wrong to miss him afterwards, and I cannot see that the argument gives me that, or takes it away.
 
 Nearly everything any of us knows, somebody told us, a point she has been making since June. The new work asks how to choose among the tellers. One study of scientific experts found that their qualifications, their records and their years often did not predict who would judge well [11]. Another found that going and searching, to check a doubtful story, could leave people more inclined to believe it, when what the search turned up was thin [12].
 
@@ -83,7 +83,7 @@ I had something else of that kind. The same week she sets two words apart, after
 
 He thinks about his uncle for the rest of the break.
 
-On a Sunday in February 2026 I put twenty pieces of students' writing through a program that claimed to know which of them a machine had written. It passed one that had been made by a machine and accused one that had not. A study from 2023 had already found that detectors of this sort could wrongly accuse a great many people writing in a language not their first [16]. I had not looked. I mentioned in class, in passing, that I had run the batch, as if it were a spell check. In November, before a committee, I conceded that the instrument had no stated margin of error. That was true and it was the smaller thing. A boy had written his own page and been asked in a corridor whether he had, and it was I who asked.
+On a Tuesday in February 2026 I put twenty pieces of students' writing through a program that claimed to know which of them a machine had written. It passed one that had been made by a machine and accused one that had not. A study from 2023 had already found that detectors of this sort could wrongly accuse a great many people writing in a language not their first [16]. I had not looked. I mentioned in class, in passing, that I had run the batch, as if it were a spell check. In May, before a committee, I conceded that the instrument had no stated margin of error. That was true and it was the smaller thing. A boy had written his own page and been asked in a corridor whether he had, and it was I who asked.
 
 ### What I would have answered today
 
@@ -109,7 +109,7 @@ I cross out *alone* and, after a minute, *in April*, and then I put April back, 
 
 I answered this with Mill and made Mill stupider than he was. Mill grants that he has the first and last links of the series, the body and what it does, and not the one in between, the feeling [17]. Joaquín saw it before I had finished. "So you see the start and the end," he said, "and you make up the middle." I read the page afterwards.
 
-What I did not say, and could not have, was anything about what it is to be on the other end. In October a program answered us in his name for two weeks, and nobody in the room could tell, me included; the night before the thirteenth I wrote a line about his cold. I have since heard it put that this shows there was nothing to tell. It does not. In Turing's game the judge knows that there is something to find. Nobody in my room was judging. We were being his friends.
+What I did not say, and could not have, was anything about what it is to be on the other end. In May a program answered us in his name for two weeks, and nobody in the room could tell, me included; the night before the thirteenth I wrote a line about his cold. I have since heard it put that this shows there was nothing to tell. It does not. In Turing's game the judge knows that there is something to find. Nobody in my room was judging. We were being his friends.
 
 ---
 

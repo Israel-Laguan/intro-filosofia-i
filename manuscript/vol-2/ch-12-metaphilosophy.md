@@ -9,9 +9,9 @@ The technician had the attendance sheet on a clipboard. She listened to him with
 
 "I thought his writing had got better," she said.
 
-I had come prepared to say something about circumstances. She didn't ask for any. She said that the other boy could make up the eight practicals in December, with her, in the mornings, when it was quiet. Nicolás could come too, and wash the moulds. She drew a line through each signature with a ruler. Then she turned the lamp on, because she had something to crush, and we went out.
+I had come prepared to say something about circumstances. She didn't ask for any. She said that the other boy could make up the eight practicals in June, with her, in the mornings, when it was quiet. Nicolás could come too, and wash the moulds. She drew a line through each signature with a ruler. Then she turned the lamp on, because she had something to crush, and we went out.
 
-We stood in the corridor. It was the sixteenth of November, a Monday, and there was nobody about.
+We stood in the corridor. It was Wednesday afternoon, 27 May, and there was nobody about.
 
 "That's it?" said Nicolás.
 
@@ -33,15 +33,15 @@ I asked if he'd stopped.
 
 "No. I'd only want her to say that it's all right." He picked at the banister. "I don't think that's her job."
 
-### Preparation notes — 16 November 2026
+### Preparation notes — 27 May 2026
 
 > Philosophy. What it has achieved.
 >
-> I said in August that I'd get back to Diego.
+> I said in March that I'd get back to Diego.
 >
 > I've got the first line and I haven't got the second.
 
-### Tuesday, 17 November
+### Thursday, 28 May
 
 Felipe was asleep on the bench outside the classroom, sitting up. I sat down at the other end of it. It was ten to seven. When the first door banged he opened his eyes and saw me.
 
@@ -67,9 +67,9 @@ He nodded slowly. I thought that that was going to be all, and that it was quite
 
 ---
 
-There were sixteen of them. I hadn't had sixteen since September. Lucía wasn't there, nor was Samuel. Esteban had come, with a roll and a paper cup, and Diego was in the second row, where he used to sit, with his coat on.
+There were sixteen of them. I hadn't had sixteen since April. Lucía wasn't there, nor was Samuel. Esteban had come, with a roll and a paper cup, and Diego was in the second row, where he used to sit, with his coat on.
 
-"You said November," said Camila, before I'd got my chalk out. "About Joaquín. You said we'd come back to it in November if there was time."
+"You said before we finished," said Camila, before I'd got my chalk out. "About Joaquín. If there was time."
 
 "I said that it was a footnote," I said. "It wasn't. I wasn't listening. Yes. Go on."
 
@@ -97,13 +97,13 @@ Nobody knew what they ought to do about it. Andrés thought that they should ans
 
 I went to the board.
 
-The two columns were still there. I'd kept them since August. *Logic* was in the first of them, with its small question mark. Under *Not finished* there were ten words in a list, and the last few were squeezed in sideways.
+The two columns were still there. I'd kept them since April. *Logic* was in the first of them, with its small question mark. Under *Not finished* there were ten words in a list, and the last few were squeezed in sideways.
 
-"I was going to put *Metaphilosophy* at the bottom of that," I said, "and give you an hour on it. I haven't got an hour on it. In June Diego asked me whether we'd ever resolved anything. I'd like to try to answer him. It's going to be short."
+"I was going to put *Metaphilosophy* at the bottom of that," I said, "and give you an hour on it. I haven't got an hour on it. In March Diego asked me whether we'd ever resolved anything. I'd like to try to answer him. It's going to be short."
 
 Diego took his coat off.
 
-"I put the wrong things in the columns," I said. "I put in subjects. Nobody finishes a subject. Physics hasn't finished. I ought to have put in sentences. I've been writing them down for you every week, with a word after each."
+"I put the wrong things in the columns," I said. "I put in subjects. Nobody finishes a subject. Physics hasn't finished. I ought to have put in sentences. I've been writing them down for you each time, with a word after each."
 
 "Fifty-seven," said Camila.
 
@@ -115,11 +115,11 @@ I asked if she would read us the eleven. She read them out quickly, like a regis
 
 I had never heard them one after another. I wrote them up as she went.
 
-"In June you said that some bridges fell down, two thousand years ago," I said to Diego. "And that you know why, and you don't build those. And you asked me what we don't build any more." I stood out of the way of the board. "Those."
+"In March you said that some bridges fell down, two thousand years ago," I said to Diego. "And that you know why, and you don't build those. And you asked me what we don't build any more." I stood out of the way of the board. "Those."
 
-He read down them. He took his time. I had waited five months for this, and I found that I'd stopped expecting anything.
+He read down them. He took his time. I had waited two months for this, and I found that I'd stopped expecting anything.
 
-"One of them is there twice," said Ricardo. "The consistent system. August and last week. And the one about drinking the water is not from philosophy."
+"One of them is there twice," said Ricardo. "The consistent system. April and this Tuesday. And the one about drinking the water is not from philosophy."
 
 "That was us," said Tomás.
 
@@ -153,7 +153,7 @@ He laughed. It was the first time I had got a laugh out of Diego on purpose. He 
 
 "It's a small one."
 
-"I'd have taken that in June," said Diego. "I only wanted to know the size."
+"I'd have taken that in March," said Diego. "I only wanted to know the size."
 
 It was five past eight. I felt as one does when one has paid a bill. I got the box out from under the desk and put it where they could see it. I told them that next Tuesday was the last class. I'd give each of them their sheet back, the one from the third of February, and I would ask them to answer it. By hand, on the same piece of paper, as well as they could.
 
@@ -163,13 +163,13 @@ It was five past eight. I felt as one does when one has paid a bill. I got the b
 
 "And yours?" said Isabel.
 
-I said that I'd have mine back too, in a manner of speaking, since I had been carrying them about all year.
+I said that I'd have mine back too, in a manner of speaking, since I had been carrying them about since February.
 
-"No, wait," said Isabel. "What I mean is, there's twenty in there. There's one each. Where's yours?"
+"No, wait," said Isabel. "What I mean is, there's thirty-eight in there. There's one each. Where's yours?"
 
-"He hasn't got one," said Camila. "I asked him in May. He said that he *collects* them."
+"He hasn't got one," said Camila. "I asked him in March. He said that he *collects* them."
 
-I should have been ready for that. I'd had six months. They were all looking at me with a good deal of interest, and Ricardo had torn a page out of the back of his pad, and he got up, and came to the front, and laid it on my desk with the ruled side up. He put a pen beside it.
+I should have been ready for that. I'd had four months. They were all looking at me with a good deal of interest, and Ricardo had torn a page out of the back of his pad, and he got up, and came to the front, and laid it on my desk with the ruled side up. He put a pen beside it.
 
 "By hand," said Diego.
 
@@ -187,7 +187,7 @@ There was a silence. It wasn't an admiring one.
 
 "You looked it up?"
 
-"In August."
+"In April."
 
 "You told us it had to be one that we really wanted to know," said Mariana. She said it very gently. "You wrote it on the board. I've got it here. You've *had* that one. You wrote a whole book about it."
 
@@ -241,13 +241,13 @@ Camila stayed. She waited until the last of them had gone, and she wiped the boa
 
 "Thank you."
 
-"I asked you nearly the same thing in May. You said that it depends what we mean by success."
+"I asked you nearly the same thing in March. You said that it depends what we mean by success."
 
 "I'm sorry about that."
 
 "No, but it *does* depend. That's what's annoying." She sat down on the front desk. She'd got thinner. "I keep doing it. I think, when I've passed this one, I'll know. And I pass it, and that's just one that I've passed."
 
-I told her that I had come across an article about that, in July. There are things you do that have an end built into them. You pass the exam, you hand in the thesis. The trouble is that when you succeed you've used it up. So if everything you care about is of that kind, then each time that it goes well you've got one fewer [5].
+I told her that I had come across an article about that, during Holy Week. There are things you do that have an end built into them. You pass the exam, you hand in the thesis. The trouble is that when you succeed you've used it up. So if everything you care about is of that kind, then each time that it goes well you've got one fewer [5].
 
 "What's the other kind?"
 
@@ -257,33 +257,13 @@ I told her that I had come across an article about that, in July. There are thin
 
 I found something to do with the chalk.
 
-"Second thing," she said. "It's about Lucía. She told me in September, before all of it. I asked her last night if I could say. She just put *ok*. She thinks that you think she got better."
+"Second thing," she said. "You wrote it on the back. Your question. It's got the other one on the front." She squared up the nine lines with her eye, as if she might correct one.
 
-I had thought so. I'd taken some of the credit.
-
-"Her brother does Wednesdays now," said Camila. "He's all right at it. They had to work it out, he burns things, and he can't do Fridays. And one Wednesday she went home early to help him, and she got as far as the back door, and they were laughing. Her mum was telling him how to do the rice, and he was getting it wrong, and she was laughing so much that she had to sit down. And Lucía didn't go in. She sat on the stairs. She said ten minutes. She said that she didn't want to interrupt."
-
-I waited.
-
-"She was *happy*. She said so. She said that her mum had been ordering things on the phone and she was so pleased with herself. And she said, 'I thought that the house would fall down.' And it didn't." Camila was pulling at a thread in her cuff. "She'd thought it was all for her mum. And some of it was hers."
-
-In April I had told that girl that she ought to think of herself. I had been so gentle about it.
-
-"What did you say to her?" I said.
-
-"Nothing. I didn't know what to say. I got her a coffee." She stood up. "I thought that you might."
-
-"No," I said.
-
-She nodded. She seemed, if anything, relieved. She picked up her bag and then she stopped, and squared up the nine lines with her eye, as if she might correct one.
-
-"You wrote it on the back," said Camila. "Your question. It's got the other one on the front."
-
-### Wednesday, 18 November
+### Friday, 29 May
 
 Samuel had a plastic wallet. He moved the box files off the chair as though they were his.
 
-"I turned them down," he said. "The firm. I rang them up on Friday. Here."
+"I turned them down," he said. "The firm. I rang them up last Friday. Here."
 
 It was six pages. It had been drawn up by somebody with a stamp. The shop had become a company, and the company had two partners, and there were two names typed at the end of it with a line above each. One of them was his. I mean the one that he goes by, in full, in capitals. I read it twice. I hope that he didn't see me do it.
 
@@ -303,25 +283,7 @@ I waited to see if there was more.
 
 He put the pages back in the wallet in order. I asked him if he was pleased. He said that they'd had to pay for the stamp.
 
-### Thursday, 19 November
-
-Valentina was pinning up a new sheet. The woman from the library had finished. She'd read all hundred and twelve, and she and Valentina had disagreed about six, and neither of them had moved the line.
-
-"And Lucía put in again," she said. "She did a new form. Everything's on it. Her brother, Wednesdays, and Andrés, and what she gets from her aunt. She'd put things that we don't even ask." She pressed in the last pin. "I didn't read it. I gave it to her upstairs."
-
-"And?"
-
-"Thirty-ninth."
-
-I worked it out. There were thirty-seven.
-
-"I had to tell her," said Valentina. "I thought, I'll do it properly, I'll do it at the table. And she said, 'Thank you for reading it properly.' And I said that it wasn't me who read it. And she said, 'No, I know.'"
-
-She stood back to see whether it was straight.
-
-"I'd have given it to her," she said. "If it had been me. I'd have found the two points. I'm sure I would. That's why it wasn't me."
-
-### Friday, 20 November
+### Monday, 1 June
 
 The letter came in the internal mail. The grid on the envelope was full, and somebody had stuck on a second one.
 
@@ -338,11 +300,11 @@ I read it once, and put it in the box, with the sheets.
 - *Whether it ought to have got further than this* — **open**.
 - *Mine* — **open**.
 
-> *22 November, Sunday.* I've got the page here. It has a coffee ring on it, and a crease where somebody folded it to pass it back. I keep turning it over.
+> *1 June, Monday.* I've got the page here. It has a coffee ring on it, and a crease where somebody folded it to pass it back. I keep turning it over.
 >
-> I tried to answer it tonight. I said that they would have to on Tuesday, so I thought that I'd better see what it's like. I sat at the kitchen table from eight until nearly eleven. It's very hard! I had no idea. I've been asking people to do this since February.
+> I tried to answer it tonight. I said that they would have to tomorrow, so I thought that I'd better see what it's like. I sat at the kitchen table from eight until nearly eleven. It's very hard! I had no idea. I've been asking people to do this since February.
 >
-> I have twenty sheets in the box. Eighteen to give back.
+> Thirty-eight sheets in the box. Two that I can't give back.
 
 ---
 

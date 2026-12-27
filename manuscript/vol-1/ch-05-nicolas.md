@@ -5,11 +5,11 @@
 
 Across the top of Nicolás's sheet, in small, careful handwriting, was a single sentence: *Why should I accept that some people get better chances from birth?* When he dropped it on my desk back in February, he had hovered for a second and added under his breath, "And I don't mean money. Although that too."
 
-First year, Civil Engineering, from the suburbs: two buses every morning, and late whenever it rained. He kept his head down, apologised before saying something sharp, and watched the door with a slight resentment I took for shyness. On 17 February he had turned in one of three identical first pages alongside Diego and Renata. I assumed Diego had written it and the other two had copied, and I left it at that.
+First year, Civil Engineering, from the suburbs: two buses every morning, and late whenever it rained. He kept his head down, apologised before saying something sharp, and watched the door with a slight resentment I took for shyness. On 10 February he had turned in one of three identical first pages alongside Diego and Renata. I assumed Diego had written it and the other two had copied, and I left it at that.
 
-At least I knew why the room emptied at 8:25 now. The previous Tuesday someone had finally told me about the locked door at Calculus I, which made preparing for fifty-five minutes feel less like a personal insult.
+At least I knew why the room emptied at 8:25 now. The previous Thursday someone had finally told me about the locked door at Calculus I, which made preparing for fifty-five minutes feel less like a personal insult.
 
-### Preparation notes — 2 March 2026
+### Preparation notes — 16 February 2026
 
 > I started Sunday by drafting two full pages on why nobody owes anyone else affection. I even copied out Elizabeth Anderson's parody letter against luck egalitarianism, the one that shows how insulting it is to pity people for plain bad luck.
 >
@@ -23,7 +23,7 @@ At least I knew why the room emptied at 8:25 now. The previous Tuesday someone h
 >
 > Keep an eye on the clock. Give Andrés room to push back.
 
-### Tuesday, 3 March
+### Tuesday, 17 February
 
 Rain tapped against the high windows all morning. At 7:16 Nicolás hurried in from the corridor, shaking water from his sleeves after the second bus, and slid into the chair beside Bruno.
 
@@ -79,7 +79,7 @@ Before packing my folder, I copied the three pieces of Nicolás's question under
 - *What we owe to people harmed by plain bad luck* — **open**.
 - *Whether undeserved advantage creates duties without guilt* — **open**.
 
-Next Tuesday the same argument would move straight into money and neutrality. I laid Andrés's sheet and Valentina's sheet side by side on top of the pile and closed the folder.
+On Thursday the same argument would move straight into money and neutrality. I laid Andrés's sheet and Valentina's sheet side by side on top of the pile and closed the folder.
 
 ---
 

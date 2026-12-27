@@ -3,7 +3,7 @@
 
 ---
 
-I made this list in June, from the lines that were still on the board when the room emptied. I had meant to write down what we had answered.
+I made this list in March, from the lines that were still on the board when the room emptied. I had meant to write down what we had answered.
 
 - **Diego:** Does everybody have a reason to be moral, including the person who will never be caught?
 - **Mariana:** Once I know where a belief of mine came from, how much less sure should I be?
@@ -26,4 +26,4 @@ I made this list in June, from the lines that were still on the board when the r
 - **Mateo:** When I say that he liked Sundays, who is the sentence about?
 - **Bruno:** Does life have a meaning besides the ones we give it?
 
-There were twenty sheets, and all twenty are on the list.
+All twenty questions printed here are on the list.

@@ -1,14 +1,14 @@
 # II-2: Epistemology: What Can We Know?
 
-**File:** `vol-2/ch-02-epistemology.md` · **Status:** review · **Kind:** narrative · **Dates:** 18 and 25 August 2026
+**File:** `vol-2/ch-02-epistemology.md` · **Status:** review · **Kind:** narrative · **Dates:** 14 and 16 April 2026
 
 ## Disclosure
 
 Row “II-2” of the [plan](../../../../materials/story/disclosure.md).
 
-- **Said outright:** the study Esteban has quoted since March (I-9, 24 March) was retracted in May. Tomás finds the notice.
+- **Said outright:** the study Esteban has quoted since 24 February was retracted in March. Tomás finds the notice on the journal page.
 - **Clues, unexplained:** Andrés offers to help with the fund, and says outright that his family has a foundation. Ricardo asks which book.
-- **Kept for later:** the water story (II-6), anything about Lucía's application (II-9), Sidgwick's reply to Mariana (II-10).
+- **Kept for later:** the water story (II-6), anything about Lucía's application (II-B5), Sidgwick's reply to Mariana (II-10).
 
 ## Gabriel's mistakes: leave them in
 
@@ -26,6 +26,8 @@ Row “II-2” of the [plan](../../../../materials/story/disclosure.md).
 - 9 and 12 students still seated at 8:40.
 
 ## Tasks
+
+**S08 review.** Earlier specialist checks describe the original draft. Apply their guidance to the revised scenes in the [disclosure schedule](../../../../materials/story/disclosure.md), including any passages moved to II-B5. Keep the outstanding human reads open.
 
 ### II-2.T1: draft
 - **Status:** review

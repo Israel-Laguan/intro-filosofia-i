@@ -9,13 +9,13 @@ He had come early to ask me. He was standing in front of my desk with his cap in
 
 "Can what be handed in later?"
 
-"Philosophy," said Tomás. "All of it. I'm not being funny. I've got Calculus on Thursday and Physics on Tuesday and Statics after that. I thought, if I did those first, and then I did this. In November, say."
+"Philosophy," said Tomás. "All of it. I'm not being funny. I've got Calculus on Thursday and Physics on Tuesday and Linear Algebra after that. I thought, if I did those first, and then I did this. At the end of May, say."
 
 I said that it could. He thanked me with such relief that I didn't have the heart to add a date. By Friday I had said the same thing to five more of them.
 
-### Tuesday, 22 September
+### Thursday, 30 April
 
-I had been looking forward to that day since July, because of a table.
+I had been looking forward to that day since Holy Week, because of a table.
 
 "You're all looking at it," I said, with my hand on the desk. "Now walk to the back of the room. It gets smaller. But the table hasn't got any smaller, so the thing that shrank can't have been the table. David Hume's conclusion is that you have never seen a table. You've seen a picture of one, in your head [1]."
 
@@ -43,7 +43,7 @@ I believe that I said, "Of course." I looked down at the desk and couldn't think
 
 "The haircut," said Nicolás, from the back.
 
-She turned her head. "Yes," she said. "In March. You'd had it all cut off, and you didn't say anything. I thought you were someone who wanted the chair."
+She turned her head. "Yes," she said. "In February. You'd had it all cut off, and you didn't say anything. I thought you were someone who wanted the chair."
 
 "You called me Diego."
 
@@ -51,9 +51,9 @@ She turned her head. "Yes," she said. "In March. You'd had it all cut off, and y
 
 "It's just a coat," said Nicolás. "It's a *normal* coat."
 
-A few people laughed, carefully, and then a few more, because Sara had very nearly smiled. I saw Mateo look down at the sleeve of his own jacket. He'd worn the same one every Tuesday since the third of February.
+A few people laughed, carefully, and then a few more, because Sara had very nearly smiled. I saw Mateo look down at the sleeve of his own jacket. He'd worn the same one every morning since the third of February.
 
-"What do you see in the mirror?" said Camila. She clapped her hand to her mouth, for the second week running. "Sorry. You don't have to—"
+"What do you see in the mirror?" said Camila. She clapped her hand to her mouth, for the second class running. "Sorry. You don't have to—"
 
 "That's a good question," said Sara.
 
@@ -67,9 +67,9 @@ Then we went on with the table, as she had asked. I don't remember one word of w
 
 *By the bread*, I was thinking. I had lifted my hand to her, by the bread. And I hadn't spoken.
 
-I had told them on the first day of the block that we would come to other minds, and at five to eight I came to them, with some relief. I reminded them of the Mill and the beetle. Joaquín had been sitting on his hands since half past seven.
+At five to eight I reminded them of Mill and the beetle. I had meant to bring up Turing as well. Joaquín had got there two days ahead of me, while I was giving them the last quarter of an hour on Tuesday for their sums.
 
-"In April," I said, "I told you that Alan Turing had proposed a test for finding out whether a machine has a mind."
+"In March," I said, "I told you that Alan Turing had proposed a test for finding out whether a machine has a mind."
 
 "Technically," said Joaquín, "he didn't."
 
@@ -91,13 +91,31 @@ I said that I would look it up. I looked it up that same night, and it is on the
 
 He opened his mouth to reply, and for once he looked as if he would have liked longer. "Yeah," he said. "Okay. But if you never know, and it never comes up. If everyone's *happy*." He laughed. "Then who's lost anything?"
 
-Nobody had an answer ready. I said that it was an excellent question to stop on, and then I didn't stop, because I had Descartes to do, and an essay to set.
+Nobody had an answer ready. I began to clear my desk.
+
+"Professor," said Joaquín. He held out his hand.
+
+I shook it. He'd never done that before. None of them had. He had a warm, dry, rather formal handshake, like a boy who has been taught by an aunt.
+
+"What have I done?" I said.
+
+"Nothing. It was a good class." He was smiling. He looked, as he always did, to see how I had taken it. "Good course."
+
+"It isn't over yet."
+
+"No," said Joaquín. "Sure."
+
+He went round the whole room. He shook hands with Camila, who told him that he was being weird. He shook hands with Felipe, and with Elena, who wiped hers on her skirt first. He did Mateo, and Samuel, and the group round Tomás, who thought that it was a joke and lined up for it. The last one was Ricardo, who stood up. That one went on for some time. I heard Ricardo say that he would see him on Thursday, for the problem set. Joaquín told him that he would send it.
+
+That night I wrote *J. shook hands with everybody.* I couldn’t think what to write after that.
+
+On Thursday his chair was empty. I went on to Descartes.
 
 I did him in ten minutes. There is the body, which takes up space, and there is the mind, which thinks and doesn't. They are two different things, and the mind sits in the body and steers it, like a pilot in his ship [3]. And in May 1643 he had a letter from Princess Elisabeth of Bohemia, who was twenty-four and had read him with care. She wanted to know how. If the soul is a thing that only thinks, how does it push? What does it push *with* [4]?
 
 "And what did he say?" said Lucía.
 
-I was glad to hear from her. She had been looking tired, more tired than in the winter, which I couldn't make sense of. I had understood that things were easier at home.
+I was glad to hear from her. She had been looking tired, more tired than in March, which I couldn't make sense of. I had understood that things were easier at home.
 
 "He said that the union of the two is something we simply know, in its own way, and that we shouldn't try to picture it as one thing pushing another. She wrote back that she would find it easier to believe that the soul was made of matter."
 
@@ -105,17 +123,17 @@ I was glad to hear from her. She had been looking tired, more tired than in the 
 
 It ought to have been funny, and it was, nearly. It had only come a moment after I had already begun the next sentence. I told them that this was the essay. I wanted two pages for the following Tuesday. *What is Elisabeth asking, and has anybody answered her?* At twenty-five past I gave them the room.
 
-> *22 September.* Took out everything I've written this year about Sara. "Vain, a bit cold." "Pretending not to see her teacher." "The neat, slightly tired armour of a student who spends too much time on her phone." She was *studying*.
+> *30 April.* Took out everything I've written this year about Sara. "Vain, a bit cold." "Pretending not to see her teacher." "The neat, slightly tired armour of a student who spends too much time on her phone." She was *studying*.
 >
-> And the fifth of May. She asked whether beauty was really there or whether there was only a list of rules, and I gave her a talk about cynicism. She wasn't being cynical. She has the rules because she can't see it. That's what the question was. How could I have missed it?
+> And the twelfth of March. She asked whether beauty was really there or whether there was only a list of rules, and I gave her a talk about cynicism. She wasn't being cynical. She has the rules because she can't see it. That's what the question was. How could I have missed it?
 
 I spent that weekend reading every study I could find [5]. I thought that I owed her that much.
 
-### Preparation notes — 28 September 2026
+### Preparation notes — 4 May 2026
 
 > There are very few studies, and they are tiny. In one of them five people out of eight had trouble judging which faces were attractive. So three didn't. In another there is one woman, who can't recognise anybody, and her idea of a beautiful face is much the same as everyone else's.
 >
-> So I know nothing about what Sara sees. On the 22nd I wrote "because she can't see it" as though she had told me. She told me that she doesn't recognise faces. The rest was mine. I've put a line through it.
+> So I know nothing about what Sara sees. On 30 April I wrote "because she can't see it" as though she had told me. She told me that she doesn't recognise faces. The rest was mine. I've put a line through it.
 >
 > For tomorrow:
 >
@@ -125,7 +143,7 @@ I spent that weekend reading every study I could find [5]. I thought that I owed
 >
 > Esteban wants the start again. He says that it's Tomás's this time.
 
-### Tuesday, 29 September
+### Tuesday, 5 May
 
 "We went to the water plant," said Esteban. "On Friday. Us two and Elena."
 
@@ -189,7 +207,7 @@ I don't think that anyone was breathing.
 
 "Their van."
 
-The phone came round to me last. I held it for rather longer than I needed to. On the twenty-fourth of February there had been a plastic jug on the side table, and someone had offered him a cup, and he'd put his hand over it. I had smiled. I had written down which video I supposed he had been watching.
+The phone came round to me last. I held it for rather longer than I needed to. On the twelfth of February there had been a plastic jug on the side table, and someone had offered him a cup, and he'd put his hand over it. I had smiled. I had written down which video I supposed he had been watching.
 
 "Did they ever say so?" I asked. "The company?"
 
@@ -217,7 +235,7 @@ It was five to eight, and I had a class to give. I have seldom wanted to less. I
 
 "Then you can describe the job without saying what does it. When the water gets to here, stop. You could do it with a float, or with a chip. You could have a man with a whistle. That is one specification, and there are three machines." I drew them, badly. "Now then. Is that what a mind is? You burn your hand. Something in you registers it, you pull away, you swear, and next time you're careful. If that's what pain *is*, the job that it does, then you have it on account of how you're organised. What you're made of doesn't matter. You might be made of nerves or of something else."
 
-"Yes," said Joaquín at once. "That. I'll have that one."
+"I could build that," said Tomás.
 
 "It's the most popular view among philosophers of mind, though it's a long way from a majority. A third of them. I looked it up," I said, and I couldn't help glancing towards the window. Ricardo inclined his head. He wrote the figure down, and the time after it [7].
 
@@ -227,11 +245,11 @@ It was five to eight, and I had a class to give. I have seldom wanted to less. I
 
 "Somebody's got a very big headache," said Bruno.
 
-We all looked round. I think we were all so ready to laugh that we'd have laughed at anything. He was leaning back with his arms folded, and he told us that his uncle had once tried to organise eleven people into a photograph, at a christening, and had ended up in the pond. It was a good story. He had told it to us in May.
+We all looked round. I think we were all so ready to laugh that we'd have laughed at anything. He was leaning back with his arms folded, and he told us that his uncle had once tried to organise eleven people into a photograph, at a christening, and had ended up in the pond. It was a good story. He had told it to us in March.
 
 "I don't think anything is," said Mariana, when it was quiet. "I think you'd have described everything about it except that it hurts." She turned over a page and found that there was nothing on it. "I haven't done the reading, professor. I'm sorry. I had the test. But I don't see what the job has to do with it. I could tell you everything that my grandmother's death did to me. What I stopped eating, how long I slept. You'd have the whole list. And you wouldn't have it."
 
-"You're a dualist," said Joaquín, as you might tell someone that they had chalk on their back.
+"That sounds like dualism," I said.
 
 "I think that I'm not a list."
 
@@ -262,7 +280,7 @@ On my way out to fetch a coffee I passed the board by the canteen. There was a p
 
 "Oh, we didn't do it," said Bruno. "Everybody's got tests."
 
-I said that this was sensible of them. I was rather impressed, if anything. In June he would have held it in the middle of the examinations, on purpose. He had grown up a good deal that year, I thought, and it had happened so quietly that I had almost missed it.
+I said that this was sensible of them. I was rather impressed, if anything. In March he would have held it in the middle of the examinations, on purpose. He had grown up a good deal that year, I thought, and it had happened so quietly that I had almost missed it.
 
 "His voice is different," said Sara.
 
@@ -274,25 +292,8 @@ She had waited until he'd gone. She was putting her pencils into their case one 
 
 I thanked her. I thought that it must be very interesting, to listen to people like that.
 
-I had the essays under my arm. They were a thin lot, but I had fourteen, and I was looking for my coat when I found that there was somebody in the way.
-
-"Professor," said Joaquín. He held out his hand.
-
-I put down the essays and shook it. He'd never done that before. None of them had. He had a warm, dry, rather formal handshake, like a boy who has been taught by an aunt.
-
-"What have I done?" I said.
-
-"Nothing. It was a good class." He was smiling. He looked, as he always did, to see how I had taken it. "Good year."
-
-"It isn't over yet."
-
-"No," said Joaquín. "Sure."
-
-He went round the whole room. He shook hands with Camila, who told him that he was being weird. He shook hands with Felipe, and with Elena, who wiped hers on her skirt first. He did Mateo, and Samuel, and the group round Tomás, who thought that it was a joke and lined up for it. The last one was Ricardo, who stood up. That one went on for some time. I heard Ricardo say that he would see him on Thursday, for the problem set. Joaquín told him that he would send it.
-
-I put it in my notebook that night, since it had struck me as odd. *J. shook hands with everybody.* I couldn't think what to write after that, so I left it.
-
-> *29 September, late.* The essays. Fourteen, and most of them are thin. Three have the smoothness of February about them. I haven't the heart.
+I went back for the essays. Fourteen, and most of them very thin.
+> *5 May, late.* The essays. Fourteen, and most of them are thin. Three have the smoothness of February about them. I haven't the heart.
 >
 > Two are a different matter. In both Lucía's and Andrés's, the letter to Descartes was written by *Queen Elizabeth of England*. In 1643. She had been dead for forty years. I have never seen that mistake before in my life, and here I have it twice in one evening. One of them has copied the other. I suppose that it was Andrés, who has the least excuse. I'll have a word.
 >
@@ -306,7 +307,7 @@ I put it in my notebook that night, since it had struck me as odd. *J. shook han
 
 [1] ✓ David Hume, *An Enquiry concerning Human Understanding* (1748), sec. XII, part I: the table *“seems to diminish, as we remove farther from it”*, while the real one doesn't change, so that what was present to the mind was *“nothing but its image”* [@hume1748enquiry]. Thomas Reid replies that Hume was *“confounding real magnitude with apparent magnitude”*, as quoted by Ryan Nichols and Gideon Yaffe [@nichols_reid].
 
-[2] ✓ Joaquín was right, and I had been wrong since April. Alan Turing asks whether machines can think and then writes: *“I shall replace the question by another, which is closely related to it”* [@turing1950computing].
+[2] ✓ Joaquín was right, and I had been wrong since March. Alan Turing asks whether machines can think and then writes: *“I shall replace the question by another, which is closely related to it”* [@turing1950computing].
 
 [3] ✗ This is just what Descartes denies. In the sixth *Meditation* he writes: *“I am not only lodged in my body as a pilot in a vessel”*. Mind and body are *“so intimately conjoined”* that they make up a certain unity [@descartes1641meditations_veitch].
 

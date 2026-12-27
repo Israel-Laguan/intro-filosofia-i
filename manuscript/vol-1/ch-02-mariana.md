@@ -5,11 +5,11 @@
 
 Mariana's sheet was folded cleanly in half, with the corners matched. Inside, in neat, unhurried handwriting, she had written: *How do I know whether I really believe something or was just taught to believe it?*
 
-By mid-February I had her placed in a tidy drawer. First year, Civil Engineering, from a small town in another province. On the first day she had mentioned that her parents would only let her move to the capital if she lived in a student residence run by nuns. She walked to class, arrived before seven, and listened without fidgeting. I assumed she was a sheltered religious girl who needed a gentle push toward thinking for herself.
+By the tenth of February I had her placed in a tidy drawer. First year, Civil Engineering, from a small town in another province. On the first day she had mentioned that her parents would only let her move to the capital if she lived in a student residence run by nuns. She walked to class, arrived before seven, and listened without fidgeting. I assumed she was a sheltered religious girl who needed a gentle push toward thinking for herself.
 
-Last Tuesday had been Diego's session, which ended with our first one-page assignment due tomorrow: *If something benefited you and nobody would ever find out, would you do it? Why?* On Monday evening I drafted my notes for Mariana.
+Last Thursday had been Diego's session, which ended with our first one-page assignment, due on Tuesday: *If something benefited you and nobody would ever find out, would you do it? Why?* On Monday evening I drafted my notes for Mariana.
 
-### Preparation notes — 16 February 2026
+### Preparation notes — 9 February 2026
 
 > Keep the tone respectful. Mariana clearly wants to examine what she was handed, so give her a clear route out of unreflective habit without sounding hostile.
 >
@@ -23,7 +23,7 @@ Last Tuesday had been Diego's session, which ended with our first one-page assig
 >
 > Watch the clock. Since 3 February most of them have started packing up around 8:25. If they are bored, keep the pace brisk.
 
-### Tuesday, 17 February
+### Tuesday, 10 February
 
 At 6:58 Mariana was already in the front row with her notebook open. While I was unpacking my chalk she mentioned in passing that Sister Inés at her residence had checked her Physics notes the night before, and that the nuns were good company at supper. She spoke of them the way another student might speak of flatmates. I smiled and filed it under *upbringing*.
 
@@ -71,7 +71,7 @@ At 8:25 zips began to close along the rows. I rushed the final distinction onto 
 
 ### That evening
 
-At home I cleared the kitchen table and read the twenty assignments.
+At home I cleared the kitchen table and read until I had got through twenty of the thirty-eight assignments.
 
 Eight of them sounded as though the same committee had written them: balanced openings about human nature, three neat paragraphs, a hopeful last line. Esteban's cited a psychology study I had never heard of. I spent forty minutes searching for it online and found nothing.
 
@@ -79,7 +79,7 @@ Three pages were nearly identical, with only the adjectives changed: Diego's, Ni
 
 Mateo had handed in three lines saying he would do it for one day back. I wrote *too brief* in the margin. Isabel wrote a single sentence: *I did, in January, and everyone found out.* I took it for a figure of speech and moved on.
 
-By eleven o'clock I had set six pages aside without names. Twelve of the twenty were not written by the people who signed them.
+By eleven o'clock I had set six pages aside without names. I reckoned that twelve of the twenty had been written by somebody other than the person who signed them. The next morning I read the rest.
 
 ### What was left pending
 

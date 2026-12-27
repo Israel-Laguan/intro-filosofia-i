@@ -3,7 +3,7 @@
 
 ---
 
-There is a laboratory on the ground floor with a red lamp over the door. Under the lamp somebody has screwed a metal plate: *If the lamp is lit, do not enter.* I had walked past it every Tuesday since February. On the fourth of August, the first class of the second semester, I stopped and copied it out. The lamp was off, and a man was going in with a trolley.
+There is a laboratory on the ground floor with a red lamp over the door. Under the lamp somebody has screwed a metal plate: *If the lamp is lit, do not enter.* I had walked past it twice a week since February. On 7 April, the first morning back, I stopped and copied it out. The lamp was off, and a man was going in with a trolley.
 
 I reached the classroom at five to seven. Mateo was already there, by the window, with the thick notebook closed under his hands.
 
@@ -25,27 +25,27 @@ I asked him what he had told them.
 
 The door opened and Camila came in, talking to somebody behind her. Mateo found a pen.
 
-### Tuesday, 4 August
+### Tuesday, 7 April
 
-By half past seven there were nineteen of them. The empty chair was Bruno's.
+By half past seven there were people still coming in. One empty chair was Bruno's.
 
-"He's still at home," said Nicolás, beside it. "He says next week."
+"He's still at home," said Nicolás, beside it. "He says Thursday."
 
 I had drawn a line down the left side of the board and made two columns. One was headed *Finished* and the other *Not finished*.
 
-"In June Diego asked me whether philosophers had ever resolved anything," I said. "I told him that I would get back to him. This is me getting back to him."
+"In March Diego asked me whether philosophers had ever resolved anything," I said. "I told him that I would get back to him. This is me getting back to him."
 
-I explained the new arrangement. In the first semester they had brought the questions. In this one I would bring the subject, one branch at a time, twelve branches between now and November. For each of them I would say what had been settled and what hadn't, and we would put it in a column. I would lecture. They could keep their questions for the end.
+I explained the new arrangement. Before the break they had brought the questions. From now on I would bring the subject, one branch at a time, twelve branches between now and June. For each of them I would say what had been settled and what hadn't, and we would put it in a column. I would lecture. They could keep their questions for the end.
 
 "Is the end 8:25 or 8:40?" Camila asked.
 
 "And what's in the first column?" said Diego.
 
-There was nothing in it. I had meant to leave it bare until the following week, for effect. I went over and wrote *Logic*.
+There was nothing in it. I had meant to leave it bare until Thursday, for effect. I went over and wrote *Logic*.
 
 He waited to see whether there would be more.
 
-"One word in two months," he said, without malice, and copied it down.
+"One word in twelve days," he said, without malice, and copied it down.
 
 I wrote the text of the metal plate underneath and told them where it came from. "The lamp is off," I said. "May you go in?"
 
@@ -61,7 +61,7 @@ He said it to his desk. Esteban turned round to answer him, opened his mouth and
 
 "Somebody did," said Tomás. "You walk past it every week."
 
-"Read what it says," I told them. "It tells you what to do when the lamp is lit. About the rest of the time it says nothing at all. You filled that in yourselves. So did the man with the trolley, and so have I, every Tuesday since February."
+"Read what it says," I told them. "It tells you what to do when the lamp is lit. About the rest of the time it says nothing at all. You filled that in yourselves. So did the man with the trolley, and so have I, twice a week since February."
 
 That gave me my definition, and I was pleased to have reached it by way of a door. An argument is valid when there is no possible case in which its premises are true and its conclusion is false. To show that an argument is invalid you need one such case, and one is enough [1]. Felipe had needed three words.
 
@@ -99,20 +99,20 @@ I said that we would need the next three or four weeks for it.
 
 At 8:25 the zips began. Renata had drawn the lamp, the plate and the trolley on the back of a surveying sheet, all of it in correct perspective, without once looking as if she were attending to anything. She folded it in half and took it with her. I counted the ones who were still there at 8:40 and wrote `7` beside the date.
 
-### Preparation notes — 10 August 2026
+### Preparation notes — 8 April 2026
 
 > The new format works. Eleven minutes without an interruption, which by the standards of this group is a silence.
 >
 > Tomorrow is our strongest day. If philosophy has a bridge, this is the one, and I mean to walk them slowly across it. In order:
 >
-> 1. **What follows.** Valentina tells me that she has 112 applications for 37 grants. A gift. We can prove something about them without opening a single one.
+> 1. **What follows.** A crowded bus. Count the seats. Keep it to one stop.
 > 2. **Proof against testing.** Joaquín will know the example. He will want to tell it himself, and I should let him.
-> 3. **Frege and Russell.** The bridge that fell down. Diego has been owed this since June.
+> 3. **Frege and Russell.** The bridge that fell down. Diego has been owed this since March.
 > 4. **Gödel.** Briefly. *Every consistent system contains truths that it cannot prove* (1931). It never fails.
 >
 > Hold all questions until 8:10. Ricardo is reading ahead of me and has started a dictionary of the words we use in class. It is a pleasure to have one student who wants the exact sentence.
 
-### Tuesday, 11 August
+### Thursday, 9 April
 
 Bruno was back, in the third row, with his feet on the bar of Nicolás's chair.
 
@@ -120,25 +120,25 @@ Bruno was back, in the third row, with his feet on the bar of Nicolás's chair.
 
 "I heard. Felipe won."
 
-Valentina had come in with a cardboard box, which she put on her desk because there was no room for it anywhere else. It had held printer paper. Now it was packed with envelopes, in bundles, with elastic bands round them.
+Felipe had drawn a bus in the corner of his notes. I borrowed it, gave it a very long wheelbase and put it on the board.
 
-"Is that all of them?" I asked.
+"How many seats?" I asked.
 
-"A hundred and twelve. We closed on Friday."
+"Forty," he said.
 
-"And you can help thirty-seven."
+"And on board, counting everyone except the driver?"
 
-"Yes."
+"At this hour? Sixty, easy."
 
 I was delighted, and I am afraid that it showed. I went to the board and wrote:
 
-*There are 112 applicants. There are 37 grants. Nobody gets more than one, and none is shared.*
+*There are sixty passengers and forty passenger seats. Nobody shares a seat.*
 
-*Therefore at least 75 people will be refused.*
+*Therefore at least twenty passengers are without a seat.*
 
-"Look at that," I said. "We haven't opened an envelope. We don't know who they are or what they need, or whether you'll choose well. It makes no difference. If the first line is true, the second can't be false."
+"We haven't gone down the aisle," I said. "We don't know who got on first, or how far anybody has to go. If the first line is true, the second can't be false."
 
-"I knew that," said Valentina. "I've known it since Friday."
+"I knew that," said Felipe. "I was one of them."
 
 "But now you can prove it."
 
@@ -148,13 +148,13 @@ I was delighted, and I am afraid that it showed. I went to the board and wrote:
 
 "Then I'm not sure what I do with it."
 
-"Split them," said Samuel, who had been adding something up on his hand. "Half each. Then more people get one. Your line's gone."
+"I take my little brother on my lap," said Samuel. "He gets a seat and so do I. Your line's gone."
 
 "It has!" I said. "That is exactly what a premise is. Deny it and the conclusion has nothing to stand on. The reasoning is as good as it was before. It just isn't about you any more."
 
-"Half a bus fare gets you halfway," said Valentina. "We're not splitting them."
+"On my bus," said Felipe, "your brother would be taking somebody on his lap."
 
-She put the lid on the box and moved it under the desk. I left both lines on the board.
+I drew in the passengers standing in the aisle. I left both lines on the board.
 
 Joaquín already had his hand in the air. "Technically," he said, "where I study nobody proves anything. You write the thing, you run the tests, everything goes green, you send it."
 
@@ -174,7 +174,7 @@ Joaquín already had his hand in the air. "Technically," he said, "where I study
 
 "No," said Ricardo.
 
-It took him a moment to go on. He had been looking at the lines about the grants.
+It took him a moment to go on. He had been looking at the lines about the bus.
 
 "The proof was about numbers," he said. "Numbers do not run out. The ones in the machine do."
 
@@ -208,7 +208,7 @@ Diego nodded slowly. He wrote down the date, and then he drew a box round it.
 
 "All right," he said. "That's a bridge."
 
-I felt better than I had since June, which is probably why I went on talking.
+I felt better than I had since March, which is probably why I went on talking.
 
 "Other people tried to rebuild it," I said. "Russell was one of them. But the idea that mathematics is nothing but logic has been abandoned."
 
@@ -240,7 +240,7 @@ I repeated it. It is not often that somebody wants it word for word.
 
 The third row laughed. I said that it was a little more subtle than that.
 
-"No, but I like it. Can I try something?" He was already on his feet. He took the chalk out of my hand and stood in front of the two lines about the grants with his head on one side. "I'm not saying it's wrong. A hundred and twelve people, I accept that. Thirty-seven grants, one each, nobody shares. I accept all of it. What I don't see is why I have to accept the bottom line."
+"No, but I like it. Can I try something?" He was already on his feet. He took the chalk out of my hand and stood in front of the two lines about the bus with his head on one side. "I'm not saying it's wrong. Sixty passengers, I accept that. Forty seats, one each at most, nobody shares. I accept all of it. What I don't see is why I have to accept the bottom line."
 
 "Because it follows."
 
@@ -266,9 +266,9 @@ I knew where I was by then. Lewis Carroll published it in 1895, with a tortoise 
 
 We got as far as six. The last one had to go along the bottom edge of the board, in letters that nobody could have read from the back, and by then even Elena was laughing.
 
-"Seventy-five people are going to get a letter," said Valentina. "Whether he accepts it or not."
+"Twenty people are still standing up," said Valentina. "Whether he accepts it or not."
 
-It wasn't said loudly. Bruno looked at the box under her desk.
+It wasn't said loudly. Bruno looked at Felipe's drawing.
 
 "Yeah," he said. "No, sure. Sorry." He held the chalk out to me.
 
@@ -280,21 +280,21 @@ I said what I usually say at that point. An argument can hand you planks, one af
 
 He seemed to find that satisfactory. He gave me a small bow and went back to his seat, and Nicolás hit him on the arm.
 
-At 8:25 the zips went. Esteban told me on his way past that he had a definition of knowledge for next week and that it was better than mine. I hadn't given them mine. Lucía stayed until half past, for the second week in a row. In April she would have been at the bus stop by then, and I allowed myself some of the credit.
+At 8:25 the zips went. Esteban told me on his way past that he had a definition of knowledge for next week and that it was better than mine. I hadn't given them mine. Lucía stayed until half past, for the second class in a row. In March she would have been at the bus stop by then, and I allowed myself some of the credit.
 
-> *11 August.* A very good class, one awkward moment apart. Bruno took to pieces in four minutes an argument that some of my colleagues have never got to the bottom of, and he did it with the chalk in his hand. I must bring him more of them. Must find Ricardo's handbook.
+> *9 April.* A very good class, one awkward moment apart. Bruno took to pieces in four minutes an argument that some of my colleagues have never got to the bottom of, and he did it with the chalk in his hand. I must bring him more of them. Must find Ricardo's handbook.
 
 ### What was left pending
 
 Under the six lines there was just enough room for mine.
 
-- *At least seventy-five people will be refused* — **demonstrated under stated assumptions**.
+- *At least twenty passengers will be without a seat* — **demonstrated under stated assumptions**.
 - *The lamp is off, so you may go in* — **refuted**, as an inference.
 - *Arithmetic is only logic* — **partly resolved**. Frege's own version fell. There are others.
 - *One consistent system can prove every truth of arithmetic* — **refuted**.
 - *Why somebody who accepts the premises has to accept the conclusion* — **open**.
 
-When I turned round, Ricardo was standing at the other end of the board, in front of the two columns. I had kept *Logic* there all week, by writing *do not erase* beside it.
+When I turned round, Ricardo was standing at the other end of the board, in front of the two columns. I had kept *Logic* there since Tuesday, by writing *do not erase* beside it.
 
 "Which one, professor?" he said.
 

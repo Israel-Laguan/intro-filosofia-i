@@ -1,14 +1,14 @@
 # II-10: Philosophy of Religion: What Can We Say About the Transcendent?
 
-**File:** `vol-2/ch-10-philosophy-of-religion.md` · **Status:** review · **Kind:** narrative · **Dates:** 3–6 November 2026
+**File:** `vol-2/ch-10-philosophy-of-religion.md` · **Status:** review · **Kind:** narrative · **Dates:** 21–24 May 2026
 
 ## Disclosure
 
 Row “II-10” of the [plan](../../../../materials/story/disclosure.md). Intentional collision point of the trilogy; let events pile up without tidying them.
 
-- **Said outright:** Mariana's question (3 November); **Bruno** ("Honestly, professor, I think nothing makes sense", 3 November, and student support); the protest against Valentina (3–6 November).
-- **Clues, unexplained:** Daniela lends a coat (during the 3–6 November rain/protest).
-- **Kept for later:** Nov 10 shell-shocked quiet and Nov 12 administrative reckoning (II-11); Nicolás's signatures revealed (November); Gabriel's own question and Lucía's Wednesday/re-application (II-12).
+- **Said outright:** Mariana's question and Bruno's conversation on 21 May. The handover and Friday's call.
+- **Clue, unexplained:** Daniela lends a coat in the rain on 22 May.
+- **Kept for later:** mathematics and the committee (II-11), Gabriel's question (II-12), Lucía's Wednesday and the protest (II-B5).
 - **Never:** what was happening at Bruno's home; what was said at student support; any diagnosis; whether the course harmed him; any detail of method, place, means or plan.
 
 ## SP-01 guardrails for Bruno (approved 2026-12-26)
@@ -19,7 +19,7 @@ From [SP-01-raw.md](../../../../research/investigations/results/SP-01-raw.md) an
 - **Ask directly, plainly, in private:** Gabriel asks clumsily whether Bruno is thinking of killing himself, without negative framing ("you're not…?", `mccabe2017interview`), and refuses any promise of secrecy kindly (`mhfa2023arcl`, `mhfa2021au`, `jed2022faculty`).
 - **Forty minutes of football (six conditions):** Bruno leads it; the direct question is asked; nothing points to immediate danger/plan; the support office stays open; it ends in the walk; nobody then or later credits football with saving him.
 - **Desk handover, not just sitting outside:** Gabriel speaks at the desk with Bruno beside him and leaves only when a named person has taken over (or stays and follows an after-hours/health-service route if the office is closed or there is a wait, `javeriana2025protocolo`). Gabriel goes home frightened and unsure, not relieved.
-- **No reading list on 3 November:** help first, books later (Gabriel may write a list and not send it).
+- **No reading list on 21 May:** help first, books later (Gabriel may write a list and not send it).
 - **Safe messaging:** no method/place/plan; no single cause; no "committed suicide" or "successful/failed"; point to the back-matter international helpline note.
 
 ## SP-10 guardrails for Mariana and the class (checked 2026-12-26)
@@ -30,7 +30,7 @@ From [SP-10-raw.md](../../../../research/investigations/results/SP-10-raw.md) (1
 - **Classical proofs of God vs. lived Catholic faith:** Catholic teaching (*Catechism* nn. 31–35; Vatican I *Dei Filius* per Kerr 2010) treats arguments as "converging and convincing arguments", not scientific proofs, and Aquinas (*ST* I q. 2 a. 2) states nobody needs a proof in order to believe. Cosmological and moral/conscience arguments sit most at home in the tradition (Aquinas rejects the ontological argument, *ST* I q. 2 a. 1), while Newman (*Grammar of Assent* ch. 5) and Pascal (*Memorial*) distinguish lived assent from notional philosophical argument. Never make Mariana's faith rise or fall on a proof, nor imply Catholics dismiss arguments altogether.
 - **No caricature of religious life or faith:** never treat faith as a stage clever people outgrow, never treat entry as "a door shutting for good" or an escape, and never idealise religious life into perfection (CLAR 2022). Keep the congregation invented and clearly active.
 
-## SP-11 guardrails for the protest and fund aftermath (checked 2026-12-26)
+## SP-11 guardrails for II-B5, where the protest and fund aftermath now appear (checked 2026-12-26)
 
 From [SP-11-raw.md](../../../../research/investigations/results/SP-11-raw.md) (15/16 citations verified; facts `SP11-01` to `SP11-07`).
 
@@ -74,20 +74,22 @@ From [SP-17-raw.md](../../../../research/investigations/results/SP-17-raw.md) (1
 |---|---|---|
 | The twenty particles are the sceptic's | Cleanthes says it, and he believes in design (RU-22-09) | Note 3 |
 | He meets "nothing makes sense" with the safety factor | The guides say not to argue | He stops when he sees Bruno's face; Note 10 |
-| The coat | He notes the weather | December (II-B5) |
+| The coat | He notes the weather | November (II-B5) |
 
 ## Invented here, for the author to accept or change
 
 - Student support opens at half past nine that day. That gap is why the forty minutes happen, and Gabriel rings first to ask whether it can wait.
 - Bruno's answer to the direct question is withheld on the page, and Gabriel says so. The psychologist's name is withheld too.
-- Student support rings on Wednesday, with Bruno's permission, to say that he is being looked after.
+- Student support rings on Friday, with Bruno's permission, to say that he is being looked after.
 - The teacher of literature who "used to do the bishop", when Gabriel was seventeen.
 - Mariana's saint for the rain, and that she stopped believing in him at twelve.
 - The lady with the cake at Martín's wake.
-- *WHY 12 HOURS AND NOT 10?*, and the tall boy who goes in on Friday.
-- Andrés says at nine on Wednesday that he is resigning, and is still there at six.
+- The protest belongs to II-B5.
+- In II-B5 Andrés resigns on Wednesday and stays to do the filing.
 
 ## Tasks
+
+**S08 review.** Earlier specialist checks describe the original draft. Apply their guidance to the revised scenes in the [disclosure schedule](../../../../materials/story/disclosure.md), including any passages moved to II-B5. Keep the outstanding human reads open.
 
 ### II-10.T1: draft
 - **Status:** review

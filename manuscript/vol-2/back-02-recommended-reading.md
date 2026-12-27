@@ -3,7 +3,7 @@
 
 ---
 
-Twelve again. I made the first version of this list in October, when I wanted people to see how much I had read, and it had fifty-one titles. These are the ones that I would still lend. I have opened all of them, some of them later than I ought to have.
+Twelve again. I made the first version of this list in May, when I wanted people to see how much I had read, and it had fifty-one titles. These are the ones that I would still lend. I have opened all of them, some of them later than I ought to have.
 
 ### For the bus
 
@@ -29,7 +29,7 @@ Twelve again. I made the first version of this list in October, when I wanted pe
 
 - **The PhilPapers Survey of 2020.** What some seventeen hundred philosophers said when they were asked what they thought. It's a good cure for the word *most* [12].
 
-There is a longer list in my drawer, of books for when things are bad. I wrote it on the night of 3 November, and I'm not printing it. If things are bad, what you want is *Finding Help*, at the very end.
+There is a longer list in my drawer, of books for when things are bad. I wrote it on the night of 21 May, and I'm not printing it. If things are bad, what you want is *Finding Help*, at the very end.
 
 ---
 

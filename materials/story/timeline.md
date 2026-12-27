@@ -7,38 +7,40 @@ Class dates come from [the course calendar](../world/course.md#calendar). ◆ ma
 | When | In class | Outside | Gabriel knows |
 | --- | --- | --- | --- |
 | January | | Last year's evaluations. ◆ Mateo, who passed the exam weeks after his brother's funeral, enrols against his parents' wishes. ◆ Isabel pulls out of the lease | Only the evaluations |
-| Feb 3 | Twenty sheets. They start leaving while he is talking | Nine of them have Calculus at 8:45 ◆ behind a locked door. ◆ Diego's first notes go on sale the next week | He thinks they are bored. ◆ Quietly tucks Mateo's sheet towards the bottom of the stack and keeps postponing it |
-| Feb 10–24 | Diego, Mariana, Esteban and Tomás. ◆ Feb 24: guess which page a person wrote | Bruno opens the group chat. ◆ The first assignment: twelve of twenty are not their own | ◆ He learns about the locked door. He has everyone classified |
-| Mar 3–10 | Nicolás, then Andrés and Valentina | Valentina's campaign begins | The class argues without him, and he likes it |
-| Mar 17–24 | Daniela, Felipe | ◆ Samuel borrows from Mariana | Mariana and Samuel are tense "about religion" |
-| Apr 7–14 | Samuel, Ricardo | ◆ Andrés and Lucía begin. ◆ Camila finds out about the notes | "Ricardo is raising the level" |
-| Apr 21–28 | Lucía; Joaquín and Elena, to a half-empty room | ◆ First maths crunch. Nicolás has a girlfriend | Glad about Nicolás. ◆ April hurt over Calculus sheets under desks |
-| May 5–12 | Sara and Renata; Isabel | The debt comes out. ◆ Daniela leaves the room | It was money, not religion. ◆ Elena asked to leave his class |
-| May 19–26 | Camila, Mateo | ◆ The banner with Martín's name comes down | Mateo's brother was killed. Two sessions that he does not control |
-| Jun 2 | Bruno | Valentina's group wins. ◆ Nine of them study all night at Mariana's residence | The best class of the semester |
-| Jun 9 | Diego: have you resolved anything? | | He cannot answer |
-
-**Volume I ends** on Diego's question.
+| Feb 3 | Thirty-eight questions, grouped by subject | Nine Civil students run to Calculus I | One still seated. He puts Mateo's sheet near the bottom |
+| Feb 5–12 | Diego, Mariana, Esteban and Tomás | The first pages, Diego's notes, Bruno's chat | The locked door. The detector clears Joaquín and accuses Felipe |
+| Feb 17–24 | Nicolás, Valentina and Andrés, Daniela and Felipe | Campaign, Samuel's debt, the haircut | The mugger example. He thinks the debt is a quarrel over religion |
+| Feb 26 – Mar 5 | Samuel, Ricardo, Lucía | Surveying, the notes, Laura | Enthusiasm for Ricardo |
+| Mar 10–17 | Joaquín and Elena, Sara and Renata, Isabel and Camila | Midterms, the banner, Daniela leaves | Elena wanted to leave. He learns about the debt |
+| Mar 19–23 | Mateo, followed by two office visits | | Martín was killed |
+| Mar 24–26 | Bruno, then Diego's question | Nine revise together over soup | All 38 stay for Bruno. Gabriel has no answer for Diego |
 
 ## Volume II: Discussion
 
 | When | In class | Outside | Gabriel knows |
 | --- | --- | --- | --- |
-| July | | He reorganises the course. ◆ Those from the provinces go home; Bruno comes back late | |
-| Aug 4–11 | Opening; logic | 112 applications for 37 grants, ◆ many of them written by the machine. Lucía sets limits at home | Ricardo asks "how many?" |
-| Aug 18–25 | Epistemology: Esteban's definition and ◆ Nicolás's safety factor (Aug 18) | ◆ Tomás checks the study (Aug 25) | Esteban has been quoting a paper since March that was retracted in May ◆ |
-| Sep 1–8 | Science; language | ◆ Renata leaves; Daniela takes her chair in the canteen. Samuel gets a job offer. ◆ II-4 language uses identical AI-generated grant openings as a low-temperature seminar case study (meaning/reference without intent) | Ricardo has gone quiet |
-| Sep 15–29 | Metaphysics; mind. ◆ The last fifteen minutes become study time | ◆ Second maths crunch, until late October. Diego has his points and stops coming. ◆ Sara's condition. Bruno stops organising, ◆ and stops going to Calculus II. ◆ Visit to the water treatment plant (late Sep). ◆ Joaquín's last class (Sep 29) | Bruno seems more mature |
-| Oct 1–8 | Ethics. ◆ Diego comes back for it | ◆ Ricardo's report. Joaquín gone, ◆ still chatting. Laura leaves Nicolás | He starts preparing a defence |
-| Oct 13–20 | Ethics; politics | Bruno absent. ◆ Sara unmasks the chat (Oct 13, after two weeks); Gabriel brushes it off while drafting his defence. Mateo warns him. ◆ Mariana's community (late Oct). Martín's one-year anniversary (Oct 20) | He means to look for Bruno |
-| Oct 27–29 | Aesthetics: ◆ Renata's two canvases (kept compact). ◆ Esteban starts skipping | ◆ The message in the group chat | He hears a version of it |
-| Nov 3–6 | Religion: Mariana's question | The protest. The conversation with Bruno | He was late |
-| Nov 10–12 | Mathematics | The committee. ◆ Diego speaks. ◆ Mariana brings Isabel to Daniela's table | Ricardo is right about several things |
-| Nov 17 | Metaphilosophy: "and your sheet?" | Camila stays behind | He says it aloud |
-| Nov 24 | The sheets come back | ◆ The sheets are by hand; he knows every one without the names. ◆ Isabel leaves an envelope | ◆ He recognises every voice by hand; files 19 sheets (17 returned plus Renata's and Joaquín's Feb 3 originals) |
-| December | | Evaluations: "Now I have problems." ◆ He files the sheets and finds Daniela and Isabel | He knows less than in February, more exactly |
+| Mar 30 – Apr 5 | No classes | Holy Week | He revises and emails the syllabus |
+| Apr 7–16 | Opening, logic, epistemology | Bruno returns late. Andrés offers help with a possible fund | A crowded bus, Ricardo's demand for a figure, the safety factor and Tomás's check on a March retraction |
+| Apr 21–23 | Science, language | Renata leaves for the studio. Daniela takes her seat at lunch. Samuel's offer | His own machine-polished instructions |
+| Apr 28 | Metaphysics. Diego reaches sixty. Joaquín corrects Gabriel on Turing and shakes hands | Valentina has visited Elena's shelter | Isabel wants to be let off by someone |
+| Apr 30 – May 5 | Mind, Sara's account, water plant | Joaquín's substitute answers from Apr 29. Ricardo submits on May 5 | The two identical mistakes. Bruno seems more mature |
+| May 7–12 | Ethics. Diego returns. Laura, Daniela's reasons | Mateo warns him on May 7. The report arrives. Sara spots the substitute on May 12 | He works on his defence |
+| May 14–19 | Proposed criteria, then the canvases | Mariana's reference. Nicolás points to the lab sheet. Esteban has sixty | He believes the signatures |
+| May 21–22 | Religion, Mariana's question, Bruno | Student support. The coat | He was late |
+| May 26–28 | Mathematics, then metaphilosophy | The soup. May 27 hearing, Diego speaks, Felipe cleared. Nicolás tells the technician | The notes, the signatures and his own question |
+| May 29 – Jun 1 | | Samuel's contract, committee letter, campaign victory | Nineteen corrections required |
+| Jun 2–16 | Sheets on Jun 2, then no more classes | Nicolás keeps his. Corrections Jun 9, marks Jun 11, evaluations Jun 15, recovery test Jun 16 | About five of 38 fall short. He compares diary and register |
 
-**Volume II ends** with him deciding to check what he has been teaching.
+### Consent visits (II-B5)
+
+| When | What Gabriel sees or is told |
+| --- | --- |
+| Aug–Sep | At other lecturers' doors, through intermediaries and by post or email he seeks page review, cuts and signatures. Diego's reprimand, Samuel's partnership, Bruno's continuing help. Valentina gets 112 applications for 37 grants and does the scoring herself |
+| Oct 20 | Coffee with Mateo and Martín's friends, one year on |
+| Oct 29 | Camila's private reply goes to Civil. Andrés and Lucía, the incomplete form and the Wednesdays |
+| Nov 3–6 | Protest, criteria published, Andrés and Camila resign. Lucía returns the card. Valentina stays |
+| November | Place 38, independent reading, Lucía reapplies and ranks 39th. Camila tells him about the rice with permission |
+| Nov 30 | Twenty signatures. Seventeen June sheets plus two February originals. One Arendt card, two folders. He finally understands the lease and sets out for the library |
 
 ## Volume III: Final Paper
 
@@ -62,8 +64,4 @@ It starts three years later, in 2029, and keeps 2026 as the reference date for w
 
 ## Pacing check
 
-- **February to May:** comedy, buses and small wrong guesses.
-- **Late May and June:** the ground moves (Mateo, Diego's question).
-- **August and September:** ideas lead; the losses begin quietly.
-- **October to mid-November:** everything at once, and Bruno in the middle of it.
-- **Late November and December:** short scenes, few conclusions.
+Comedy and small misreadings until mid-March. Mateo and Diego change the pace. April gives the arguments room. The pressure peaks in May, followed by a quiet June reckoning. The later visits give each consequence time to emerge.

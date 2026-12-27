@@ -34,13 +34,13 @@
 - **Believes, wrongly:** that copying is the opposite of art.
 - **How she talks:** with her hands, or a pencil. She notices posture, light and proportions, and says them out loud without meaning to. "His shoulders are off."
 
-**The year from her side.** She buys the first page from Diego because she does not think that anything she writes will be hers either, and then cannot bear how ugly it looks and copies it out beautifully. At the canteen table she draws vectors for the others, and Elena tells her that it is the only time she has understood one. She fails Calculus without much surprise. A restoration workshop abroad sees a copy she posted in order to apologise for it, asks for the rest of her portfolio, speaks with her twice, and offers her a year's trial as a studio assistant (starting with stretchers, preparation, and notes — kept off original paint until she has the chemistry and applies for conservation school). She tells the table before she tells her family. She asks Gabriel to sign the form because he is the only lecturer whose name she remembers.
+**The year from her side.** She buys the first page from Diego because she does not think that anything she writes will be hers either, and then cannot bear how ugly it looks and copies it out beautifully. At the canteen table she draws vectors for the others, and Elena tells her that it is the only time she has understood one. She fails the Calculus midterm without much surprise. A restoration workshop abroad sees a copy she posted in order to apologise for it, asks for the rest of her portfolio, speaks with her twice, and offers her a year's trial as a studio assistant (starting with stretchers, preparation, and notes — kept off original paint until she has the chemistry and applies for conservation school). She tells the table before she tells her family. She asks Gabriel to sign the form because he is the only lecturer whose name she remembers.
 
 **Scenes to build**
 
-- **Two sketches** (May 5; in class). They go round the room. Diego asks which is worth more. She takes both back. ◆ She tells Gabriel quietly afterwards that he guessed wrong.
-- **The form** (Sep 1; Gabriel). He begins a speech about not giving up. She waits for him to finish and holds out the pen. ◆ In one plain sentence she says that where she is going, her repairs have to show to anyone who looks closely (RU-17-30).
-- **The parcel** (Oct 27; in class). Two small canvases, each of a table with an empty chair. One composition is hers and the other is supposed to be somebody else's.
+- **Two sketches** (Mar 12; in class). They go round the room. Diego asks which is worth more. She takes both back. ◆ She tells Gabriel quietly afterwards that he guessed wrong.
+- **The form** (Apr 21; Gabriel). He begins a speech about not giving up. She waits for him to finish and holds out the pen. ◆ In one plain sentence she says that where she is going, her repairs have to show to anyone who looks closely (RU-17-30).
+- **The parcel** (May 19; in class). Two small canvases, each of a table with an empty chair. One composition is hers and the other is supposed to be somebody else's.
 
 **By December.** She works as a studio assistant in the restoration workshop abroad (stretchers, notes, and preparation, studying chemistry toward conservation school), signs no restoration work (names go in the treatment report), and paints in the evenings when she has the light.
 
@@ -48,11 +48,11 @@
 
 | When | What happens | What Gabriel thinks |
 | --- | --- | --- |
-| ◆ Feb 17 | Buys her [first page](../story/assignments.md) from Diego and copies it out by hand, beautifully | Admires the handwriting, though he marks it down as copied from Diego |
-| May 5 | Her session, with Sara. ◆ Passes round two sketches and says one is a copy | Guesses wrong, with an argument ◆ (she tells him quietly afterwards) |
-| Aug | Restless | Worries that she is giving up |
-| ◆ Sep 1 | Gives up the place she fought an exam for, to take a year's trial as a studio assistant in a restoration workshop abroad (after sending her portfolio and two interviews), aiming for conservation school | Advises her to finish first. She thanks him and leaves |
-| ◆ Oct 27 | Sends the class two small canvases and a note: one is mine, one is mine after someone else's | The whole aesthetics class goes on it |
+| ◆ Feb 10 | Buys her [first page](../story/assignments.md) from Diego and copies it out by hand, beautifully | Admires the handwriting, though he marks it down as copied from Diego |
+| Mar 12 | Her session, with Sara. ◆ Passes round two sketches and says one is a copy | Guesses wrong, with an argument ◆ (she tells him quietly afterwards) |
+| Apr | Restless | Worries that she is giving up |
+| ◆ Apr 21 | Gives up the place she fought an exam for, to take a year's trial as a studio assistant in a restoration workshop abroad (after sending her portfolio and two interviews), aiming for conservation school | Advises her to finish first. She thanks him and leaves |
+| ◆ May 19 | Sends the class two small canvases and a note: one is mine, one is mine after someone else's | The whole aesthetics class goes on it |
 
 ## The surprise
 
@@ -64,11 +64,11 @@
 
 From [RU-17](../research/topics/RU-17-art-copies-forgeries.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **May 5, Vasari:** when Diego asks which sketch is worth more, Gabriel (from his May 4 preparation) brings Vasari's story of Andrea del Sarto's copy of Raphael, valued no less by someone who had worked on the original (RU-17-22). It answers Diego without settling him; a Note in I-16 clarifies it is Vasari's own story, not a document.
-- **May 5, Chinese painting:** Gabriel brings Xie He, who listed copying among the six laws yet ranked a brilliant copyist low (RU-17-25), beside Zhang Yanyuan on treasured tracings (RU-17-26). It speaks to her fear ("perfect hands and nothing to say") and leaves it unanswered. `[specialist]` Sinologist first.
-- **May 5 / I-16 Notes (not dialogue):** copying is not forgery; the false name is the offence (RU-17-31) — keep out of Diego's mouth on May 5 so it neither shames her in public nor brings his sales close before Nov 12. Also a Note in I-16 giving both sides on copying (RU-17-22, RU-17-24 to -27). Gabriel corrects "museums decide" for Dickie in I-16 (RU-17-02, RU-17-03, both reported). If Van Meegeren comes up, note that *Emmaus* copied no Vermeer (RU-17-15). Note that `manuscript/vol-1/ch-15-sara.md` already stages the opening line of the sketches scene ("His shoulders are tilted in mine..."); leave it for a later manuscript pass, as those are not the never-disclosed Oct 27 canvases.
-- **Sep 1, the form (and December):** restoration ethics require additions to be detectable, reversible and documented (RU-17-30). The workshop saw her copy and will train her as a restorer; Renata corrects "restoring is copying" in one plain sentence. Hired for a perfect hand and then must not hide it — gives "signs nothing" more weight. Do not correct Gabriel's belief that she is giving up (that is his arc), and do not correct Renata's "copying is the opposite of art" by a speech (her arc tests it).
-- **Oct 27, the two canvases:** Gabriel puts Goodman's point — knowing that one is a copy changes how you should look (RU-17-05, reported) — against the Bell (RU-17-08) and Lessing (RU-17-06, reported) side. They know one is a copy but not which, so both sides can be argued cleanly.
+- **Mar 12, Vasari:** when Diego asks which sketch is worth more, Gabriel (from his Mar 11 preparation) brings Vasari's story of Andrea del Sarto's copy of Raphael, valued no less by someone who had worked on the original (RU-17-22). It answers Diego without settling him; a Note in I-16 clarifies it is Vasari's own story, not a document.
+- **Mar 12, Chinese painting:** Gabriel brings Xie He, who listed copying among the six laws yet ranked a brilliant copyist low (RU-17-25), beside Zhang Yanyuan on treasured tracings (RU-17-26). It speaks to her fear ("perfect hands and nothing to say") and leaves it unanswered. `[specialist]` Sinologist first.
+- **Mar 12 / I-16 Notes (not dialogue):** copying is not forgery; the false name is the offence (RU-17-31) — keep out of Diego's mouth on Mar 12 so it neither shames her in public nor brings his sales close before May 27. Also a Note in I-16 giving both sides on copying (RU-17-22, RU-17-24 to -27). Gabriel corrects "museums decide" for Dickie in I-16 (RU-17-02, RU-17-03, both reported). If Van Meegeren comes up, note that *Emmaus* copied no Vermeer (RU-17-15). Note that `manuscript/vol-1/ch-15-sara.md` already stages the opening line of the sketches scene ("His shoulders are tilted in mine..."); leave it for a later manuscript pass, as those are not the never-disclosed May 19 canvases.
+- **Apr 21, the form (and December):** restoration ethics require additions to be detectable, reversible and documented (RU-17-30). The workshop saw her copy and will train her as a restorer; Renata corrects "restoring is copying" in one plain sentence. Hired for a perfect hand and then must not hide it — gives "signs nothing" more weight. Do not correct Gabriel's belief that she is giving up (that is his arc), and do not correct Renata's "copying is the opposite of art" by a speech (her arc tests it).
+- **May 19, the two canvases:** Gabriel puts Goodman's point — knowing that one is a copy changes how you should look (RU-17-05, reported) — against the Bell (RU-17-08) and Lessing (RU-17-06, reported) side. They know one is a copy but not which, so both sides can be argued cleanly.
 - **Do not say:** that museums or money make art in Dickie's theory; that Van Meegeren fooled every expert or was convicted over *Emmaus* (RU-17-15, RU-17-16); that forgery destroys Benjamin's "aura" (RU-17-13); that the brain sees a fake differently (RU-17-18: 14 people); that restorers never sign (no rule found either way); that Warhol showed shop boxes; any words as Lessing's; anything that leans towards which canvas is the copy; or the 2026 label study (RU-17-19) in dialogue or Gabriel's mouth (publication date by May unchecked).
 - **Weak support:** another author's report, RU-17-02, -03, -05, -06, -07; quoted in another work, RU-17-04, -29; abstract or extract only, RU-17-05, -07, -20, -21 (and RU-17-18 quote is from the abstract). Not opened at all: Danto 1964 and 1981, Dickie, Weitz, Goodman, Lessing, Dutton.
 - **SP-14 guardrails (checked & remediated 2026-12-26; 16/16 citations verified; `SP14-01` to `SP14-07`):**
@@ -84,7 +84,7 @@ From [RU-17](../research/topics/RU-17-art-copies-forgeries.md). Proposals, not e
 | Volume | On the page, unexplained | Said outright |
 | --- | --- | --- |
 | I | Two sketches, one of them a copy | That her family did not want her to study art |
-| II | Lines that are too good in Technical Drawing | Sep 1: she leaves, and for what. Oct 27: the two canvases |
+| II | Lines that are too good in Technical Drawing | Apr 21: she leaves, and for what. May 19: the two canvases |
 | III | One of the canvases hangs in Gabriel's office | — |
 
 **Never disclosed**

@@ -5,13 +5,13 @@
 
 Esteban's sheet had been written with a firm ballpoint and underlined twice beneath the last word. *Why should I believe something that cannot be proven scientifically?*
 
-First year, Environmental Engineering, from the suburbs. He came in late on the same bus as Tomás, which I blamed on the route, and whenever an argument drifted too far from numbers he cut across it with "Source?" On the evening of 17 February I had spent forty minutes searching online for a psychology study he cited in his first assignment, and I had found nothing at all.
+First year, Environmental Engineering, from the suburbs. He came in late on the same bus as Tomás, which I blamed on the route, and whenever an argument drifted too far from numbers he cut across it with "Source?" On the evening of 10 February I had spent forty minutes searching online for a psychology study he cited in his first assignment, and I had found nothing at all.
 
-I set his sheet beside Tomás's on Monday night and drafted my plan.
+I set his sheet beside Tomás's on Wednesday night and drafted my plan.
 
-### Preparation notes — 23 February 2026
+### Preparation notes — 11 February 2026
 
-> Shared session with Tomás, opening with the six unnamed paragraphs from 17 February.
+> Shared session with Tomás, opening with the six unnamed paragraphs from 10 February.
 >
 > Plan for Esteban's half:
 >
@@ -23,9 +23,9 @@ I set his sheet beside Tomás's on Monday night and drafted my plan.
 >
 > Raise the missing study before the room fills.
 
-### Tuesday, 24 February
+### Thursday, 12 February
 
-At 7:12 Esteban and Tomás hurried through the door together, shaking rain from their sleeves and apologising for the suburban bus. While Tomás walked to the back row, I stopped Esteban beside my desk and held out his 17 February page.
+At 7:12 Esteban and Tomás hurried through the door together, shaking rain from their sleeves and apologising for the suburban bus. While Tomás walked to the back row, I stopped Esteban beside my desk and held out his 10 February page.
 
 "I spent forty minutes looking for the study you cited in paragraph two," I told him quietly. "Author, title, journal. I couldn't find it anywhere."
 
@@ -35,7 +35,7 @@ Esteban blinked, looked down at the sheet, and went red to the ears.
 
 "Thank you," I said, and handed it back.
 
-The opening twenty minutes went to the projector and the six unnamed paragraphs from 17 February. Once the notebooks settled, I wrote *Esteban* and *Tomás* on the board and started on Esteban's side.
+The opening twenty minutes went to the projector and the six unnamed paragraphs from 10 February. Once the notebooks settled, I wrote *Esteban* and *Tomás* on the board and started on Esteban's side.
 
 "Before we touch a philosopher," I said, "take a bridge model out of one of your textbooks. Is the model literally true in every detail?"
 

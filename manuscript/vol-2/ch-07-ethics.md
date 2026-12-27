@@ -5,7 +5,7 @@
 
 Diego was in his old seat in the second row, with his jacket over the back of the chair and a pen out, as if he had never been anywhere else.
 
-It was five to seven. He had shown me his sixty points on the fifteenth of September, in a spreadsheet, and he had said goodbye to the front row one by one. He had missed the two classes since then, as he was perfectly entitled to.
+It was five to seven. He had shown me his sixty points on the twenty-eighth of April, in a spreadsheet, and he had said goodbye to the front row one by one. He had missed the two classes since then, as he was perfectly entitled to.
 
 "You've already got your points," I said. "Did I miscount?"
 
@@ -15,7 +15,7 @@ It was five to seven. He had shown me his sixty points on the fifteenth of Septe
 
 "I know," he said. "Go on."
 
-### Tuesday, 6 October
+### Thursday, 7 May
 
 I went on. I had my column from February, and I drew it on the board again, with half the steel left out.
 
@@ -51,17 +51,17 @@ She thought about it. "You'd have to have done it already," she said. "A few tim
 
 It's in Aristotle, near the beginning of the second book [3]. I told her so. She said that she hadn't done the reading, and that she was sorry. I said that it hardly seemed to matter.
 
-I looked round for somebody who hadn't spoken. Bruno was in the third row that morning, for the first time in a fortnight, with nothing on his desk.
+I looked round for somebody who hadn't spoken. There was nothing on Bruno's desk. I remembered the last time I had asked him to take sides, on Tuesday, as he was putting his things away.
 
 "Bruno? Whose side are you on?"
 
 "Honestly, professor, whichever you think," said Bruno.
 
-It was said very nicely. I was a little disappointed, and I moved on.
+I had thought at the time how nicely he said it. I looked round for somebody else.
 
 "Can I?" said Diego.
 
-He'd had his arms folded. Now he unfolded them and leaned forward, and I felt the class settle itself to watch, as it used to in the winter.
+He'd had his arms folded. Now he unfolded them and leaned forward, and I felt the class settle itself to watch, as it had in February.
 
 "That's four people telling me why it's wrong," he said. "They're good. I'll take all four. I asked you something else, though."
 
@@ -69,7 +69,7 @@ He'd had his arms folded. Now he unfolded them and leaned forward, and I felt th
 
 "In February. I said—"
 
-"You said, 'You've told me why it's wrong. I asked why not.'" I had it by heart. I had been carrying it about since June, along with the other thing that he had said to me. "I gave you Hobbes, and he wasn't enough. I've been reading since then. I should like to tell you what I found."
+"You said, 'You've told me why it's wrong. I asked why not.'" I had it by heart. I had been carrying it about since March, along with the other thing that he had said to me. "I gave you Hobbes, and he wasn't enough. I've been reading since then. I should like to tell you what I found."
 
 I had two books on the desk with slips of paper in them. I'd thought a good deal about whether to do this.
 
@@ -83,7 +83,7 @@ Diego was sitting quite still.
 
 "It's a no from them. It's a no from me. You can be told that you're a villain. I can't show you that you've made a mistake in your arithmetic."
 
-I had supposed that he would enjoy it. He'd waited eight months, and he had won, or I thought that he had. He didn't look like a man who has won anything. He was frowning at the two books.
+I had supposed that he would enjoy it. He'd waited three months, and he had won, or I thought that he had. He didn't look like a man who has won anything. He was frowning at the two books.
 
 "Then why did they?" he said.
 
@@ -125,11 +125,11 @@ I had been hoping for this, since I'd prepared it. "Thomas Hobbes," I said. "You
 
 "No, but—"
 
-"You said that. In April. It was you that said it."
+"You said that. In February. It was you that said it."
 
 It had been me. I looked through my notes for a while.
 
-"You asked me that," said Lucía. She had turned round in her seat. "In April. What if they don't do their part. I went home and I couldn't sleep."
+"You asked me that," said Lucía. She had turned round in her seat. "In March. What if they don't do their part. I went home and I couldn't sleep."
 
 "Did you get anywhere?" said Samuel.
 
@@ -143,7 +143,7 @@ They seemed rather pleased with each other. I said that there was one more thing
 
 He said it in his telephone voice. Nobody laughed, and he put the coin away. I wrote his question up beside Diego's, and then I stood and looked at the two of them. A promise is one thing. If it's a friend, some people say that *owe* was never the word [7]. I couldn't find a sentence that would do for all of it, and I have not found one since.
 
-It was twenty-five past eight. He told me on his way to the door that the firm in the capital had given him until November. He had talked them into it. He might have been talking about a delivery.
+It was twenty-five past eight. He told me on his way to the door that the firm in the capital had given him until the end of May. He had talked them into it. He might have been talking about a delivery.
 
 Nine of them stayed to work. At twenty to nine I began to stack the chairs, and when I got to the back row Nicolás was still in his.
 
@@ -151,11 +151,11 @@ Nine of them stayed to work. At twenty to nine I began to stack the chairs, and 
 
 I sat down.
 
-"You know in April I said I'd gone for coffee with someone. Well, she's called Laura. I never said. I met her at the bus stop. She asked me if the thirty-one had gone, and I said she'd know if it had, because everybody'd be happier. And she laughed. I'd never—" He stopped. "It doesn't matter. She's really funny. She's a lot funnier than me. That's not the point."
+"You know in March I said I'd gone for coffee with someone. Well, she's called Laura. I never said. I met her at the bus stop. She asked me if the thirty-one had gone, and I said she'd know if it had, because everybody'd be happier. And she laughed. I'd never—" He stopped. "It doesn't matter. She's really funny. She's a lot funnier than me. That's not the point."
 
 He was going at it from the wrong end, and he knew it. He had a sheet of integrals in front of him and he was folding down one corner.
 
-"I've got these four friends. From home. We've known each other since we were about six. And in June somebody put up a picture, me and her, and one of them said something. Under it. About her. How she looks." He folded the corner back up. "And I laughed. I put the little face. And then I just didn't mention her again. If they asked, I was busy. If she said, what are we doing on Saturday, I was always busy on Saturday. I got really good at it. I was *organised*."
+"I've got these four friends. From home. We've known each other since we were about six. And in April somebody put up a picture, me and her, and one of them said something. Under it. About her. How she looks." He folded the corner back up. "And I laughed. I put the little face. And then I just didn't mention her again. If they asked, I was busy. If she said, what are we doing on Saturday, I was always busy on Saturday. I got really good at it. I was *organised*."
 
 "And she found out."
 
@@ -171,15 +171,37 @@ He looked at me to see whether I'd heard it.
 
 I said that I was sorry.
 
-"No, but it was me," he said. "That's what I'm telling you. I'm not telling you so you'll be sorry. I did it. She didn't do anything. All that stuff I said in March, about who gets picked, and it's not fair, it's all down to your face. And then *I*..." He turned the sheet over, though there was nothing on the back of it. "I've got the test on Thursday."
+"No, but it was me," he said. "That's what I'm telling you. I'm not telling you so you'll be sorry. I did it. She didn't do anything. All that stuff I said in February, about who gets picked, and it's not fair, it's all down to your face. And then *I*..." He turned the sheet over, though there was nothing on the back of it. "I've got the test tomorrow."
 
-I helped him to put the chair up. I was thinking of a morning in April when he had gone red and said *someone*, and I had smiled at my notes. I'd had him down as a problem in March, and in April I had moved him to the other column. It had been such a satisfying thing to do. I had never even asked her name.
+I helped him to put the chair up. I was thinking of a morning in March when he had gone red and said *someone*, and I had smiled at my notes. I'd had him down as a problem in February, and in March I had moved him to the other column. It had been such a satisfying thing to do. I had never even asked her name.
 
-### Thursday, 8 October
+### Later that morning
 
-It came in the internal mail, in one of those brown envelopes that go round and round until the grid on the front is full of names. The last name on the grid was mine.
+The porter had brought me a letter during class. It had come in the internal mail, in one of those brown envelopes that go round and round until the grid on the front is full of names. The last name on the grid was mine.
 
-There was a letter from the School of Engineering, two paragraphs long. A report on my course had been received on the first of the month. The academic committee would hear it, and me, on the twelfth of November at ten. A copy was attached.
+When I came out of the classroom, and Mateo was standing in the doorway. The others had gone ahead. He had his jacket on.
+
+"Have you seen Bruno?" he said.
+
+"Not today."
+
+"He hardly said a word on Tuesday."
+
+"No. Hardly anybody did."
+
+"He's stopped coming to Calculus." He moved out of the way to let someone pass. He never said a thing until he had got it ready, and I waited, with the envelope from the School still tucked under my arm. "He's stopped being funny."
+
+"He's working," I said. "People grow up, Mateo. It suits him."
+
+"No," said Mateo. "I know what this is."
+
+He didn't raise his voice. He looked at me for a moment longer, to see whether it had gone in. I said that I would look for him. He asked me whether I meant today. I said this week, certainly, I would make a point of it, and I wrote *Bruno* on the envelope in front of me, so that he could see me do it.
+
+"Thank you," said Mateo.
+
+I heard him go down. When I came out a few minutes later he was sitting on the bottom stair, and Diego was next to him, with two coffees. I think they were talking about football.
+
+I opened the envelope upstairs. A report on my course had been received on 5 May. The academic committee would hear it, and me, on Wednesday, 27 May at ten. A copy was attached.
 
 There were twenty-three pages, and a table. I know the form. They showed it to me when I was first lent to them, with some pride: it's what you fill in when a part arrives from the workshop and it isn't what the drawing says. You put down what was required and what was found. You put where, and when, and on what evidence. It doesn't ask how you feel about the part. In the box marked *Raised by*, in small square capitals, was the name of the student whom I had meant to recommend for the assistantship.
 
@@ -187,35 +209,35 @@ I read it standing up.
 
 Then I sat down and read it again, looking for the insult, and there wasn't one. The third time I had a pencil. The fourth time it was dark, and they had switched off the heating. This is what I had lost by then.
 
-> **24 February.** That I had put twenty assignments through "an instrument with no stated margin of error", and had drawn conclusions from it.
+> **12 February.** That I had put twenty assignments through "an instrument with no stated margin of error", and had drawn conclusions from it.
 >
-> **14 April.** That I had said the *Meno* "settles the matter". He has turned the page. One page! Socrates says that there's a good deal of it that he wouldn't swear to.
+> **3 March.** That I had said the *Meno* "settles the matter". He has turned the page. One page! Socrates says that there's a good deal of it that he wouldn't swear to.
 >
-> **28 April.** That Turing's test detects a mind. "Corrected by a student, 22 September, 7:58."
+> **10 March.** That Turing's test detects a mind. "Corrected by a student, 28 April, 8:26."
 >
-> **11 August.** That a theory was "abandoned by most philosophers". *Required:* how many, asked by whom. *Found:* nothing.
+> **9 April.** That a theory was "abandoned by most philosophers". *Required:* how many, asked by whom. *Found:* nothing.
 >
-> **11 August.** "Truths that can never be proved, by anybody." *Missing:* "in that system." Three words. He's right, he's *right*, and I've said it to every class I have had for eleven years.
+> **9 April.** "Truths that can never be proved, by anybody." *Missing:* "in that system." Three words. He's right, he's *right*, and I've said it to every class I have had for eleven years.
 
 I checked them all [8]. Beside the first one I wrote *fair, but minor*. I had only given one mark on the strength of it.
 
 There were others that puzzled me. They were neat, dated, properly reasoned, and they rested on things that I was almost sure I had never said. I had never told anybody that free will had been disproved. I didn't believe that I had called Hobbes's answer to the Fool a proof. Those entries had a small *n* after the date, and the key on the first page said *n: from notes*. I took it that he meant his own.
 
-It was past nine when I remembered September. He had stopped me on the stairs, with his folder under his arm. "Would you want it numbered, professor?" he'd said. I had supposed that it was Elisabeth and Descartes. I was carrying a projector. "Whatever suits you, Ricardo," I had said.
+It was past nine when I remembered April. He had stopped me on the stairs, with his folder under his arm. "Would you want it numbered, professor?" he'd said. I had supposed that it was Elisabeth and Descartes. I was carrying a projector. "Whatever suits you, Ricardo," I had said.
 
 He had numbered it. There were forty-one.
 
-### Preparation notes — 12 October 2026
+### Preparation notes — 11 May 2026
 
-> **For the twelfth of November.** Begin with what I concede, and be quick about it. Then:
+> **For the twenty-seventh of May.** Begin with what I concede, and be quick about it. Then:
 >
 > 1. *A course is not a component.* When a part doesn't match the drawing, you know which one to blame. Who drew the drawing? He never says. His form can show that I departed from a standard. It can't show that the standard was right.
 >
 > 2. *Simplifying isn't lying.* You can't teach Gödel in nine minutes and put in all the conditions. Every teacher in this building leaves something out. The Physics people begin by leaving out the *air*. (Find a good example. Ask somebody in Physics. Not the one with the beard.)
 >
-> 3. *The entries marked n.* Go through my own notes for each date. I've done February and March, and it took all of Saturday. On 3 March I said that nobody deserves the start they get, and he has me saying that nobody deserves anything. They aren't the same! Look at April tonight.
+> 3. *The entries marked n.* Go through my own notes for each date. I've done February and March, and it took all of Saturday. On 17 February I said that nobody deserves the start they get, and he has me saying that nobody deserves anything. They aren't the same! Look at April tonight.
 >
-> 4. *Why here?* If he had these in his hand in August, why didn't he put his hand up? He used to. I'd have thanked him. I think I would have thanked him.
+> 4. *Why here?* If he had these in his hand in April, why didn't he put his hand up? He used to. I'd have thanked him. I think I would have thanked him.
 >
 > 5. *The elective itself.* Somebody on that committee asked two years ago what it was for. Get the figures from the registrar: how many sign up, how many stay. Don't let it turn into a discussion of whether they need philosophy at all. It will turn into that.
 >
@@ -223,9 +245,9 @@ He had numbered it. There were forty-one.
 >
 > **For tomorrow.** Moral facts: is there anything there to get right? Hume, Herodotus. Then *who is responsible*, if there's time.
 >
-> Camila says that Joaquín is in great form. He has a cold and he's working from home, and he's doing half of the year's problem sheets in the chat, with jokes. I'm glad that somebody is enjoying October.
+> Camila says that Joaquín is in great form. He has a cold and he's working from home, and he's doing half of the year's problem sheets in the chat, with jokes. I'm glad that somebody is enjoying May.
 
-### Tuesday, 13 October
+### Tuesday, 12 May
 
 He was at his desk by the window when I came in. He stood up, as he always did. "Good morning, professor," said Ricardo, and I said good morning. He opened the notebook. As far as I could see, he was waiting for the class to start, and he hoped that it would be a good one.
 
@@ -259,9 +281,9 @@ It took the room a second or two. I gave them the figures while they were enjoyi
 
 "What did you say the date was?" said Daniela.
 
-I looked at the board. "The thirteenth."
+I looked at the board. "The twelfth."
 
-"Tuesday the thirteenth," said Daniela. "I thought so." She was two rows from the window, at the back, with her hands flat on her closed notebook. "I've worked it out. My question. From March."
+"Four months tomorrow," said Daniela. "I thought so." She was two rows from the window, at the back, with her hands flat on her closed notebook. "I've worked it out. My question. From February."
 
 "Is there a reason to forgive?"
 
@@ -317,11 +339,11 @@ It was a quarter past eight. I thought that we had finished, and that I might ge
 
 "That isn't him," said Sara.
 
-She had her phone in her hand. It's the one thing that I ask them not to do, and I'd stopped asking in September.
+She had her phone in her hand. It's the one thing that I ask them not to do, and I'd stopped asking in April.
 
 "Who isn't?"
 
-"Joaquín. I was looking for the answer to number six, so I was going back up." She scrolled with her thumb. "He never puts a full stop at the end. Now he always does. He gets words wrong, and then he sends the right one with a little star. There isn't a star since the first. And he doesn't answer you in the morning. He *never* did, he's asleep. This one answers Felipe at ten past four."
+"Joaquín. I was looking for the answer to number six, so I was going back up." She scrolled with her thumb. "He never puts a full stop at the end. Now he always does. He gets words wrong, and then he sends the right one with a little star. There isn't a star since the twenty-ninth. And he doesn't answer you in the morning. He *never* did, he's asleep. This one answers Felipe at ten past four."
 
 "He's got a cold," said Camila. "He's up."
 
@@ -335,13 +357,13 @@ They had all got their phones out by then. I stood at the front of the class, lo
 
 "Has anyone actually seen him?" said Elena.
 
-Nobody had. They'd last seen him on the twenty-ninth of September.
+Nobody had. They'd last seen him on the twenty-eighth of April.
 
 "He shook hands with us," said Mateo.
 
 Camila was already typing. She read it out as she did it. "*Joaquín, is this you?*" I could hear people breathing. It can't have been more than four seconds. She looked at the screen for a good deal longer than that, and then she read us the answer, in a small, clear, careful voice.
 
-"*No. He's on a scholarship, abroad. He left on the first. I'm a model, he trained me on his messages. He said to tell you if anybody asked.*"
+"*No. He's on a scholarship, abroad. He left on 29 April. I'm a model, he trained me on his messages. He said to tell you if anybody asked.*"
 
 There was a full stop at the end. She held it up so that we could see.
 
@@ -353,7 +375,7 @@ Then everybody was talking. Esteban said that it was *disgusting*. He said it th
 
 That stopped them.
 
-I should like to be able to say what I did next with some pride. I looked at the clock. It was twenty-three minutes past. I said that this was most interesting, and that strictly speaking it belonged to the previous block. We could put it down as a footnote to other minds, and come back to it in November if there was time.
+I should like to be able to say what I did next with some pride. I looked at the clock. It was twenty-three minutes past. I said that this was most interesting, and that strictly speaking it belonged to the previous block. We could put it down as a footnote to other minds, and come back to it before we finished if there was time.
 
 They looked at me. Diego, who had not said a word since Daniela spoke, was looking at me too.
 
@@ -370,19 +392,19 @@ I gave them the room and sat down at my desk with the folder. I had April to do.
 - *Whether we get to be good by practising* — **partly resolved**.
 - *People disagree about right and wrong, so there's nothing to be right about* — **refuted**, as an argument. What it concludes is **open**.
 - *Whether forgiving can be owed* — **open**. Daniela's answer is hers, and it's no.
-- *Whether pleasure is the only thing that's good in itself* — **open**. In May I had it nearly finished off, with a show of hands [13].
+- *Whether pleasure is the only thing that's good in itself* — **open**. In March I had it nearly finished off, with a show of hands [13].
 - *Whether everybody has a reason to be moral* — **open**. Two books, and Diego.
 - *What you owe to someone who won't keep their side* — **open**. Samuel never signed.
 
-I asked at the registrar's window at noon. I was there about my own figures. The clerk looked it up while mine were printing, and it was quite true. He had gone on the first. The form had been in since August, and it had a line at the bottom for *Teachers informed*, and somebody had put a tick in it.
+I asked at the registrar's window at noon. I was there about my own figures. The clerk looked it up while mine were printing, and it was quite true. He had gone on 29 April. The form had been in since April, and it had a line at the bottom for *Teachers informed*, and somebody had put a tick in it.
 
 He had held out his hand to me, and I'd asked him what I had done.
 
-> *13 October.* They voted on it tonight, in the chat, whether to take the thing out. Camila told me in the corridor. It had wished them all luck with Statics.
+> *12 May.* They voted on it tonight, in the chat, whether to take the thing out. Camila told me in the corridor. It had wished them all luck with Physics.
 >
-> Eleven to go and five to stay. One person hadn't voted. She told me who the five were, and I was surprised by two of them.
+> Eleven to go and five to stay. The others hadn't voted. She told me who the five were, and I was surprised by two of them.
 >
-> Twelve still there at 8:40. Politics next Tuesday. Valentina has asked whether she can have the whole hour, and I said yes, with pleasure. It'll save me preparing it.
+> Twelve still there at 8:40. Politics on Thursday. Valentina has asked whether she can have the whole hour, and I said yes, with pleasure. It'll save me preparing it.
 
 ---
 

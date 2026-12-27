@@ -5,9 +5,9 @@
 
 Elena's sheet was folded once across the middle, in clean handwriting with generous margins: *Why should a human life be worth more than another kind of life?* The words *should be worth* were underlined with a single straight stroke.
 
-I remembered her from 3 February as the last person still in her seat at 8:31, hunched over her page and finishing a sentence while the rest of the room had already gone down the stairs. I had taken her for an ally. First year, Environmental Engineering, from another province. She sat in the fourth row, wore plain clothes, and did not eat meat. On 17 February she had turned in a brief, unadorned first assignment that received a middling mark, which I thought fair for an honest first draft. By late April I was sure I knew what she had come for. She was polite, she minded about animals, and she was hoping for a sympathetic lecture.
+I remembered her from 3 February as the last person still in her seat at 8:31, hunched over her page and finishing a sentence while the rest of the room had already gone down the stairs. I had taken her for an ally. First year, Environmental Engineering, from another province. She sat in the fourth row, wore plain clothes, and did not eat meat. On 10 February she had turned in a brief, unadorned first assignment that received a middling mark, which I thought fair for an honest first draft. By March I was sure I knew what she had come for. She was polite, she minded about animals, and she was hoping for a sympathetic lecture.
 
-### Preparation notes — 27 April 2026
+### Preparation notes — 9 March 2026
 
 > Shared session with Joaquín (*other minds*), right in the middle of the second Calculus I test crunch. Last week a quarter of the room was already sneaking integrals under their notebooks, so expect empty chairs.
 >
@@ -18,7 +18,7 @@ I remembered her from 3 February as the last person still in her seat at 8:31, h
 > 3. **Core positions.** Bentham (*“can they suffer?”*), Singer (equal consideration versus equal treatment), Regan (equal inherent value).
 > 4. **The hard lines.** Kant's indirect duties, then Bernard Williams and Cora Diamond as the strongest opposing views without excusing cruelty.
 
-### Tuesday, 28 April
+### Tuesday, 10 March
 
 By 7:50 we had spent twenty minutes on Joaquín's sheet, in a room with half its chairs empty. He had enjoyed himself. I had hurried. Elena had not said a word. I moved to the other side of the board and wrote her question there.
 
@@ -66,7 +66,7 @@ The room paused. Elena turned slightly in her seat to face him, waited a long be
 
 Nobody replied for several seconds. Joaquín's grin thinned and disappeared, and he looked down at his desk. I opened my mouth to build a bridge back to Mill, then saw zips closing along the front row. It was 8:25.
 
-"Keep reading," I called over the sound of bags. "We'll pick up on Tuesday."
+"Keep reading," I called over the sound of bags. "We'll pick up on Thursday."
 
 ### What was left pending
 
@@ -76,7 +76,7 @@ When the room cleared at 8:40, I wrote a small `6` in the corner of my notebook 
 - *Whether all lives weigh the same* — **open**.
 - *What property would do the work, and whether all humans have it* — **open**.
 
-> *28 April.* Half the room skipped for Calculus, and I caught two integral sheets under the desks. Still, Elena's half went well. The lettuce joke warmed the room, she stayed polite and took careful notes, and her line to Joaquín pulled the whole morning together. I'll keep an eye on her.
+> *10 March.* Half the room skipped for Calculus, and I caught two integral sheets under the desks. Still, Elena's half went well. The lettuce joke warmed the room, she stayed polite and took careful notes, and her line to Joaquín pulled the whole morning together. I'll keep an eye on her.
 
 ---
 
