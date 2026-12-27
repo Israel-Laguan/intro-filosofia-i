@@ -1,0 +1,7 @@
+{
+  "prompt": "Precise background correction only. Edit this exact wide 2.1 to 1 painting, at the same high resolution. Keep the three people pixel faithful in pose, anatomy, faces, hands, clothes, light and placement. Keep the entire foreground with the tiny ticket and the desk untouched. Keep the beauty of the early morning oil brushwork. The teacher's desk is at the FRONT of the classroom and we look from there towards the BACK of the classroom. REMOVE the chalkboard and door from the far wall behind the middle walking student. Replace them with a plain aged plaster back wall with lovely raking window shadows, indigo and umber. Reverse the orientation of the EMPTY student desks so the chairs behind them face forward towards us and the foreground teacher's desk. Middle person continues walking away towards the back between empty desks, glancing back as before. Keep the slatted side windows. No additional people, posters, lettering or objects. No borders.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/interior-03/15.png"
+  ],
+  "transparent_background": false
+}

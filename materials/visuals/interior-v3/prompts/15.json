@@ -1,0 +1,11 @@
+{
+  "prompt": "Illustration-story. A single finished wide cinematic 2.1:1 landscape painting for a small literary book interior. No text. A quarter past seven on a university morning, 2026. References 1 Esteban, 2 Tomás, 3 Gabriel, each shows portrait and full figure for face, build and clothes. 4 middle panel only for the room. 5 is a style reference for the two young men, brushwork and quality of light only. No projector, no cable or torch here. Exactly three people. A close triangular composition across a scratched, honey-coloured teacher's desk. In the lower middle, isolated in a shaft of sunlight on the otherwise bare desktop lies a SINGLE TINY off-white rectangular paper bus ticket, two fingers wide, back up, mere faint traces of ink, absolutely no discernible writing. At LEFT, tall lanky Esteban, 19, chestnut cowlick, freckled long face and faded brick red hoodie, is still standing leaning forward over the desk catching his breath, looking down expectantly at that slip of paper. At RIGHT, seated Gabriel in rolled-up blue shirt, dark tousled curls grey at temples, thin metal glasses, short goatee and moustache, aged 42, leans in to read the slip lying on the desk, eyes down intent, near hand relaxed on wood. No one touching the slip. Leave it clearly visible. Behind them, smaller and apart in the middle distance between the faces, Tomás, 19, dark long hair tied low, warm brown complexion, denim workshirt, tan trousers, hands in pockets, heading away from us past them towards rows of desks, glancing back in profile. Their different gazes tell the story. Intimate graphite hatching in the figures retaining the warm natural range of their skin colours. Tactile brushy oils in deep navy shadows, red cloth, amber morning window light. No extra figures, duplicate hands, props, other papers, chalk, signage, lettering, numbers, branding, geographical clues, signature, panel divisions, decorative frame or mockup.",
+  "referenced_image_paths": [
+    "materials/visuals/interior-v3/references/esteban.jpg",
+    "materials/visuals/interior-v3/references/tomas.jpg",
+    "materials/visuals/interior-v3/references/gabriel.jpg",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "manuscript/assets/plates/interior-02/16c.png"
+  ],
+  "transparent_background": false
+}

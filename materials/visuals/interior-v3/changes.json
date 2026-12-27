@@ -1,0 +1,89 @@
+[
+  {
+    "id": "15",
+    "status": "◆ Proof 03",
+    "section": "II-2",
+    "source": "manuscript/vol-2/ch-02-epistemology.md#L6",
+    "after": "manuscript/vol-2/ch-02-epistemology.md#L16",
+    "paragraph": "\"I got bored,\" said Tomás, going past him to the back.",
+    "frame": "2026",
+    "caption": "A ticket as a definition",
+    "alt": "Esteban leans over the desk as Gabriel reads the bus ticket. Tomás glances back on his way down the aisle.",
+    "master": "manuscript/assets/plates/interior-03/15b.png",
+    "print_file": "manuscript/assets/plates/interior-03/15b.png",
+    "previous": "manuscript/assets/plates/interior/15.png",
+    "width_in": 4.5,
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v3/prompts/15b.json",
+    "references": [
+      "manuscript/assets/plates/interior-03/15.png"
+    ],
+    "initial_prompt": "materials/visuals/interior-v3/prompts/15.json"
+  },
+  {
+    "id": "24",
+    "status": "◆ Proof 03",
+    "section": "II-11",
+    "source": "manuscript/vol-2/ch-11-philosophy-of-mathematics.md#L121",
+    "after": "manuscript/vol-2/ch-11-philosophy-of-mathematics.md#L121",
+    "paragraph": "Ricardo had put his hand up again. He'd put it up only as far as his ear.",
+    "frame": "2026",
+    "caption": "Ear height",
+    "alt": "Ricardo raises his hand to ear height. Gabriel turns from the board with the chalk still in his hand.",
+    "master": "manuscript/assets/plates/interior-03/24.png",
+    "print_file": "manuscript/assets/plates/interior-03/24.png",
+    "previous": "manuscript/assets/plates/interior/24.png",
+    "width_in": 4.5,
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v3/prompts/24.json",
+    "references": [
+      "materials/visuals/interior-v3/references/ricardo.jpg",
+      "materials/visuals/interior-v3/references/gabriel.jpg",
+      "manuscript/assets/plates/drafts/places-01.jpg",
+      "manuscript/assets/plates/interior/14.png"
+    ]
+  },
+  {
+    "id": "37",
+    "status": "◆ Proof 03",
+    "section": "III-5",
+    "source": "manuscript/vol-3/ch-05-philosophical-explosion.md#L8",
+    "after": "manuscript/vol-3/ch-05-philosophical-explosion.md#L10",
+    "paragraph": "I do not get to them. The lecturer has drawn a staircase.",
+    "frame": "2029",
+    "caption": "Nine pages",
+    "alt": "A golden fold rises from five sheets under the desk towards three chalk steps on the board.",
+    "master": "manuscript/assets/plates/interior-03/37.png",
+    "print_file": "manuscript/assets/plates/interior-03/37.pdf",
+    "previous": "manuscript/assets/diagrams/interior/37.pdf",
+    "width_in": 4.5,
+    "credit": "OpenAI Image Generation. Editable layers by OpenAI Codex. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v3/prompts/37.json",
+    "references": [
+      "manuscript/assets/plates/interior-02/32b.png"
+    ],
+    "overlay": "manuscript/assets/plates/interior-03/37.svg"
+  },
+  {
+    "id": "43",
+    "status": "◆ Proof 03",
+    "section": "III-8",
+    "source": "manuscript/vol-3/ch-08-last-audit.md#L6",
+    "after": "manuscript/vol-3/ch-08-last-audit.md#L6",
+    "paragraph": "Camila's list is three sheets taped end to end, and the tape has gone brown. I unroll it on the kitchen table and put a mug on one corner and the salt on the other. It is in two colours of ink. Down the right-hand side, beside each sentence, she has written where it stood at twenty-five past eight on whichever morning it was.",
+    "frame": "2029",
+    "caption": "End to end",
+    "alt": "A mug and a salt cellar hold down three sheets joined by brown tape, with two colours of ink on each.",
+    "master": "manuscript/assets/plates/interior-03/43.png",
+    "print_file": "manuscript/assets/plates/interior-03/43.pdf",
+    "previous": "manuscript/assets/diagrams/interior/43.pdf",
+    "width_in": 4.5,
+    "credit": "OpenAI Image Generation. Editable layers by OpenAI Codex. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v3/prompts/43.json",
+    "references": [
+      "manuscript/assets/plates/interior-02/32b.png",
+      "manuscript/assets/plates/interior/39.png"
+    ],
+    "overlay": "manuscript/assets/plates/interior-03/43.svg"
+  }
+]
