@@ -1,20 +1,20 @@
 # Chapter I-10
-## Who Has the Authority to Decide Who I Am?
+## Samuel
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Samuel (Industrial Engineering, first year) |
+| **Programme** | Industrial Engineering, first year |
 | **From** | The suburbs |
 | **Session** | Thursday, 26 February 2026 |
-| **Note on file** | Talks in prices and deadlines; quick jokes; tense with Mariana since mid-February |
+| **Note on file** | Arrives 7:15, phone in hand; prices and deadlines |
 
-Samuel's sheet was torn unevenly along the left edge, as though he had pulled it from a spiral notebook on a moving bus. Across the top, in fast, slanted printing, he had written: *Who has the authority to decide who I am?*
+*Personal identity is a complex interplay between individual autonomy and social institutions that— basically who has the right to tell me who I am?*
 
-He arrived at 7:15 with his phone still in his hand, talked in prices and deadlines, and made quick jokes whenever a subject drifted close to anything personal. In class he sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. In February the machine had written his first assignment on the bus and stopped halfway; so had the page, and I had given it half marks. Since mid-February he and Mariana had been noticeably tense with each other, which I filed under *religion*.
+Samuel sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. His first assignment on 10 February had been written by the machine on the bus and stopped halfway; I gave it half marks. Since mid-February he and Mariana had been noticeably tense with each other, which I filed under *religion*.
 
-On Wednesday evening I spread Samuel's sheet over my notes on Felipe. I wanted to be careful, and I was rather proud of how careful I was being.
+On Wednesday evening I laid his sheet over my notes on Felipe. I wanted to teach this carefully — without patronising him, or pretending identity was only a vocabulary problem.
 
 ### Preparation notes — 25 February 2026
 

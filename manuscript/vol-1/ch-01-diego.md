@@ -1,18 +1,18 @@
 # Chapter I-1
-## If Something Benefits Me and I Am Never Caught, Why Not Do It?
+## Diego
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Diego (Industrial Engineering, second year) |
+| **Programme** | Industrial Engineering, second year |
 | **From** | The capital |
 | **Session** | Thursday, 5 February 2026 |
-| **Note on file** | Arrived early; knows the building; lively hypothetical |
+| **Note on file** | Arrives early; knows the building; pragmatic |
 
-Diego's sheet had no crossings-out, no margin notes, and a signature printed clearly beneath the question: *If something benefits me and I am never caught, why not do it?*
+*If something benefits me and Im never caught, and nobody even notices, why not just do it?*
 
-I put it on top of the pile because it was the question everybody in the room would have an opinion on. He had arrived early enough on 3 February to tell two classmates which corridor had the good coffee and which lecturer never checked attendance. I took his question for the kind a pragmatic student picks when he wants a good argument and an easy credit.
+Day two, thirty-eight names still unsorted, and I wanted a question that would wake the room up. Diego had arrived early enough on 3 February to tell two classmates which corridor had the good coffee and which lecturer skipped attendance. Straightforward, maybe just looking for an easy credit — either way, a sharp hypothetical for fifty-five minutes.
 
 ### Preparation notes — 4 February 2026
 

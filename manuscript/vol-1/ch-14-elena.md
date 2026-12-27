@@ -1,18 +1,20 @@
 # Chapter I-14
-## Why Should a Human Life Be Worth More Than Another Kind of Life?
+## Elena
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Elena (Environmental Engineering, first year) |
+| **Programme** | Environmental Engineering, first year |
 | **From** | Another province |
 | **Session** | Tuesday, 10 March 2026 (shared with Joaquín) |
-| **Note on file** | Fourth row; last person writing on 3 Feb; polite, vegetarian; filed as an ally |
+| **Note on file** | Fourth row; quiet; vegetarian; stayed until 8:31 on 3 Feb |
 
-Elena's sheet was folded once across the middle, in clean handwriting with generous margins: *Why should a human life be worth more than another kind of life?* The words *should be worth* were underlined with a single straight stroke.
+> I know this is probably longer than a question, sorry. Every time people talk about ethics they start from humans and leave everything else for the end, like animals only count if somebody feels bad for them. What I actually want to know is why a human life should be worth more than another kind of life, and if there is a real reason or we just decided that because we are the ones writing the rules.
 
-I remembered her from 3 February as the last person still in her seat at 8:31, hunched over her page and finishing a sentence while the rest of the room had already gone down the stairs. I had taken her for an ally. She sat in the fourth row, wore plain clothes, and did not eat meat. On 10 February she had turned in a brief, unadorned first assignment that received a middling mark, which I thought fair for an honest first draft. By March I was sure I knew what she had come for. She was polite, she minded about animals, and she was hoping for a sympathetic lecture.
+She had underlined *should be worth* with a single straight stroke. I remembered her from the first morning as the last person still in her seat, finishing a sentence while the rest of the room went down the stairs. On 10 February she turned in a brief, unadorned first assignment and got a middling mark, which struck me as fair.
+
+By March I was sure I knew what she wanted: a sympathetic lecture about animals, from a teacher who would nod along. That should have made me suspicious. When I think I already have a student's agreement in my pocket, I usually stop preparing the strongest case against my own view.
 
 ### Preparation notes — 9 March 2026
 

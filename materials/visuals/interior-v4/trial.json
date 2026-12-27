@@ -1,0 +1,47 @@
+[
+  {
+    "id": "46",
+    "status": "◆ Density trial",
+    "section": "III-3",
+    "source": "manuscript/vol-3/ch-03-thousand-years-of-argument.md#L92",
+    "after": "manuscript/vol-3/ch-03-thousand-years-of-argument.md#L92",
+    "paragraph": "Śaṅkara, in India, starts from mistakes. We lay the features of one thing over another, the way a person in poor light sees silver in a shell, and above all we lay the body and its doings over the self [19]. A commentator in the Buddhist logical tradition says what right knowledge is: knowledge that experience does not contradict [20]. In twelfth-century China, Zhu Xi tells the student who wants to know to go to things and follow their pattern to the end [21].",
+    "frame": "2029",
+    "caption": "Silver in a shell",
+    "alt": "A silver glint cuts across the ribs of a dark shell.",
+    "master": "manuscript/assets/diagrams/interior-04/46.svg",
+    "print_file": "manuscript/assets/diagrams/interior-04/46.pdf",
+    "width_in": 2.22,
+    "credit": "OpenAI Codex. No reuse licence specified."
+  },
+  {
+    "id": "47",
+    "status": "◆ Density trial",
+    "section": "III-4",
+    "source": "manuscript/vol-3/ch-04-nature-began-to-answer.md#L98",
+    "after": "manuscript/vol-3/ch-04-nature-began-to-answer.md#L106",
+    "paragraph": "\"Both. He wants to know what it rests on. He isn't asking you to step out of the window.\"",
+    "frame": "2029",
+    "caption": "The sun tomorrow",
+    "alt": "Three yellow suns rise along a horizon that continues into an empty fourth panel.",
+    "master": "manuscript/assets/diagrams/interior-04/47.svg",
+    "print_file": "manuscript/assets/diagrams/interior-04/47.pdf",
+    "width_in": 3.12,
+    "credit": "OpenAI Codex. No reuse licence specified."
+  },
+  {
+    "id": "48",
+    "status": "◆ Density trial",
+    "section": "III-7",
+    "source": "manuscript/vol-3/ch-07-problems-we-inherited.md#L60",
+    "after": "manuscript/vol-3/ch-07-problems-we-inherited.md#L64",
+    "paragraph": "\"No. You couldn't. Whether that settles what you had is the question.\"",
+    "frame": "2029",
+    "caption": "Seeing and seeming",
+    "alt": "The same yellow lemon appears twice, once on a dark ground and once on a pale one.",
+    "master": "manuscript/assets/diagrams/interior-04/48.svg",
+    "print_file": "manuscript/assets/diagrams/interior-04/48.pdf",
+    "width_in": 2.4,
+    "credit": "OpenAI Codex. No reuse licence specified."
+  }
+]

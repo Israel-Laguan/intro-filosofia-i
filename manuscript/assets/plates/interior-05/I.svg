@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 1100" width="3.25in" height="3.972222in">
+  <title>In the margin</title>
+  <desc>Gabriel in a blue disc, a student's hand with a pen, and the red square of an earlier cover study.</desc>
+  <defs>
+    <clipPath id="portrait"><circle cx="416" cy="411" r="247"/></clipPath>
+    <clipPath id="pen"><path d="M246 700L793 609 818 791 271 882Z"/></clipPath>
+    <pattern id="squares" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#a4b2cc" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <g id="exercise-book" transform="rotate(-6 440 557)">
+    <path fill="#f8f3e7" d="M150 133H704V932H150Z"/>
+    <path fill="url(#squares)" d="M150 133H704V932H150Z"/>
+    <path stroke="#b5311d" stroke-width="2" d="M221 133V932"/>
+  </g>
+  <g id="two-honest-drawings">
+    <path fill="#d6452a" d="M243 239H753V749H243Z"/>
+    <circle cx="387" cy="391" r="255" fill="#2658af"/>
+    <g clip-path="url(#portrait)">
+      <image xlink:href="../../../../materials/visuals/production-01/variants/10a.png" x="75" y="117" width="789" height="986"/>
+    </g>
+    <path fill="none" stroke="#152232" stroke-width="2" stroke-dasharray="7 7" d="M132 136H642V646H132Z"/>
+    <path stroke="#152232" stroke-width="2" d="M132 102V170M98 136H166M642 102V170M608 136H676M132 612V680M98 646H166M132 136L207 211M642 136L753 239M132 646L243 749"/>
+  </g>
+  <g id="pen-fragment" transform="translate(-25 25)">
+    <path fill="#fffdf6" d="M232 690L803 595 832 801 261 896Z"/>
+    <g clip-path="url(#pen)">
+      <image xlink:href="../interior/01.png" x="126" y="321" width="1580" height="790"/>
+    </g>
+    <path fill="#edcc88" fill-opacity=".8" d="M309 665L448 652 453 706 317 722Z"/>
+  </g>
+  <path fill="none" stroke="#1949ae" stroke-width="3.2" d="M169 991Q307 990 459 976M216 997L346 991"/>
+  <circle cx="473" cy="975" r="4" fill="#1949ae"/>
+</svg>

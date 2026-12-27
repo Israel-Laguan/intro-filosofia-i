@@ -1,18 +1,20 @@
 # Chapter I-11
-## Are There Truths That Would Hold Even If Nobody Existed?
+## Ricardo
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Ricardo (Civil Engineering, first year) |
+| **Programme** | Civil Engineering, first year |
 | **From** | Another province |
 | **Session** | Tuesday, 3 March 2026 |
-| **Note on file** | Third row by the window; writes everything down; keeps a dated list of machine errors |
+| **Note on file** | Third row by window; takes verbatim notes; literal |
 
-Ricardo's sheet was ruled by hand along the margin, with the date in the top right corner and the question centred between two faint pencil lines: *Are there truths that would hold even if nobody existed?* No crossings-out, no flourishes, no exclamation mark.
+*Are there truths that would still hold even if nobody existed to know them?*
 
-He sat in the third row near the window and wrote down everything. In February he was one of the six who wrote his first assignment alone. Once in February, passing his desk to collect the ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming.
+By the start of March I had stopped assuming my quick labels held up, and Ricardo made me particularly cautious. He was one of the six who wrote his first assignment alone in February. Once, collecting a ten-line exercise, I had glanced at the back page of his notebook and seen a neat, dated list of mistakes made by the machine. I thought it charming at the time.
+
+Teaching mathematical truth and realism to a student who keeps records like that meant being exact about what I actually claimed. Any loose analogy — any careless *“most philosophers agree”* — would sit in his margin waiting for Tuesday.
 
 ### Preparation notes — 2 March 2026
 

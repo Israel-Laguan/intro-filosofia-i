@@ -1,20 +1,18 @@
 # Chapter I-3
-## Why Should I Believe Something That Cannot Be Proven Scientifically?
+## Esteban
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Esteban (Environmental Engineering, first year) |
+| **Programme** | Environmental Engineering, first year |
 | **From** | The suburbs (same late bus as Tomás) |
 | **Session** | Thursday, 12 February 2026 (shared with Tomás) |
-| **Note on file** | Firm ballpoint; interrupts with "Source?" whenever an argument drifts from numbers |
+| **Note on file** | Back row; cuts in with "Source?"; numbers-first |
 
-Esteban's sheet had been written with a firm ballpoint and underlined twice beneath the last word. *Why should I believe something that cannot be proven scientifically?*
+*Why should I believe in something that cant be proven with science or data, like whats the point?*
 
-He came in late on the same bus as Tomás, which I blamed on the route, and whenever an argument drifted too far from numbers he cut across it with "Source?" On the evening of 10 February I had spent forty minutes searching online for a psychology study he cited in his first assignment, and I had found nothing at all.
-
-I set his sheet beside Tomás's on Wednesday night and drafted my plan.
+Same late bus as Tomás, which I blamed on the route. I needed fifty-five minutes that would show an engineer his own rule cannot be proved by his own method. One complication on my desk: on Tuesday night I spent forty minutes searching for a psychology study Esteban cited in his first assignment, and found nothing.
 
 ### Preparation notes — 11 February 2026
 

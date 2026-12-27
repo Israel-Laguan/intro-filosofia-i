@@ -82,3 +82,68 @@ def test_second_proofs(monkeypatch):
     assert final_classroom(coda, 'vol3').startswith('\\cleardoublepage')
     assert '\\clearpage\n\\notesheading' in final_classroom(coda, 'vol3')
     assert final_classroom(coda, 'vol2') == coda
+
+
+def test_third_proofs(monkeypatch):
+    root = Path(__file__).resolve().parents[2]
+    monkeypatch.chdir(root)
+    monkeypatch.syspath_prepend(str(root / 'tools/local'))
+    import interior_03 as third
+
+    assert set(third.CHANGES) == {15, 24, 37, 43}
+    assert [case[1] for case in third.CASES] == [24, 15, 43, 37]
+    credits = (art.ASSETS / 'ATTRIBUTIONS.md').read_text()
+    for entry in art.placements():
+        prior = third.second.revise(entry)
+        n, path, line, width, asset, row = updated = third.revise(entry)
+        if n not in third.CHANGES:
+            assert updated == prior
+            continue
+        record = third.CHANGES[n]
+        assert record['previous'] == str(prior[4])
+        assert record['source'] == row[2]
+        assert record['after'] == f'{path}#L{line}'
+        assert line >= prior[2] and not Path(path).read_text().splitlines()[line]
+        assert record['alt'] and record['caption'] and width <= 4.5
+        assert record['references'] == json.loads(Path(record['prompt']).read_text())['referenced_image_paths']
+        assert all(Path(ref).is_file() for ref in record['references'])
+        assert asset.exists() and f'({asset.relative_to(art.ASSETS)})' in credits
+        if n in (37, 43):
+            svg = ET.parse(record['overlay'])
+            linked = svg.find('.//{*}image').get('{http://www.w3.org/1999/xlink}href')
+            assert asset.with_name(linked) == Path(record['master']) == asset.with_suffix('.png')
+            assert asset.read_bytes().startswith(b'%PDF')
+            groups = {node.get('id') for node in svg.findall('.//{*}g')}
+            assert ({'chalk-steps'} if n == 37 else {'sentences', 'right-margin'}) <= groups
+
+
+def test_fourth_proof_and_extra_art(monkeypatch):
+    root = Path(__file__).resolve().parents[2]
+    monkeypatch.chdir(root)
+    monkeypatch.syspath_prepend(str(root / 'tools/local'))
+    import interior_04 as fourth
+
+    regular = fourth.placements()
+    trial = fourth.placements(trial=True)
+    assert [e[0] for e in regular] == list(range(28, 46))
+    assert [e for e in trial if e[0] < 46] == regular
+    assert [e[0] for e in trial if e[0] >= 46] == [46, 47, 48]
+    assert set(fourth.CHANGES) == {37, 43}
+    assert fourth.CHANGES[43]['master'] == fourth.reflow.META[43]['master']
+    assert fourth.CHANGES[43]['print_file'] == fourth.reflow.META[43]['print_file']
+    credits = (art.ASSETS / 'ATTRIBUTIONS.md').read_text()
+    register = fourth.CHANGES | fourth.ADDITIONS
+    for n, path, line, width, asset, _ in trial:
+        if n not in register:
+            continue
+        row = register[n]
+        assert f'{path}#L{line}' == row['after']
+        assert row['alt'] and row['caption'] and 0 < width <= 4.5
+        assert asset.with_suffix('.svg') == Path(row['master'])
+        assert asset.read_bytes().startswith(b'%PDF')
+        assert f'({asset.relative_to(art.ASSETS)})' in credits
+        drawing = ET.parse(row['master'])
+        assert not drawing.findall('.//{*}image')
+        if n == 37:
+            assert len(drawing.findall('.//{*}g[@id="five-sheets"]/{*}path')) == 5
+            assert drawing.find('.//{*}g[@id="three-folds"]') is not None

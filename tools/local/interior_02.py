@@ -11,11 +11,11 @@ PRINT = Path('output/pdf/interior-02')
 CHANGES = {int(x['id']): x for x in json.loads((STUDIES / 'changes.json').read_text())}
 
 
-def revise(entry):
+def revise(entry, changes=CHANGES):
     number, path, _, _, _, row = entry
-    if number not in CHANGES:
+    if number not in changes:
         return entry
-    item = CHANGES[number]
+    item = changes[number]
     anchor, line = item['after'].split('#L')
     assert path == anchor and row[0] == item['section']
     line = first.locate(Path(path).read_text().splitlines(), item['after'], item['paragraph'])

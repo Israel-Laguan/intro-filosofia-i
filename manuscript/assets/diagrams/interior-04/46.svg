@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2.22in" height="1.35in" viewBox="0 0 444 270">
+  <title>Silver in a shell</title>
+  <path fill="#ffc735" d="M0 150L248 6 444 96 172 262Z"/>
+  <g id="shell" transform="rotate(12 222 135)">
+    <path fill="#152232" d="M200 216L85 164Q53 132 84 116Q72 79 116 79Q116 43 160 51Q177 16 211 38Q241 3 272 38Q316 25 318 70Q361 65 351 113Q393 129 354 164L250 216 261 235 186 235Z"/>
+    <path fill="#1949ae" d="M216 214L116 79Q116 43 160 51ZM231 212L272 38Q316 25 318 70ZM242 212L351 113Q393 129 354 164Z"/>
+    <path d="M200 206L84 116M209 206L116 79M218 206L160 51M224 206L211 38M230 206L272 38M236 206L318 70M242 206L351 113" fill="none" stroke="#fffdf6" stroke-width="3"/>
+    <path d="M186 235L212 213 239 213 261 235" fill="#152232"/>
+  </g>
+  <g id="reflection">
+    <path fill="#bdcad9" d="M54 192Q194 90 389 56Q271 146 54 192"/>
+    <path fill="#fffdf6" d="M54 192Q194 90 389 56Q208 122 54 192"/>
+    <path fill="#fffdf6" d="M284 40L290 80 333 85 290 91 284 130 278 91 239 85 278 80Z"/>
+  </g>
+</svg>

@@ -158,3 +158,38 @@ The second proofs retain the credits above except for drawings 10, 16, 19, 20, 2
 | [plates/interior-02/21b.png](plates/interior-02/21b.png) | II-8 · Last two · [Edit brief](../../materials/visuals/interior-v2/prompts/21b.json) | OpenAI Image Generation. No reuse licence specified. |
 | [plates/interior-02/25b.png](plates/interior-02/25b.png) | II-12 · A knock · [Edit brief](../../materials/visuals/interior-v2/prompts/25b.json) | OpenAI Image Generation. No reuse licence specified. |
 | [plates/interior-02/16c.png](plates/interior-02/16c.png) | II-3 · Before seven · [Cable correction](../../materials/visuals/interior-v2/prompts/16c.json) | OpenAI Image Generation. No reuse licence specified. |
+
+## ◆ Interior proofs 03
+
+The [four revisions](../../materials/visuals/interior-v3/changes.json) below replace plates 15, 24, 37 and 43 for this proof. All other credits carry over from Proof 02. The [paired reference sheets](../../materials/visuals/interior-v3/references/) reproduce the [portrait and figure studies](../../materials/visuals/scene-references.md) for Gabriel, Ricardo, Esteban and Tomás.
+
+| File | Source | Tool and licence |
+|---|---|---|
+| [plates/interior-03/15.png](plates/interior-03/15.png) | II-2 · A ticket as a definition, first study · [Prompt](../../materials/visuals/interior-v3/prompts/15.json) | OpenAI Image Generation. No reuse licence specified. |
+| [plates/interior-03/15b.png](plates/interior-03/15b.png) | II-2 · A ticket as a definition · [Classroom correction](../../materials/visuals/interior-v3/prompts/15b.json) | OpenAI Image Generation. No reuse licence specified. |
+| [plates/interior-03/24.png](plates/interior-03/24.png) | II-11 · Ear height · [Prompt](../../materials/visuals/interior-v3/prompts/24.json) | OpenAI Image Generation. No reuse licence specified. |
+| [plates/interior-03/37.png](plates/interior-03/37.png) | III-5 · Nine pages · [Prompt](../../materials/visuals/interior-v3/prompts/37.json) | OpenAI Image Generation. No reuse licence specified. |
+| [plates/interior-03/37.svg](plates/interior-03/37.svg) | Editable chalk staircase over the preceding painting · [Print composite](plates/interior-03/37.pdf) | OpenAI Codex and OpenAI Image Generation. No reuse licence specified. |
+| [plates/interior-03/43.png](plates/interior-03/43.png) | III-8 · End to end · [Prompt](../../materials/visuals/interior-v3/prompts/43.json) | OpenAI Image Generation. No reuse licence specified. |
+| [plates/interior-03/43.svg](plates/interior-03/43.svg) | Editable blue and red pen strokes over the preceding painting · [Print composite](plates/interior-03/43.pdf) | OpenAI Codex and OpenAI Image Generation. No reuse licence specified. |
+
+## ◆ Interior proofs 04
+
+[Proof 04](../../materials/visuals/interior-v4/README.md) retains the Proof 03 paintings for [15](plates/interior-03/15b.png) and [24](plates/interior-03/24.png). Plate 43 restores the [Proof 02 drawing](diagrams/interior/43.svg) and its [print file](diagrams/interior/43.pdf) with their original credit. The three small studies numbered 46–48 first appeared in the Volume III trial and were adopted for Proof 05.
+
+| File | Source | Tool and licence |
+|---|---|---|
+| [diagrams/interior-04/37.svg](diagrams/interior-04/37.svg) | [III-5 · Nine pages](../vol-3/ch-05-philosophical-explosion.md#L6-L10) · [PDF](diagrams/interior-04/37.pdf) | OpenAI Codex, original vector artwork. No reuse licence specified. |
+| [diagrams/interior-04/46.svg](diagrams/interior-04/46.svg) | [III-3 · Silver in a shell](../vol-3/ch-03-thousand-years-of-argument.md#L92) · [PDF](diagrams/interior-04/46.pdf) | OpenAI Codex, original vector artwork. No reuse licence specified. |
+| [diagrams/interior-04/47.svg](diagrams/interior-04/47.svg) | [III-4 · The sun tomorrow](../vol-3/ch-04-nature-began-to-answer.md#L98-L106) · [PDF](diagrams/interior-04/47.pdf) | OpenAI Codex, original vector artwork. No reuse licence specified. |
+| [diagrams/interior-04/48.svg](diagrams/interior-04/48.svg) | [III-7 · Seeing and seeming](../vol-3/ch-07-problems-we-inherited.md#L60-L64) · [PDF](diagrams/interior-04/48.pdf) | OpenAI Codex, original vector artwork. No reuse licence specified. |
+
+## ◆ Interior proofs 05
+
+[Proof 05](../../materials/visuals/interior-v5/README.md) carries forward the credits for Proof 04 with the 21-illustration Volume III. The three collages use existing paintings, framed in editable SVG layouts. The EPUB images are JPEG exports of the same compositions.
+
+| Layout and print file | Earlier work used | Tool and licence |
+| --- | --- | --- |
+| [I · In the margin](plates/interior-05/I.svg) · [PDF](plates/interior-05/I.pdf) | [10a · portrait detail](../../materials/visuals/production-01/variants/10a.png) from [this brief](../../materials/visuals/production-01/variants/10a.json), the pen in [01](plates/interior/01.png) and the geometry of the [Two Honest Drawings cover study](../../output/pdf/volume-i-drafts/two-honest-drawings-art.svg) | OpenAI Image Generation for the paintings, OpenAI Codex for the layout. No reuse licence specified. |
+| [II · Three interruptions](plates/interior-05/II.svg) · [PDF](plates/interior-05/II.pdf) | Details from the first versions of [24](plates/interior/24.png), [15](plates/interior/15.png) and [25](plates/interior/25.png) | OpenAI Image Generation for the paintings, OpenAI Codex for the layout. No reuse licence specified. |
+| [III · After the lecture](plates/interior-05/III.svg) · [PDF](plates/interior-05/III.pdf) | Proof 03 versions of [37](plates/interior-03/37.svg) and [43](plates/interior-03/43.svg), with the cup from [43](plates/interior-03/43.png) | OpenAI Image Generation for the paintings, OpenAI Codex for the overlays and layout. No reuse licence specified. |

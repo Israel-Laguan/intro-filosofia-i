@@ -1,20 +1,20 @@
 # Chapter I-16
-## Why Are Some Works Considered Art and Others Not?
+## Renata
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Renata (Civil Engineering, first year) |
+| **Programme** | Civil Engineering, first year |
 | **From** | Another province |
 | **Session** | Thursday, 12 March 2026 (shared with Sara) |
-| **Note on file** | Cleanest lettering in the stack; wanted Fine Arts; did not argue her 10 Feb mark |
+| **Note on file** | Quiet; carries a sketchbook; wanted Fine Arts |
 
-Renata's sheet had the cleanest lettering in the stack, every letter upright and evenly spaced between straight margins. Across the top, she had written: *Why are some works considered art and others not?*
+*Why some works get called art and put in a museum and other ones that took the same skill dont count?*
 
-She had mentioned in passing during March that she had wanted Fine Arts and her family had wanted a career, so she sat the entrance exam and passed it. On 10 February I had admired the handwriting on her first assignment even while marking it down as copied from Diego's page. She had not argued about the mark. I took her for an aspiring artist who wanted her work to count.
+During March Renata mentioned in passing that she had wanted Fine Arts and her family had wanted a career, so she sat the engineering entrance exam and passed it. On 10 February I had marked her first assignment down as copied from Diego's page; she never argued the mark, never came to my office to explain it, and just took the paper back.
 
-On Thursday, 12 March, she shared the morning with Sara, taking the second half of the session after Sara's question on beauty.
+I took her for an aspiring artist who wanted her work to count. Teaching the question meant avoiding the usual romantic clichés about genius and originality — especially for a student who had already agreed to trade what she wanted for something practical. She took the second half of 12 March, straight after Sara.
 
 ### Preparation notes — 11 March 2026
 

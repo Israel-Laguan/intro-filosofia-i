@@ -1,20 +1,20 @@
 # Chapter I-7
-## Am I Guilty of Anything for Being Born Into a Rich Family?
+## Andrés
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Andrés (Civil Engineering, second year) |
+| **Programme** | Civil Engineering, second year |
 | **From** | The capital (drives in; still arrives late) |
 | **Session** | Thursday, 19 February 2026 (shared with Valentina) |
-| **Note on file** | Comfortable; quick with a counter-argument; polite manners |
+| **Note on file** | Drives in, still late; third row; polite debater |
 
-Andrés wrote his question in neat, sloping capitals across the top of a clean page: *Am I guilty of anything for being born into a rich family?* When he dropped it on my desk in February, he was already checking his keys. He drove in twice a week and still managed to arrive late.
+*Am I guilty of anything for being born into a rich family?*
 
-On 10 February he had turned in his first assignment with the machine's polite greeting still sitting above the opening paragraph. I had read it aloud to an empty kitchen that evening and laughed longer than I should have. Comfortable, quick with a counter-argument, slightly too pleased with his own manners: I thought I knew the type.
+Andrés followed Valentina's half of the morning, leaning back as if he had been waiting for the floor. His first assignment on 10 February still carried the machine's polite greeting above the opening paragraph; I had read it aloud to an empty kitchen and laughed longer than I should have.
 
-His half of the 19 February session followed straight after Valentina's. She had left the room restless, and he leaned back in the third row as if he had been waiting for the floor.
+The teaching problem was different from Valentina's. When a student knows how to steelman every objection politely, how do you keep the question from turning into a debate exercise he already expects to win?
 
 ### Preparation notes — 18 February 2026
 

@@ -1,18 +1,20 @@
 # Chapter I-12
-## How Far Do My Obligations to My Family Go?
+## Lucía
 
 ---
 
 | Case record | |
 | --- | --- |
-| **Student** | Lucía (Civil Engineering, second year) |
+| **Programme** | Civil Engineering, second year |
 | **From** | The capital |
 | **Session** | Thursday, 5 March 2026 |
-| **Note on file** | Second row by the aisle; checks her watch past eight; leaves at 8:25 sharp |
+| **Note on file** | Second row, aisle; checks watch past eight; leaves 8:25 sharp |
 
-Lucía's sheet was folded into neat quarters and pressed flat, with her question written near the top in small, upright pencil: *How far do my obligations to my family go?* No exclamation mark, no date, no margin note.
+*How far does my obligation to my family go, like where is the line where you are allowed to say I cant today?*
 
-She sat near the aisle in the second row and glanced at her watch whenever the discussion drifted past eight. Every morning we met she packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 10 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
+Every morning we met, Lucía packed up at 8:25 sharp and turned the opposite way from the Calculus stairs. Her first assignment on 10 February had arrived written by the machine, stamped one in the morning. I saw the timestamp on the file and said nothing. When she handed in a later exercise a week overdue and apologised twice in the doorway, I told her, kindly, to start thinking of herself.
+
+By March I was less confident about that advice. It is easy to read a textbook account of duty and autonomy to a room of first-years; it is harder to teach it when one student clearly carries a schedule I know nothing about.
 
 ### Preparation notes — 4 March 2026
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 1100" width="3.85in" height="4.705556in">
+  <title>After the lecture</title>
+  <desc>The golden fold in an evening classroom crosses a fragment of the kitchen table and the taped list.</desc>
+  <defs>
+    <clipPath id="class"><path d="M55 297L827 89 850 535 77 677Z"/></clipPath>
+    <clipPath id="table"><path d="M144 680L787 545 823 938 203 1045Z"/></clipPath>
+    <clipPath id="coffee"><circle cx="218" cy="748" r="153"/></clipPath>
+  </defs>
+  <path fill="#ffc735" d="M42 477L578 40 877 750 311 1001Z"/>
+  <path fill="#1949ae" d="M245 275L818 110 785 936 165 964Z"/>
+  <g clip-path="url(#class)">
+    <image xlink:href="../interior-03/37.svg" width="1272" height="606" x="-397" y="81"/>
+  </g>
+  <path fill="#f8f3e7" d="M75 714L817 504 235 937Z"/>
+  <path fill="#b5311d" d="M75 714L519 634 235 937Z"/>
+  <g clip-path="url(#table)">
+    <image xlink:href="../interior-03/43.svg" x="-395" y="341" width="1242" height="690"/>
+  </g>
+  <circle cx="218" cy="748" r="167" fill="#ffc735"/>
+  <g clip-path="url(#coffee)">
+    <image xlink:href="../interior-03/43.png" x="89" y="586" width="1278" height="710"/>
+  </g>
+  <path fill="#ffc735" d="M203 1045L438 1004 270 944Z"/>
+</svg>

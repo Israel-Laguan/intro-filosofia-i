@@ -39,16 +39,17 @@ def verify(result, ids):
                 if role == 'footnote':
                     notes.add(node.attrib['id'])
         assert refs and refs <= notes, refs - notes
-        assert sorted(pictures) == ids, (pictures, ids)
+        assert sorted(pictures) == sorted(ids), (pictures, ids)
         print(result, len(pictures), 'new pictures and', len(refs), 'linked Notes')
 
 
-def build(volume):
-    out = Path('build/illustrated/interior-02') / volume / 'reflow'
+def build(volume, *, dest=DEST, revision=revise, metadata=META, plates=None):
+    out = Path('build/illustrated') / dest.name / volume / 'reflow'
     out.mkdir(parents=True, exist_ok=True)
-    DEST.mkdir(parents=True, exist_ok=True)
+    dest.mkdir(parents=True, exist_ok=True)
     sources = first.arguments('python3', 'tools/edition.py', 'arguments', volume)
-    plates = [revise(item) for item in first.placements() if item[1] in sources]
+    if plates is None:
+        plates = [revision(item) for item in first.placements(sources)]
     for i, path in enumerate(sources):
         if not path.endswith('.md'):
             continue
@@ -57,8 +58,8 @@ def build(volume):
             if src != path:
                 continue
             # Wrap the image in a span to keep it out of the numbered research figures.
-            asset = Path(META[number]['master']).relative_to(first.ASSETS)
-            alt = META[number]['alt'].replace('. ', ' — ')
+            asset = Path(metadata[number]['master']).relative_to(first.ASSETS)
+            alt = metadata[number]['alt'].replace('. ', ' — ')
             pct = min(100, max(42, round(width * 28)))
             image = f'![{alt}](../assets/{asset}){{#study-{number:02} width={pct}%}}'
             lines.insert(after, '\n[' + image + ']{.drawing}\n')
@@ -76,8 +77,11 @@ def build(volume):
     root = assets / 'vol'
     root.mkdir(parents=True, exist_ok=True)
     epub_images.build(assets, [s for s in sources if s.endswith('.md')], first.ASSETS)
-    if volume == 'vol3':
-        composite = Path(META[32]['print_file'])
+    # Paintings with vector overlays must include their ink in the JPEG too.
+    for number, _, _, _, composite, _ in plates:
+        if composite.suffix != '.pdf' or Path(metadata[number]['master']).suffix != '.png':
+            continue
+        assert composite.with_suffix('.png') == Path(metadata[number]['master'])
         dst = assets / 'assets' / composite.relative_to(first.ASSETS).with_suffix('')
         subprocess.run(['pdftoppm', '-singlefile', '-scale-to', '1600', '-jpeg', '-jpegopt',
                         'quality=92', composite, dst], check=True)
@@ -93,7 +97,7 @@ def build(volume):
                    '.lastclass {break-before:page;break-after:page;page-break-before:always;'
                    'page-break-after:always;padding-bottom:3em}\n'
                    '.drawing img {height:auto;max-width:100%;max-height:86vh;object-fit:contain}\n')
-    result = DEST / (volume + '.epub')
+    result = dest / (volume + '.epub')
     cmd = ['pandoc', *sources, credits, '-f', 'markdown-subscript-superscript', '--lua-filter',
            'tools/build/map-links.lua', '--bibliography', 'manuscript/bibliography.bib', '-s', '--toc',
            f'--resource-path={root}', '--lua-filter', 'tools/build/preview.lua',
