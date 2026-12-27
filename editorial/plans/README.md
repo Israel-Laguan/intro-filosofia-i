@@ -49,6 +49,15 @@ flowchart LR
 | [II-11](tasks/chapters/II-11-philosophy-of-mathematics.md) | II-11, Philosophy of mathematics | review |
 | [II-12](tasks/chapters/II-12-metaphilosophy.md) | II-12, Metaphilosophy | review |
 | [II-F, II-B](tasks/cross/II-front-and-back.md) | Volume II, front and back matter | review |
+| [III-01](tasks/chapters/III-01-world-the-romans-found.md) | III-1, The World the Romans Found: the pilot for Volume III | review |
+| [III-02](tasks/chapters/III-02-ancient-world-transformed.md) | III-2, The Transformation of the Ancient World | review |
+| [III-03](tasks/chapters/III-03-thousand-years-of-argument.md) | III-3, A Thousand Years of Argument | review |
+| [III-04](tasks/chapters/III-04-nature-began-to-answer.md) | III-4, When Nature Began to Answer | review |
+| [III-05](tasks/chapters/III-05-philosophical-explosion.md) | III-5, The Philosophical Explosion | review |
+| [III-06](tasks/chapters/III-06-philosophers-specialise.md) | III-6, The Philosophers Specialise | review |
+| [III-07](tasks/chapters/III-07-problems-we-inherited.md) | III-7, The Problems We Inherited | review |
+| [III-08](tasks/chapters/III-08-last-audit.md) | III-8, The Last Audit | review |
+| [III-FB](tasks/cross/III-front-and-back.md) | Volume III: front and back matter | review |
 
 ## Conventions
 
