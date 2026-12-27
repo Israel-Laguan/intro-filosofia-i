@@ -1,6 +1,6 @@
-# III-4: The Revolutions of Reason (1500–1800)
+# III-4: When Nature Began to Answer (1500–1800)
 
-**File:** `vol-3/ch-04-revolutions-of-reason.md` · **Status:** review · **Kind:** narrative · **Dates:** 2029; looks back to February–May 2026
+**File:** `vol-3/ch-04-nature-began-to-answer.md` · **Status:** review · **Kind:** narrative · **Dates:** 2029; looks back to February–May 2026
 
 ## Disclosure
 
