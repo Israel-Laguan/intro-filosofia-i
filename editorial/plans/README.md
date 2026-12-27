@@ -50,6 +50,7 @@ flowchart LR
 | [II-12](tasks/chapters/II-12-metaphilosophy.md) | II-12, Metaphilosophy | review |
 | [II-F, II-B](tasks/cross/II-front-and-back.md) | Volume II, front and back matter | review |
 | [III-01](tasks/chapters/III-01-world-the-romans-found.md) | III-1, The World the Romans Found: the pilot for Volume III | review |
+| [III-02](tasks/chapters/III-02-ancient-world-transformed.md) | III-2, The Transformation of the Ancient World | review |
 
 ## Conventions
 

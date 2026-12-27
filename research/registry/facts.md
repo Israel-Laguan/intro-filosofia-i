@@ -133,3 +133,7 @@ The checked facts the book relies on. A chapter that needs a date, a number or a
 | III01-04 | The two speeches on justice are late and doubted | ? | Lactantius 5.15; Allen, SEP (RU-06-07, -30) | III-1 |
 | III01-05 | Sulla cut the Academy's trees; Plutarch says nothing of closing a school; Philo had left and died in Italy | ✓ | Plutarch *Sulla* 12.3; Cicero *Brutus* 306; Fleischer (RU-06-16, -17, -29) | III-1 |
 | III01-06 | Clitomachus of Carthage wrote to console his captured fellow citizens | ✓ | Cicero *Tusculans* 3.54 (RU-06-28) | III-1 |
+| III02-01 | Porphyry reports the plant objection from his opponents (I.18) and answers it: plants don't feel (III.19); he writes for philosophers (I.27) | ✓ | *On Abstinence*, Taylor (RU-12-08 to -10) | III-2 |
+| III02-02 | A ban on teaching philosophy at Athens in 529 (one chronicler); seven philosophers went to Persia and came back; the school was not Plato's Academy | ~ | Malalas 18.47; Agathias 2.30–31; Watts 2005 (RU-07-01 to -03) | III-2 |
+| III02-03 | Arendt: crime and willed evil are rare, trespassing is everyday | ~ | Magazine extract, “The Faculty of Forgiving” (book not seen) | III-2 |
+| III02-04 | Plotinus refused to sit for a portrait; one was painted from memory | ~ | Porphyry, *Life of Plotinus* 1, Guthrie | III-2 |
