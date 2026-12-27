@@ -173,7 +173,7 @@ I don't take the page out. He has stopped asking me for the answer. He asks whet
 
 ---
 
-An email from Camila arrives while I am on the bus. "Two things. One, Ricardo says you're a student. Two, is there a mark?" I write back that there is.
+An email from Camila arrives while I am on the bus. "Two things. One, Ricardo says you're a student. Two, is there a mark?" I write back that there is, and that attendance counts.
 
 The next class runs over. At the end people stand up around me, and the lecturer raises her voice over the zips to give the reading. We have had five weeks of Rome, she says, and now we are leaving it.
 

@@ -37,7 +37,7 @@ No suicide material, so this chapter needs no help page.
 - What Gabriel reads in the library on 21 December 2026.
 - Three years to fill in the form, with *Reason for study* crossed out.
 - Mateo's retaining wall.
-- Camila's email: “Two things. One, Ricardo says you're a student. Two, is there a mark?”
+- Camila's email: “Two things. One, Ricardo says you're a student. Two, is there a mark?”; he answers that there is, and that attendance counts.
 - That Gabriel held “Sulla closed the schools” and the three envoys without a source.
 
 ## Images
