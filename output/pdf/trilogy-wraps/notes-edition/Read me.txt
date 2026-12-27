@@ -1,0 +1,17 @@
+◆ Introduction to Philosophy I · Cover studies
+
+The cover subtitle is “Notes, Gabriel Salcedo (2026)”. The three questions appear on the backs. The edition manifest and manuscript are unchanged.
+
+The three full wraps run from back to spine to front. The four-page back proof includes an optional standalone reverse for the whole trilogy. The shared ivory backplate is supplied separately at 6 × 3.6 inches. On each back it sits flush with the foot of the page. Volume-specific credits sit on top of the plate, leaving 2 × 1.2 inches clear at the lower right for a barcode.
+
+Front and back trim is 6 × 9 inches. The wrap PDFs add 0.125 inch of bleed on all four sides, including a mirrored extension of the front illustration along the outside edge. These are RGB design proofs. Confirm final pagination, stock, binding and printer specifications before printing. No ISBN or barcode has been assigned in the artwork.
+
+Spine estimates follow the working template in tools/build/cover.latex at 0.0025 inch per page of the existing interior PDFs.
+
+Volume I · 187 pages · 0.4675 inch spine
+Volume II · 213 pages · 0.5325 inch spine
+Volume III · 111 pages · 0.2775 inch spine
+
+The editable SVGs contain embedded typefaces. Install XCharter and IBM Plex Sans from the fonts folder if an editor ignores embedded fonts. Each wrap has separate Back, Spine and Front groups. The Common-backplate group is inside Back. The original front cover studies and book files are unchanged.
+
+The series device and back cover drawings are vector artwork created with OpenAI Codex. The Volume I front uses the ETH-Bibliothek Zürich scan credited in the accompanying source note. The Volume II front combines a graphite-style hand and wrist with a door, light and sleeve in the style of an oil painting. OpenAI Image Generation produced the mixed-media illustration. The Volume III front is vector artwork created with OpenAI Codex.

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "10",
+    "section": "I-20",
+    "after": "manuscript/vol-1/ch-20-bruno.md#L13",
+    "paragraph": "In the bottom-right margin of Bruno's sheet, beneath his question, there was a pencil drawing of me as a skeleton. He had given me my spectacles, a thin ribcage, and a piece of chalk held slightly too high, as if I were about to correct a tibia. Across the top, in tidy block letters, he had written: *If we are all going to die, what does it matter what we do?*",
+    "frame": "2026",
+    "width_in": 1.02,
+    "caption": "Correcting a tibia",
+    "alt": "A pencil skeleton in Gabriel’s spectacles raises its chalk a little too high.",
+    "master": "manuscript/assets/plates/interior-02/10b.png",
+    "print_file": "manuscript/assets/plates/interior-02/10b.png",
+    "prompt": "materials/visuals/interior-v2/prompts/10b.json",
+    "references": [
+      "manuscript/assets/plates/characters/portraits/gabriel.png",
+      "manuscript/assets/plates/characters/gabriel.png"
+    ],
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "status": "◆ Proof 02"
+  },
+  {
+    "id": "16",
+    "section": "II-3",
+    "after": "manuscript/vol-2/ch-03-philosophy-of-science.md#L12",
+    "paragraph": "\"Blue's good.\"",
+    "frame": "2026",
+    "width_in": 4.5,
+    "caption": "Before seven",
+    "alt": "Esteban connects the projector while Tomás holds the other end low beside his knee, the slack resting on the floor.",
+    "master": "manuscript/assets/plates/interior-02/16c.png",
+    "print_file": "manuscript/assets/plates/interior-02/16c.png",
+    "prompt": "materials/visuals/interior-v2/prompts/16c.json",
+    "references": [
+      "manuscript/assets/plates/interior-02/16b.png"
+    ],
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "status": "◆ Proof 02",
+    "previous": "manuscript/assets/plates/interior-02/16.png"
+  },
+  {
+    "id": "19",
+    "status": "◆ Proof 02",
+    "section": "II-6",
+    "source": "manuscript/vol-2/ch-06-philosophy-of-mind.md#L158",
+    "after": "manuscript/vol-2/ch-06-philosophy-of-mind.md#L158",
+    "paragraph": "\"I'd already drunk it. And she says, this is Tuesday's. And I said, so it's good. And she says it was good on Tuesday, where they took it. It moves. It can change in a couple of hours, and one clean sheet doesn't mean that nothing's got in [6]. So I'm standing there with the glass.\" He looked at it, in his hand, where it wasn't. \"I said, how do you know, then? And she said, you don't, from one. You keep on doing it. The more often you look, the more likely you are to catch it.\"",
+    "frame": "2026",
+    "caption": "An absent glass",
+    "alt": "Esteban rests his elbow on the desk and studies his empty hand as though it held a glass.",
+    "master": "manuscript/assets/plates/interior-02/19c.png",
+    "print_file": "manuscript/assets/plates/interior-02/19c.png",
+    "width_in": 3.62,
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v2/prompts/19c.json",
+    "references": [
+      "manuscript/assets/plates/interior-02/19b.png"
+    ],
+    "previous": "manuscript/assets/plates/interior/19.png"
+  },
+  {
+    "id": "20",
+    "status": "◆ Proof 02",
+    "section": "II-7",
+    "source": "manuscript/vol-2/ch-07-ethics.md#L118",
+    "after": "manuscript/vol-2/ch-07-ethics.md#L118",
+    "paragraph": "I said that Kant thought he might not. Samuel considered this. He was turning a coin over on the back of his fingers.",
+    "frame": "2026",
+    "caption": "On the knuckles",
+    "alt": "Samuel turns a small silver-coloured coin across the backs of his fingers.",
+    "master": "manuscript/assets/plates/interior-02/20b.png",
+    "print_file": "manuscript/assets/plates/interior-02/20b.png",
+    "width_in": 2.45,
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v2/prompts/20b.json",
+    "references": [
+      "manuscript/assets/plates/interior/20.png"
+    ],
+    "previous": "manuscript/assets/plates/interior/20.png"
+  },
+  {
+    "id": "21",
+    "status": "◆ Proof 02",
+    "section": "II-8",
+    "source": "manuscript/vol-2/ch-08-political-philosophy.md#L8",
+    "after": "manuscript/vol-2/ch-08-political-philosophy.md#L8",
+    "paragraph": "She had borrowed some blank grey meal cards from the canteen. She put two on my desk and drew a line between them with the edge of my ruler.",
+    "frame": "2026",
+    "caption": "Last two",
+    "alt": "Looking down between two grey cards, Valentina steadies a ruler with her left hand and draws a blue line with her right.",
+    "master": "manuscript/assets/plates/interior-02/21b.png",
+    "print_file": "manuscript/assets/plates/interior-02/21b.png",
+    "width_in": 3.8,
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v2/prompts/21b.json",
+    "references": [
+      "manuscript/assets/plates/interior/21.png"
+    ],
+    "previous": "manuscript/assets/plates/interior/21.png"
+  },
+  {
+    "id": "25",
+    "status": "◆ Proof 02",
+    "section": "II-12",
+    "source": "manuscript/vol-2/ch-12-metaphilosophy.md#L6",
+    "after": "manuscript/vol-2/ch-12-metaphilosophy.md#L6",
+    "paragraph": "The lamp over the laboratory was off. Nicolás looked at it, and knocked.",
+    "frame": "2026",
+    "caption": "A knock",
+    "alt": "Nicolás knocks on a tall navy laboratory door beneath an unlit red lamp, his hood up and his back to us.",
+    "master": "manuscript/assets/plates/interior-02/25b.png",
+    "print_file": "manuscript/assets/plates/interior-02/25b.png",
+    "width_in": 2.62,
+    "credit": "OpenAI Image Generation. No reuse licence specified.",
+    "prompt": "materials/visuals/interior-v2/prompts/25b.json",
+    "references": [
+      "manuscript/assets/plates/interior/25.png",
+      "manuscript/assets/plates/interior/12.png"
+    ],
+    "previous": "manuscript/assets/plates/interior/25.png"
+  },
+  {
+    "id": "32",
+    "section": "III-2",
+    "after": "manuscript/vol-3/ch-02-ancient-world-transformed.md#L80",
+    "paragraph": "The student who asked is not satisfied. She writes it down with a line under it and a question mark at the end of the line. I watch her do it from the last row. I would have called on her again. The lecturer looks at the clock and lets the question mark stand, and the next week the girl arrives with it still there, three pages back, and asks again. She has had seven days with it. I used to give them about four seconds.",
+    "frame": "2029",
+    "width_in": 4.5,
+    "caption": "Seven days with a question",
+    "alt": "An underlined space ends in a question mark as golden pages turn towards Gabriel listening by the door.",
+    "master": "manuscript/assets/plates/interior-02/32b.png",
+    "print_file": "manuscript/assets/plates/interior-02/32b.pdf",
+    "prompt": "materials/visuals/interior-v2/prompts/32b.json",
+    "references": [
+      "manuscript/assets/plates/characters/portraits/gabriel.png",
+      "manuscript/assets/plates/characters/gabriel.png",
+      "materials/visuals/interior-v1/art/P3.png",
+      "manuscript/assets/plates/drafts/places-01.jpg"
+    ],
+    "credit": "OpenAI Image Generation. Editable ink by OpenAI Codex. No reuse licence specified.",
+    "status": "◆ Proof 02"
+  }
+]

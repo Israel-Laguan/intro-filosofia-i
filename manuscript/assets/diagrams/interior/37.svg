@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2.85in" height="1.2in" viewBox="0 0 300 126" stroke-linejoin="round" stroke-linecap="round"><title>Nine pages</title>
+<path d="M10 97L193 4L291 65L133 121Z" fill="#ffc735" stroke="none" stroke-width="1.2" />
+<g transform="translate(54 16) scale(.72)">
+<g transform="rotate(-24 136 104)">
+<rect x="82" y="14" width="143" height="85" fill="#fffdf6" stroke="#152232" stroke-width="1.25" rx="0"/>
+<path d="M206 14L225 30H206Z" fill="#e1c598" stroke="#152232" stroke-width="0.8" />
+</g>
+<g transform="rotate(-12 136 104)">
+<rect x="82" y="14" width="143" height="85" fill="#fffdf6" stroke="#152232" stroke-width="1.25" rx="0"/>
+<path d="M206 14L225 30H206Z" fill="#e1c598" stroke="#152232" stroke-width="0.8" />
+</g>
+<g transform="rotate(0 136 104)">
+<rect x="82" y="14" width="143" height="85" fill="#fffdf6" stroke="#152232" stroke-width="1.25" rx="0"/>
+<path d="M206 14L225 30H206Z" fill="#e1c598" stroke="#152232" stroke-width="0.8" />
+</g>
+<g transform="rotate(12 136 104)">
+<rect x="82" y="14" width="143" height="85" fill="#fffdf6" stroke="#152232" stroke-width="1.25" rx="0"/>
+<path d="M206 14L225 30H206Z" fill="#e1c598" stroke="#152232" stroke-width="0.8" />
+</g>
+<g transform="rotate(24 136 104)">
+<rect x="82" y="14" width="143" height="85" fill="#fffdf6" stroke="#152232" stroke-width="1.25" rx="0"/>
+<path d="M206 14L225 30H206Z" fill="#e1c598" stroke="#152232" stroke-width="0.8" />
+</g>
+</g></svg>

@@ -1,0 +1,10 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. II-6, 5 May, 2026. horizontal 1.65:1 aspect. An intimate naturalistic literary oil illustration. Match the tactile luminous colour and precise pencil hatching of the approved warm interior reference. Human gestures have fine coloured pencil marks but skin retains all its warm natural colour. Rich oil impasto in objects, fabric, backgrounds, shadows. One raking golden light, deep navy shadows and quiet touches of vermilion. Compose in a wide close crop, a single decisive silhouette, a quiet secondary edge. The student Esteban with a long freckled face and distinctive unruly chestnut cowlick, rust-coloured hoodie, seated in three-quarter profile facing the right. He studies his EMPTY curved hand. He mimes holding an invisible drinking glass in front of him. No glass whatsoever. Let warm window light fall through the space between thumb and relaxed folded fingers to the desk. First the absolute emptiness in his grip, then a puzzled look. Only one hand in view. References in order: 1 esteban face, 2 esteban proportions and colouring, 3 middle panel ONLY for room, worn wood desks, 4 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/esteban.png",
+    "manuscript/assets/plates/characters/esteban.png",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "materials/visuals/interior-v1/art/P2.png"
+  ],
+  "transparent_background": false
+}

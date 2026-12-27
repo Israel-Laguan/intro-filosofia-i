@@ -1,0 +1,62 @@
+ID,Source,Lines,Whitespace tokens,Numbered notes,Section order,SHA256
+I-F1,manuscript/vol-1/front-01-before-we-begin.md,80,1536,0,"A note on my students and their consent / Tuesday, 3 February 2026",bce5e45e6fce8725f666339508cf3ed55a8b1b063e4ffb4ae802e3f94a3b8fac
+I-F2,manuscript/vol-1/front-02-classroom-report.md,172,3376,0,Context / Theoretical Framework and Methodology / Curriculum Design and Classroom Methods Applied / Analysis of Results and Recommendations / References / Annex: Syllabus and Learning Objectives,33fe335688b5d86bc3da3f3e08955822ddddc846aa114a2dd75e1bbba31f0f0a
+I-F3,manuscript/vol-1/front-03-syllabus.md,34,469,0,Before you start / How to read the rest of the book,ea7f6e75c530df3143fde3f33f42a1de0a183467e7bec5960c636c0ec7b661ea
+I-1,manuscript/vol-1/ch-01-diego.md,113,1746,7,"Preparation notes — 4 February 2026 / Thursday, 5 February / What was left pending",1ccc410322d62c438c5309fd97d008a08e723d9a764a153940d47cb3755503cb
+I-2,manuscript/vol-1/ch-02-mariana.md,121,1833,8,"Preparation notes — 9 February 2026 / Tuesday, 10 February / That evening / What was left pending",8a1de37c84f7ad38da4bc295e0bd826ce850045afff6f31d6f82711bf497d60c
+I-3,manuscript/vol-1/ch-03-esteban.md,120,1579,9,"Preparation notes — 11 February 2026 / Thursday, 12 February / What was left pending",34d6c394a44c4dac6b8b9597f8947948c8f727d9557fc72db92fc2c51abcdeca
+I-4,manuscript/vol-1/ch-04-tomas.md,107,1579,6,"Preparation notes — 11 February 2026 / Thursday, 12 February / What was left pending",e9dd9da970fcc52bc52e92e93382a55330fabab4ddd0ca9c912a4b8e9c605f90
+I-5,manuscript/vol-1/ch-05-nicolas.md,109,1616,8,"Preparation notes — 16 February 2026 / Tuesday, 17 February / What was left pending",e4b29688bc7452454841b8d5a4c391f1ddfbdd4ac553541142a5392584720e8a
+I-6,manuscript/vol-1/ch-06-valentina.md,111,1697,7,"Preparation notes — 18 February 2026 / Thursday, 19 February / What was left pending",ecb82e834666636383c75d4ccb4363ad3a9b65cd547f68d7afd22191898c86a0
+I-7,manuscript/vol-1/ch-07-andres.md,102,1464,7,"Preparation notes — 18 February 2026 / Thursday, 19 February / What was left pending",fab18482c4113f89d42f8204713608df6679d9f55cab1708597f82a0b3fc56b7
+I-8,manuscript/vol-1/ch-08-daniela.md,117,1635,11,"Preparation notes — 23 February 2026 / Tuesday, 24 February / What was left pending",6b18ba2dcedf0066cbc818cea7eaf409d5883a71af08e5f83959d4eeaf398559
+I-9,manuscript/vol-1/ch-09-felipe.md,125,1780,8,"Preparation notes — 23 February 2026 / Tuesday, 24 February / What was left pending",d02872bf2f6c475244951ee4a3b0815d3821955069655e7aabc817fbe10fb900
+I-10,manuscript/vol-1/ch-10-samuel.md,125,1703,11,"Preparation notes — 25 February 2026 / Thursday, 26 February / What was left pending",489008ff0bbfe86272c47a1882df0e4901485dffc6c28087b9783b22b06bdabd
+I-11,manuscript/vol-1/ch-11-ricardo.md,119,1685,10,"Preparation notes — 2 March 2026 / Tuesday, 3 March / What was left pending",948a0fb1b4c7a8abe877f74899eb82700e6bfe6e1db8dfac36e54fb52b85c8dd
+I-12,manuscript/vol-1/ch-12-lucia.md,134,1846,8,"Preparation notes — 4 March 2026 / Thursday, 5 March / What was left pending",44152724addc37018a1ced561aebf6ed81e16973ab8a233a00930480aa8d7381
+I-13,manuscript/vol-1/ch-13-joaquin.md,117,1843,10,"Preparation notes — 9 March 2026 / Tuesday, 10 March / What was left pending",0db7c21725f9ecbd468733d3f91df4b8963750c14932479b01c46ca8114b0b46
+I-14,manuscript/vol-1/ch-14-elena.md,108,1567,9,"Preparation notes — 9 March 2026 / Tuesday, 10 March / What was left pending",fc4667b9e3de44bc5ee6a76a905eacaecaa21b4be59e53777eb048511326a265
+I-15,manuscript/vol-1/ch-15-sara.md,127,1838,10,"Preparation notes — 11 March 2026 / Thursday, 12 March / What was left pending",bd715081ef8bb93ebba9d9ffbd0e2971cba81c53e19b4291185bd94ac6d0ae08
+I-16,manuscript/vol-1/ch-16-renata.md,115,1898,11,"Preparation notes — 11 March 2026 / Thursday, 12 March / What was left pending",e77459bbc611de2ed08b9eb0937bffff6492ab913ffa3ee7a86d6eef594cb3a8
+I-17,manuscript/vol-1/ch-17-isabel.md,128,1899,12,"Preparation notes — 16 March 2026 / Tuesday, 17 March / What was left pending",c14c778176a7fd6c9738c3416e751daeb38dc8e58570a8ea565a43ea6e82fe9f
+I-18,manuscript/vol-1/ch-18-camila.md,135,1828,7,"Preparation notes — 16 March 2026 / Tuesday, 17 March / What was left pending",8000df3af6d6221c3d835ef615661cbab3ea4a22e85b97f1677e73193a1abe56
+I-19,manuscript/vol-1/ch-19-mateo.md,128,1979,8,"Preparation notes — 18 March 2026 / Thursday, 19 March / Friday, 20 March and Monday, 23 March",595fb829b2d38abd7dedf3c720cbeeb8b7c78318ef718d306f40dbc4c9ffa942
+I-20,manuscript/vol-1/ch-20-bruno.md,137,1885,4,"Preparation notes — 23 March 2026 / Tuesday, 24 March / What was left pending",cfe3c19154e0750efab9490f2595e0e8de0d90a6d9dbef65d9419dbe65c69e52
+I-B1,manuscript/vol-1/back-01-recommended-reading.md,57,572,12,For the bus / For an evening / For the weekend,fdeaecfcba152d928c1520d3904ae72efe3ae86dc0215f044418ea26a7a1c149
+I-B2,manuscript/vol-1/back-02-corrections.md,40,776,7,,645b523faacd945509614ea6975353ac715f0504213bd6c89e75cf4cbd8b47a4
+I-B3,manuscript/vol-1/back-03-open-questions.md,29,354,0,,f07967aec3d672d994500483f0a83d76201118b56ef6636e4e8aa2a012977467
+I-B4,manuscript/vol-1/back-04-final-evaluation.md,78,991,0,"Thursday, 26 March",d79ae362b9f129df0ae45824d6c922412e6164a23a4877a99f823ad7bcfaf947
+I-B5,manuscript/vol-1/back-05-finding-help.md,23,338,0,,206310b8c82a14ad6719cead2c66f9b97c3691fd82fddd27d3babd7139a636e7
+II-F1,manuscript/vol-2/front-01-note-on-knowing.md,79,1092,0,What I ask of a sentence / The seven words / What you won't find / Before you start,ecf29f08e08b1bd84b86d51d24a26dae82300a642dd8cad8afe6606b8a8e7596
+II-1,manuscript/vol-2/ch-01-logic.md,337,3414,10,"Tuesday, 7 April / Preparation notes — 8 April 2026 / Thursday, 9 April / What was left pending",976543182cbdc424eebf9a84bbe5567e83965e29b5725f9534a9cdbf83737bc4
+II-2,manuscript/vol-2/ch-02-epistemology.md,301,3694,10,"Tuesday, 14 April / Preparation notes — 14–15 April 2026 / Thursday, 16 April / What was left pending",4efe26cedad12b2c31edc440b297789af74254fdf98a30804484a0d189074c70
+II-3,manuscript/vol-2/ch-03-philosophy-of-science.md,261,3439,12,"Tuesday, 21 April / What was left pending",2cc7d7cba95ec542e086f35d4910eb655655f696ea46b04c5caf15199ac7c5ea
+II-4,manuscript/vol-2/ch-04-philosophy-of-language.md,258,3514,10,"Preparation notes — 22 April 2026 / Thursday, 23 April / What was left pending",7c4e7a10e9bd9d71e5fc0e28351d919fffa1f34178e12dfda735e15d07ab7306
+II-5,manuscript/vol-2/ch-05-metaphysics.md,234,3204,5,"Tuesday, 28 April / What was left pending",81ffe72fcaaf246ebbb4e119aff51f866e6f5aeecf4dd7fc2ad85c0f06d017c7
+II-6,manuscript/vol-2/ch-06-philosophy-of-mind.md,326,4675,10,"Thursday, 30 April / Preparation notes — 4 May 2026 / Tuesday, 5 May / What was left pending",57e1a99152b3aa91d7a041928eca3022f3df3469f6322c7e6e1e3be4b27dbedd
+II-7,manuscript/vol-2/ch-07-ethics.md,437,5777,13,"Thursday, 7 May / Later that morning / Preparation notes — 11 May 2026 / Tuesday, 12 May / What was left pending",817038bc40862da48f8e4790e2ac0165e13ab7e705dec4e8fa62ca664f3bec95
+II-8,manuscript/vol-2/ch-08-political-philosophy.md,295,3723,9,"Preparation notes — 13 May 2026 / Thursday, 14 May / Friday, 15 May / What was left pending",3c9eb1e6c1de8d356d3fa34075139ef39e745fc2e503523f37f749043aa373bc
+II-9,manuscript/vol-2/ch-09-aesthetics.md,161,2277,5,"Preparation notes — 18 May 2026 / Tuesday, 19 May / Wednesday, 20 May / What was left pending",0d58e8949d9f1c9c0e9510ec5ecf28d41e44700152e19987991b83a115e51e9d
+II-10,manuscript/vol-2/ch-10-philosophy-of-religion.md,314,4069,11,"Preparation notes — 20 May 2026 / Thursday, 21 May / Friday, 22 May / What was left pending",4cae389a03e2b34d05bf4f055f948b88065f1bd6d7ff79ccfbade62a1bdb7bb7
+II-11,manuscript/vol-2/ch-11-philosophy-of-mathematics.md,391,4449,7,"Preparation notes — 25 May 2026 / Tuesday, 26 May / Wednesday, 27 May, before the hearing / At ten / That afternoon / What was left pending",2958384555f46257c48bf7770e4871219fa360edc7dbdd586fba39d96f8a548e
+II-12,manuscript/vol-2/ch-12-metaphilosophy.md,321,3500,5,"Preparation notes — 27 May 2026 / Thursday, 28 May / Friday, 29 May / Monday, 1 June / What was left pending",636d4cc1d0605a4d0afa496587685d88e8abaa1c6aff823db6522ed04226a21a
+II-B1,manuscript/vol-2/back-01-ricardos-dictionary.md,148,1847,7,A to C / D to I / J to P / R to W,37758597f98d495fd1ebb15417e25aa7c1da410376f1aa27df04a36e0cd94023
+II-B2,manuscript/vol-2/back-02-recommended-reading.md,60,597,12,For the bus / For an evening / For the weekend / For looking things up,096d071411617d8403963c0b457b2d47f0afedfc97c6375858a88f827aeebe13
+II-B3,manuscript/vol-2/back-03-corrections.md,74,1351,3,To everyone who took the course / Of another kind,4fe31ee2710745c772e10f3f063266c87d7294cf02696ddd107b63be8efe5cae
+II-B4,manuscript/vol-2/back-04-open-questions.md,79,503,0,,b4172fb0628b90196cd520a6b0552f95195f33c74a090a5a6cfc104f932cabbf
+II-B5,manuscript/vol-2/back-05-final-evaluation.md,352,4169,0,"Tuesday, 2 June / That evening / Wednesday, 3 June / June / Two calendars / August / The forms / Tuesday, 20 October / Thursday, 29 October / 3–6 November / Monday, 30 November",949f907fa7f8e1a8e36b6d2265347e41253386eab738fd12723274f85631d4b8
+II-B6,manuscript/vol-2/back-06-finding-help.md,23,338,0,,942a4347dd4330dceec53f670afaa62dacff7015003ab861b613f8b7fb2a774e
+III-F1,manuscript/vol-3/front-01-note-on-the-dead.md,54,710,1,What I owe them / What the year is / Before you start,9d4bec7ac82b1bd784bb9691cf06e3f4c73dc1a39cf4f5fd4c5b3c76b5f3b26a
+III-1,manuscript/vol-3/ch-01-world-the-romans-found.md,238,3278,26,One embassy / The trees / A letter to a city / The poverty of the language / Two more rows / What I would have answered today,a774d36281f84b2c25e5d171b1a4211ecc5f7e180c817731b60a5d564f1ca579
+III-2,manuscript/vol-3/ch-02-ancient-world-transformed.md,214,3041,22,A portrait from memory / A question nobody has to ask / Whose year / What I would have answered today,57352bbacd3920ef18f49411d150a6a85046664059d85490fb48d078aa926a79
+III-3,manuscript/vol-3/ch-03-thousand-years-of-argument.md,206,3002,24,"What the doctors needed / What he did next / Elsewhere, at the same time / What I would have answered today",07fc16c05dd0139890cb63eaaf9640942c5914e0d30c6b33c886959b6a681255
+III-4,manuscript/vol-3/ch-04-nature-began-to-answer.md,216,2893,24,Books that lie open / A kitchen / Born to it / The sun tomorrow / What I would have answered today,84b3687d6202da7838d8953677dac3c47742327c0a3f22c50dcab7f91701713c
+III-5,manuscript/vol-3/ch-05-philosophical-explosion.md,194,2837,20,Three steps / One at a time / Who decides / A number that is nowhere / What I would have answered today,2a74fd046bf675d986fdb78487f89564d9e060bb19be5f561762f787e7cd915a
+III-6,manuscript/vol-3/ch-06-philosophers-specialise.md,172,2827,18,What do you mean / The rock / Two of them / What I would have answered today,d2037455809d88a70fe0cdbb6c2756710d62aae5211680712a31d24b5a6b7a84
+III-7,manuscript/vol-3/ch-07-problems-we-inherited.md,198,2804,17,"Today, as of a certain date / Machines, on the record / Who do you ask / What I would have answered today",c61cc359b145d70da13b2e6d61db0283317363f2f743d3a296eb58f91b87708e
+III-8,manuscript/vol-3/ch-08-last-audit.md,161,2983,11,Where they stand / What the word is doing / What I would have answered today,c07b7d4efcd4621226620cd44e7f52163a7c44ad9e6539dfa2db71f34508bdb4
+III-B1,manuscript/vol-3/back-01-recommended-reading.md,45,525,10,,8871c3eeb0c37b2b5e2a3bf5ca7f086fbc6b17d139adc7b1ba407e878b7abb5b
+III-B2,manuscript/vol-3/back-02-corrections.md,40,579,0,Of another kind,5130fe927b29c9f974435db8fe69f3b37f91b944dd21ffc26f35b2496faca255
+III-B3,manuscript/vol-3/back-03-open-questions.md,41,395,0,Still being argued / Waiting for evidence that may not come / Not for a heap,fd2fe5db528b754686ddcf296ef54c5c56be8bafd6e9e4831d7aa2439667e7ed
+III-B4,manuscript/vol-3/back-04-final-evaluation.md,64,866,0,The mark / Ricardo / The form,08ef27b39a27cb7efd737bfd5769c0d290b9bf99f9166b6638780abd0d2e9170
+III-B5,manuscript/vol-3/back-05-finding-help.md,23,338,0,,99c2c57639d4e58344172a1c05331959c99f70a31c80297198adecf5ff5d2b33

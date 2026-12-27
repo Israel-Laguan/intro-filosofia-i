@@ -1,0 +1,11 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. II-3, 21 April, 2026. wide 1.68:1 aspect. An intimate naturalistic literary oil illustration. Match the tactile luminous colour and precise pencil hatching of the approved warm interior reference. Human gestures have fine coloured pencil marks but skin retains all its warm natural colour. Rich oil impasto in objects, fabric, backgrounds, shadows. One raking golden light, deep navy shadows and quiet touches of vermilion. Compose in a wide close crop, a single decisive silhouette, a quiet secondary edge. Two adult students at the front of an unfashionable university classroom in early sunlight. Low angle from just above floor. Left, Esteban in a plain rust collared shirt with tousled reddish cowlick and freckles is crouched on both knees beside a digital projector on a low shelf, holding a tiny penlight horizontally between his lips and connecting one black cable. On right Tomás with his dark hair tied at nape in grey denim shirt is sitting ON THE EDGE of the wooden teacher’s desk holding the other end of the cable, checking a tiny blue indicator. Make the curving cable continuous. A funny unposed scene. No audience, no screen, no backpack. Simple worn green board behind them. References in order: 1 esteban face, 2 esteban proportions and colouring, 3 tomas face, 4 tomas proportions and colouring, 5 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/esteban.png",
+    "manuscript/assets/plates/characters/esteban.png",
+    "manuscript/assets/plates/characters/portraits/tomas.png",
+    "manuscript/assets/plates/characters/tomas.png",
+    "materials/visuals/interior-v1/art/P2.png"
+  ],
+  "transparent_background": false
+}

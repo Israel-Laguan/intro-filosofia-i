@@ -1,0 +1,10 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. II-7, 7 May, 2026. wide 1.75:1 aspect. An intimate naturalistic literary oil illustration. Match the tactile luminous colour and precise pencil hatching of the approved warm interior reference. Human gestures have fine coloured pencil marks but skin retains all its warm natural colour. Rich oil impasto in objects, fabric, backgrounds, shadows. One raking golden light, deep navy shadows and quiet touches of vermilion. Compose in a wide close crop, a single decisive silhouette, a quiet secondary edge. An observational close-up. Samuel in dark teal jacket, short black curls, leans with chin dipped towards his right hand, turning one small smooth metal disc on the BACK of his fingers above the desk. Coin caught edgewise between two knuckles, only its thin rim visible in one tiny glint. No currency marks or visible face of the disc. His eyes follow the hand. Wry but considering. No phone or satchel. References in order: 1 samuel face, 2 samuel proportions and colouring, 3 middle panel ONLY for room, worn wood desks, 4 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/samuel.png",
+    "manuscript/assets/plates/characters/samuel.png",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "materials/visuals/interior-v1/art/P2.png"
+  ],
+  "transparent_background": false
+}

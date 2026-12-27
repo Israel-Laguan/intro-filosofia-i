@@ -1,0 +1,29 @@
+status: "◆ Private review"
+tool: OpenAI Image Generation
+licence: No reuse licence specified
+reference_pairs:
+  left: manuscript/assets/plates/characters/portraits/{name}.png
+  right: manuscript/assets/plates/characters/{name}.png
+  names: [valentina, diego, bruno, gabriel]
+pilots:
+  - file: art/P1.png
+    prompt: art/P1.json
+    anchor: I-1, 5 February 2026, lines 39–47
+    alt: Valentina holds a pen upright beside Diego, who has folded his arms. Gabriel pauses with his chalk raised.
+    caption: The second row, 5 February
+  - file: art/P2.png
+    prompt: art/P2.json
+    anchor: II-1, 9 April 2026, line 243
+    alt: Bruno holds the chalk just above Gabriel’s open palm in front of the classroom board.
+    caption: At the board, 9 April
+  - file: art/P3.png
+    prompt: art/P3.json
+    anchor: III-1, 2029, lines 82–84
+    alt: Gabriel reads on a bus. A gold fold of window light meets his open pages.
+    caption: On the bus, 2029
+unused:
+  - file: art/P2-graphite.png
+    prompt: art/P2-graphite.json
+    status: Unselected contrast test. Retain the warm original for the interior.
+    alt: A graphite study of Bruno and Gabriel exchanging chalk in a painted classroom.
+    caption: At the board, tonal test

@@ -1,0 +1,10 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. I-4, 12 February, 2026. wide 1.63:1 aspect. Restrained miniature pen-and-ink observational sketch with transparent muted watercolour, warm morning light, imperfect slender hatches, one minute blue ink fleck. Let the drawing dissolve into clean warm white on ALL edges. No hard background rectangle. Only a sliver of surroundings. An academic document come to life. Young adult Tomás in his washed denim shirt and tied back dark hair on the left. Seen from his side, chest up, his open palm presses FLAT across the entire rim of his upright small white paper drinking cup on a desk. Fingers gently together, palm literally forms a lid. Subtle sideways head shake, subdued, looking away towards the right. A translucent water jug barely indicated at far right, no pouring, no other hands. First the palm, then the look. References in order: 1 tomas face, 2 tomas proportions and colouring, 3 middle panel ONLY for room, worn wood desks, 4 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/tomas.png",
+    "manuscript/assets/plates/characters/tomas.png",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "materials/visuals/interior-v1/art/P1.png"
+  ],
+  "transparent_background": false
+}

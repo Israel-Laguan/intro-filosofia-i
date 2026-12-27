@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3.65in" height="1.32in" viewBox="0 0 365 132" stroke-linejoin="round" stroke-linecap="round"><title>A discontinuity</title>
+<g transform="rotate(-5 90 65)">
+<rect x="15" y="17" width="159" height="100" fill="#f8f3e7" stroke="#152232" stroke-width="1" rx="0"/>
+<path d="M24 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M40 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M56 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M72 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M88 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M104 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M120 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M136 27v80" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M24 27h112" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M24 43h112" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M24 59h112" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M24 75h112" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M24 91h112" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M24 107h112" fill="none" stroke="#6a8bad" stroke-width="0.55" />
+<path d="M137 17H174V117H162L151 88L166 70L137 56L149 44Z" fill="#152232" stroke="none" stroke-width="1.2" />
+</g>
+<g transform="rotate(4 265 68)">
+<rect x="184" y="13" width="162" height="102" fill="#ffc735" stroke="#152232" stroke-width="1" rx="0"/>
+<path d="M185 13L201 33L192 53L219 74L200 91L220 115H184Z" fill="#152232" stroke="none" stroke-width="1.2" />
+<path d="M201 33L246 42L261 35M219 74L253 90L272 83L287 94" fill="none" stroke="#152232" stroke-width="1.4" />
+</g></svg>

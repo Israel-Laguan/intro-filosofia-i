@@ -1,0 +1,9 @@
+◆ The Paper Unfolds · Gold insert
+Volume III · Final Paper · How Did We Get Here?
+
+Front cover study at 6 × 9 inches. The gold panel spans 6 × 3.69 inches at the same height as the Volume II image. The PDF is a trim-size RGB front proof without bleed. The separate illustration is supplied at 2400 × 1476 pixels and in scalable SVG.
+
+Proposed credit — Original vector artwork created with OpenAI Codex for Introduction to Philosophy I.
+Image description — A ribbon of paper twists through golden light. A blue staircase and a tiny red door travel along it among floating glasses, a coffee cup and engineering sketches.
+
+The editable cover contains paper, illustration and lettering groups. For editors without embedded font support, install the supplied XCharter and IBM Plex Sans fonts. The insert can also be edited separately.

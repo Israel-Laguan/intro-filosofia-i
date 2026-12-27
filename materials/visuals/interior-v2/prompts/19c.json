@@ -1,0 +1,7 @@
+{
+  "prompt": "Local anatomy correction. Preserve this 1.65:1 classroom painting EXACTLY except for the fingers of the one raised hand. There are only three visible fingers opposite the thumb. Give this hand FIVE distinct visible digits in total. One thumb on the left and FOUR visible bent fingers on the right, loosely curled as if holding an invisible drinking glass. An index finger, middle finger, ring finger, and a visibly separate small curled pinkie at the bottom. Four clearly separate fingertips and a thumb. Realistic human proportions, wrist and tendons, daylight between the curled fingers, empty space inside the gesture. No actual glass, nothing in hand. Keep his face, gaze, freckles, red hoodie, both elbows resting ON the desk, tabletop geometry and contact shadow completely unchanged. Keep the same rich textured warm painterly finish, natural skin tones, pencil marks and light. No lettering.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/interior-02/19b.png"
+  ],
+  "transparent_background": false
+}

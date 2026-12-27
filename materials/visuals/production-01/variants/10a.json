@@ -1,0 +1,9 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. I-20, 24 March, 2026. vertical 4:5 aspect. Restrained miniature pen-and-ink observational sketch with transparent muted watercolour, warm morning light, imperfect slender hatches, one minute blue ink fleck. Let the drawing dissolve into clean warm white on ALL edges. No hard background rectangle. Only a sliver of surroundings. An academic document come to life. An exception to the style: this is a tiny endearing, funny, rough student marginal doodle drawn entirely with a blunt graphite pencil on blank white paper. Only ONE little standing skeleton caricature of the teacher with thin rib cage, wiry eyeglasses on the skull and wavy tousled hair, one hand raised comically high holding a tiny stick of chalk as though correcting something. Entire figure including bony feet, loose crooked anatomy like an engineering student drawing it quickly. No flesh, no clothing. Good natured, dry, not sinister. References in order: 1 gabriel face, 2 gabriel proportions and colouring, 3 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/gabriel.png",
+    "manuscript/assets/plates/characters/gabriel.png",
+    "materials/visuals/interior-v1/art/P1.png"
+  ],
+  "transparent_background": false
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3.16in" height="1.28in" viewBox="0 0 300 121" stroke-linejoin="round" stroke-linecap="round"><title>Two calendars</title>
+<rect x="1" y="0" width="298" height="121" fill="#152232" stroke="none" stroke-width="1" rx="0"/>
+<g transform="rotate(-2 74 60)">
+<rect x="20" y="13" width="126" height="96" fill="#f8f3e7" stroke="none" stroke-width="1" rx="0"/>
+<path d="M30 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M42 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M54 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M66 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M78 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M90 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M102 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M114 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M126 24v76" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M30 24h106" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M30 36h106" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M30 48h106" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M30 60h106" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M30 72h106" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M30 84h106" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M30 96h106" fill="none" stroke="#aba894" stroke-width="0.55" />
+<path d="M42 14V108" fill="none" stroke="#b5311d" stroke-width="1.1" />
+</g>
+<g transform="rotate(3 217 59)">
+<rect x="153" y="11" width="126" height="96" fill="#fffdf6" stroke="none" stroke-width="1" rx="0"/>
+<path d="M163 24h106" fill="none" stroke="#b6b4a7" stroke-width="0.7" />
+<path d="M163 36h106" fill="none" stroke="#b6b4a7" stroke-width="0.7" />
+<path d="M163 48h106" fill="none" stroke="#b6b4a7" stroke-width="0.7" />
+<path d="M163 60h106" fill="none" stroke="#b6b4a7" stroke-width="0.7" />
+<path d="M163 72h106" fill="none" stroke="#b6b4a7" stroke-width="0.7" />
+<path d="M163 84h106" fill="none" stroke="#b6b4a7" stroke-width="0.7" />
+<path d="M163 96h106" fill="none" stroke="#b6b4a7" stroke-width="0.7" />
+<path d="M171 14V106" fill="none" stroke="#1949ae" stroke-width="1.1" />
+</g>
+<path d="M30 60L267 58" fill="none" stroke="#b5311d" stroke-width="1.4" /></svg>

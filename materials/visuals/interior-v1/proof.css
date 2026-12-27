@@ -1,0 +1,40 @@
+@font-face{font-family:Charter;src:url('fonts/XCharter-Roman.otf')}
+@font-face{font-family:Charter;font-style:italic;src:url('fonts/XCharter-Italic.otf')}
+@font-face{font-family:Plex;src:url('fonts/Sans.ttf');font-weight:100 700}
+@page{size:12in 9in;margin:0}
+*{box-sizing:border-box}
+body{background:#d7d5d0;color:#152232;margin:0;font:11pt/14.4pt 'Noto Serif',serif;font-kerning:normal}
+article{margin:28px auto;display:flex;position:relative;width:12in;height:9in;background:#fcf8ee;break-after:page;box-shadow:0 4pt 12pt #15223220}
+article:last-child{break-after:auto}
+section{width:6in;height:9in;padding:.8in .75in 1in;position:relative}
+main{height:7.2in}
+header,footer{position:absolute;left:.75in;right:.75in;display:flex;justify-content:space-between;align-items:baseline}
+header{top:.39in;border-bottom:.45pt solid #15223255;padding-bottom:4.5pt;font:italic 10pt Charter}
+footer{bottom:.47in;font:12pt Charter}
+strong{font-weight:400}
+small{color:#a93321;font:600 7.2pt Plex;letter-spacing:1.15pt;text-transform:uppercase}
+footer small{color:#53616b;letter-spacing:1pt;font-size:6.7pt}
+.v1 section+section header em{font-size:9.45pt}
+p{margin:0;text-align:justify;text-wrap:pretty;hyphens:auto}
+p+p{text-indent:13pt}
+h2{font:normal 20pt/23pt Charter;margin:15pt 0 8pt}
+aside{border-left:1pt solid #ae412b;padding:0 0 0 11pt;margin:0 0 20pt}
+aside h2{font:italic 16.5pt/19pt Charter;margin-top:0}
+aside p{font-size:10pt;line-height:13.4pt}
+aside p+p{text-indent:0;margin-top:3pt}
+aside p:has(span){margin-left:14pt}
+aside span{display:inline-block;margin-left:-14pt;width:14pt;color:#a93321;font:600 8pt Plex}
+sup{font:600 6.6pt/0 Plex;vertical-align:super;color:#1949ae}
+figure{margin:0 0 16pt}
+img{display:block;width:100%;height:auto}
+.v1 figure{width:3.42in;margin:8pt auto}
+
+
+.v3 h2{font-size:22pt}
+@media screen{article:after{position:absolute;content:'';inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 47%,#4e331510 49.7%,#38280433 50%,#4e33150d 50.3%,transparent 53%)}}
+@media print{body{background:white}article{margin:0;box-shadow:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.v1 main{line-height:13.8pt}
+
+.v2 p+p{margin-top:3.5pt}
+.v3 main{line-height:14.6pt}
+@media screen and (max-width:780px){article{display:block;width:100%;height:auto;margin:12px auto}article:after{display:none}section{width:min(100%,6in);margin:auto;height:auto;padding:56px 7% 60px}main{height:auto}header,footer{left:7%;right:7%}header{top:16px;gap:12px}footer{bottom:16px}.v1 figure{max-width:100%}section+section{border-top:1px solid #15223233}}
