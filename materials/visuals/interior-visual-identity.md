@@ -70,3 +70,20 @@ Preserve original assets and existing manuscript prose until approved.
 The three priority scenes above now have second proofs. Bruno gives Gabriel a lecturer’s gesture in the corner of his sheet. Esteban and Tomás divide a task between them. In the last row Gabriel watches a question survive a week. Look again at the classroom in III-8. The scene begins on a right-hand page, with the Notes overleaf. The space beneath the last sentence belongs to the student.
 
 The illustrated EPUBs have passed structural validation and browser checks at three widths. Device zoom, physical ink and paper, final colour choice and spine measurements still need checking. See the [production notes](interior-v2/README.md) for the limits of this review.
+
+## ◆ Proof 03 · Four-plate shortlist
+
+In Volume II, bring Gabriel into the exchange at desk height, in graphite and oils. In Volume III, let the light fall on the papers his students have given him. Use [32b](../../manuscript/assets/plates/interior-02/32b.svg) as the study for golden folds and editable ink.
+
+Plates appear in priority order within each volume. Links and folios refer to [Proof 02](interior-v2/placements.csv).
+
+| Plate | Passage and folio | Proposed composition |
+| --- | --- | --- |
+| **24 · Ear height** | [II-11](../../manuscript/vol-2/ch-11-philosophy-of-mathematics.md#L121) · p. 127 | Look along the seated row. Ricardo’s hand stops beside his ear. Across the room Gabriel turns from the board, chalk still in hand. Leave the correction to Ricardo’s next sentence. |
+| **15 · A ticket as a definition** | [II-2](../../manuscript/vol-2/ch-02-epistemology.md#L6) · p. 13 | Esteban stands over Gabriel’s desk, still catching his breath. Both look down at the back of the bus ticket as Gabriel reads. Tomás walks past them towards the back row. Keep the tiny slip free of legible print. |
+| **43 · End to end** | [III-8](../../manuscript/vol-3/ch-08-last-audit.md#L6) · p. 73 | Look down on Gabriel’s kitchen table in warm light. Two strips of browned tape join Camila’s three sheets end to end. A mug and a salt cellar hold down opposite corners. Put the two colours of ink on a separate editable layer, with no legible entries. |
+| **37 · Nine pages** | [III-5](../../manuscript/vol-3/ch-05-philosophical-explosion.md#L8) · p. 43 | From Gabriel’s seat in the last row of the 2029 evening class, glimpse Valentina’s nine pages on five warm sheets under the desk, still unread. Let a golden fold lead the eye up to the lecturer’s chalk staircase. |
+
+**Check the timing in print and reflow.** Try 15 after [Tomás walks past](../../manuscript/vol-2/ch-02-epistemology.md#L16) and 37 after [the staircase appears](../../manuscript/vol-3/ch-05-philosophical-explosion.md#L10). Pair 43 with the silence of [the last classroom](../../manuscript/vol-3/ch-08-last-audit.md#L127-L135) on p. 81. Leave the space below the final sentence empty.
+
+Keep 18, 20, 26 and 27 as quiet pauses in Volume II. Keep 33, 38 and 44 as diagrams in Volume III.
