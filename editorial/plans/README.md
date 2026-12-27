@@ -53,6 +53,7 @@ flowchart LR
 | [III-02](tasks/chapters/III-02-ancient-world-transformed.md) | III-2, The Transformation of the Ancient World | review |
 | [III-03](tasks/chapters/III-03-thousand-years-of-argument.md) | III-3, A Thousand Years of Argument | review |
 | [III-04](tasks/chapters/III-04-nature-began-to-answer.md) | III-4, When Nature Began to Answer | review |
+| [III-05](tasks/chapters/III-05-philosophical-explosion.md) | III-5, The Philosophical Explosion | review |
 
 ## Conventions
 

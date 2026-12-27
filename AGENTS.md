@@ -110,7 +110,7 @@ Branch from `staging` and open the pull request to `staging`, never to `main`. F
 
 *Introduction to Philosophy I* is a trilogy for ordinary readers. Gabriel Salcedo, a philosophy teacher, answers the questions of twenty engineering students during one course in 2026, and narrates it himself. The people are invented; the philosophy is real, and the trust rules above apply to it in full.
 
-- **What is drafted:** all of Volume I: the 20 student chapters and the front and back matter. No person has read it for voice yet. All of Volume II is drafted too, also unread. In Volume III only III-1 to III-4 are drafted, also unread.
+- **What is drafted:** all of Volume I: the 20 student chapters and the front and back matter. No person has read it for voice yet. All of Volume II is drafted too, also unread. In Volume III only III-1 to III-5 are drafted, also unread.
 - **Spoilers:** `materials/` gives away the whole story. Never quote it in a public issue or pull request.
 - **What is settled:** in `materials/`, `research/leads/` and the voice guide, a ◆ on a heading covers everything under it. No mark means the author decided it. The author approved the ◆ in `materials/` as they stood on 2026-12-26; the leads and the voice guide are still proposals. See [`materials/README.md`](materials/README.md).
 - **Before any scene:** the [disclosure plan](materials/story/disclosure.md) and the sheet in [`materials/characters/`](materials/characters/README.md) of *everyone* who appears.
