@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Mariana (Civil Engineering, first year) |
+| **From** | A small town in another province (student residence run by nuns) |
+| **Session** | Tuesday, 10 February 2026 |
+| **Note on file** | Walks to class; arrives before seven; listens without fidgeting |
+
 Mariana's sheet was folded cleanly in half, with the corners matched. Inside, in neat, unhurried handwriting, she had written: *How do I know whether I really believe something or was just taught to believe it?*
 
-By the tenth of February I had her placed in a tidy drawer. First year, Civil Engineering, from a small town in another province. On the first day she had mentioned that her parents would only let her move to the capital if she lived in a student residence run by nuns. She walked to class, arrived before seven, and listened without fidgeting. I assumed she was a sheltered religious girl who needed a gentle push toward thinking for herself.
+By the tenth of February I had her placed in a tidy drawer. On the first day she had mentioned that her parents would only let her move to the capital if she lived in a residence run by nuns. I assumed she was a sheltered religious girl who needed a gentle push toward thinking for herself.
 
 Last Thursday had been Diego's session, which ended with our first one-page assignment, due on Tuesday: *If something benefited you and nobody would ever find out, would you do it? Why?* On Monday evening I drafted my notes for Mariana.
 

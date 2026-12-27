@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Sara (Civil Engineering, first year) |
+| **From** | The suburbs |
+| **Session** | Thursday, 12 March 2026 (shared with Renata) |
+| **Note on file** | Front row, aisle side; scrolls through photographs of faces; filed under *vain, a bit cold* |
+
 Sara's sheet was written in small, even print, with a straight margin left along the side where nothing had been crossed out. Across the top, she had asked: *Does beauty really exist, or did we learn to want certain things?*
 
-Since February she had sat in the front row, on the aisle side, where anyone entering the room had to pass her desk. She was Civil Engineering, from the suburbs, and between classes she was almost always on her phone scrolling through photographs of faces. She spoke flatly and accurately, waited for other people to speak first, and never said "nice to see you". In February I had waved to her by the bread aisle in the supermarket without saying anything; she looked straight at me and walked on. I had been hurt for two days and filed her quietly under *vain, a bit cold*.
+Since February she had sat in the front row, on the aisle side, where anyone entering the room had to pass her desk, and between classes she was almost always on her phone scrolling through photographs of faces. She spoke flatly and accurately, waited for other people to speak first, and never said "nice to see you". In February I had waved to her by the bread aisle in the supermarket without saying anything; she looked straight at me and walked on. I had been hurt for two days and filed her quietly under *vain, a bit cold*.
 
 On Thursday, 12 March, she shared the morning with Renata, whose sheet on art and copies would take the second half of the session.
 

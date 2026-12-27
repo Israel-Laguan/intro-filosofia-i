@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Camila (Civil Engineering, first year; class representative) |
+| **From** | Another province (finished first in the entrance exam) |
+| **Session** | Tuesday, 17 March 2026 (shared with Isabel) |
+| **Note on file** | Front row; arrives with the reading done; answers in numbered parts |
+
 Camila's sheet was ruled with a ruler. Not just the underline beneath the date, which I had seen other students manage against the edge of a student card, but a faint pencil margin down the left side so that her handwriting would keep straight. At the top, in small, rapid block letters, she had written: *How can I know whether I am wasting my life?*
 
-Since February she had been the easiest person to spot in the front row. She came from another province, had finished first in the entrance exam for Civil Engineering, and in the second week nobody else ran for class representative, so the job went to her. She arrived with the reading done, answered questions in numbered parts, and occasionally answered questions that had been addressed to somebody else. Until early March she used to slide her notebook across the aisle whenever a neighbour missed a diagram. Lately she kept it flat in front of her, closed when she was not writing.
+Since February she had been the easiest person to spot in the front row. In the second week nobody else ran for class representative, so the job went to her. She arrived with the reading done, answered questions in numbered parts, and occasionally answered questions that had been addressed to somebody else. Until early March she used to slide her notebook across the aisle whenever a neighbour missed a diagram. Lately she kept it flat in front of her, closed when she was not writing.
 
 ### Preparation notes — 16 March 2026
 

@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Samuel (Industrial Engineering, first year) |
+| **From** | The suburbs |
+| **Session** | Thursday, 26 February 2026 |
+| **Note on file** | Talks in prices and deadlines; quick jokes; tense with Mariana since mid-February |
+
 Samuel's sheet was torn unevenly along the left edge, as though he had pulled it from a spiral notebook on a moving bus. Across the top, in fast, slanted printing, he had written: *Who has the authority to decide who I am?*
 
-First year, Industrial Engineering, from the suburbs. He arrived at 7:15 with his phone still in his hand, talked in prices and deadlines, and made quick jokes whenever a subject drifted close to anything personal. In class he sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. In February the machine had written his first assignment on the bus and stopped halfway; so had the page, and I had given it half marks. Since mid-February he and Mariana had been noticeably tense with each other, which I filed under *religion*.
+He arrived at 7:15 with his phone still in his hand, talked in prices and deadlines, and made quick jokes whenever a subject drifted close to anything personal. In class he sat further to my right politically than I had expected, and I was privately ashamed of being surprised by that. In February the machine had written his first assignment on the bus and stopped halfway; so had the page, and I had given it half marks. Since mid-February he and Mariana had been noticeably tense with each other, which I filed under *religion*.
 
 On Wednesday evening I spread Samuel's sheet over my notes on Felipe. I wanted to be careful, and I was rather proud of how careful I was being.
 

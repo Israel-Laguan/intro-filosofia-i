@@ -32,3 +32,10 @@
 ### III-FB.T2: before release
 - **Status:** ready
 - **Do:** the clinical psychologist who reads *Finding Help* for the other volumes reads III-B5, the note in III-F1 and the Camus pages of III-6. Open the two addresses again and change the date in all three copies.
+
+### III-FB.T3: align with Volume I's classroom-report framing and timeline
+- **Status:** ready
+- **Do:** check III-F1 (*A Note on the Dead*), III-B2 (*Corrections*) and III-B4 (*Final Evaluation*) against the revised Volume I front matter and S-09:
+  1. Keep the timeline consistent with I-F3: Gabriel *began* having doubts about his own answers three months after the 2026 course (while sorting his notes in late 2026, matching the Arendt library card in II-B5), which led into the 2029 Volume III historical audit.
+  2. Decide whether III-F1 or III-B4 should briefly nod to the original classroom action-research report (I-F2) — and its acknowledged insider-researcher / Elliott limitations — as the starting point of his 2029 self-audit, keeping Volume III's sober personal voice distinct from I-F2's APA register.
+- **Done when:** Volume III front and back matter are checked against I-F1–I-F3, any continuity edits pass lint, and the author signs off on the human read.

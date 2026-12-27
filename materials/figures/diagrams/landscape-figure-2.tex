@@ -1,0 +1,50 @@
+% Wide, standalone version of C2-question-led-learning for screens.
+% Source: Volume I, front matter 2, Curriculum design and classroom methods applied.
+% lualatex -output-directory=build/media materials/figures/diagrams/landscape-figure-2.tex
+\documentclass[tikz,border=5bp]{standalone}
+\usepackage{fontspec}
+\setmainfont{Noto Sans}
+\usetikzlibrary{arrows.meta}
+\definecolor{tealink}{HTML}{00685E}
+\definecolor{tealwash}{HTML}{DDF4EF}
+\definecolor{sea}{HTML}{204A88}
+\definecolor{sky}{HTML}{E6EFFC}
+\definecolor{clay}{HTML}{963B13}
+\definecolor{peach}{HTML}{FFEDD8}
+\definecolor{graphite}{HTML}{172E42}
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=-1bp,
+  every node/.style={inner sep=0pt,outer sep=0pt,align=center,text=graphite,
+                     font=\fontsize{10.3bp}{13.4bp}\selectfont},
+  head/.style={font=\bfseries\fontsize{11.4bp}{13.5bp}\selectfont},
+  panel/.style={line width=.8bp,rounded corners=4bp},
+  link/.style={line width=1.2bp,draw=graphite,line join=round},
+  flow/.style={link,-{Stealth[length=6.5bp,width=5.8bp]}}]
+\tikzset{move/.style={font=\bfseries\fontsize{14bp}{16bp}\selectfont}}
+\input{materials/figures/diagrams/figure-2-details.tex}
+\foreach \x/\ink/\wash/\symbolname/\stage/\prompt in {
+  61.5/tealink/tealwash/minnow/Bait/\baitText,
+  204.5/sea/sky/fishhook/Hook/\hookText,
+  347.5/clay/peach/flyreel/Reel/\reelText}{
+  \draw[panel,draw=\ink,fill=\wash] (\x-61.5,20) rectangle (\x+61.5,138);
+  \pic[scale=1.25] at (\x,44) {\symbolname};
+  \node[move,text=\ink] at (\x,73) {\stage};
+  \node at (\x,108) {\prompt};
+}
+\draw[flow] (123,79) -- (143,79);
+\draw[flow] (266,79) -- (286,79);
+\draw[link] (409,79) -- (424,79);
+\draw[flow] (424,79) -- (424,35) -- (441,35);
+\draw[flow] (424,79) -- (424,123) -- (441,123);
+\draw[panel,draw=graphite!70,fill=graphite!4] (441,0) rectangle (585,70);
+\node[head] at (513,18) {Guided survey};
+\node at (513,45) {Which school of thought\\shares this view?};
+\draw[panel,draw=graphite!70,fill=graphite!4] (441,88) rectangle (585,158);
+\node[head] at (513,106) {Later discussions};
+\node at (513,133) {Can we cite the author\\in a new case?};
+\draw[draw=tealink,line width=1.55bp,rounded corners=8bp,
+      -{Stealth[length=8.5bp,width=8bp]}]
+      (585,35) -- (605,35) -- (605,180) -- (61.5,180) -- (61.5,138);
+\draw[draw=tealink,line width=1.55bp] (585,123) -- (605,123);
+\end{tikzpicture}
+\end{document}

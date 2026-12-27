@@ -20,8 +20,9 @@ What do we know, in each field of philosophy, and what is still open? Gabriel wa
 
 ## What makes it different
 
+- It begins as a short classroom action-research report for a teachers' magazine (printed in APA 7th edition as I-F2, complete with its syllabus Annex and two diagrams); the three volumes are its expanded, accessible notes and annexes.
 - It starts from people's questions, goes on to what we know, and only then asks how we got here. Most introductions go the other way.
-- The students have lives of their own that go on between the classes, and they surprise the reader.
+- The students have lives of their own that go on between the classes, and they surprise the reader — breaking out of the neat *Case record* profile tables that open each Volume I chapter.
 - ◆ It says which claims are settled, which are disputed and which are only the narrator's.
 
 ## What it leaves out

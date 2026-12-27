@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Nicolás (Civil Engineering, first year) |
+| **From** | The suburbs (two buses; late whenever it rains) |
+| **Session** | Tuesday, 17 February 2026 |
+| **Note on file** | Keeps his head down; apologises before a sharp point; slight resentment I took for shyness |
+
 Across the top of Nicolás's sheet, in small, careful handwriting, was a single sentence: *Why should I accept that some people get better chances from birth?* When he dropped it on my desk back in February, he had hovered for a second and added under his breath, "And I don't mean money. Although that too."
 
-First year, Civil Engineering, from the suburbs: two buses every morning, and late whenever it rained. He kept his head down, apologised before saying something sharp, and watched the door with a slight resentment I took for shyness. On 10 February he had turned in one of three identical first pages alongside Diego and Renata. I assumed Diego had written it and the other two had copied, and I left it at that.
+He kept his head down, apologised before saying something sharp, and watched the door with a slight resentment I took for shyness. On 10 February he had turned in one of three identical first pages alongside Diego and Renata. I assumed Diego had written it and the other two had copied, and I left it at that.
 
 At least I knew why the room emptied at 8:25 now. The previous Thursday someone had finally told me about the locked door at Calculus I, which made preparing for fifty-five minutes feel less like a personal insult.
 

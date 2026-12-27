@@ -3,9 +3,16 @@
 
 ---
 
-Andrés wrote his question in neat, sloping capitals across the top of a clean page: *Am I guilty of anything for being born into a rich family?* When he dropped it on my desk in February, he was already checking his keys. He drove in from the capital twice a week and still managed to arrive late.
+| Case record | |
+| --- | --- |
+| **Student** | Andrés (Civil Engineering, second year) |
+| **From** | The capital (drives in; still arrives late) |
+| **Session** | Thursday, 19 February 2026 (shared with Valentina) |
+| **Note on file** | Comfortable; quick with a counter-argument; polite manners |
 
-On 10 February he had turned in his first assignment with the machine's polite greeting still sitting above the opening paragraph. I had read it aloud to an empty kitchen that evening and laughed longer than I should have. Second year, Civil Engineering, comfortable, quick with a counter-argument, slightly too pleased with his own manners: I thought I knew the type.
+Andrés wrote his question in neat, sloping capitals across the top of a clean page: *Am I guilty of anything for being born into a rich family?* When he dropped it on my desk in February, he was already checking his keys. He drove in twice a week and still managed to arrive late.
+
+On 10 February he had turned in his first assignment with the machine's polite greeting still sitting above the opening paragraph. I had read it aloud to an empty kitchen that evening and laughed longer than I should have. Comfortable, quick with a counter-argument, slightly too pleased with his own manners: I thought I knew the type.
 
 His half of the 19 February session followed straight after Valentina's. She had left the room restless, and he leaned back in the third row as if he had been waiting for the floor.
 

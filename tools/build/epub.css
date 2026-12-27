@@ -11,5 +11,6 @@ blockquote { margin: 1em 1.5em; }
 table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
 th, td { padding: 0.25em 0.5em; border-bottom: 1px solid; vertical-align: top; }
 .howto { border: 1px solid; padding: 0.5em 1em; margin: 1.5em 0; }
+.hanging-indent p { padding-left: 2em; text-indent: -2em; }
 aside[epub|type~="footnote"], section.footnotes { font-size: 0.85em; }
 hr { border: 0; border-top: 1px solid; width: 30%; margin: 1.5em auto; }

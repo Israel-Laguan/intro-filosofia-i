@@ -3,7 +3,7 @@
 
 ---
 
-In January 2026 I read what my students had written about me at the end of the course.
+In January 2026 I read what my students had written about me at the end of the previous course.
 
 Most of it was kind. *You can tell he is passionate about the subject. He is a good person. Explains well, although I still don't know what it is for. The slides should have less text.* The fifth one said: *He could do a podcast for falling asleep.*
 
@@ -15,11 +15,29 @@ I had been teaching philosophy for fifteen years by then, the last few of them o
 
 So I spent the holidays trying to remember why I had studied philosophy at all. As a boy I wanted to know whether God existed, whether I could have done otherwise, and whether a person could be good without anybody noticing. I spent whole afternoons on this with friends who had never opened a book of philosophy and would have crossed the street to avoid a lecture on metaphysics. They were some of the best conversations of my life. At some point I had turned them into a subject with slides.
 
-I decided to try something. There were thirty-eight names on the list for my next course. I would ask each of them for a question, a real one, and spend the mornings between then and Holy Week finding out what philosophy could say about it.
+I decided to try a small classroom experiment — and, if anything came of it, to write it up as a short article for a teachers' magazine. Ten or twelve pages for the classroom-experience section, the sort of modest report lecturers actually read. There were thirty-eight names on the list for my next course. I would ask each of them for a question, a real one, keep careful notes from the first morning, and spend the weeks between February and Holy Week finding out what philosophy could say about what they actually cared about.
 
-These three books come from the notes I took. The first has their questions. The second exists because one of them asked me a question about all the others. The third exists because I began to have doubts about my own answers.
+### A note on my students and their consent
 
-I have tried to write in words that my students could have read before the course began. When a technical word is worth learning, I try to show you the problem it was invented for. I have also tried to keep apart what is known, what is still argued about, and what is only my opinion. Be careful with the last of these. My students found out early that I could be wrong.
+Thirty-eight people signed up for that course. They were studying five kinds of engineering. The course was said to be easy and the credits came through in June. Because I meant to publish an account of the experience, I needed permission from everyone who would appear in it. I have the signatures of twenty of them.
+
+These are their names, or rather, these aren't. I have changed all twenty.
+
+| First year | Second year |
+| --- | --- |
+| Bruno, Camila, Mariana, Mateo, Nicolás, Renata, Ricardo, Sara and Tomás (Civil) | Andrés, Isabel, Lucía and Valentina (Civil) |
+| Elena and Esteban (Environmental) | Daniela and Diego (Industrial) |
+| Felipe (Mechanical) | |
+| Joaquín (Systems) | |
+| Samuel (Industrial) | |
+
+**What they agreed to.** From August to November I spent a good deal of time outside other people's classrooms with a folder under my arm. I asked lecturers where to find a student, and students to put me in touch with one another. Each could read the pages they were in, correct them, cut them or say no. Some said no. Some I never heard from. There were more people in the room than you will meet here.
+
+**What I leave out.** I wasn't told everything. I saw these people twice a week, read what they handed in, and heard the rest late and from somebody else. A few times I was asked not to repeat something, and I say so when it happens. If the story has a hole in it, assume that I don't know either.
+
+**What I left in.** My diary entries and preparation notes from 2026 are printed as I wrote them. They include what I thought of people after knowing them for a fortnight. I would like to have been a better judge, and I would like you to be able to check. You will find my students defending two opposite opinions in the same morning, changing sides without admitting it, and relying on arguments that fall over when touched. I have also kept the occasions on which I did exactly the same.
+
+What follows in the next section is the short classroom report I originally drafted for colleagues who teach similar introductory courses. It belongs to the genre of classroom-experience reports published in teachers' magazines: distinct from a formal theoretical research paper, and distinct as well from routine administrative reports on individual students. It is also the only piece in these three volumes formatted in APA 7th edition, kept as I wrote it for the magazine whose house style required it; the rest of the book uses numbered Notes and Chicago author-date references. Everything after that — all three volumes — is what happened when the notes and annexes refused to fit inside an article.
 
 ### Tuesday, 3 February 2026
 

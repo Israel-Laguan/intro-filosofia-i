@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Daniela (Industrial Engineering, second year) |
+| **From** | The capital |
+| **Session** | Tuesday, 24 February 2026 (shared with Felipe) |
+| **Note on file** | Short, dry sentences; never a wasted word; sits two rows from the window |
+
 Daniela's sheet was written in tight, neat block capitals, each letter standing clear of its neighbours: *Is there any moral reason to forgive?*
 
-Second year, Industrial Engineering, from the capital; short, dry sentences, never a wasted word. On 10 February she had turned in her first assignment pasted straight from a website, the blue links still underlined across the middle of the page. After dealing with so many essays with the same opening that evening, I had been too tired to be angry about that one.
+On 10 February she had turned in her first assignment pasted straight from a website, the blue links still underlined across the middle of the page. After dealing with so many essays with the same opening that evening, I had been too tired to be angry about that one.
 
 I was still mildly out of sorts on Monday evening from something smaller. On Sunday I had spotted Sara by the bread aisle in the supermarket and lifted a hand without calling out. She looked straight at me and walked on. I told myself it was only a student pretending not to see her teacher at the weekend, and moved the folder closer to the lamp.
 

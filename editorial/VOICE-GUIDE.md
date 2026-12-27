@@ -28,9 +28,10 @@
 
 ### Across the three volumes ◆
 
-- **Volume I:** Eager to prove philosophy matters; slightly bruised by last year's evaluations; comic self-deprecation that still expects to be liked.
+- **I-F2 (*Starting from the Students' Questions*) — the single formal exception:** Reads as the dry, formulaic teachers'-magazine action-research article Gabriel originally drafted, formatted in **APA 7th edition** with hanging indents (*sangría francesa*), Figures 1–2 (*Action Research in a Question-Led Philosophy Course* and *Bait, Hook and Reel*), and the working syllabus as its Annex. Everywhere else (I-F1, I-F3, and Volumes I–III), Gabriel opens up the prose for ordinary readers and uses numbered Notes (`✓ ~ ✗ ◇ ?`) with Chicago author-date references.
+- **Volume I:** Eager to prove philosophy matters; slightly bruised by last year's evaluations; comic self-deprecation that still expects to be liked. Each of the twenty student chapters opens with a compact *Case record* profile table (`Student`, `From`, `Session`, `Note on file` — strictly non-spoiler, classroom-observable facts on file before the session) before the prose quietly breaks out of Gabriel's filing card.
 - **Volume II:** Authority wears thin. April sounds lecturing again; May notes turn long and tunnel-visioned on Ricardo's report while missing Bruno; June and the later visits are drained, short-paragraphed, and stops tidying up endings.
-- **Volume III:** Three years later, framed by a continuous 2029 present-tense spine. Sober, research-checked, student-like. Uses "What I would have answered today" to correct himself cleanly, with no nostalgia and no claim that the class stayed together.
+- **Volume III:** Three years later, framed by a continuous 2029 present-tense spine (growing out of doubts that began three months after the 2026 course). Sober, research-checked, student-like. Uses "What I would have answered today" to correct himself cleanly, with no nostalgia and no claim that the class stayed together.
 
 ## The twenty students ◆
 

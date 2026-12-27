@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Tomás (Civil Engineering, first year) |
+| **From** | The suburbs (same late bus as Esteban) |
+| **Session** | Thursday, 12 February 2026 (shared with Esteban) |
+| **Note on file** | Writes in blue ink; prefers not to type; steady suspicion of institutions |
+
 Tomás's sheet was written in blue ink, in small, slightly uneven capitals, because he had told me on the first day that he preferred not to type anything someone else might store. *How can I know that the people who inform me are telling the truth?*
 
-First year, Civil Engineering, from the suburbs, on the same late bus as Esteban. He brought a steady supply of suspicion about newspapers, ministries and university committees, and I prepared to be patient.
+He brought a steady supply of suspicion about newspapers, ministries and university committees, and I prepared to be patient.
 
 On Tuesday night, after reading the first twenty assignments from 10 February, I had run those twenty through an online detector. It cleared Joaquín's tidy essay and flagged Felipe's, which had one strikingly good paragraph in the middle. On Wednesday morning I stopped Felipe in the corridor, spoke as gently as I could, and asked whether he had written it. He looked down at his shoes and said, "I don't know." I gave him the lowest pass and walked away thinking I had handled it kindly.
 

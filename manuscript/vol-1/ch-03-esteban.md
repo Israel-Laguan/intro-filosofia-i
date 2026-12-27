@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Esteban (Environmental Engineering, first year) |
+| **From** | The suburbs (same late bus as Tomás) |
+| **Session** | Thursday, 12 February 2026 (shared with Tomás) |
+| **Note on file** | Firm ballpoint; interrupts with "Source?" whenever an argument drifts from numbers |
+
 Esteban's sheet had been written with a firm ballpoint and underlined twice beneath the last word. *Why should I believe something that cannot be proven scientifically?*
 
-First year, Environmental Engineering, from the suburbs. He came in late on the same bus as Tomás, which I blamed on the route, and whenever an argument drifted too far from numbers he cut across it with "Source?" On the evening of 10 February I had spent forty minutes searching online for a psychology study he cited in his first assignment, and I had found nothing at all.
+He came in late on the same bus as Tomás, which I blamed on the route, and whenever an argument drifted too far from numbers he cut across it with "Source?" On the evening of 10 February I had spent forty minutes searching online for a psychology study he cited in his first assignment, and I had found nothing at all.
 
 I set his sheet beside Tomás's on Wednesday night and drafted my plan.
 

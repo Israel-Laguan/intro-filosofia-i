@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Mateo (Civil Engineering, first year, twenty-one) |
+| **From** | The suburbs |
+| **Session** | Thursday, 19 March 2026 |
+| **Note on file** | Sits by the window; speaks rarely and literally; younger brother died in October |
+
 Mateo's sheet had been at the bottom of my pile since 3 February. Written in small, steady block letters across the top was: *What does it mean that a person has ceased to exist?* Underneath, in smaller writing, sat a single line: *My younger brother died in October.*
 
-I had read it halfway through the first stack, slid it towards the bottom, and kept choosing easier questions for six weeks. First year, Civil Engineering, from the suburbs, twenty-one. He sat near the window with a thick notebook whose first pages were in two different handwritings. He spoke rarely and literally, occasionally slipping into the present tense when he mentioned his brother and catching himself straight away. Once, in February, Diego had dropped a set of study notes on his desk without asking for anything, which was unlike Diego. And earlier in March I had heard there was a disagreement about a banner involving Valentina, though nobody told me what it said.
+I had read it halfway through the first stack, slid it towards the bottom, and kept choosing easier questions for six weeks. He sat near the window with a thick notebook whose first pages were in two different handwritings. He spoke rarely and literally, occasionally slipping into the present tense when he mentioned his brother and catching himself straight away. Once, in February, Diego had dropped a set of study notes on his desk without asking for anything, which was unlike Diego. And earlier in March I had heard there was a disagreement about a banner involving Valentina, though nobody told me what it said.
 
 I unfolded the sheet on Wednesday evening and laid it beside my notebook.
 

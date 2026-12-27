@@ -9,8 +9,8 @@
 | File | Piece |
 | --- | --- |
 | [front-01-before-we-begin.md](front-01-before-we-begin.md) | Front Matter I-1 — *Before We Begin* |
-| [front-02-note-on-my-students.md](front-02-note-on-my-students.md) | Front Matter I-2 — *A Note on My Students* |
-| [front-03-syllabus.md](front-03-syllabus.md) | Front Matter I-3 — *Syllabus and Learning Objectives* |
+| [front-02-classroom-report.md](front-02-classroom-report.md) | Front Matter I-2 — *Starting from the Students' Questions: A Classroom Action-Research Report* |
+| [front-03-syllabus.md](front-03-syllabus.md) | Front Matter I-3 — *From the Article to the Notes* |
 | [ch-01-diego.md](ch-01-diego.md) | Chapter I-1 — *If Something Benefits Me and I Am Never Caught, Why Not Do It?* |
 | [ch-02-mariana.md](ch-02-mariana.md) | Chapter I-2 — *How Do I Know Whether I Really Believe Something or Was Just Taught to Believe It?* |
 | [ch-03-esteban.md](ch-03-esteban.md) | Chapter I-3 — *Why Should I Believe Something That Cannot Be Proven Scientifically?* |

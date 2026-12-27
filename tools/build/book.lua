@@ -299,6 +299,10 @@ local function Pandoc(doc)
       put(raw('\\begin{imagecredits}'))
       for _, x in ipairs(b.content) do put(x) end
       put(raw('\\end{imagecredits}'))
+    elseif b.t == 'Div' and b.classes:includes('hanging-indent') then
+      put(raw('\\begin{hangingindent}'))
+      for _, x in ipairs(b.content) do put(x) end
+      put(raw('\\end{hangingindent}'))
     elseif b.t == 'Div' and b.classes:includes('howto') then
       put(raw('\\begin{howto}')); linked = false
       for _, x in ipairs(b.content) do put(x) end

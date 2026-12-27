@@ -3,9 +3,16 @@
 
 ---
 
+| Case record | |
+| --- | --- |
+| **Student** | Joaquín (Systems Engineering, first year) |
+| **From** | The capital (twenty minutes from campus; still last through the door) |
+| **Session** | Tuesday, 10 March 2026 (shared with Elena) |
+| **Note on file** | Treats every class like a game worth testing; spotted the machine-edited instructions on 12 Feb |
+
 Joaquín's sheet arrived folded into a narrow strip, written in quick, looping ink that slanted towards the right margin: *How do I know that other people are conscious?*
 
-First year, Systems Engineering, from the capital. He lived twenty minutes from campus and was still the last person through the door on most Tuesdays. He loved talking about artificial intelligence and treated every class like a game worth testing. On 12 February, when I projected six unnamed paragraphs and asked which of them a person had written, Joaquín had raised his hand and asked who had written the instructions. I had to admit that the machine had tidied them up. He smiled, satisfied, and wrote something in the corner of his page.
+He lived twenty minutes from campus and was still the last person through the door on most Tuesdays. He loved talking about artificial intelligence and treated every class like a game worth testing. On 12 February, when I projected six unnamed paragraphs and asked which of them a person had written, Joaquín had raised his hand and asked who had written the instructions. I had to admit that the machine had tidied them up. He smiled, satisfied, and wrote something in the corner of his page.
 
 On Tuesday, 10 March, he shared the morning with Elena. I flattened his sheet on Monday evening beside a thick stack of notes I already knew I would have to trim.
 
