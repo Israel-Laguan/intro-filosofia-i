@@ -1,0 +1,10 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. I-16, 12 March, 2026. horizontal 1.45:1 aspect. Restrained miniature pen-and-ink observational sketch with transparent muted watercolour, warm morning light, imperfect slender hatches, one minute blue ink fleck. Let the drawing dissolve into clean warm white on ALL edges. No hard background rectangle. Only a sliver of surroundings. An academic document come to life. From the aisle, waist up. Renata with her short dark waves, khaki open overshirt and rust top is seated, looking towards the front on the right just before speaking. She holds precisely TWO slightly overlapping sheets of loose off-white drawing paper flat against her chest, their blank backs towards us, a trace of charcoal on one fingertip. No visible drawings. Unforced questioning expression. References in order: 1 renata face, 2 renata proportions and colouring, 3 middle panel ONLY for room, worn wood desks, 4 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/renata.png",
+    "manuscript/assets/plates/characters/renata.png",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "materials/visuals/interior-v1/art/P1.png"
+  ],
+  "transparent_background": false
+}

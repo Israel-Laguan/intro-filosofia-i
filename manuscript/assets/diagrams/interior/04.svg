@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.3in" height="0.86in" viewBox="0 0 190 126" stroke-linejoin="round" stroke-linecap="round"><title>Four quarters</title>
+<path d="M18 117l155 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M22 116l151 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M26 115l147 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M30 114l143 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M34 113l139 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M38 112l135 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M18 22L150 8L159 106L27 117Z" fill="#e1c598" stroke="#32343b" stroke-width="1.2" />
+<path d="M16 18L150 6L161 103L26 112Z" fill="#fffdf6" stroke="#152232" stroke-width="1.2" />
+<path d="M82 12L87 62L20 68Z" fill="#f8f3e7" stroke="#e1c598" stroke-width="1.2" />
+<path d="M88 60L155 54L160 101L92 107Z" fill="#f8f3e7" stroke="#e1c598" stroke-width="1.2" />
+<path d="M82 13L88 60L92 107M23 67L88 60L154 54" fill="none" stroke="#32343b" stroke-width="1" />
+<g transform="rotate(-5 131 25)">
+<path d="M111 12v21" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M118 12v21" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M125 12v21" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M132 12v21" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M139 12v21" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M146 12v21" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M111 12h35" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M111 19h35" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M111 26h35" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M111 33h35" fill="none" stroke="#1949ae" stroke-width="0.55" />
+<path d="M112 17H146" fill="none" stroke="#b5311d" stroke-width="1.4" />
+</g></svg>

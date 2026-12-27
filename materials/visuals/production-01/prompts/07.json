@@ -1,0 +1,10 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. I-12, 5 March, 2026. horizontal 1.88:1 aspect. Restrained miniature pen-and-ink observational sketch with transparent muted watercolour, warm morning light, imperfect slender hatches, one minute blue ink fleck. Let the drawing dissolve into clean warm white on ALL edges. No hard background rectangle. Only a sliver of surroundings. An academic document come to life. Desk height from the aisle, waist up. Lucía in left-facing three-quarter profile with short brown bob and cream blouse at her desk. Her left wrist still turned towards her to check her simple tiny rust strap watch, her eyes already up and looking to the left towards the board. Free hand barely lifted. No visible watch markings. No bag. Alert quiet divided attention. References in order: 1 lucia face, 2 lucia proportions and colouring, 3 middle panel ONLY for room, worn wood desks, 4 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/lucia.png",
+    "manuscript/assets/plates/characters/lucia.png",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "materials/visuals/interior-v1/art/P1.png"
+  ],
+  "transparent_background": false
+}

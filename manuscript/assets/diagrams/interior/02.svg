@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.18in" height="0.63in" viewBox="0 0 200 106" stroke-linejoin="round" stroke-linecap="round"><title>Matched corners</title>
+<path d="M12 98l158 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M16 97l154 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M20 96l150 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M24 95l146 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M28 94l142 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M32 93l138 -1" fill="none" stroke="#e1c598" stroke-width="0.8" />
+<path d="M15 21L172 9L187 84L27 93Z" fill="#f8f3e7" stroke="#32343b" stroke-width="1.6" />
+<path d="M15 21Q89 16 172 9L186 80L27 90Q25 61 15 21Z" fill="#fffdf6" stroke="#152232" stroke-width="1.5" />
+<path d="M27 89Q41 86 94 85L181 80" fill="none" stroke="#e1c598" stroke-width="2" />
+<path d="M16 22L27 89" fill="none" stroke="#1949ae" stroke-width="1.6" />
+<circle cx="154" cy="54" r="1.6" fill="#1949ae" stroke="none" stroke-width="1"/></svg>

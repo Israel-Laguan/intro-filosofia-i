@@ -1,0 +1,10 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. II-4, 23 April, 2026. wide 1.74:1 aspect. An intimate naturalistic literary oil illustration. Match the tactile luminous colour and precise pencil hatching of the approved warm interior reference. Human gestures have fine coloured pencil marks but skin retains all its warm natural colour. Rich oil impasto in objects, fabric, backgrounds, shadows. One raking golden light, deep navy shadows and quiet touches of vermilion. Compose in a wide close crop, a single decisive silhouette, a quiet secondary edge. Look across a student desk at Diego, young adult engineering student in navy open short sleeved shirt over white tee, pencil just set down on his desk, small unbranded calculator held loosely in his other hand near tabletop. Small buttons suggested by tiny squares, display hidden. Lifted brow, eyes on the class speaker just out of frame to the left. First the resting pencil then the interruption. No second figure. References in order: 1 diego face, 2 diego proportions and colouring, 3 middle panel ONLY for room, worn wood desks, 4 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/diego.png",
+    "manuscript/assets/plates/characters/diego.png",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "materials/visuals/interior-v1/art/P2.png"
+  ],
+  "transparent_background": false
+}

@@ -71,6 +71,10 @@ Before the break she has twelve of us stand up and gives each one word of a sent
 
 We sit down. Somebody wants the sentence, and she will not say it unless we can get it without talking to each other.
 
+On the bus home I catch myself thinking about how badly we read Nietzsche's *Übermensch*. People hear *superman* and picture capes and powers, when the nerve of it was always transcending what you are—reaching past your own ceiling. Nietzsche would throw a book at me for saying so, since he spent half his life attacking Plato, and yet there is an old family resemblance in the reach itself: Plato's impossible world of Forms, Prometheus stealing fire, Icarus climbing towards where the gods live. Every century invents a new way of trying to outgrow our size.
+
+Sitting by the window in the dark, I remember a line from the Gospel I used to hear as an altar boy—that you have to become small, stay one of the little ones, to be anything great at all. That is my own leap, not Nietzsche's, and Ricardo would put a number beside it in the margin. Still, after three years of checking footnotes, it feels closer to the truth: we do not really know, and staying small is the only posture from which you can still learn.
+
 ### A number that is nowhere
 
 She comes to Frege late on a Thursday, when we are tired.

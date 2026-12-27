@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="2.62in" viewBox="0 0 450 262" stroke-linejoin="round" stroke-linecap="round"><title>Two ways of finding Venus</title>
+<rect x="0" y="0" width="450" height="262" fill="#152232" stroke="none" stroke-width="1" rx="0"/>
+<path d="M225 0H450V262H225Z" fill="#ffc735" stroke="none" stroke-width="1.2" />
+<path d="M0 180Q130 132 225 162L450 209V262H0Z" fill="#253f61" stroke="none" stroke-width="1.2" />
+<path d="M0 210L220 152L450 222V262H0Z" fill="#131d2b" stroke="none" stroke-width="1.2" />
+<path d="M225 0L316 131L225 262L258 135Z" fill="#f8f3e7" stroke="none" stroke-width="1.2" />
+<path d="M225 0L185 132L225 262L210 132Z" fill="#1949ae" stroke="none" stroke-width="1.2" />
+<path d="M50 199Q225 -82 400 199" fill="none" stroke="#fffdf6" stroke-width="1.2" />
+<path d="M225 15V243" fill="none" stroke="#b5311d" stroke-width="0.9" />
+<circle cx="225" cy="59" r="23" fill="none" stroke="#fffdf6" stroke-width="1.3"/>
+<circle cx="225" cy="59" r="12" fill="#fffdf6" stroke="#152232" stroke-width="2"/>
+<circle cx="225" cy="59" r="5" fill="#ffc735" stroke="none" stroke-width="1"/>
+<text x="29" y="235" fill="#fffdf6" font-size="15" font-family="Noto Serif">The evening star</text>
+<text x="295" y="235" fill="#fffdf6" font-size="15" font-family="Noto Serif">The morning star</text></svg>

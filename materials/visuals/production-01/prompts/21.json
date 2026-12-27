@@ -1,0 +1,10 @@
+{
+  "prompt": "One text-free interior illustration for Introduction to Philosophy I. II-8, 14 May, 2026. wide 1.78:1 aspect. An intimate naturalistic literary oil illustration. Match the tactile luminous colour and precise pencil hatching of the approved warm interior reference. Human gestures have fine coloured pencil marks but skin retains all its warm natural colour. Rich oil impasto in objects, fabric, backgrounds, shadows. One raking golden light, deep navy shadows and quiet touches of vermilion. Compose in a wide close crop, a single decisive silhouette, a quiet secondary edge. Compose strictly as a desk still life with hands. View down to a varnished teacher’s desk over the shoulder of Valentina, only the cropped edge of her tight dark curls, mustard rolled sleeves and warm brown hands visible. TWO identical blank grey rectangular meal cards sit parallel, one to left and one to right with a wide gap between. She steadies a plain straightedge WITHIN that gap with left hand, draws one blue dividing line on the DESK between the cards along its edge with a pencil in the other. No markings on cards or ruler. No other objects. References in order: 1 valentina face, 2 valentina proportions and colouring, 3 middle panel ONLY for room, worn wood desks, 4 approved illustration for style ONLY, ignore its people, objects and composition. Use the particular faces, natural complexions, proportions, ages and hair exactly from the named references. Redraw pose and gesture in this scene. No eye contact with viewer. Only named people or specified details visible. Geographically anonymous. No letters, words, numbers, marks of authorship, branding, dialogue, decorative frame, layout, panels of reference art, or book mock-up. Accurate anatomy, contact shadows and gaze. Deliver one finished image, high resolution.",
+  "referenced_image_paths": [
+    "manuscript/assets/plates/characters/portraits/valentina.png",
+    "manuscript/assets/plates/characters/valentina.png",
+    "manuscript/assets/plates/drafts/places-01.jpg",
+    "materials/visuals/interior-v1/art/P2.png"
+  ],
+  "transparent_background": false
+}

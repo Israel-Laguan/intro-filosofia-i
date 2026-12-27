@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3.84in" height="1.52in" viewBox="0 0 356 140" stroke-linejoin="round" stroke-linecap="round"><title>Ant, spider, bee</title>
+<g transform="translate(6 19)">
+<circle cx="33" cy="53" r="9" fill="#152232" stroke="none" stroke-width="1"/>
+<circle cx="53" cy="53" r="6" fill="#152232" stroke="none" stroke-width="1"/>
+<path d="M60 52C69 39 86 44 84 55C81 65 69 65 60 54Z" fill="#152232" stroke="#152232" stroke-width="1.2" />
+<path d="M46 52L40 40L30 39M52 52L56 36L69 31M57 52L71 71L85 74M45 53L40 70L26 77M54 54L53 72L61 81M42 54L27 65H16M33 48Q27 34 19 34M38 49Q41 36 39 31" fill="none" stroke="#152232" stroke-width="2" />
+<circle cx="29" cy="51" r="1.5" fill="#f8f3e7" stroke="none" stroke-width="1"/>
+<circle cx="19" cy="60" r="5" fill="#ffc735" stroke="#b5311d" stroke-width="1"/>
+<circle cx="11" cy="78" r="5" fill="#ffc735" stroke="none" stroke-width="1"/>
+<circle cx="22" cy="83" r="5" fill="#ffc735" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0 10)">
+<path d="M164 4V44M125 4L164 29L209 7M137 12Q151 34 164 14Q183 32 193 15" fill="none" stroke="#1949ae" stroke-width="1.1" />
+<circle cx="164" cy="53" r="10" fill="#152232" stroke="none" stroke-width="1"/>
+<circle cx="164" cy="67" r="6" fill="#152232" stroke="none" stroke-width="1"/>
+<path d="M164 50l-12 -13l-9 -5" fill="none" stroke="#152232" stroke-width="1.6" />
+<path d="M164 54l-14 -5l-9 2" fill="none" stroke="#152232" stroke-width="1.6" />
+<path d="M164 58l-16 3l-9 9" fill="none" stroke="#152232" stroke-width="1.6" />
+<path d="M164 62l-18 11l-9 16" fill="none" stroke="#152232" stroke-width="1.6" />
+<path d="M164 50l12 -13l9 -5" fill="none" stroke="#152232" stroke-width="1.6" />
+<path d="M164 54l14 -5l9 2" fill="none" stroke="#152232" stroke-width="1.6" />
+<path d="M164 58l16 3l9 9" fill="none" stroke="#152232" stroke-width="1.6" />
+<path d="M164 62l18 11l9 16" fill="none" stroke="#152232" stroke-width="1.6" />
+</g>
+<g transform="translate(-3 10)">
+<path d="M282 45C250 5 237 42 282 48C311 2 328 33 286 50Z" fill="#fffdf6" stroke="#1949ae" stroke-width="1.6" />
+<path d="M262 55C262 34 296 38 310 57C292 78 262 74 262 55Z" fill="#ffc735" stroke="#152232" stroke-width="1.6" />
+<path d="M278 44Q272 57 278 69M290 46Q284 57 290 67M300 50Q296 57 300 62" fill="none" stroke="#152232" stroke-width="4" />
+<circle cx="260" cy="54" r="8" fill="#152232" stroke="none" stroke-width="1"/>
+<path d="M257 51L248 39M263 51L260 36M276 69L268 77L258 78M289 69L282 78H274" fill="none" stroke="#152232" stroke-width="1.7" />
+<circle cx="263" cy="78" r="4" fill="#ffc735" stroke="#b5311d" stroke-width="1"/>
+</g>
+<path d="M303 84l7 -4l7 4v8l-7 4l-7 -4Z" fill="#ffc735" stroke="#152232" stroke-width="0.7" />
+<path d="M317 84l7 -4l7 4v8l-7 4l-7 -4Z" fill="#ffc735" stroke="#152232" stroke-width="0.7" />
+<path d="M310 96l7 -4l7 4v8l-7 4l-7 -4Z" fill="#ffc735" stroke="#152232" stroke-width="0.7" />
+<path d="M8 119H346" fill="none" stroke="#e1c598" stroke-width="0.8" /></svg>

@@ -1,0 +1,11 @@
+{
+  "referenced_image_paths": [
+    "materials/visuals/interior-v1/art/P2.png",
+    "output/pdf/volume-ii-studies/oil-and-pencil/mixed-media/mixed-illustration.png",
+    "materials/visuals/interior-v1/art/bruno.jpg",
+    "materials/visuals/interior-v1/art/gabriel.jpg",
+    "manuscript/assets/plates/drafts/places-01.jpg"
+  ],
+  "transparent_background": false,
+  "prompt": "Edit image 1, the Volume II interior draft. Preserve the composition, expressions, poses, hands, chalk, identity and landscape aspect ratio precisely. Change ONE crucial thing: medium contrast. EVERY visible bit of skin and hair on BOTH men including faces, ears, necks, fingers, arms, elbows must be a BLACK AND WHITE natural graphite pencil drawing on ivory paper. No colour on flesh whatsoever. Make the graphite hatching tactile and unmistakable, even in highlights. Preserve their distinct natural complexion values in monochrome, keeping the student's rich dark tone. As if an exquisite engraved life study were surrounded by intensely coloured oil painting. See image 2 for the exact way a monochrome sketched graphite hand meets painted colour. The background and clothing ONLY stay in thick, full-colour oil paint with strong broken brushstrokes and golden morning light across the classroom. Preserve the yellow shirt and the lecturer's blue shirt. Keep the two hands separated and the chalk in Bruno's fingers. No lettering on the board, no text anywhere, no red door. Image 3 is Bruno, left, and 4 Gabriel, right, each sheet face then build. Last sheet middle panel is the setting. Same instant as image 1. 1536x1024 landscape."
+}
