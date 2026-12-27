@@ -16,8 +16,7 @@ def revise(entry, changes=CHANGES):
     if number not in changes:
         return entry
     item = changes[number]
-    anchor, line = item['after'].split('#L')
-    assert path == anchor and row[0] == item['section']
+    assert row[0] == item['section'] and path == item['after'].split('#')[0]
     line = first.locate(Path(path).read_text().splitlines(), item['after'], item['paragraph'])
     with Path(item['master']).open('rb') as file:
         assert struct.unpack('>I', file.read(24)[16:20])[0] >= item['width_in'] * 300

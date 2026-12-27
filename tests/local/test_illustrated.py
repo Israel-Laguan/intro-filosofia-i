@@ -18,9 +18,13 @@ def test_proof_sources(monkeypatch):
     for (n, path, line, width, asset, row), record in zip(entries, data):
         assert record['id'] == f'{n:02}'
         assert record['section'] == row[0]
-        assert record['source'] == row[2]
-        assert record['after'].split('#L')[0] == path
-        assert record['paragraph'] == Path(path).read_text().splitlines()[line-1]
+    assert record['source'] == row[2]
+    assert record['after'].split('#')[0] == path
+    lines = Path(path).read_text().splitlines()
+    if record['after'].endswith('#question'):
+        assert line == art.question_line(lines)
+    else:
+        assert record['paragraph'] == lines[line-1]
         assert record['width_in'] == width
         assert record['alt'] and record['caption']
         assert record['print_file'] == str(asset)

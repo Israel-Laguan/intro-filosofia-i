@@ -14,8 +14,22 @@ OUTPUT = Path('output/pdf/interior-01')
 ASSETS = Path('manuscript/assets')
 
 
+QUESTION = '#question'
+
+def question_line(lines):
+    """The student's 3 February question sits directly beneath the case record table."""
+    for i, line in enumerate(lines):
+        if line.startswith('| **Note on file** |'):
+            for j in range(i + 1, len(lines)):
+                if lines[j]:
+                    return j + 1
+    raise ValueError('No question line beneath the case record table')
+
+
 def locate(lines, link, paragraph):
     """Follow an unchanged passage across insertions. Never guess at revised text."""
+    if link.endswith(QUESTION):
+        return question_line(lines)
     old = int(link.split('#L')[1])
     if lines[old-1:old] == [paragraph]:
         return old
@@ -31,12 +45,12 @@ def placements(sources=None):
     rows = [r for r in source if r[4] not in ('Quiet', 'Keep')]
     ledger = json.loads((PROOF / 'series.json').read_text())
     for i, r in enumerate(rows, 1):
-        path = r[2].split('#L')[0]
+        path = r[2].split('#')[0]
         if sources is not None and path not in sources:
             continue
         lines = Path(path).read_text().splitlines()
         entry = ledger[i-1]
-        assert entry['source'] == r[2] and entry['after'].split('#L')[0] == path
+        assert entry['source'] == r[2] and entry['after'].split('#')[0] == path
         anchor = locate(lines, r[2], r[3])
         after = locate(lines, entry['after'], entry['paragraph'])
         assert anchor <= after
