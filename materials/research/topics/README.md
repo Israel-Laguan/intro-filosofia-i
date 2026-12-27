@@ -1,6 +1,6 @@
 # Research units ◆
 
-◆ Everything in this folder is a proposal. It splits the [reading leads](../../../research/leads/README.md) into units, each small enough to research in one run. **The first 18 were researched on 2026-12-24 and RU-19 to RU-22 on 2026-12-26**, by AI agents. Every passage was found in the place it claims, and another AI pass read at least 10 of each unit in context. No person has read them yet, nothing is in the registry, and spike S-05 on the [planning board](../../../editorial/plans/README.md) stays open.
+◆ Everything in this folder is a proposal. It splits the [reading leads](../../../research/leads/README.md) into units, each small enough to research in one run. **The first 18 were researched on 2026-12-24 RU-19 to RU-22 on 2026-12-26 and RU-23 on 2026-12-27**, by AI agents. Every passage was found in the place it claims, and another AI pass read at least 10 of each unit in context. No person has read them yet, nothing is in the registry, and spike S-05 on the [planning board](../../../editorial/plans/README.md) stays open.
 
 This folder is full of spoilers.
 
@@ -32,8 +32,9 @@ Run them in this order. The number is the place in the queue.
 | [RU-20 Philosophy of mind](RU-20-mind.md) | — | II-6 | Mary as proof of a soul; most modern texts known only through other works | checked |
 | [RU-21 Ethics and metaethics](RU-21-ethics.md) | — | II-7 | Sounding smug towards egoists, relativists or nihilists | checked |
 | [RU-22 Arguments about God](RU-22-god.md) | Mariana, Bruno | II-10 | Clinical safety; believers must recognise their position; claims about the Big Bang | checked |
+| [RU-23 Gaps in the history](RU-23-history-gaps.md) | — | III-2 to III-6 | Several modern works known only through encyclopedias | checked |
 
-**Why this order.** RU-01 to RU-05 could hurt a reader or misrepresent real people. RU-06 to RU-08 hold the most dates and technical claims. RU-09 to RU-17 mostly check known texts. RU-19 to RU-22 were added later, for gaps in Volume II. RU-18 gathers the others, though its survey part (“How many is most?”) can be run whenever a chapter needs a figure.
+**Why this order.** RU-01 to RU-05 could hurt a reader or misrepresent real people. RU-06 to RU-08 hold the most dates and technical claims. RU-09 to RU-17 mostly check known texts. RU-19 to RU-22 were added later, for gaps in Volume II, and RU-23 for gaps in Volume III. RU-18 gathers the others, though its survey part (“How many is most?”) can be run whenever a chapter needs a figure.
 
 **Status** goes `not started → raw saved → checked → in registry`. Change it here and in the unit.
 

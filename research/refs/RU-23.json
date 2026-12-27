@@ -1,0 +1,271 @@
+[
+  {
+    "id": "RU-23-01",
+    "work": "Plotinus, Enneads V.1.12",
+    "edition": "MIT Internet Classics Archive, trans. Stephen MacKenna and B. S. Page",
+    "url": "https://classics.mit.edu/Plotinus/enneads.5.fifth.html",
+    "rights": "public domain",
+    "heading": "THE THREE INITIAL HYPOSTASES.",
+    "next_heading": "Second Tractate",
+    "quote": "If there is to be perception of what is thus present, we must turn the perceptive faculty inward and hold it to attention there.",
+    "supports": "The highest things are already present in us; what is needed is to turn attention inward"
+  },
+  {
+    "id": "RU-23-02",
+    "work": "Plotinus, Enneads V.2.1",
+    "edition": "MIT Internet Classics Archive, trans. Stephen MacKenna and B. S. Page",
+    "url": "https://classics.mit.edu/Plotinus/enneads.5.fifth.html",
+    "rights": "public domain",
+    "heading": "THE ORIGIN AND ORDER OF THE BEINGS.",
+    "next_heading": "Third Tractate",
+    "quote": "Seeking nothing, possessing nothing, lacking nothing, the One is perfect and, in our metaphor, has overflowed, and its exuberance has produced the new",
+    "supports": "The One lacks nothing, and what comes after it comes by overflow. The text itself marks \"overflowed\" as a figure"
+  },
+  {
+    "id": "RU-23-03",
+    "work": "Śaṅkara, commentary on the Vedānta-sūtras, introduction (about 8th century)",
+    "edition": "Project Gutenberg no. 16295, trans. George Thibaut (Sacred Books of the East 34, 1890)",
+    "url": "https://www.gutenberg.org/cache/epub/16295/pg16295.txt",
+    "rights": "public domain",
+    "heading": "/S/A@NKARA'S INTRODUCTION",
+    "next_heading": "1. Then therefore the enquiry into Brahman.",
+    "quote": "all these definitions agree in so far as they represent superimposition as the apparent presentation of the attributes of one thing in another thing",
+    "supports": "Śaṅkara begins from error: we lay the features of one thing over another, above all of the body and senses over the self"
+  },
+  {
+    "id": "RU-23-04",
+    "work": "Jan Christoph Westerhoff, “Nāgārjuna”, Stanford Encyclopedia of Philosophy, section 2",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/nagarjuna/",
+    "rights": "copyright",
+    "heading": "2. Emptiness and svabhāva",
+    "next_heading": "3. Arguments against svabhāva",
+    "quote": "Emptiness is not some kind of primordial reality ante rem but a",
+    "supports": "For Nāgārjuna emptiness is not a hidden ultimate thing; it corrects a mistaken view of how things exist",
+    "access": "reported in",
+    "original": {
+      "author": "Nāgārjuna",
+      "work": "Mūlamadhyamakakārikā",
+      "year": "about 2nd century [verify]"
+    }
+  },
+  {
+    "id": "RU-23-05",
+    "work": "Peter Adamson, “al-Kindi”, Stanford Encyclopedia of Philosophy, section 2",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/al-kindi/",
+    "rights": "copyright",
+    "heading": "2. Influences on al-Kindi",
+    "next_heading": "3. Metaphysics",
+    "quote": "We must not be ashamed to admire the truth or to acquire it",
+    "supports": "Al-Kindī defends taking truth from foreign peoples, against critics of Greek learning",
+    "access": "quoted in",
+    "original": {
+      "author": "al-Kindī",
+      "work": "On First Philosophy",
+      "year": "9th century"
+    }
+  },
+  {
+    "id": "RU-23-06",
+    "work": "Therese-Anne Druart, “al-Farabi”, Stanford Encyclopedia of Philosophy, section 3",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/al-farabi/",
+    "rights": "copyright",
+    "heading": "3. Logic",
+    "next_heading": "4. Mathematics and Music",
+    "quote": "Al-Fārābī sees logic as the path to happiness",
+    "supports": "Al-Fārābī sees logic as the path to happiness (the entry cites Germann 2015)",
+    "access": "reported in",
+    "original": {
+      "author": "al-Fārābī",
+      "work": "works on logic",
+      "year": "10th century"
+    }
+  },
+  {
+    "id": "RU-23-07",
+    "work": "Galileo, Il Saggiatore (1623), ch. 6",
+    "edition": "Italian Wikisource",
+    "url": "https://it.wikisource.org/wiki/Il_Saggiatore/6",
+    "rights": "public domain",
+    "heading": "Il Saggiatore/6",
+    "next_heading": "Estratto da",
+    "quote": "La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi a gli occhi (io dico l'universo), ma non si può intendere se prima non s'impara a intender la lingua",
+    "supports": "Nature is a book written in mathematics. Galileo calls its study \"philosophy\""
+  },
+  {
+    "id": "RU-23-08",
+    "work": "Francis Bacon, Novum Organum (1620), book I, aphorism III",
+    "edition": "Project Gutenberg no. 45988, ed. Joseph Devey",
+    "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+    "rights": "public domain",
+    "heading": "APHORISMS--BOOK I",
+    "next_heading": "APHORISMS--BOOK II",
+    "quote": "Knowledge and human power are synonymous, since the ignorance of the cause frustrates the effect; for nature is only subdued by submission",
+    "supports": "The aim of knowing causes is to be able to act; nature is commanded by following it"
+  },
+  {
+    "id": "RU-23-09",
+    "work": "Francis Bacon, Novum Organum (1620), book I, aphorism XCV",
+    "edition": "Project Gutenberg no. 45988, ed. Joseph Devey",
+    "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+    "rights": "public domain",
+    "heading": "APHORISMS--BOOK I",
+    "next_heading": "APHORISMS--BOOK II",
+    "quote": "The former like ants only heap up and use their store, the latter like spiders spin out their own webs. The bee, a mean between both, extracts matter",
+    "supports": "Against both mere collecting and mere reasoning: gather and then work the material"
+  },
+  {
+    "id": "RU-23-10",
+    "work": "Spinoza, Ethics (1677), part I, appendix",
+    "edition": "Project Gutenberg no. 3800, trans. R. H. M. Elwes",
+    "url": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+    "rights": "public domain",
+    "heading": "APPENDIX:",
+    "next_heading": "ON THE NATURE AND ORIGIN OF THE MIND",
+    "quote": "at last you take refuge in the will of God--in other words, the sanctuary of ignorance.",
+    "supports": "Spinoza rejects explaining nature by purposes: \"God willed it\" ends the question without answering it. He is not denying God"
+  },
+  {
+    "id": "RU-23-11",
+    "work": "Leibniz, Monadology (1714), §§ 31–32",
+    "edition": "Wikisource, trans. Robert Latta (1898)",
+    "url": "https://en.wikisource.org/wiki/Monadology_%28Leibniz,_tr._Latta%29",
+    "rights": "public domain",
+    "heading": "31. Our reasonings are grounded upon two great principles",
+    "next_heading": "33. There are also two kinds of truths",
+    "quote": "there can be no fact real or existing, no statement true, unless there be a sufficient reason, why it should be so and not otherwise",
+    "supports": "The principle of sufficient reason, with his own rider that we usually cannot know the reasons"
+  },
+  {
+    "id": "RU-23-12",
+    "work": "Søren Kierkegaard, Fear and Trembling (1843)",
+    "edition": "Project Gutenberg no. 60333, Selections, trans. L. M. Hollander (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/60333/pg60333.txt",
+    "rights": "public domain",
+    "heading": "PRELIMINARY EXPECTORATION",
+    "next_heading": "PREPARATION FOR A CHRISTIAN LIFE",
+    "quote": "The knight of faith realizes this fully as well. Hence the only thing which can save him is recourse to the absurd, and this recourse he has through his faith.",
+    "supports": "Faith, in the pseudonym's account, sees that a thing is humanly impossible and still believes it. The speaker is a pseudonym (Johannes de silentio, named in the SEP entry, not in this selection) who says he cannot make the movement himself"
+  },
+  {
+    "id": "RU-23-13",
+    "work": "John Lippitt and C. Stephen Evans, “Søren Kierkegaard”, Stanford Encyclopedia of Philosophy, section 2",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/kierkegaard/",
+    "rights": "copyright",
+    "heading": "2. Kierkegaard’s Analysis of Human Existence",
+    "next_heading": "3. The “Spheres of Existence”",
+    "quote": "anxiety is the dizziness of freedom, which emerges when the spirit",
+    "supports": "Anxiety belongs to being free",
+    "access": "quoted in",
+    "original": {
+      "author": "Søren Kierkegaard (as Vigilius Haufniensis)",
+      "work": "The Concept of Anxiety",
+      "year": 1844,
+      "page_reported": "p. 61"
+    }
+  },
+  {
+    "id": "RU-23-14",
+    "work": "Auguste Comte, Cours de philosophie positive (1830–1842), first lesson",
+    "edition": "Project Gutenberg no. 31881, vol. 1, in French",
+    "url": "https://www.gutenberg.org/cache/epub/31881/pg31881.txt",
+    "rights": "public domain",
+    "heading": "PREMIÈRE LEÇON.",
+    "next_heading": "DEUXIÈME LEÇON.",
+    "quote": "passe successivement par trois états théoriques différens: l'état théologique, ou fictif; l'état métaphysique, ou abstrait; l'état scientifique, ou positif.",
+    "supports": "The law of three states: each branch of knowledge goes from the theological to the metaphysical to the positive"
+  },
+  {
+    "id": "RU-23-15",
+    "work": "Dan Zahavi, “Edmund Husserl”, Stanford Encyclopedia of Philosophy, section 2",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/husserl/",
+    "rights": "copyright",
+    "heading": "2. Ideality and intentionality",
+    "next_heading": "3. The transcendental turn",
+    "quote": "we must go back to the “things themselves”",
+    "supports": "Husserl asks that concepts be checked against what is given in intuition",
+    "access": "quoted in",
+    "original": {
+      "author": "Edmund Husserl",
+      "work": "Logical Investigations",
+      "year": 1900
+    }
+  },
+  {
+    "id": "RU-23-16",
+    "work": "Jack Reynolds and Pierre-Jean Renaudie, “Jean-Paul Sartre”, Stanford Encyclopedia of Philosophy, section 4.1",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/sartre/",
+    "rights": "copyright",
+    "heading": "4.1 Negation and Freedom",
+    "next_heading": "4.2 Bad Faith",
+    "quote": "“existence precedes essence”, as he famously remarks",
+    "supports": "There is no fixed nature that comes before what a person does",
+    "access": "quoted in",
+    "original": {
+      "author": "Jean-Paul Sartre",
+      "work": "Being and Nothingness; Existentialism is a Humanism",
+      "year": 1943
+    }
+  },
+  {
+    "id": "RU-23-17",
+    "work": "Debra Bergoffen and Megan Burke, “Simone de Beauvoir”, Stanford Encyclopedia of Philosophy, section 7",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/beauvoir/",
+    "rights": "copyright",
+    "heading": "7. The Second Sex",
+    "next_heading": "9. The Long March",
+    "quote": "“On ne naît pas femme: on le devient”",
+    "supports": "Womanhood is something one comes to, in a situation, not a fixed nature. The 1953 and 2010 translations differ",
+    "access": "quoted in",
+    "original": {
+      "author": "Simone de Beauvoir",
+      "work": "Le Deuxième Sexe",
+      "year": 1949,
+      "page_reported": "p. 13"
+    }
+  },
+  {
+    "id": "RU-23-18",
+    "work": "John Drabinski, “Frantz Fanon”, Stanford Encyclopedia of Philosophy, section 1",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/frantz-fanon/",
+    "rights": "copyright",
+    "heading": "1. The Problem of Blackness",
+    "next_heading": "2. Algeria",
+    "quote": "the anti-Black racist detests the Black person because of his alleged weakness",
+    "supports": "Fanon sets anti-Black racism apart from anti-Semitism as Sartre described it",
+    "access": "reported in",
+    "original": {
+      "author": "Frantz Fanon",
+      "work": "Black Skin, White Masks",
+      "year": 1952
+    }
+  },
+  {
+    "id": "RU-23-19",
+    "work": "Hannah Arendt, extract from The Human Condition, printed as “The Faculty of Forgiving”, Plough (19 February 2023)",
+    "edition": "Plough, online",
+    "url": "https://www.plough.com/articles/the-faculty-of-forgiving",
+    "rights": "copyright",
+    "heading": "The Faculty of Forgiving",
+    "next_heading": "From Hannah Arendt,",
+    "quote": "no one can feel bound by a promise made only to himself",
+    "supports": "How the sentence ends: promising, like forgiving, needs other people",
+    "access": "quoted in",
+    "original": {
+      "author": "Hannah Arendt",
+      "work": "The Human Condition",
+      "year": 1958,
+      "page_reported": "pp. 237–241"
+    },
+    "print_url": false,
+    "publisher": "University of Chicago Press",
+    "note": "The extract names its source and states no permission. Nobody has compared it with the printed book"
+  }
+]
