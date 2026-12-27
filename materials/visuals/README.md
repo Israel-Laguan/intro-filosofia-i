@@ -1,6 +1,6 @@
 # ◆ Tuesday at seven
 
-[Visual identity](visual-identity.md) · [The cast](#the-cast) · [First poses](characters.md) · [Portraits](portraits.md) · [The places](#the-places) · [Using the prompts](#using-the-prompts) · [Image credits](../../manuscript/assets/ATTRIBUTIONS.md)
+[Visual identity](visual-identity.md) · [Interior illustration prompt](illustration-prompt.md) · [Scene references](scene-references.md) · [The cast](#the-cast) · [First poses](characters.md) · [Portraits](portraits.md) · [The places](#the-places) · [Using the prompts](#using-the-prompts) · [Image credits](../../manuscript/assets/ATTRIBUTIONS.md)
 
 Gabriel brings an armful of notes to class. He gives each of the thirty-eight students one sheet of paper. The cast here covers the twenty who let him tell their stories.
 

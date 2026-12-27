@@ -1,6 +1,6 @@
 # Visual identity · Introduction to Philosophy I
 
-[Illustrated guide](visual-identity.pdf) · [Current proofs](../../output/pdf/trilogy-wraps/notes-edition/trilogy-wraps.pdf) · [Editable covers and fonts](../../output/pdf/trilogy-wraps/notes-edition/editable-trilogy.zip) · [Credits](../../manuscript/assets/ATTRIBUTIONS.md#cover-studies)
+[Illustrated guide](visual-identity.pdf) · [Illustration prompt](illustration-prompt.md) · [Scene references](scene-references.md) · [Current proofs](../../output/pdf/trilogy-wraps/notes-edition/trilogy-wraps.pdf) · [Editable covers and fonts](../../output/pdf/trilogy-wraps/notes-edition/editable-trilogy.zip) · [Credits](../../manuscript/assets/ATTRIBUTIONS.md#cover-studies)
 
 ![The three fronts. A blue staircase ends at a red door in the margin of a book. A hand pushes the door open. The light becomes a ribbon of paper covered in drawings.](../../output/pdf/trilogy-wraps/notes-edition/three-fronts.png)
 
@@ -17,7 +17,7 @@ Keep *Notes, Gabriel Salcedo (2026)* together on one italic line. Gabriel is the
 | Volume | What the reader sees | What to preserve |
 | --- | --- | --- |
 | I · Assignment | [The Long Footnote](../../output/pdf/volume-i-drafts/fermat-eth-red-door.svg) | At first glance, a credible academic page. On a second look, a blue line beneath *caperet* turns into steps. Keep the red door small enough to pass for a student's afterthought. |
-| II · Discussion | [Pushing the Door](../../output/pdf/volume-ii-studies/pushing-the-door/right-hand/door-illustration.png) | The red door fills the frame. A right hand presses against it. The reader sees the weight of the hand and a narrow strip of warm light. Leave the room beyond unseen. |
+| II · Discussion | [Pushing the Door](../../output/pdf/volume-ii-studies/oil-and-pencil/mixed-media/mixed-illustration.png) | The red door fills the frame. The right hand and wrist are drawn in graphite. The red door, golden light and blue sleeve have the texture of oil paint. Keep the contact shadow at the fingertips. Leave the room beyond unseen. |
 | III · Final Paper | [The Paper Unfolds](../../output/pdf/volume-iii-studies/golden-light/paper-unfolds-gold/gold-insert.svg) | The strip of light fills the picture. Follow the fold of paper first, then find the glasses, cup, envelope, engineering sketches and the little staircase again. Keep the gold inside the picture band. |
 
 ## Front cover measurements

@@ -14,4 +14,4 @@ Volume III · 111 pages · 0.2775 inch spine
 
 The editable SVGs contain embedded typefaces. Install XCharter and IBM Plex Sans from the fonts folder if an editor ignores embedded fonts. Each wrap has separate Back, Spine and Front groups. The Common-backplate group is inside Back. The original front cover studies and book files are unchanged.
 
-The series device and back cover drawings are vector artwork created with OpenAI Codex. The Volume I front uses the ETH-Bibliothek Zürich scan credited in the accompanying source note. The Volume II front is an OpenAI Image Generation illustration. The Volume III front is vector artwork created with OpenAI Codex.
+The series device and back cover drawings are vector artwork created with OpenAI Codex. The Volume I front uses the ETH-Bibliothek Zürich scan credited in the accompanying source note. The Volume II front combines a graphite-style hand and wrist with a door, light and sleeve in the style of an oil painting. OpenAI Image Generation produced the mixed-media illustration. The Volume III front is vector artwork created with OpenAI Codex.
