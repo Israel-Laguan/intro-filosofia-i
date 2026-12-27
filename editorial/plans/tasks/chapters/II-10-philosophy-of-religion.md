@@ -1,6 +1,6 @@
 # II-10: Philosophy of Religion: What Can We Say About the Transcendent?
 
-**File:** `vol-2/ch-10-philosophy-of-religion.md` · **Status:** ready · **Kind:** narrative · **Dates:** 3–6 November 2026
+**File:** `vol-2/ch-10-philosophy-of-religion.md` · **Status:** review · **Kind:** narrative · **Dates:** 3–6 November 2026
 
 ## Disclosure
 
@@ -68,13 +68,37 @@ From [SP-17-raw.md](../../../../research/investigations/results/SP-17-raw.md) (1
 - **SP-11** is applied (protest and fund-aftermath guardrails above, both story beats resolved).
 - **SP-17** is applied (philosophy of religion, cosmology, and survey guardrails above). All Order 1 specialist prompts are now applied.
 
+## Gabriel's mistakes: leave them in
+
+| In class or notes | What is wrong | Put right in |
+|---|---|---|
+| The twenty particles are the sceptic's | Cleanthes says it, and he believes in design (RU-22-09) | Note 3 |
+| He meets "nothing makes sense" with the safety factor | The guides say not to argue | He stops when he sees Bruno's face; Note 10 |
+| The coat | He notes the weather | December (II-B5) |
+
+## Invented here, for the author to accept or change
+
+- Student support opens at half past nine that day. That gap is why the forty minutes happen, and Gabriel rings first to ask whether it can wait.
+- Bruno's answer to the direct question is withheld on the page, and Gabriel says so. The psychologist's name is withheld too.
+- Student support rings on Wednesday, with Bruno's permission, to say that he is being looked after.
+- The teacher of literature who "used to do the bishop", when Gabriel was seventeen.
+- Mariana's saint for the rain, and that she stopped believing in him at twelve.
+- The lady with the cake at Martín's wake.
+- *WHY 12 HOURS AND NOT 10?*, and the tall boy who goes in on Friday.
+- Andrés says at nine on Wednesday that he is resigning, and is still there at six.
+
 ## Tasks
 
 ### II-10.T1: draft
-- **Status:** ready
+- **Status:** review
 - **Do:** draft `vol-2/ch-10-philosophy-of-religion.md` following the disclosure row, the SP-01, SP-10, SP-11, and SP-17 guardrails above, and the character sheets of everyone who appears (Bruno, Mariana, Valentina, Daniela, Gabriel, and the class).
 - **Done when:** the lint is green and a person has read it for voice.
 
 ### II-10.T2: first-hand reads
 - **Status:** ready
 - **Do:** a practising clinical psychologist who works with university students reads **every scene with Bruno** (I-20, II-6 to II-10, and the return in II-11/II-12/III) before publication, using the six questions in Section 7 of `SP-01-raw.md`. A practising Catholic woman with experience of religious life reads Mariana's scene (and I-2, II-8, II-11), using the six questions in Section 7 of `SP-10-raw.md`. Somebody who has run a student hardship fund reads the protest (and II-2, II-4, II-8, II-9, II-12), using the six questions in Section 7 of `SP-11-raw.md`. A philosopher of religion and a cosmologist read the class and its Notes, using Section 7 of `SP-17-raw.md`.
+
+### II-10.T3: the help page
+- **Status:** ready
+- **Do:** Note 10 tells the reader that the back of the book says how to find a helpline. Write that page in Volume II's back matter, and name it in one line at the front.
+- **Done when:** the page exists, with the date on which its links were checked. Volume II must not be released before that.

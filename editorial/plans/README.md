@@ -45,7 +45,7 @@ flowchart LR
 | [II-07](tasks/chapters/II-07-ethics.md) | II-7, Ethics and metaethics | review |
 | [II-08](tasks/chapters/II-08-political-philosophy.md) | II-8, Political philosophy | review |
 | [II-09](tasks/chapters/II-09-aesthetics.md) | II-9, Aesthetics | review |
-| [II-10](tasks/chapters/II-10-philosophy-of-religion.md) | II-10, Philosophy of religion | ready |
+| [II-10](tasks/chapters/II-10-philosophy-of-religion.md) | II-10, Philosophy of religion | review |
 
 ## Conventions
 
@@ -85,3 +85,4 @@ flowchart LR
 | 2026-12-26 | SP-16 applied: tightened philological Notes in I-12 (disputed closing clause of *Analects* 4.18 and Warring States *Ru* emphasis on obedience/respect), I-16 (Goldin 2018 on Xie He's sixth criterion and Liu Shaozu; Zhang Yanyuan's both halves across chs. 1–2), II-2 (Dharmottara's *Nyāyabinduṭīkā* mirage vs. *Laghuprāmāṇyaparīkṣā* insects-for-smoke classed as doubt, plus Stoltz on factive *pramāṇa*), and II-5 (*Milindapañha* `mil3.1.1` *paramatthato* / "in the absolute sense" and separate `mil3.2.1` time-identity passage); I-2, I-4, I-17, and II-4 held up cleanly; Volume III guardrails (Yang Zhu, *Mozi* 25, Han-era school categories, Arabic *falsafa*) recorded in `facts.md` (`SP16-01` to `SP16-08`) | the author; S-06; [SP-16](../../research/investigations/specialists/SP-16-classical-languages.prompt.md) |
 | 2026-12-26 | SP-11 applied: Lucía's returned grant goes to number 38 and the other 36 stand; an independent second reader rescores her corrected form, which comes 39th. Valentina publishes the criteria, cut-off and totals, sends each applicant their own breakdown, and posts no scores by number | proposed from the research, logged 2026-12-27 when the author asked for best effort; S-06; [SP-11](../../research/investigations/specialists/SP-11-student-aid-fund.prompt.md) |
 | 2026-12-27 | In II-3 Renata keeps her line “which part is me”, along with the year's trial | as above; [SP-14](../../research/investigations/specialists/SP-14-conservator-and-philosopher-of-art.prompt.md) |
+| 2026-12-27 | Drafting goes on to II-10, on the same terms | the author |
