@@ -47,6 +47,7 @@ flowchart LR
 | [II-09](tasks/chapters/II-09-aesthetics.md) | II-9, Aesthetics | review |
 | [II-10](tasks/chapters/II-10-philosophy-of-religion.md) | II-10, Philosophy of religion | review |
 | [II-11](tasks/chapters/II-11-philosophy-of-mathematics.md) | II-11, Philosophy of mathematics | review |
+| [II-12](tasks/chapters/II-12-metaphilosophy.md) | II-12, Metaphilosophy | review |
 
 ## Conventions
 
@@ -88,3 +89,4 @@ flowchart LR
 | 2026-12-27 | In II-3 Renata keeps her line “which part is me”, along with the year's trial | as above; [SP-14](../../research/investigations/specialists/SP-14-conservator-and-philosopher-of-art.prompt.md) |
 | 2026-12-27 | Drafting goes on to II-10, on the same terms | the author |
 | 2026-12-27 | Drafting goes on to II-11, on the same terms | the author |
+| 2026-12-27 | Drafting goes on to II-12, on the same terms | the author |
