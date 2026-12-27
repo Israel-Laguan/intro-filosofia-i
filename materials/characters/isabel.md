@@ -66,7 +66,7 @@
 
 From [RU-15](../research/topics/RU-15-promises-forgiveness-persistence.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **May 12, the old joke:** Gabriel tells the debtor's story and gives it to Epicharmus. Samuel, who owes Mariana money, laughs. A Note in I-16 and III-1 correct the source (RU-15-01, RU-15-02).
+- **May 12, the old joke:** Gabriel tells the debtor's story and gives it to Epicharmus. Samuel, who owes Mariana money, laughs. A Note in I-17 and III-1 correct the source (RU-15-01, RU-15-02).
 - **May 12, no way out:** Locke does not help her, because she remembers meaning it (our reading of RU-15-10, RU-15-12). She says so inside her example.
 - **Her fear:** promising can help to make a steady self (RU-15-17). Nietzsche means the harsh training of humanity, not advice. Gabriel mentions it in passing and does not see that it matters to her.
 - **Sep 15, "her":** by his own Arendt quotation, a promise to an earlier self would not bind (RU-15-20). No Note points this out before December.
@@ -74,7 +74,7 @@ From [RU-15](../research/topics/RU-15-promises-forgiveness-persistence.md). Prop
 - **For the writer only:** she asks about release, but her promise is already broken. Hobbes puts release and forgiveness in one sentence (RU-15-09). Keep that link unsaid until December.
 - **Do not say:** that Locke frees the forgetful (RU-15-11); that Kant covers every promise (RU-15-16); that not-self cancels debts (RU-15-08); that all our cells are replaced (RU-15-33); that she is unstable. Nothing about her real reason or the envelope.
 - **Weak support:** quoted in other works, RU-15-14, -18, -19, -20; an abstract, RU-15-33; another author's report, RU-15-05. Not opened: Parfit, Scanlon, Sedley.
-- **Still open:** whether May 12 teaches the release rule; Hobbes in I-16; what the example repeats from Mar 17; whether the debt comes out before Samuel's joke; whether Plutarch and Milinda fit the dates of III-1.
+- **Still open:** whether May 12 teaches the release rule; Hobbes in I-17; what the example repeats from Mar 17; whether the debt comes out before Samuel's joke; whether Plutarch and Milinda fit the dates of III-1.
 - **Who must read it:** `[specialist]` somebody with Parfit's and Arendt's books; a reader of Pali for Milinda (RU-15-07); a lawyer, for a change of owners.
 
 ## Disclosure ◆

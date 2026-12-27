@@ -15,7 +15,7 @@
 - **Leads:** Camus; Frankl; Nagel on the absurd; Williams on the tedium of immortality; Scheffler on the afterlife of others. ◆ Start from Nagel (RU-01-03). For the other side, add Schopenhauer: what ends had no value in itself (RU-01-13). Frankl, Williams and Scheffler have not been opened: names only for now.
 - **Engineering hook ◆:** The safety factor. Nobody knows the real load, so you build for more than you expect. You do build. The margin also allows for mistakes in the theory (RU-11-30), but it does not rescue a bad design (RU-10-33, aircraft only).
 - **Hardest objection:** his own: "That's different." "Probably. But I need you to explain what the difference is." ◆ Speaker of the second line is still open (Bruno or Gabriel). Stronger form, in Bruno's quiet register: "You've shown that the argument fails, not that anything matters."
-- **Where it stands:** "it ends, therefore it does not matter" is a *poor inference*. Whether life has a meaning beyond those we give it is *open*. ◆ The first inference fails, but the premise it needs, that only what lasts has value, is disputed, not refuted (RU-01-03, RU-01-13).
+- **Where it stands:** "it ends, therefore it does not matter" is *refuted*, as an inference. Whether life has a meaning beyond those we give it is *open*. ◆ The first inference fails, but the premise it needs, that only what lasts has value, is disputed, not refuted (RU-01-03, RU-01-13).
 - **Goes on to:** II-7, II-12, III-6. ◆ Also II-10, where the Nov 3 conversation happens.
 
 ## Story
@@ -35,9 +35,9 @@
 
 - **The group** (February; Nicolás tells it). "We're four. We've always been four." He met them a minute ago.
 - **The poster** (October; Gabriel). It is still up by the canteen, with last month's date. Gabriel thinks that somebody ought to take it down.
-- **Sunday's match** (Nov 3; Gabriel). Bruno stays quiet and polite, answers the safety factor with only "That's for bridges, professor.", and Gabriel drops the argument. They talk about football for forty minutes. Then Gabriel walks with him to the student support office and sits outside.
+- **Sunday's match** (Nov 3; Gabriel). Bruno stays quiet and polite, answers the safety factor with only "That's for bridges, professor.", and Gabriel drops the argument (never questioning any religious belief Bruno may hold, since the class is Philosophy of Religion). They talk about football for forty minutes — led by Bruno, as company rather than treatment, without delaying an open office or replacing the direct question. Gabriel asks Bruno plainly in private whether he is thinking of killing himself (clumsily, without negative framing, and refusing any promise of secrecy kindly). Then Gabriel walks with him to the student support office, speaks at the desk with Bruno beside him, and leaves only once a named person has taken over (or stays and follows an after-hours/health-service route if the office is closed or there is a wait). Gabriel goes home shaken, not relieved.
 
-**By December.** He is coming to class. He makes one joke, a small one, and nobody laughs too much.
+**By December.** He is coming to class. He makes one joke, a small one, and nobody laughs too much. (No diagnosis, no cause, no cure — and beside that, the book makes plain that he received ongoing help and that recovery was not a straight line.)
 
 ## Arc
 
@@ -61,7 +61,11 @@ The clue is that there is no clue, only a change Gabriel admires. Philosophy may
 
 - No single conversation cures him. Help outside the classroom is part of the story, not a footnote.
 - The book does not decide whether the course harmed him. Gabriel has to live with not knowing.
-- No detail of methods, no romanticising, no dramatic reveal. Have the chapter read by someone with clinical experience before publishing.
+- No detail of methods, place, means or plan; no romanticising; no dramatic reveal; no "committed suicide" or "successful/failed attempt".
+- Never let quietness, attendance or returning humour stand as proof of being well; beside "no diagnosis, no cause, no cure", show that he received ongoing help and that it was not a straight line.
+- Never credit a rescue to football, a book, an argument, Mateo or Gabriel; never blame Nicolás for signing the lab sheet.
+- Wherever Camus on suicide or Bruno's crisis appears, state Camus's refusal of suicide on the same page as his question and point to the back-matter international helpline note (directory such as Find A Helpline + local emergency number + university/health service + date checked).
+- Have every scene with Bruno read by a practising clinical psychologist before publication.
 
 ## From the research ◆
 
@@ -75,8 +79,10 @@ From [RU-01](../research/topics/RU-01-meaning-and-despair.md). Proposals, not ev
 - **Do not say:** that a text cures, or that he should look for a purpose. Having a sense of meaning goes with lower risk; searching for one does not clearly help (RU-01-23).
 - **Do not explain him:** the study of nihilism in students (RU-01-30, abstract only) is for the clinical reader, never for a scene. In III-6, Gabriel rereads Camus (RU-01-01, RU-01-02) and corrects himself plainly in Volume III's sober voice; keep Bruno's question at the talk in his returned, funny register and away from Camus.
 - **Do not promise safety:** a content warning does not make a scene safe (RU-01-19).
-- **Still open:** whether Gabriel recommends any reading (no guide we opened covers giving Camus to somebody in distress), the speaker of "I need you to explain what the difference is", when the safety factor first appears, the course label, any reader helpline note, and Mateo's reaction on Jun 2.
-- **Who must read it:** `[specialist]` a clinical psychologist, before II-10 is drafted: every scene with him, and any reading list. An engineer, for the safety factor.
+- **Settled by SP-01 (2026-12-26):** Gabriel does not recommend a reading list on Nov 3 (he may write one and not send it); he asks the direct question in private; football stays as company under the six SP-01 guardrails; handover happens at the desk to a named person; a global back-matter helpline note is included and linked from the front, the Camus chapter and II-10; Mill's *Autobiography* ch. 5 includes his relapses and silence, and Nozick's "a kind of suicide" is cut or explicitly noticed by Gabriel.
+- **Still open:** the speaker of "I need you to explain what the difference is", when the safety factor first appears, the course label, and Mateo's reaction on Jun 2.
+- **SP-08 checked (2026-12-26):** Two Vol. I/II technical cautions: (1) *50-year concrete bridge in I-20:* 50 years reflects older US stock (ASCE 2021), whereas current codes specify 75 years (AASHTO LRFD), 100 years (EN 1990:2023 as reported), or 120 years (UK CD 350), and design life is a planning target rather than an expiry date — update to 75/100 years or frame as an older bridge; (2) *safety factor in II-2/II-10:* aircraft 1.5 (14 CFR 25.303) applies to external limit loads and does *not* cover material scatter or analysis/model errors (Zipay, Modlin & Larsen 2015), whereas civil codes use separate load and material partial factors.
+- **Who must read it:** `[specialist]` a clinical psychologist, before publication: every scene with him, and any reading list. [SP-01](../../research/investigations/specialists/SP-01-clinical-psychologist.prompt.md) is applied; II-10 is unblocked for drafting. A structural/mechanical engineer, for the bridge service life and the safety factor (use Section 7 of `research/investigations/results/SP-08-raw.md`).
 
 ## Disclosure ◆
 

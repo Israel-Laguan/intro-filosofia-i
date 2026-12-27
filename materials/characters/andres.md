@@ -69,9 +69,9 @@ From [RU-14](../research/topics/RU-14-luck-property-fair-shares.md). Proposals, 
 - **August, the offer:** Gabriel can take it for Young's answer in practice (RU-14-17). No hint of what follows.
 - **III-4:** Gabriel can correct his simple Locke, with the disputed "waste" land (RU-14-06, RU-14-09, RU-14-10).
 - **Do not say:** that inherited guilt is disproved; that Hayek thinks markets reward merit; any amount of money; that a study explains him.
-- **Late Aug–Sep, the silence:** omitting the tie is not strictly a lie unless silence is a pre-agreed signal (RU-14-32), but intentionally withholding relevant information can be equally problematic (RU-14-35), nobody should judge a friend's case (RU-14-31), and institutional roles require impartiality (RU-14-34). Even without cheating, the appearance of a conflict undermines public trust (RU-14-33).
+- **Late Aug–Sep, the silence:** omitting the tie is not strictly a lie unless silence is a pre-agreed signal (RU-14-32), but intentionally withholding relevant information can be equally problematic (RU-14-35), nobody should judge a friend's case (RU-14-31), and institutional roles require impartiality (RU-14-34). Even without cheating, the appearance of a conflict undermines public trust (RU-14-33). Per SP-11 (checked 2026-12-26): the duty to declare a romantic/personal tie rests first on the person inside the fund (Charity Commission CC29; LUSA 2024), and donor photo/thank-you clauses exist in donor scholarships (FGCU) while emergency-aid and ethical-content guidance opposes them as non-free consent under financial pressure (Hope Center 2020; Bond 2019).
 - **Weak support:** quoted in other works, RU-14-01, -03, -04, -15; reported in another work, RU-14-33; abstract only, RU-14-20.
-- **Who must read it:** `[specialist]` somebody who has run a student aid fund, for II-8, also on declaring an interest.
+- **Who must read it:** `[specialist]` somebody who has run a student aid fund, for II-2, II-8, II-9, II-10 (SP-11 applied 2026-12-26; still needs a human reader using Section 7 of `SP-11-raw.md`).
 
 ## Disclosure ◆
 

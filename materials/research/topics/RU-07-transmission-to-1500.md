@@ -12,8 +12,8 @@
 | --- | --- | --- | --- |
 | **III-2** | Volume III | to c. 600 | the whole chapter |
 | **III-3** | Volume III | c. 600–1500 | the whole chapter |
-| **I-1** | `ch-01-mariana` | session of Feb 17 | al-Ghazālī's story, told quickly in class |
-| **I-17** | `ch-17-tomas` | session of Feb 24 | chains of transmission, told quickly in class |
+| **I-2** | `ch-02-mariana` | session of Feb 17 | al-Ghazālī's story, told quickly in class |
+| **I-4** | `ch-04-tomas` | session of Feb 24 | chains of transmission, told quickly in class |
 
 ## Core questions and status
 

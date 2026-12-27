@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-13** | `ch-13-felipe` | session of Mar 24 | Felipe's session; Gabriel's mugger example |
+| **I-9** | `ch-09-felipe` | session of Mar 24 | Felipe's session; Gabriel's mugger example |
 | **II-6** | Philosophy of mind | Sep 22, 29 | what brain science says about control |
 | **II-7** | Ethics and metaethics | Oct 6, 13 | responsibility without blame; Felipe's one sentence |
 | **III-5** | Volume III | 1800–1900 | nineteenth-century determinism, statistics and crime |
@@ -57,7 +57,7 @@ Proposed labels, from the [seven](../../world/course.md#where-an-answer-can-stan
 
 ## Verification and specialist flags
 
-- `[specialist]` An adult child of a parent with an addiction reads I-13 and II-7, especially on sobriety being harder.
+- `[specialist]` An adult child of a parent with an addiction reads I-9 and II-7, especially on sobriety being harder.
 - `[specialist]` An addiction clinician checks any general claim about control or recovery.
 - What the father was addicted to is never disclosed, so no research on one substance belongs on the page.
 

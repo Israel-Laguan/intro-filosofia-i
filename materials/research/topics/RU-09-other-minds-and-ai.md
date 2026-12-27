@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-11** | `ch-11-joaquin` | session of Apr 28 | Joaquín's session, shared with Elena |
+| **I-13** | `ch-13-joaquin` | session of Apr 28 | Joaquín's session, shared with Elena |
 | **II-6** | Philosophy of mind | Sep 22, 29 | he leaves on Sep 29 and his model stays |
 | **II-12** | Metaphilosophy | Nov 17 | what makes words yours? |
 | **III-7** | Volume III | 2000 to today | his dilemma at work |

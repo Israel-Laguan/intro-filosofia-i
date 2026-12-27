@@ -62,7 +62,7 @@
 
 From [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evidence: no person has checked the passages yet.
 
-- **Apr 28, Mill's gap:** Gabriel prepares Mill as someone who simply assumed. Joaquín finds the gap: "So you see the start and the end, and you make up the middle." Mill says nearly that (RU-09-02). Gabriel reads the page afterwards, and a Note in I-11 corrects him. Elena's line then lands harder.
+- **Apr 28, Mill's gap:** Gabriel prepares Mill as someone who simply assumed. Joaquín finds the gap: "So you see the start and the end, and you make up the middle." Mill says nearly that (RU-09-02). Gabriel reads the page afterwards, and a Note in I-13 corrects him. Elena's line then lands harder.
 - **Sep 22, why he is brilliant:** in April Gabriel says that Turing's test detects a mind. Joaquín: "Technically, he didn't answer the question. He swapped it" (RU-09-08). Gabriel checks. Joaquín says nothing about the chat or about being replaced.
 - **Sep 22 or 29, his wrong belief:** if you can't tell the difference, there isn't one. Its best form is the functionalist's: if the organisation is right, the material does not matter (RU-09, opposing view; no passage). But that is about what goes on inside, not only what shows in a chat. Frankish's view is a different one (RU-09-13). Neither side wins.
 - **Oct 13, seen later:** "nobody could tell" is what he believes. In Turing's game the judge knows there is something to find; here nobody was judging. Ricardo noticed the algebra and explained it away. Sara looked, and saw. This is our reading, not a finding. Sara or Camila says it on Nov 17, or Gabriel in III-7; never Gabriel on Oct 13.
@@ -75,7 +75,8 @@ From [RU-09](../research/topics/RU-09-other-minds-and-ai.md). Proposals, not evi
 - **Weak support:** abstracts only for RU-09-10, RU-09-16 and RU-09-19; RU-09-15 is a preprint; RU-09-11 and RU-09-14 are other authors' reports; check Mill against the page image. **Not opened:** Nagel, Dennett, Searle's full text, Wittgenstein in English.
 - **Not covered:** experimenting on friends without asking; whether a close reader can spot an imitation; pages by a machine that a detector clears.
 - **Still open:** how the model worked, since one trained on his messages might copy his typing mistakes too; what the dilemma in III-7 is.
-- **Who must read it:** `[specialist]` an engineer, for the sensor and the model; a philosopher of mind, for the label on the chat test.
+- **SP-08 checked (2026-12-26):** I-13's pain-sensor analogy is the **technically weakest** engineering analogy in the book as currently drafted. Under JCGM 200 (VIM 1.30, 2.1 Note 1, 2.39), *"Measurement does not apply to nominal properties"*: sensors are calibrated against physical quantities (pressure, voltage, temperature), whereas an output label like "pain" (or "OVERLOAD") comes from a separate classification/threshold rule that must be **validated** against a reference (e.g. self-report), not calibrated. IASP (Raja et al. 2020) also states *"Pain cannot be inferred solely from activity in sensory neurons."* In I-13 revision, tighten Joaquín's line so he distinguishes calibrating the physical signal from validating the classification rule ("pain"), or pair it with a load-cell "OVERLOAD" light.
+- **Who must read it:** `[specialist]` a mechanical/instrumentation engineer, for the sensor and the model (use Section 7 of `research/investigations/results/SP-08-raw.md`); a philosopher of mind, for the label on the chat test.
 
 ## Disclosure ◆
 

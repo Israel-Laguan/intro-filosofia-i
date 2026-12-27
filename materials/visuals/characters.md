@@ -6,37 +6,37 @@ Gabriel comes first, followed by the twenty students in the order of their quest
 
 These first drafts show the cast in motion. Nicolás walks away with the umbrella and folded paper from the [seventh sheet](README.md#the-middle-desk). In the [second version](portraits.md#nicolás) he turns to face us. Both drawings are proposals.
 
-| Gabriel Salcedo · Lecturer | Mariana · [I-1](../../manuscript/vol-1/ch-01-mariana.md) | Samuel · [I-2](../../manuscript/vol-1/ch-02-samuel.md) |
+| Gabriel Salcedo · Lecturer | Mariana · [I-2](../../manuscript/vol-1/ch-02-mariana.md) | Samuel · [I-10](../../manuscript/vol-1/ch-10-samuel.md) |
 | :---: | :---: | :---: |
 | [<img src="../../manuscript/assets/plates/characters/gabriel.png" alt="Gabriel raises a piece of chalk and cradles a thick sheaf of notes." width="164">](../../manuscript/assets/plates/characters/gabriel.png) | [<img src="../../manuscript/assets/plates/characters/mariana.png" alt="Mariana keeps a finger between the pages of her notebook." width="164">](../../manuscript/assets/plates/characters/mariana.png) | [<img src="../../manuscript/assets/plates/characters/samuel.png" alt="Samuel looks up from his phone in mid-stride." width="164">](../../manuscript/assets/plates/characters/samuel.png) |
 | [PNG](../../manuscript/assets/plates/characters/gabriel.png) · [Prompt](#gabriel-salcedo) | [PNG](../../manuscript/assets/plates/characters/mariana.png) · [Prompt](#mariana) | [PNG](../../manuscript/assets/plates/characters/samuel.png) · [Prompt](#samuel) |
 
-| Nicolás · [I-3](../../manuscript/vol-1/ch-03-nicolas.md) | Valentina · [I-4](../../manuscript/vol-1/ch-04-valentina.md) | Andrés · [I-5](../../manuscript/vol-1/ch-05-andres.md) |
+| Nicolás · [I-5](../../manuscript/vol-1/ch-05-nicolas.md) | Valentina · [I-6](../../manuscript/vol-1/ch-06-valentina.md) | Andrés · [I-7](../../manuscript/vol-1/ch-07-andres.md) |
 | :---: | :---: | :---: |
 | [<img src="../../manuscript/assets/plates/characters/nicolas.png" alt="Nicolás walks away with a creased sheet and a furled umbrella." width="164">](../../manuscript/assets/plates/characters/nicolas.png) | [<img src="../../manuscript/assets/plates/characters/valentina.png" alt="Valentina passes a stack of papers to her left." width="164">](../../manuscript/assets/plates/characters/valentina.png) | [<img src="../../manuscript/assets/plates/characters/andres.png" alt="Andrés turns one palm upwards as he speaks." width="164">](../../manuscript/assets/plates/characters/andres.png) |
 | [PNG](../../manuscript/assets/plates/characters/nicolas.png) · [Prompt](#nicolás) | [PNG](../../manuscript/assets/plates/characters/valentina.png) · [Prompt](#valentina) | [PNG](../../manuscript/assets/plates/characters/andres.png) · [Prompt](#andrés) |
 
-| Lucía · [I-6](../../manuscript/vol-1/ch-06-lucia.md) | Mateo · [I-7](../../manuscript/vol-1/ch-07-mateo.md) | Camila · [I-8](../../manuscript/vol-1/ch-08-camila.md) |
+| Lucía · [I-12](../../manuscript/vol-1/ch-12-lucia.md) | Mateo · [I-19](../../manuscript/vol-1/ch-19-mateo.md) | Camila · [I-18](../../manuscript/vol-1/ch-18-camila.md) |
 | :---: | :---: | :---: |
 | [<img src="../../manuscript/assets/plates/characters/lucia.png" alt="Lucía checks her watch with a blue bag in her other hand." width="164">](../../manuscript/assets/plates/characters/lucia.png) | [<img src="../../manuscript/assets/plates/characters/mateo.png" alt="Mateo stands still with a closed notebook at his side." width="164">](../../manuscript/assets/plates/characters/mateo.png) | [<img src="../../manuscript/assets/plates/characters/camila.png" alt="Camila looks up, her red pen poised over a set of tabbed notes." width="164">](../../manuscript/assets/plates/characters/camila.png) |
 | [PNG](../../manuscript/assets/plates/characters/lucia.png) · [Prompt](#lucía) | [PNG](../../manuscript/assets/plates/characters/mateo.png) · [Prompt](#mateo) | [PNG](../../manuscript/assets/plates/characters/camila.png) · [Prompt](#camila) |
 
-| Esteban · [I-9](../../manuscript/vol-1/ch-09-esteban.md) | Daniela · [I-10](../../manuscript/vol-1/ch-10-daniela.md) | Joaquín · [I-11](../../manuscript/vol-1/ch-11-joaquin.md) |
+| Esteban · [I-3](../../manuscript/vol-1/ch-03-esteban.md) | Daniela · [I-8](../../manuscript/vol-1/ch-08-daniela.md) | Joaquín · [I-13](../../manuscript/vol-1/ch-13-joaquin.md) |
 | :---: | :---: | :---: |
 | [<img src="../../manuscript/assets/plates/characters/esteban.png" alt="Esteban leans forward with one finger raised." width="164">](../../manuscript/assets/plates/characters/esteban.png) | [<img src="../../manuscript/assets/plates/characters/daniela.png" alt="Daniela faces left, a large blank pad at her side." width="164">](../../manuscript/assets/plates/characters/daniela.png) | [<img src="../../manuscript/assets/plates/characters/joaquin.png" alt="Joaquín looks back over his shoulder as he walks." width="164">](../../manuscript/assets/plates/characters/joaquin.png) |
 | [PNG](../../manuscript/assets/plates/characters/esteban.png) · [Prompt](#esteban) | [PNG](../../manuscript/assets/plates/characters/daniela.png) · [Prompt](#daniela) | [PNG](../../manuscript/assets/plates/characters/joaquin.png) · [Prompt](#joaquín) |
 
-| Sara · [I-12](../../manuscript/vol-1/ch-12-sara.md) | Felipe · [I-13](../../manuscript/vol-1/ch-13-felipe.md) | Renata · [I-14](../../manuscript/vol-1/ch-14-renata.md) |
+| Sara · [I-15](../../manuscript/vol-1/ch-15-sara.md) | Felipe · [I-9](../../manuscript/vol-1/ch-09-felipe.md) | Renata · [I-16](../../manuscript/vol-1/ch-16-renata.md) |
 | :---: | :---: | :---: |
 | [<img src="../../manuscript/assets/plates/characters/sara.png" alt="Sara holds a set square against a pad of graph paper." width="164">](../../manuscript/assets/plates/characters/sara.png) | [<img src="../../manuscript/assets/plates/characters/felipe.png" alt="Felipe bends his head over a spiral notebook." width="164">](../../manuscript/assets/plates/characters/felipe.png) | [<img src="../../manuscript/assets/plates/characters/renata.png" alt="Renata closes one eye and sights along her pencil." width="164">](../../manuscript/assets/plates/characters/renata.png) |
 | [PNG](../../manuscript/assets/plates/characters/sara.png) · [Prompt](#sara) | [PNG](../../manuscript/assets/plates/characters/felipe.png) · [Prompt](#felipe) | [PNG](../../manuscript/assets/plates/characters/renata.png) · [Prompt](#renata) |
 
-| Diego · [I-15](../../manuscript/vol-1/ch-15-diego.md) | Isabel · [I-16](../../manuscript/vol-1/ch-16-isabel.md) | Tomás · [I-17](../../manuscript/vol-1/ch-17-tomas.md) |
+| Diego · [I-1](../../manuscript/vol-1/ch-01-diego.md) | Isabel · [I-17](../../manuscript/vol-1/ch-17-isabel.md) | Tomás · [I-4](../../manuscript/vol-1/ch-04-tomas.md) |
 | :---: | :---: | :---: |
 | [<img src="../../manuscript/assets/plates/characters/diego.png" alt="Diego holds a pen, a folded sheet in his shirt pocket." width="164">](../../manuscript/assets/plates/characters/diego.png) | [<img src="../../manuscript/assets/plates/characters/isabel.png" alt="Isabel turns back with a blue notebook in both hands." width="164">](../../manuscript/assets/plates/characters/isabel.png) | [<img src="../../manuscript/assets/plates/characters/tomas.png" alt="Tomás leans forward with both hands in his trouser pockets." width="164">](../../manuscript/assets/plates/characters/tomas.png) |
 | [PNG](../../manuscript/assets/plates/characters/diego.png) · [Prompt](#diego) | [PNG](../../manuscript/assets/plates/characters/isabel.png) · [Prompt](#isabel) | [PNG](../../manuscript/assets/plates/characters/tomas.png) · [Prompt](#tomás) |
 
-| Elena · [I-18](../../manuscript/vol-1/ch-18-elena.md) | Ricardo · [I-19](../../manuscript/vol-1/ch-19-ricardo.md) | Bruno · [I-20](../../manuscript/vol-1/ch-20-bruno.md) |
+| Elena · [I-14](../../manuscript/vol-1/ch-14-elena.md) | Ricardo · [I-11](../../manuscript/vol-1/ch-11-ricardo.md) | Bruno · [I-20](../../manuscript/vol-1/ch-20-bruno.md) |
 | :---: | :---: | :---: |
 | [<img src="../../manuscript/assets/plates/characters/elena.png" alt="Elena writes on a loose sheet balanced on a board." width="164">](../../manuscript/assets/plates/characters/elena.png) | [<img src="../../manuscript/assets/plates/characters/ricardo.png" alt="Ricardo has stopped writing in his squared notebook and looks up." width="164">](../../manuscript/assets/plates/characters/ricardo.png) | [<img src="../../manuscript/assets/plates/characters/bruno.png" alt="Bruno swings a canvas bag of books to one side as he laughs." width="164">](../../manuscript/assets/plates/characters/bruno.png) |
 | [PNG](../../manuscript/assets/plates/characters/elena.png) · [Prompt](#elena) | [PNG](../../manuscript/assets/plates/characters/ricardo.png) · [Prompt](#ricardo) | [PNG](../../manuscript/assets/plates/characters/bruno.png) · [Prompt](#bruno) |

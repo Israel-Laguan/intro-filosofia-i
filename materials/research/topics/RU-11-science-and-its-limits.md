@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-9** | `ch-09-esteban` | session of Feb 24 | Esteban's half of the session with Tomás |
+| **I-3** | `ch-03-esteban` | session of Feb 24 | Esteban's half of the session with Tomás |
 | **II-3** | Philosophy of science | Sep 1 | “I was wrong, and here's how” |
 | **III-4** | Volume III | 1500–1800 | Galileo to Hume; Kant's answer |
 | **III-7** | Volume III | 2000 to today | the replication crisis |

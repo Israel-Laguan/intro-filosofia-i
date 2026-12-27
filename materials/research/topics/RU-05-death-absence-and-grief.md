@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-7** | `ch-07-mateo` | session of May 26 | Mateo's session; the only heavy revelation of Volume I |
+| **I-19** | `ch-19-mateo` | session of May 26 | Mateo's session; the only heavy revelation of Volume I |
 | **II-5** | Metaphysics | Sep 15 | “You can still be told off by one”: names of the absent |
 | **II-8** | Political philosophy | Oct 20 | an injustice with nobody to answer for it |
 | **II-10** | Philosophy of religion | Nov 3 | whether he is “somewhere”, with no promise |
@@ -58,9 +58,9 @@ When a structure fails there is a report, a cause and a name. He keeps waiting f
 
 ## Verification and specialist flags
 
-- `[specialist]` Somebody bereaved by violence, or a clinician who works with them, reads I-7 and II-5. **The dossier had no flag here.**
+- `[specialist]` Somebody bereaved by violence, or a clinician who works with them, reads I-19 and II-5. **The dossier had no flag here.**
 - The violence is never described, and the killer is never guessed at. No crime statistics: they would also hint at a country.
-- The same reader checks the mugger example in I-13, before the reader of the book knows why it hurts.
+- The same reader checks the mugger example in I-9, before the reader of the book knows why it hurts.
 
 ## *Ricardo's Dictionary* terms
 

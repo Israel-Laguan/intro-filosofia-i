@@ -1,0 +1,508 @@
+[
+  {
+    "id": "RU-19-01",
+    "work": "J. S. Mill, A System of Logic (1843), Book I, ch. II, § 5",
+    "edition": "Project Gutenberg no. 27942",
+    "url": "https://www.gutenberg.org/cache/epub/27942/pg27942.txt",
+    "rights": "public domain",
+    "heading": "§ 5. This leads to the consideration of a third great division of names",
+    "next_heading": "§ 6. The fourth principal division of names",
+    "quote": "If sand should choke up the mouth of the river, or an earthquake change its course, and remove it to a distance from the town, the name of the town would not necessarily be changed.",
+    "supports": "A proper name is a mark and not a description: Dartmouth would keep its name if the river moved"
+  },
+  {
+    "id": "RU-19-02",
+    "work": "Wolfgang Spohn, “Freges Unterscheidung von Sinn und Bedeutung”, Análisis 80 (2012), 29–49 (German)",
+    "edition": "Redalyc copy of the journal",
+    "url": "https://www.redalyc.org/pdf/5155/515551990003.pdf",
+    "rights": "copyright",
+    "heading": "So stehen wir wieder vor dem alten Problem",
+    "next_heading": "Damit ist hoffentlich deutlich geworden",
+    "quote": "Diesen Sinn nennt er die „Art des Gegebenseins des Bezeichneten“",
+    "supports": "Frege's own phrase for the sense of a sign: the way in which the thing meant is given",
+    "access": "quoted in",
+    "original": {
+      "author": "G. Frege",
+      "work": "Über Sinn und Bedeutung, Zeitschrift für Philosophie und philosophische Kritik, N.F. 100, 25–50",
+      "year": 1892
+    },
+    "note": "The article has no section headings here: the two headings are the first words of the paragraph and of the next one. Spohn's own bibliography gives the volume as N.F. 98, 145–161; the 1892 printing described in RU-04 is N.F. 100, 25–50."
+  },
+  {
+    "id": "RU-19-03",
+    "work": "Edward N. Zalta, “Gottlob Frege”, section 3.2, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/frege/",
+    "rights": "copyright",
+    "heading": "3.2 Frege’s Theory of Sense and Denotation\nTo explain these puzzles",
+    "next_heading": "Bibliography",
+    "quote": "denote the same planet, namely Venus, but express different ways of conceiving of",
+    "supports": "The morning star and the evening star: one thing meant, two senses",
+    "access": "reported in",
+    "original": {
+      "author": "G. Frege",
+      "work": "Über Sinn und Bedeutung",
+      "year": 1892
+    }
+  },
+  {
+    "id": "RU-19-04",
+    "work": "Bertrand Russell, “On Denoting” (Mind 14, 1905, 479–493)",
+    "edition": "Wikisource, text taken from Logic and Knowledge",
+    "url": "https://en.wikisource.org/wiki/On_Denoting",
+    "rights": "copyright",
+    "heading": "It remains to show how all the puzzles we have been considering",
+    "next_heading": "The explanation of denotation is now as follows",
+    "quote": "a denoting phrase is essentially part of a sentence",
+    "supports": "A description has no meaning by itself: the theory explains the whole sentence in which it occurs",
+    "note": "No section headings: the two headings are the first words of neighbouring paragraphs. Public domain in the United States; Russell died in 1970, so still protected where the term is life plus 70 years. Publisher: https://doi.org/10.1093/mind/XIV.4.479"
+  },
+  {
+    "id": "RU-19-05",
+    "work": "Bertrand Russell, Introduction to Mathematical Philosophy (1919), ch. XVI",
+    "edition": "Online Corrected Edition by Kevin Klement, from the printing of April 1920, p. 179 of the original",
+    "url": "https://people.umass.edu/klement/imp/imp.html",
+    "rights": "copyright",
+    "heading": "CHAPTER XVI: DESCRIPTIONS",
+    "next_heading": "CHAPTER XVII: CLASSES",
+    "quote": "so, when we ask whether Homer existed, we are using the word “Homer” as",
+    "supports": "For Russell, almost everything that looks like a proper name is a shortened description: “Homer” stands for something like the author of the Iliad and the Odyssey",
+    "note": "The host marks the text as public domain, which holds in the United States. Russell died in 1970, so the 14-word limit stays."
+  },
+  {
+    "id": "RU-19-06",
+    "work": "Peter Ludlow, “Descriptions”, section 5.1, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/descriptions/",
+    "rights": "copyright",
+    "heading": "5.1 The challenge to Russell’s truth conditions",
+    "next_heading": "5.2 Donnellan’s distinction and the argument from misdescription",
+    "quote": "utterance of the sentence in a world where there is no present king",
+    "supports": "Strawson's objection: with no king of France, the utterance is neither true nor false, and not false as Russell says",
+    "access": "reported in",
+    "original": {
+      "author": "P. F. Strawson",
+      "work": "On Referring, Mind 59, 320–344",
+      "year": 1950
+    }
+  },
+  {
+    "id": "RU-19-07",
+    "work": "Joseph LaPorte, “Rigid Designators”, section 1.1, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/rigid-designators/",
+    "rights": "copyright",
+    "heading": "1.1 Names, Ordinary Descriptions, and Identity Statements",
+    "next_heading": "1.2 Standard Clarifications from Kripke",
+    "quote": "each designates just the object it actually designates in all possible worlds",
+    "supports": "Kripke: a name keeps its bearer when we imagine that things had gone otherwise; a description need not",
+    "access": "reported in",
+    "original": {
+      "author": "Saul Kripke",
+      "work": "Naming and Necessity",
+      "year": "1972; book 1980"
+    }
+  },
+  {
+    "id": "RU-19-08",
+    "work": "Joseph LaPorte, “Rigid Designators”, section 2.2.3.2, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/rigid-designators/",
+    "rights": "copyright",
+    "heading": "2.2.3.2 Assertoric Content and Ingredient Sense",
+    "next_heading": "2.2.3.3 Descriptivism, Anti-Descriptivism, and the Importance of Rigidity",
+    "quote": "which Kripke is widely thought to have devastated, survives",
+    "supports": "The description theory still has a line of defence, if what a sentence says and what it adds to longer sentences can be separated",
+    "note": "The sentence is conditional: it holds if the distinction between two kinds of content is tenable, and the author says that this is disputed."
+  },
+  {
+    "id": "RU-19-09",
+    "work": "Tom Tillemans, “Dharmakīrti”, section 2.2.2, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/dharmakiirti/",
+    "rights": "copyright",
+    "heading": "2.2.2 Dharmakīrti’s causal version of apoha",
+    "next_heading": "3. Logic and Philosophy of logic",
+    "quote": "by dubbing a sample case with the words, “This is blue”",
+    "supports": "A theory in which a first naming fixes what a word is about and later speakers inherit it, many centuries before Kripke",
+    "access": "reported in",
+    "original": {
+      "author": "Dharmakīrti",
+      "work": "Pramāṇavārttika",
+      "year": "6th or 7th century"
+    },
+    "note": "The comparison with modern causal theories is Tillemans's. He asks whether the theory is purely causal, and it is about words like ‘blue’, not about proper names."
+  },
+  {
+    "id": "RU-19-10",
+    "work": "Richard E. Grandy and Richard Warner, “Paul Grice”, section 4.1.1, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/grice/",
+    "rights": "copyright",
+    "heading": "4.1.1 The Initial Account",
+    "next_heading": "4.1.2 The Account In “Utterer’s Meaning, Sentence Meaning, and Word Meaning”",
+    "quote": "also intended Salome to recognize that he intended her to believe that",
+    "supports": "Herod showing the head: he wants her to believe and to see that he wants it, and still, for Grice, he doesn't mean it in the full sense",
+    "access": "quoted in",
+    "original": {
+      "author": "H. P. Grice",
+      "work": "Meaning, Philosophical Review 66, 377–388",
+      "year": 1957
+    }
+  },
+  {
+    "id": "RU-19-11",
+    "work": "Richard E. Grandy and Richard Warner, “Paul Grice”, section 3, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/grice/",
+    "rights": "copyright",
+    "heading": "3. Conversational implicature",
+    "next_heading": "4. Meaning",
+    "quote": "Make your conversational contribution such as is required, at the stage",
+    "supports": "The Cooperative Principle, in Grice's words",
+    "access": "quoted in",
+    "original": {
+      "author": "H. P. Grice",
+      "work": "Logic and Conversation (lecture of 1967, printed 1975), in Studies in the Way of Words",
+      "year": 1989,
+      "page_reported": "26"
+    }
+  },
+  {
+    "id": "RU-19-12",
+    "work": "Wayne Davis, “Implicature”, section 4, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/implicature/",
+    "rights": "copyright",
+    "heading": "4. Common Forms of Conversational Implicature",
+    "next_heading": "5. Pragmatics and Semantics",
+    "quote": "X’s command of English is excellent, and his attendance at tutorials has been",
+    "supports": "The letter of recommendation that damns by what it leaves out",
+    "access": "quoted in",
+    "original": {
+      "author": "H. P. Grice",
+      "work": "Logic and Conversation",
+      "year": 1975,
+      "page_reported": "33"
+    }
+  },
+  {
+    "id": "RU-19-13",
+    "work": "Wayne Davis, “Implicature”, section 8, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/implicature/",
+    "rights": "copyright",
+    "heading": "8. Overgeneration",
+    "next_heading": "9. Failures of Determinacy",
+    "quote": "can usually be used just as well to work out nonexistent implicatures",
+    "supports": "The strongest objection to Grice's method: it also predicts hints that nobody makes"
+  },
+  {
+    "id": "RU-19-14",
+    "work": "Elinor Ochs Keenan, “The universality of conversational postulates”, Language in Society 5(1), 67–80 (1976), abstract",
+    "edition": "Publisher's page, abstract only",
+    "url": "https://www.cambridge.org/core/journals/language-in-society/article/universality-of-conversational-postulates/4E0D5F41B8D53C28FADFB5A0E04BD534",
+    "rights": "copyright",
+    "heading": "Grice's analysis of conversational maxims and implicatures is examined",
+    "next_heading": "Conversational postulates, ways of speaking",
+    "quote": "locally valid systems may differ strikingly in what is marked and unmarked",
+    "supports": "A study of Malagasy speech in Madagascar: Grice's analysis stays useful, but what is normal in conversation and what stands out differs from place to place",
+    "publisher": "https://doi.org/10.1017/S0047404500006850",
+    "note": "Abstract only: the headings are its first words and the keywords after it. The article isn't open."
+  },
+  {
+    "id": "RU-19-15",
+    "work": "Jeff Speaks, “Theories of Meaning”, section 3.2, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/meaning/",
+    "rights": "copyright",
+    "heading": "3.2 The Gricean program",
+    "next_heading": "3.3 Mental representation-based theories",
+    "quote": "cases in which there is no intended audience at all, as in",
+    "supports": "A counterexample to Grice's analysis of what a speaker means: language used in thought"
+  },
+  {
+    "id": "RU-19-16",
+    "work": "Guy Longworth, “John Langshaw Austin”, section 2.3, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/austin-jl/",
+    "rights": "copyright",
+    "heading": "2.3 Speech Acts and Truth",
+    "next_heading": "3. Knowledge and Perception",
+    "quote": "it is the purser and not the captain who is conducting the ceremony",
+    "supports": "A misfire: said by the wrong person, the words marry nobody",
+    "access": "quoted in",
+    "original": {
+      "author": "J. L. Austin",
+      "work": "How to Do Things with Words (lectures of 1955)",
+      "year": 1962,
+      "page_reported": "15–16"
+    }
+  },
+  {
+    "id": "RU-19-17",
+    "work": "Mitchell Green, “Speech Acts”, section 4.1, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/speech-acts/",
+    "rights": "copyright",
+    "heading": "4.1 Force Conventionalism",
+    "next_heading": "4.2 A Biosemantic Species of Force Conventionalism",
+    "quote": "There must exist an accepted conventional procedure having a certain conventional effect",
+    "supports": "Austin's first condition: a speech act needs a procedure that people accept",
+    "access": "quoted in",
+    "original": {
+      "author": "J. L. Austin",
+      "work": "How to Do Things with Words",
+      "year": 1962,
+      "page_reported": "14"
+    }
+  },
+  {
+    "id": "RU-19-18",
+    "work": "Mitchell Green, “Speech Acts”, section 4.3, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/speech-acts/",
+    "rights": "copyright",
+    "heading": "4.3. An Intentionalist Alternative to Force Conventionalism",
+    "next_heading": "5. Speaker-Meaning and Force",
+    "quote": "deny that an act of entreaty can be performed only as conforming to",
+    "supports": "Strawson against Austin: one can beg without any set procedure, because the hearer sees the intention",
+    "access": "quoted in",
+    "original": {
+      "author": "P. F. Strawson",
+      "work": "Intention and Convention in Speech Acts, Philosophical Review 73(4), from p. 439",
+      "year": 1964,
+      "page_reported": "444"
+    }
+  },
+  {
+    "id": "RU-19-19",
+    "work": "Iwan Williams and Tim Bayne, “Chatting with Bots: AI, Speech Acts, and the Edge of Assertion” (2024), section 3.4",
+    "edition": "arXiv 2410.16645, authors' version of the article in Inquiry",
+    "url": "https://arxiv.org/pdf/2410.16645",
+    "rights": "copyright",
+    "heading": "3.4 The normativity objection",
+    "next_heading": "4. Addressing the Dilemma",
+    "quote": "it still seems implausible to say that the thermometer is producing assertions",
+    "supports": "An instrument that corrects itself when it is wrong still doesn't assert, because losing credit costs it nothing",
+    "access": "quoted in",
+    "original": {
+      "author": "Patrick Butlin and Emanuel Viebahn",
+      "work": "AI Assertion",
+      "year": 2025,
+      "page_reported": "12"
+    },
+    "publisher": "https://doi.org/10.1080/0020174X.2024.2434874",
+    "note": "Page 12 is of the version that Williams and Bayne quoted before publication. Since published in Ergo 12 (2025), https://doi.org/10.3998/ergo.7960, which asked for a robot check and wasn't opened."
+  },
+  {
+    "id": "RU-19-20",
+    "work": "Wittgenstein, The Blue Book (1933, in English)",
+    "edition": "Ludwig Wittgenstein Project, normalised text of typescript Ts-309, p. 7",
+    "url": "https://www.wittgensteinproject.org/w/index.php/Blue_Book",
+    "rights": "copyright",
+    "heading": "(Ts-309,7)",
+    "next_heading": "(Ts-309,8)",
+    "quote": "anything which is the life of the sign, we should have to say",
+    "supports": "What makes a sign more than a mark is its use, and not an object or a picture beside it",
+    "note": "The sentence ends: “that it was its use”. The host says that the text is in the public domain wherever protection lasts 70 years after death or less; it may still be protected in the United States. The page marks of the typescript serve as headings."
+  },
+  {
+    "id": "RU-19-21",
+    "work": "Wittgenstein, Philosophische Untersuchungen (1953), §43 (German)",
+    "edition": "Ludwig Wittgenstein Project, from the Werkausgabe vol. 1 (Suhrkamp)",
+    "url": "https://www.wittgensteinproject.org/w/index.php/Philosophische_Untersuchungen",
+    "rights": "copyright",
+    "heading": "43. Man kann für eine große Klasse",
+    "next_heading": "44. Wir sagten",
+    "quote": "wenn auch nicht für alle Fälle seiner Benützung",
+    "supports": "Meaning is use only “for a large class of cases”, and he says in the same sentence that it isn't for all",
+    "note": "Same terms as the entry above. The English translations are in copyright."
+  },
+  {
+    "id": "RU-19-22",
+    "work": "Richard E. Grandy and Richard Warner, “Paul Grice”, section 8, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/grice/",
+    "rights": "copyright",
+    "heading": "8. Ordinary Language Philosophy",
+    "next_heading": "9. Ethics",
+    "quote": "Something may be true but inappropriate to say for other reasons",
+    "supports": "Grice's warning to those who read meaning straight off use: odd isn't the same as false"
+  },
+  {
+    "id": "RU-19-23",
+    "work": "Paul R. Goldin, “Xunzi”, section 7, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/xunzi/",
+    "rights": "copyright",
+    "heading": "7. Rectifying Names (zhengming 正名)",
+    "next_heading": "8. The Heart-Mind (xin)",
+    "quote": "Names have no inherent appropriateness. We designate them",
+    "supports": "A Confucian of the third century BC: the tie between word and thing is made and not natural",
+    "access": "quoted in",
+    "original": {
+      "author": "Xunzi",
+      "work": "Xunzi 22.2g",
+      "year": "3rd century BC"
+    },
+    "note": "Goldin warns that Xunzi's main concern in the chapter is moral, not linguistic."
+  },
+  {
+    "id": "RU-19-24",
+    "work": "Madhav Deshpande, “Language and Testimony in Classical Indian Philosophy”, section 8, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/language-india/",
+    "rights": "copyright",
+    "heading": "8. Why the differences?",
+    "next_heading": "Bibliography",
+    "quote": "but there was no intention behind it",
+    "supports": "Mīmāṃsā: a text without any author, human or divine, can mean and even command",
+    "access": "reported in",
+    "original": {
+      "author": "Mīmāṃsā school",
+      "work": "its defence of the authorless Veda",
+      "year": "from about 200 BC"
+    }
+  },
+  {
+    "id": "RU-19-25",
+    "work": "Tom Tillemans, “Dharmakīrti”, section 4, Stanford Encyclopedia of Philosophy",
+    "edition": "SEP, online version",
+    "url": "https://plato.stanford.edu/entries/dharmakiirti/",
+    "rights": "copyright",
+    "heading": "4. Religion and ethics",
+    "next_heading": "5. Editions and translations of the Pramāṇavārttika",
+    "quote": "there would be no speakers’ intentions to mean one thing rather than another",
+    "supports": "The Buddhist answer: a text without an author couldn't be understood at all",
+    "access": "reported in",
+    "original": {
+      "author": "Buddhist critics of the Mīmāṃsā",
+      "work": "an argument that Tillemans summarises while discussing Dharmakīrti’s Pramāṇavārttika",
+      "year": "6th or 7th century"
+    },
+    "note": "Tillemans gives it in brackets, as the essence of the Buddhist retort. He doesn't say that the words are Dharmakīrti's."
+  },
+  {
+    "id": "RU-19-26",
+    "work": "Zhuangzi, ch. 26 (end)",
+    "edition": "Project Gutenberg no. 59709, trans. H. A. Giles (Chuang Tzŭ)",
+    "url": "https://www.gutenberg.org/cache/epub/59709/pg59709.txt",
+    "rights": "public domain",
+    "heading": "CHAPTER XXVI.",
+    "next_heading": "CHAPTER XXVII.",
+    "quote": "The _raison d'être_ of language is an idea to be expressed. When the idea is expressed, the language may be ignored.",
+    "supports": "Words are a trap for catching meaning: once you have the fish, you can forget the trap",
+    "note": "Old translation. Who wrote this chapter wasn't checked: write “the Zhuangzi”, not “Zhuangzi said”."
+  },
+  {
+    "id": "RU-19-27",
+    "work": "Jonathan Swift, Gulliver's Travels (1726), Part III, ch. V",
+    "edition": "Project Gutenberg no. 829",
+    "url": "https://www.gutenberg.org/cache/epub/829/pg829.txt",
+    "rights": "public domain",
+    "heading": "PART III. A VOYAGE TO LAPUTA, BALNIBARBI, GLUBBDUBDRIB, LUGGNAGG AND\n",
+    "next_heading": "CHAPTER VI.",
+    "quote": "the most ignorant person, at a reasonable charge, and with a little bodily labour, might write books in philosophy, poetry, politics, laws, mathematics, and theology, without the least assistance from genius or study",
+    "supports": "A satire on a machine that produces books by shuffling words, with pupils picking out what looks like sense"
+  },
+  {
+    "id": "RU-19-28",
+    "work": "Timothy Bewes, “What if? A response to Walter Benn Michaels”, nonsite.org 53 (2026)",
+    "edition": "Journal's open page",
+    "url": "https://nonsite.org/what-if-a-response-to-walter-benn-michaels/",
+    "rights": "copyright",
+    "heading": "What if? A response to Walter Benn Michaels",
+    "next_heading": "What does Michaels’ central claim amount to",
+    "quote": "either the poem is unintentioned (and so meaningless, made up of random marks",
+    "supports": "The poem written by the waves: without somebody who meant it, it only looks like words",
+    "access": "reported in",
+    "original": {
+      "author": "Steven Knapp and Walter Benn Michaels",
+      "work": "Against Theory, Critical Inquiry 8(4)",
+      "year": 1982,
+      "page_reported": "728, 731"
+    },
+    "note": "Bewes is an opponent. His note for the wave poem cites Michaels's later book as well as the 1982 article."
+  },
+  {
+    "id": "RU-19-29",
+    "work": "Emily M. Bender and Alexander Koller, “Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data” (ACL 2020), section 4",
+    "edition": "ACL Anthology 2020.acl-main.463",
+    "url": "https://aclanthology.org/2020.acl-main.463.pdf",
+    "rights": "open licence",
+    "heading": "The octopus test",
+    "next_heading": "More constrained thought experiments",
+    "quote": "It is not that O’s utterances make sense, but rather, that A can make sense of them.",
+    "supports": "The octopus on the cable: the sense is supplied by the reader"
+  },
+  {
+    "id": "RU-19-30",
+    "work": "Matthew Mandelkern and Tal Linzen, “Do Language Models’ Words Refer?”, Computational Linguistics 50(3), 1191–1200 (2024), section 6",
+    "edition": "ACL Anthology 2024.cl-3.12, CC BY-NC-ND 4.0",
+    "url": "https://aclanthology.org/2024.cl-3.12.pdf",
+    "rights": "open licence",
+    "heading": "6. Conclusion",
+    "next_heading": "Acknowledgments",
+    "quote": "Simply being part of a speech community whose use of a word is historically connected to a particular referent in the right way suffices for a speaker to be able to produce a referring instance of that word.",
+    "supports": "If names work through a chain of use, a machine's words might refer without beliefs or experience, provided that it belongs to the community of speakers",
+    "note": "Section 2 says that they claim no decisive argument, and that they ask about the words and not about the machine itself. The licence allows no adapted versions."
+  },
+  {
+    "id": "RU-19-31",
+    "work": "Harvey Lederman and Kyle Mahowald, “Are Language Models More Like Libraries or Like Librarians?”, Transactions of the ACL 12, 1087–1103 (2024), section 3.1",
+    "edition": "ACL Anthology 2024.tacl-1.60, CC BY 4.0",
+    "url": "https://aclanthology.org/2024.tacl-1.60.pdf",
+    "rights": "open licence",
+    "heading": "3.1 Bibliotechnism and Derivative Meaning",
+    "next_heading": "3.2 Causal History and Derivative Meaning",
+    "quote": "LLMs can only produce tokens which refer or are meaningful derivatively",
+    "supports": "A middle view: like a photocopier, the machine passes on meaning that people put there",
+    "note": "They defend the view and then raise a problem for it: machines can bring in new names for new things (section 4.1)."
+  },
+  {
+    "id": "RU-19-32",
+    "work": "Thomas Hobbes, Leviathan (1651), ch. VIII",
+    "edition": "Project Gutenberg no. 3207",
+    "url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "rights": "public domain",
+    "heading": "Insignificant Speech\nThere is yet another fault",
+    "next_heading": "CHAPTER IX. OF THE SEVERALL SUBJECTS OF KNOWLEDGE",
+    "quote": "when men speak such words, as put together, have in them no signification at all; but are fallen upon by some, through misunderstanding of the words they have received, and repeat by rote; by others, from intention to deceive by obscurity.",
+    "supports": "Two sources of empty talk: repeating by rote, and wanting to deceive. His test is to translate the passage into plain modern speech"
+  },
+  {
+    "id": "RU-19-33",
+    "work": "John Locke, An Essay concerning Human Understanding (1690), Book III, ch. X, § 8",
+    "edition": "Project Gutenberg no. 10616",
+    "url": "https://www.gutenberg.org/cache/epub/10616/pg10616.txt",
+    "rights": "public domain",
+    "heading": "8. Calling it Subtlety.",
+    "next_heading": "9. This Learning very little benefits Society.",
+    "quote": "procure to themselves the admiration of others, by unintelligible terms, the apter to produce wonder because they could not be understood",
+    "supports": "Obscure terms win admiration because nobody understands them"
+  },
+  {
+    "id": "RU-19-34",
+    "work": "C. S. Peirce, “What Pragmatism Is”, The Monist 15(2), 161–181 (1905)",
+    "edition": "Arisbe, from the text in The Monist, with the paragraph numbers of the Collected Papers (5.413)",
+    "url": "https://cspeirce.com/menu/library/bycsp/whatis/whatpragis.htm",
+    "rights": "public domain",
+    "heading": "[413]",
+    "next_heading": "[414]",
+    "quote": "no study can become scientific in the sense described, until it provides itself with a suitable technical nomenclature, whose every term has a single definite meaning universally accepted among students of the subject",
+    "supports": "The case for technical terms: without them nobody can build on anybody else's work"
+  },
+  {
+    "id": "RU-19-35",
+    "work": "Dan Sperber, “The Guru Effect”, Review of Philosophy and Psychology 1(4), 583–592 (2010), section 4",
+    "edition": "Author's page, publisher's version",
+    "url": "https://www.dan.sperber.fr/wp-content/uploads/2010_the-guru-effect.pdf",
+    "rights": "copyright",
+    "heading": "4 Runaway Trust in Authority",
+    "next_heading": "References\nDennett, Daniel (1989)",
+    "quote": "not in spite but because of their very obscurity",
+    "supports": "Why difficult texts can be overrated, and he adds that the admirers needn't be in bad faith, or even wrong",
+    "publisher": "https://doi.org/10.1007/s13164-010-0025-0"
+  }
+]

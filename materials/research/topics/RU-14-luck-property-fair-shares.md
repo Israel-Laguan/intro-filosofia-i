@@ -10,9 +10,9 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-3** | `ch-03-nicolas` | session of Mar 3 | Nicolás's session: the class argues with itself |
-| **I-4** | `ch-04-valentina` | session of Mar 10 | Valentina's half of the shared session |
-| **I-5** | `ch-05-andres` | session of Mar 10 | Andrés's half; what did his preparation cost? |
+| **I-5** | `ch-05-nicolas` | session of Mar 3 | Nicolás's session: the class argues with itself |
+| **I-6** | `ch-06-valentina` | session of Mar 10 | Valentina's half of the shared session |
+| **I-7** | `ch-07-andres` | session of Mar 10 | Andrés's half; what did his preparation cost? |
 | **II-7** | Ethics and metaethics | Oct 6, 13 | acts and omissions |
 | **II-8** | Political philosophy | Oct 20 | 37 grants, 112 applicants |
 | **III-4** | Volume III | 1500–1800 | Locke; the social contract |

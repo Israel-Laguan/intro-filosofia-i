@@ -1,6 +1,8 @@
 # Voice guide ◆
 
-◆ Everything in this file is a proposal. It sets the register, rhythm, and editorial guardrails for *Introduction to Philosophy I*.
+**Model chapter:** [I-19, Mateo](../manuscript/vol-1/ch-19-mateo.md), named by the author on 2026-12-26.
+
+◆ The rest of this file stays a proposal until S-01 closes. It sets the register, rhythm, and editorial guardrails for *Introduction to Philosophy I*.
 
 ## Dialect and register split ◆
 
@@ -105,7 +107,7 @@ Run these 12 questions on every finished chapter:
 <!-- TEST_PASSAGE_START -->
 At 7:00 on Tuesday morning there were five people in the room. I wrote the course title on the board anyway, underlined it twice, and tried not to look at the door.
 
-The door opened every two minutes between 7:15 and 7:30. Wet umbrellas, heavy bags, a milk carton that rolled under a desk and stayed there. When I reached the middle of the register and read out *Arango*, two students in the third row looked up at the same time and glanced across at each other. Nobody said a word. I paused, assumed it was a common surname, and kept reading.
+The door opened every two minutes between 7:15 and 7:30. Wet umbrellas, heavy bags, a milk carton that rolled under a desk and stayed there. When I reached the middle of the register and read out *Arango*, two students in the second row looked up at the same time and glanced across at each other. Nobody said a word. I paused, assumed it was a common surname, and kept reading.
 
 By 7:35 all twenty were seated. I handed out a single sheet of paper to each desk and wrote the prompt beneath the course title: *What question would you like someone to be able to answer for you?*
 
@@ -130,10 +132,10 @@ The girl in the fourth row finally capped her pen, left her page on the desk, an
 
 ## Notes and citations ◆
 
-◆ How this book shows its evidence is an open question: spike S-04 on the [planning board](plans/README.md). Until it closes, use what the tools already support.
+The author settled how the book shows its evidence on 2026-12-26 (S-04): numbered Notes and five marks.
 
 - `[n]` goes right after a claim about philosophy, history or science, with one Note for each under `## Notes`. What happens in the story gets no Note.
-- Each Note opens with one mark: ✓ corroborated, ~ plausible, ✗ probably wrong, ◇ legend or hearsay, ? contested among scholars.
+- Each Note opens with one mark: ✓ corroborated, ~ plausible, ✗ Gabriel got this wrong, and the Note puts it right, ◇ legend or hearsay, ? contested among scholars.
 - Works are cited inside the Notes only, as `[@smith2010harbour]`, from [`bibliography.bib`](../manuscript/bibliography.bib). The form is author and date, *Chicago Manual of Style*, 18th edition. Give no page number that you haven't seen.
 - ◆ **Indirect citations.** Some works can't be opened, only read through another work.
   - Name the original author and work in the sentence, and cite the work that was opened: Rawls, *A Theory of Justice*, quoted in [@smith2010harbour, sec. 4].

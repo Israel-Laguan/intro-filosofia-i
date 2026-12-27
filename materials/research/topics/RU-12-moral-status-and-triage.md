@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-18** | `ch-18-elena` | session of Apr 28 | Elena's session; the joke about lettuce |
+| **I-14** | `ch-14-elena` | session of Apr 28 | Elena's session; the joke about lettuce |
 | **II-7** | Ethics and metaethics | Oct 6, 13 | which lives count, and for how much |
 | **II-8** | Political philosophy | Oct 20 | what the shelter teaches Valentina |
 | **III-2** | Volume III | to c. 600 | Porphyry |

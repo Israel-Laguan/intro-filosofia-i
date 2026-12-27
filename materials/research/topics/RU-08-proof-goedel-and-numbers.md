@@ -10,7 +10,7 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-19** | `ch-19-ricardo` | session of Apr 14 | Ricardo's session; Gabriel's glowing note |
+| **I-11** | `ch-11-ricardo` | session of Apr 14 | Ricardo's session; Gabriel's glowing note |
 | **II-1** | Logic | Aug 11 | validity, soundness and what proof can't do; “How many?” |
 | **II-11** | Philosophy of mathematics | Nov 10 | Ricardo is the only one who can answer |
 | **III-5** | Volume III | 1800–1900 | Frege: *Begriffsschrift* (1879) and *Grundlagen* (1884) fall here |

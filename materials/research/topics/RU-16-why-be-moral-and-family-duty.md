@@ -10,8 +10,8 @@
 
 | Chapter | What | When | Used for |
 | --- | --- | --- | --- |
-| **I-15** | `ch-15-diego` | session of Feb 10 | Diego's session, the first of the course |
-| **I-6** | `ch-06-lucia` | session of Apr 21 | Lucía's session |
+| **I-1** | `ch-01-diego` | session of Feb 10 | Diego's session, the first of the course |
+| **I-12** | `ch-12-lucia` | session of Apr 21 | Lucía's session |
 | **II-7** | Ethics and metaethics | Oct 6, 13 | moral realism; Samuel's second question |
 | **II-12** | Metaphilosophy | Nov 17 | what moral philosophy has settled |
 | **III-1** | Volume III | c. 200–50 BC | Glaucon's challenge; early Confucian filial duty |
@@ -64,7 +64,7 @@ Steel left out of a column (Diego). Hardened concrete can be surveyed with cover
 ## Verification and specialist flags
 
 - `[specialist]` An engineer checks the column example: could it pass inspection, and what would show it later?
-- `[specialist]` Someone who has cared for a parent since their teens reads I-6 and II-7.
+- `[specialist]` Someone who has cared for a parent since their teens reads I-12 and II-7.
 - The mother's illness and Diego's reason are never disclosed. Research neither.
 
 ## *Ricardo's Dictionary* terms
