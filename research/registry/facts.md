@@ -137,3 +137,6 @@ The checked facts the book relies on. A chapter that needs a date, a number or a
 | III02-02 | A ban on teaching philosophy at Athens in 529 (one chronicler); seven philosophers went to Persia and came back; the school was not Plato's Academy | ~ | Malalas 18.47; Agathias 2.30–31; Watts 2005 (RU-07-01 to -03) | III-2 |
 | III02-03 | Arendt: crime and willed evil are rare, trespassing is everyday | ~ | Magazine extract, “The Faculty of Forgiving” (book not seen) | III-2 |
 | III02-04 | Plotinus refused to sit for a portrait; one was painted from memory | ~ | Porphyry, *Life of Plotinus* 1, Guthrie | III-2 |
+| III03-01 | A sound ḥadīth report needs an unbroken chain, upright and accurate reporters, no clash with better reports and no hidden defect; sound is not certain | ✓ | Ibn al-Ṣalāḥ, *Muqaddima* type 1 (RU-07-18) | III-3 |
+| III03-02 | Al-Ghazālī names Christian, Jewish and Muslim children; Field omits the Jewish ones; it starts a search for certainty | ✓ | Arabic text (RU-07-10); RU-07-11 | III-3 |
+| III03-03 | Woollard holds first-person authority over gender to be metaphysical, ethical and epistemic but nonabsolute | ? | Title and abstract only (RU-04-03) | III-3 |
