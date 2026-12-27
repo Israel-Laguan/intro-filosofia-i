@@ -61,7 +61,7 @@ The man who waited for the angels laughs loudly at Aristotle in an apron, and th
 
 "It's funny," says the lecturer. "What else is it?"
 
-The room is slow. A woman near the window, who has said nothing since February, says that it is a complaint. She waits, and says that it is also a report: things are happening in the pan whether or not anybody with a degree is watching. Then she shuts her notebook, as though that was her ration for the year.
+The room is slow. A woman near the window, who has said nothing since June, says that it is a complaint. She waits, and says that it is also a report: things are happening in the pan whether or not anybody with a degree is watching. Then she shuts her notebook, as though that was her ration for the year.
 
 One evening she steps outside Europe to make a point about tidy stories. Did the rational sciences die in the Ottoman colleges after 1600? One scholar finds that interest in logic and philosophy seems to have grown [12]. Another, working on Istanbul, finds that scientific texts all but disappeared from the college curriculum, and puts it down to money [13].
 

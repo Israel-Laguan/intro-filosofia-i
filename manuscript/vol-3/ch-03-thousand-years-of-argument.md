@@ -5,7 +5,7 @@
 
 "Who told you the day you were born?"
 
-The lecturer asks it on the first evening in February, before her coat is off. Nuno has a document. She asks who told the document. His mother, he supposes, or a nurse. Were you there? He was there. Were you taking notes?
+The lecturer asks it on the first evening in June, before her coat is off. Nuno has a document. She asks who told the document. His mother, he supposes, or a nurse. Were you there? He was there. Were you taking notes?
 
 "So you've got it from somebody who got it from somebody. Is that a reason to doubt it?"
 
@@ -33,7 +33,7 @@ In ninth-century Baghdad a Christian called Ḥunayn turned the Greek of Galen i
 
 "Allowed by whom? The man with the fever?"
 
-Around him others were doing the same with philosophy. Al-Kindī defends it against people who wanted nothing to do with Greek learning: we must not be ashamed, he writes, "to admire the truth or to acquire it", wherever it comes from [7]. Al-Fārābī makes logic the road to happiness [8], and Nuno, who has an exam in logic in June in another building, writes this down with evident doubt.
+Around him others were doing the same with philosophy. Al-Kindī defends it against people who wanted nothing to do with Greek learning: we must not be ashamed, he writes, "to admire the truth or to acquire it", wherever it comes from [7]. Al-Fārābī makes logic the road to happiness [8], and Nuno, who has an exam in logic in August in another building, writes this down with evident doubt.
 
 Then Ibn Sīnā, Avicenna, asks us to suppose that one of us is "created all at once", fully grown, in the air, seeing nothing and touching nothing, not even his own limbs [9]. Would he know that he existed? The lecturer makes us close our eyes again. I have grown better at this. I get nearly ten seconds of floating before I notice the chair.
 
@@ -79,7 +79,7 @@ Later in the term the same man returns as a troublemaker. The tie between what w
 
 Three of them, from three religions, agree on something that surprises Nuno: a real proof cannot contradict what is revealed. Ibn Rushd has it that truth does not oppose truth [14]. Maimonides holds that where something has been proved, the passage of scripture that seemed to deny it has to be read another way [15]. Aquinas holds that an argument against the faith can never be a demonstration, only a difficulty that can be answered [16]. She points out that the same agreement leaves them quarrelling about what has actually been proved.
 
-"Now do the angels," says a man at the front, who has been waiting for them since February.
+"Now do the angels," says a man at the front, who has been waiting for them since June.
 
 Aquinas asks whether two angels can be in the same place, and answers that they cannot [17]. There is no pin. She waits for the man to be disappointed, and he is.
 

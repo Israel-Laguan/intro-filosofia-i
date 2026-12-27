@@ -163,7 +163,7 @@ On the stairs Nuno asks me who changed them. I tell him that I think it was peop
 
 He considers this all the way down one flight. At the bottom it has occurred to him that in that case they might not be the same books, and he would like to know before anybody examines him on them.
 
-The next course starts in February, and the list is up by the registry window. He asks if I am putting my name down. I have already read it twice.
+The next course starts in June, and the list is up by the registry window. He asks if I am putting my name down. I have already read it twice.
 
 ---
 

@@ -13,7 +13,7 @@ That, Russell adds, is only part of the story, and some questions may go on with
 
 ### What do you mean
 
-The next weeks are the hardest of the two years, and the books get thinner and more difficult at once.
+The next weeks are the hardest of the year, and the books get thinner and more difficult at once.
 
 A group in Vienna does not tell the metaphysician that what he says is false. They ask him what he means [2]. A woman by the window reports that her manager does this and it is not friendly.
 
@@ -65,7 +65,7 @@ Ricardo's margin has one line. *You write "may" four times. Good.*
 
 ### Two of them
 
-At the end of the spring term the students give ten-minute talks in a room that smells of floor polish. I give mine on the two Strawsons, whom I once served to a class as one man.
+At the end of the term the students give ten-minute talks in a room that smells of floor polish. I give mine on the two Strawsons, whom I once served to a class as one man.
 
 P. F. Strawson, writing in 1962, asks what we would lose if we treated a person only as something to be managed. Such a stance, in his account, cannot include resentment, gratitude, forgiveness, or the sort of love that grown people can have for each other [15]. Galen Strawson, his son, holds that the way you are is, in every last detail, a matter of luck, and draws the consequences for blame [16]. One of them starts from what we cannot help feeling and the other from what we cannot have made. I had put the father's name on the son's argument and then wondered why it did not sit with anything.
 
@@ -89,7 +89,7 @@ He considers it, gives the invisible chalk back to the invisible ledge, and sits
 
 *Why should I accept that some people get better chances from birth?*
 
-There is a letter. It reached me through the department in April, two sides, with his name printed under the signature as if I might need it. He has finished the structures course. He gives that at some length, loads and all, and then:
+There is a letter. It reached me through the department in October, two sides, with his name printed under the signature as if I might need it. He has finished the structures course. He gives that at some length, loads and all, and then:
 
 > You won't remember this. You said something to me that year and I have gone on using it. I'm not going to write it here because you would want to improve it. Thank you for it.
 
@@ -121,7 +121,7 @@ The same week Ricardo returns a chapter with the usual numbers, and then, on a s
 
 *"He who has a why can bear almost any how" is not Frankl's. It is Nietzsche, 1889. You have also lost the word "almost".* [18]
 
-He is right about both. The first I had from a book jacket, or from somebody who had it from a book jacket; I can't now say which, and this is the second year running that I have found myself unable to say. The second is on the wall of a corridor that I used to walk down.
+He is right about both. The first I had from a book jacket, or from somebody who had it from a book jacket; I can't now say which, and this is the second time this year that I have found myself unable to say. The second is on the wall of a corridor that I used to walk down.
 
 Both lines were mine. I had carried them a long while, the second one into at least one corridor conversation that I would rather have back.
 

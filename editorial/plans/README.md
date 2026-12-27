@@ -55,6 +55,7 @@ flowchart LR
 | [III-04](tasks/chapters/III-04-nature-began-to-answer.md) | III-4, When Nature Began to Answer | review |
 | [III-05](tasks/chapters/III-05-philosophical-explosion.md) | III-5, The Philosophical Explosion | review |
 | [III-06](tasks/chapters/III-06-philosophers-specialise.md) | III-6, The Philosophers Specialise | review |
+| [III-07](tasks/chapters/III-07-problems-we-inherited.md) | III-7, The Problems We Inherited | review |
 
 ## Conventions
 
