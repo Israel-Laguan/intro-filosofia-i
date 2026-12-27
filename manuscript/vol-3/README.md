@@ -2,7 +2,7 @@
 
 **Series:** *Introduction to Philosophy I*. Notes from the 2026 course — Gabriel Salcedo
 
-**Status:** not drafted.
+**Status:** III-1 drafted, awaiting the human read for voice. The rest holds headings only.
 
 **Before drafting a chapter:** follow the [disclosure plan](../../materials/story/disclosure.md) for everyone who appears in it.
 
