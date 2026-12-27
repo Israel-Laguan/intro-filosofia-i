@@ -1,10 +1,12 @@
 """Cross-check the private proofs against the approved reading order and the art ledger."""
 import csv
 import json
+import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from tools.local import illustrated as art
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from tools.local import illustrated as art  # noqa: E402
 
 
 def test_proof_sources(monkeypatch):
