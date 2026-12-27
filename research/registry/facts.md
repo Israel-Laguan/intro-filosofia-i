@@ -140,3 +140,5 @@ The checked facts the book relies on. A chapter that needs a date, a number or a
 | III03-01 | A sound ḥadīth report needs an unbroken chain, upright and accurate reporters, no clash with better reports and no hidden defect; sound is not certain | ✓ | Ibn al-Ṣalāḥ, *Muqaddima* type 1 (RU-07-18) | III-3 |
 | III03-02 | Al-Ghazālī names Christian, Jewish and Muslim children; Field omits the Jewish ones; it starts a search for certainty | ✓ | Arabic text (RU-07-10); RU-07-11 | III-3 |
 | III03-03 | Woollard holds first-person authority over gender to be metaphysical, ethical and epistemic but nonabsolute | ? | Title and abstract only (RU-04-03) | III-3 |
+| III04-01 | Descartes’s provisional rule keeps the faith he was brought up in | ✓ | *Discourse* III, Veitch (Gutenberg 59) | III-4 |
+| III04-02 | Sor Juana: forbidden to study for about three months, she studied things; watched a top trace lines in flour | ✓ | *Respuesta* (Spanish Wikisource) | III-4 |

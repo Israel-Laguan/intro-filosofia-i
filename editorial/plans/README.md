@@ -52,6 +52,7 @@ flowchart LR
 | [III-01](tasks/chapters/III-01-world-the-romans-found.md) | III-1, The World the Romans Found: the pilot for Volume III | review |
 | [III-02](tasks/chapters/III-02-ancient-world-transformed.md) | III-2, The Transformation of the Ancient World | review |
 | [III-03](tasks/chapters/III-03-thousand-years-of-argument.md) | III-3, A Thousand Years of Argument | review |
+| [III-04](tasks/chapters/III-04-revolutions-of-reason.md) | III-4, The Revolutions of Reason | review |
 
 ## Conventions
 
