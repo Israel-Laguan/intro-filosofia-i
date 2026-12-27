@@ -5,6 +5,17 @@ Every image in the book needs a row here, except maps, timelines and diagrams dr
 | File | Source | Author and licence |
 |---|---|---|
 
+## Cover studies
+
+The [visual identity guide](../../materials/visuals/visual-identity.md) identifies the current [Notes edition proofs](../../output/pdf/trilogy-wraps/notes-edition/). These files are separate from the interior illustrations.
+
+| Artwork | Source and changes | Tool and licence |
+| --- | --- | --- |
+| [I · The Long Footnote](../../output/pdf/volume-i-drafts/fermat-eth-red-door.svg) | Diophantus, *Arithmetica* (1670), Book II, p. 61. ETH-Bibliothek Zürich, Rar 3625, via [e-rara](https://doi.org/10.3931/e-rara-9423). Cropped and rotated. [Full credit](../../output/pdf/volume-i-drafts/diophantus-1670-eth-credit.md) | Scan marked [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/). Blue staircase and red door added digitally with OpenAI Image Generation. No separate reuse licence specified for the additions. |
+| [II · Pushing the Door](../../output/pdf/volume-ii-studies/pushing-the-door/right-hand/door-illustration.png) | [Right-hand illustration prompt](../../output/pdf/volume-ii-studies/pushing-the-door/right-hand/generation-prompt.txt) | OpenAI Image Generation. No reuse licence specified. |
+| [III · The Paper Unfolds](../../output/pdf/volume-iii-studies/golden-light/paper-unfolds-gold/gold-insert.svg) | Original vector drawing of the folding paper and marginal sketches | OpenAI Codex. No reuse licence specified. |
+| [Back covers](../../output/pdf/trilogy-wraps/notes-edition/trilogy-backs.pdf) and [series mark](../../output/pdf/trilogy-wraps/notes-edition/common-backplate.svg) | Original vector drawings of the question sheets, lamp, glasses and staircase | OpenAI Codex. No reuse licence specified. |
+
 ## ◆ Visual studies for review
 
 These modern illustrations are drafts. None has been placed in a volume. See the [series notes](plates/drafts/series.yaml) for the subjects and sources.

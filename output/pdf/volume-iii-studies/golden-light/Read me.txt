@@ -1,0 +1,15 @@
+◆ Volume III | Final Paper | How Did We Get Here?
+Front cover studies for review.
+
+Original vector artwork drawn in SVG with OpenAI Codex. The illustrations use no generated raster images. The blue and red inks are a reference to Volume I and the warm gold comes from the doorway in Volume II.
+
+◆ A The Explosion
+Round glasses fly out of a comic burst of golden light. A blue staircase fills one lens and a red door the other.
+
+◆ B Exploded View
+A flight of stairs is pulled apart like an engineering drawing. A small open red door projects light across the floating steps.
+
+◆ C The Paper Unfolds
+A ribbon of golden paper curls across a midnight field, carrying ink doodles and a little staircase.
+
+Each SVG contains separate paper, illustration and lettering groups. The art-only SVGs omit the lettering. For editors without support for embedded fonts, install XCharter and IBM Plex Sans from the fonts folder. The PNGs are 1800 × 2700 px. PDFs are 6 × 9 inch RGB front cover proofs without bleed, spine or back.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6in" height="9in" viewBox="0 0 600 900" role="img"><title>Introduction to Philosophy I · Two Honest Drawings</title><desc>A large blue disc projects a red square shadow. Fine construction marks trace the discrepancy.</desc>
+<rect x="175" y="257" width="307" height="307" fill="#D6452A"/>
+<circle cx="271.5" cy="353.5" r="153.5" fill="#2658AF"/><path d="M118 200H425V507H118Z" fill="none" stroke="#182838" stroke-width="0.85" stroke-dasharray="4 5"/>
+<path d="M118 200L162.95 244.95 M425 200L482 257 M118 507L175 564" fill="none" stroke="#182838" stroke-width="1.1" />
+<path d="M118 176V221M94 200H139 M401 200H449 M425 176V221 M94 507H139 M118 483V531" fill="none" stroke="#182838" stroke-width="1.1" />
+<path d="M118 200H425V507H118Z" fill="none" stroke="#F7F3E6" stroke-width="0.85" stroke-dasharray="4 5" clip-path="url(#box)"/>
+<defs><clipPath id="box"><rect x="175" y="257" width="307" height="307"/></clipPath></defs><path d="M425 489V525M407 507H443M425 507L482 564" fill="none" stroke="#F7F3E6" stroke-width="1.05" />
+<path d="M259.5 353.5H283.5 M271.5 341.5V365.5" fill="none" stroke="#F7F3E6" stroke-width="1.35" />
+</svg>
