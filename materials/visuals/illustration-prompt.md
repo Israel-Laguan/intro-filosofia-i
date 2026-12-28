@@ -1,6 +1,6 @@
 # ◆ New · 2026-12-27 · Illustration direction for the trilogy
 
-[Current visual identity](visual-identity.md) · [Cast and location references](scene-references.md) · [Current covers](../../output/pdf/trilogy-wraps/notes-edition/three-fronts.png)
+[Current visual identity](visual-identity.md) · [Cast and location references](scene-references.md) · [Current covers](covers/trilogy-wraps/notes-edition/three-fronts.png)
 
 Copy the first block into a session with access to the book repository. The second block is for a single illustration with the relevant images attached. The three trials below give the same two people different things to do as the course unfolds.
 

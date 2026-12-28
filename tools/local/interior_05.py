@@ -11,8 +11,8 @@ import xml.etree.ElementTree as ET
 
 ART = Path('manuscript/assets/plates/interior-05')
 STUDIES = Path('materials/visuals/interior-v5')
-PRINT = Path('output/pdf/interior-05')
-EPUB = Path('output/epub/interior-05')
+PRINT = Path('build/proofs/pdf/interior-05')
+EPUB = Path('build/proofs/epub/interior-05')
 WORK = Path('build/illustrated/interior-05')
 SVG = 'http://www.w3.org/2000/svg'
 XLINK = 'http://www.w3.org/1999/xlink'

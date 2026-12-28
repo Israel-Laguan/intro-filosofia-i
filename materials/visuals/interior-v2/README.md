@@ -2,15 +2,15 @@
 
 *Introduction to Philosophy I* · Israel Antonio Rosales Laguan · Private editorial review · Contains spoilers
 
-[Five Volume II corrections](../../../output/pdf/interior-02/volume-II-corrections.pdf) · [Compare the drawings and the ending](../../../output/pdf/interior-02/compare.pdf) · [Art direction](../interior-visual-identity.md) · [45 placements](placements.csv) · [Changes and reference paths](changes.json) · [First register](../interior-v1/register.html)
+Five Volume II corrections (`build/proofs/pdf/interior-02/volume-II-corrections.pdf`) · Compare the drawings and the ending (`build/proofs/pdf/interior-02/compare.pdf`) · [Art direction](../interior-visual-identity.md) · [45 placements](placements.csv) · [Changes and reference paths](changes.json) · [First register](../interior-v1/register.html)
 
 In the trilogy comparison, the first four sheets pair the earlier and revised pages. The next four show the revised pages with their actual neighbours. The link at the bottom right switches between the two views. The first proofs are preserved.
 
 | Interior | Print | Reflowable | Start here |
 |---|---|---|---|
-| I · Assignment | [PDF](../../../output/pdf/interior-02/vol1.pdf) | [EPUB](../../../output/epub/interior-02/vol1.epub) | I-20 · 129 |
-| II · Discussion | [PDF](../../../output/pdf/interior-02/vol2.pdf) | [EPUB](../../../output/epub/interior-02/vol2.epub) | II-3 · 25 |
-| III · Final Paper | [PDF](../../../output/pdf/interior-02/vol3.pdf) | [EPUB](../../../output/epub/interior-02/vol3.epub) | III-2 · 17 and III-8 · 81 |
+| I · Assignment | PDF (`build/proofs/pdf/interior-02/vol1.pdf`) | EPUB (`build/proofs/epub/interior-02/vol1.epub`) | I-20 · 129 |
+| II · Discussion | PDF (`build/proofs/pdf/interior-02/vol2.pdf`) | EPUB (`build/proofs/epub/interior-02/vol2.epub`) | II-3 · 25 |
+| III · Final Paper | PDF (`build/proofs/pdf/interior-02/vol3.pdf`) | EPUB (`build/proofs/epub/interior-02/vol3.epub`) | III-2 · 17 and III-8 · 81 |
 
 ## Where to look
 

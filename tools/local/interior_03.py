@@ -8,8 +8,8 @@ import interior_02 as second
 import interior_02_epub as reflow
 
 STUDIES = Path('materials/visuals/interior-v3')
-PRINT = Path('output/pdf/interior-03')
-EPUB = Path('output/epub/interior-03')
+PRINT = Path('build/proofs/pdf/interior-03')
+EPUB = Path('build/proofs/epub/interior-03')
 CHANGES = {int(row['id']): row for row in json.loads((STUDIES / 'changes.json').read_text())}
 CASES = [
     (2, 24, 'II-11', 'Ear height', 'The fingertips stop at his ear. Across the room, the chalk stops too.'),

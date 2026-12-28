@@ -57,7 +57,7 @@ Low fidelity concerns how much we depict. Keep the artwork sharp at print size a
 
 ## First proof and initial priorities
 
-The existing 45 illustrated spreads (`output/pdf/interior-01/spreads.pdf` — 10 in Vol. I, 17 in Vol. II, 18 in Vol. III) serve as **first proofs available for artistic revision**. The three existing pilots remain the baseline for medium and density progression.
+The existing 45 illustrated spreads (`build/proofs/pdf/interior-01/spreads.pdf` — 10 in Vol. I, 17 in Vol. II, 18 in Vol. III) serve as **first proofs available for artistic revision**. The three existing pilots remain the baseline for medium and density progression.
 
 ### Priority scenes for the next iteration
 
@@ -78,7 +78,7 @@ Preserve original assets and existing manuscript prose until approved.
 
 ## ◆ Proof 02 · Three drawings and a page of prose
 
-[Compare the two proofs](../../output/pdf/interior-02/compare.pdf) · [Read the volumes and review the changes](interior-v2/README.md) · [Print and reflow placements](interior-v2/placements.csv)
+Compare the two proofs (`build/proofs/pdf/interior-02/compare.pdf`) · [Read the volumes and review the changes](interior-v2/README.md) · [Print and reflow placements](interior-v2/placements.csv)
 
 The three priority scenes above now have second proofs. Bruno gives Gabriel a lecturer’s gesture in the corner of his sheet. Esteban and Tomás divide a task between them. In the last row Gabriel watches a question survive a week. Look again at the classroom in III-8. The scene begins on a right-hand page, with the Notes overleaf. The space beneath the last sentence belongs to the student.
 
@@ -103,19 +103,19 @@ Keep 18, 20, 26 and 27 as quiet pauses in Volume II. Keep 33, 38 and 44 as diagr
 
 ### ◆ Proof 03 · Review copies
 
-[Compare the four revisions with Proof 02](../../output/pdf/interior-03/compare.pdf) · [Read the PDFs and EPUBs](interior-v3/README.md) · [Check the placements](interior-v3/placements.csv)
+Compare the four revisions with Proof 02 (`build/proofs/pdf/interior-03/compare.pdf`) · [Read the PDFs and EPUBs](interior-v3/README.md) · [Check the placements](interior-v3/placements.csv)
 
 All four paintings now span the measure. Tomás speaks before the ticket scene appears, and the lecturer draws the staircase before the golden fold rises towards it. Both changes fit on the original folios. The last classroom on p. 81 retains its open space.
 
 ## ◆ Proof 04 · How much can the paper do?
 
-[Compare Proof 03 and Proof 04](../../output/pdf/interior-04/compare.pdf) · [Read the books](interior-v4/README.md) · [Check the placements](interior-v4/placements.csv)
+Compare Proof 03 and Proof 04 (`build/proofs/pdf/interior-04/compare.pdf`) · [Read the books](interior-v4/README.md) · [Check the placements](interior-v4/placements.csv)
 
 Keep 24 and 15 from Proof 03. Restore the original two-colour list in 43 from Proof 02. In the new 37 the whole evening classroom gives way to five sheets and three gold steps. Keep the picture after [the staircase appears](../../manuscript/vol-3/ch-05-philosophical-explosion.md#L10). The last classroom on p. 81 stays in type.
 
 ### More artwork in Volume III · adopted for Proof 05
 
-[Compare 18 and 21 illustrations](../../output/pdf/interior-04/more-art/compare.pdf) · [Trial placements](interior-v4/trial.csv)
+Compare 18 and 21 illustrations (`build/proofs/pdf/interior-04/more-art/compare.pdf`) · [Trial placements](interior-v4/trial.csv)
 
 Use small drawings where the reader has just met a difficult distinction. In III-3 the first two pictures face each other on pp. 24–25. The next picture used to be on p. 34. The [shell on p. 28](../../manuscript/vol-3/ch-03-thousand-years-of-argument.md#L92) gives the eye a second look at a glint that could be silver. On [p. 38](../../manuscript/vol-3/ch-04-nature-began-to-answer.md#L98-L106) the reader supplies tomorrow’s sun. On [p. 66](../../manuscript/vol-3/ch-07-problems-we-inherited.md#L60-L64) two identical lemons give the reader Nuno’s difficulty.
 
@@ -123,7 +123,7 @@ Keep all three drawings. The 21 illustrations occupy the same 117 pages as the e
 
 ## ◆ Proof 05 · Collages made from earlier studies
 
-[Three facing spreads](../../output/pdf/interior-05/collages.pdf) · [Proofs and sources](interior-v5/README.md) · [48 placements](interior-v5/placements.csv)
+Three facing spreads (`build/proofs/pdf/interior-05/collages.pdf`) · [Proofs and sources](interior-v5/README.md) · [48 placements](interior-v5/placements.csv)
 
 An image can give away too much beside a paragraph and still work as a fragment once the book is over. Keep Camila’s sheets spare in III-8. Let the reader meet the painted tape, mug and salt again, in the company of the classroom staircase, after the credits.
 
